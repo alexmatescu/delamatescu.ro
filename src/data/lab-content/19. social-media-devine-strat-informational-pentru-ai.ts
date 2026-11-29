@@ -14,7 +14,7 @@ export const socialMediaStratInformationalPentruAiMeta: LabArticleMeta = {
   category: "AI Ecosystem",
   articleType: "Analiză",
   datePublished: "2026-10-02T09:10:00+03:00",
-  dateModified: "2026-11-12",
+  dateModified: "2026-11-29",
   lastReviewed: "2026-10-02",
   about: [
     { name: "Machine Accessibility" },
@@ -113,7 +113,7 @@ export const socialMediaStratInformationalPentruAiMeta: LabArticleMeta = {
 /** Conținutul propriu-zis al articolului — fără metadate tehnice. */
 export const socialMediaStratInformationalPentruAiHtml = `
       <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-      <p>Actualizat: <time datetime="2026-11-12">12 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-10-02">2 octombrie 2026</time></p>
+      <p>Actualizat: <time datetime="2026-11-29">29 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-10-02">2 octombrie 2026</time></p>
 
       <nav class="article-toc" aria-labelledby="cuprins">
         <p id="cuprins" class="article-toc-title">Cuprins</p>
@@ -489,7 +489,9 @@ Operational data</code></pre>
         <li><a href="/lab/articole/site-ul-nu-dispare-isi-schimba-clientul">Site-ul nu dispare. Își schimbă clientul</a></li>
         <li><a href="/lab/articole/de-la-mentionare-la-tranzactie-ce-inseamna-agentic-visibility">De la menționare la tranzacție: ce înseamnă Agentic Visibility</a></li>
         <li><strong>Social media devine strat informațional pentru AI</strong> (acest articol)</li>
+        <li><a href="/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent">Dincolo de robots.txt: ce ne spune Google-Agent</a></li>
       </ol>
+      <p>Seria a continuat după acest articol: articolul 6 pornește de la documentația Google-Agent din noiembrie 2026 și separă accesibilitatea informațională de cea operațională.</p>
       <hr />
       <h2 id="surse-si-metodologie">Surse și metodologie</h2>
       <ol class="avl-footnotes">
@@ -544,6 +546,7 @@ Operational data</code></pre>
         <tbody>
           <tr><td>1.0</td><td>2 octombrie 2026</td><td>Publicare inițială.</td></tr>
           <tr><td>1.1</td><td>12 noiembrie 2026</td><td>Secțiunea 3, „Reddit, OpenAI și Google”: stadiul calendarului Reddit la 12 noiembrie 2026 (31 octombrie 2026, 13 noiembrie 2026, 12 ianuarie 2027, martie 2027), cu precizarea că un calendar anunțat nu dovedește executarea schimbărilor; paragraf despre urmărirea separată a conținutului, rutei de acces și drepturilor; paragraf despre conținutul citit de un agent printr-un cont conectat, distinct de conținutul public recuperabil. Notele 14–15 adăugate.</td></tr>
+          <tr><td>1.2</td><td>29 noiembrie 2026</td><td>Blocul de navigare al seriei „Machine accessibility și agentic web” include articolul 6, „Dincolo de robots.txt: ce ne spune Google-Agent despre următoarea etapă a internetului?” (29 noiembrie 2026), cu o notă că seria a continuat după încheierea anunțată aici. Corpul analizei nu a fost modificat.</td></tr>
         </tbody>
       </table>
 

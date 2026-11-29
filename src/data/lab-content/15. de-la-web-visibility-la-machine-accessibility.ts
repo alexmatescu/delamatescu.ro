@@ -14,7 +14,7 @@ export const deLaWebVisibilityLaMachineAccessibilityMeta: LabArticleMeta = {
   category: "AI Ecosystem",
   articleType: "Analiză",
   datePublished: "2026-09-30T20:59:00+03:00",
-  dateModified: "2026-11-12",
+  dateModified: "2026-11-29",
   lastReviewed: "2026-09-30",
   about: [
     { name: "Machine accessibility" },
@@ -144,7 +144,7 @@ export const deLaWebVisibilityLaMachineAccessibilityMeta: LabArticleMeta = {
 /** Conținutul propriu-zis al articolului — fără metadate tehnice. */
 export const deLaWebVisibilityLaMachineAccessibilityHtml = `
       <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-      <p>Actualizat: <time datetime="2026-11-12">12 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-09-30">30 septembrie 2026</time></p>
+      <p>Actualizat: <time datetime="2026-11-29">29 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-09-30">30 septembrie 2026</time></p>
 
       <nav class="article-toc" aria-labelledby="cuprins">
         <p id="cuprins" class="article-toc-title">Cuprins</p>
@@ -429,6 +429,7 @@ Actionability</code></pre>
         <li><a href="/lab/articole/site-ul-nu-dispare-isi-schimba-clientul">Site-ul nu dispare. Își schimbă clientul</a></li>
         <li><a href="/lab/articole/de-la-mentionare-la-tranzactie-ce-inseamna-agentic-visibility">De la menționare la tranzacție: ce înseamnă Agentic Visibility</a></li>
         <li><a href="/lab/articole/social-media-devine-strat-informational-pentru-ai">Social media devine strat informațional pentru AI</a></li>
+        <li><a href="/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent">Dincolo de robots.txt: ce ne spune Google-Agent</a></li>
       </ol>
 
       <hr />
@@ -471,6 +472,7 @@ Actionability</code></pre>
           <tr><td>1.0</td><td>30 septembrie 2026</td><td>Publicare inițială.</td></tr>
           <tr><td>1.1</td><td>2 octombrie 2026</td><td>Blocul de navigare al seriei „Machine accessibility și agentic web” și convenția metodologică aliniată la lanțul AVL (Raw Evidence → Indexed Evidence → Observation → Measurement → Interpretation). Corpul analizei nu a fost modificat.</td></tr>
           <tr><td>1.2</td><td>12 noiembrie 2026</td><td>Secțiune nouă, „În numele cui lucrează agentul? Actualizare din noiembrie 2026”: distincția dintre agentul personal, cel intern și cel al firmei și un tabel datat cu Claude Duet, dots în ChatGPT Work, Business Agents, Perplexity Teammates și Computer, Copilot Autopilot, Grok Bot, Gemini Spark și Antigravity, Muse și Muse Wonder; transferul Agent Skills către Agentic AI Foundation. Reperul de 2.000 de conectori (septembrie) păstrat și completat cu cel de peste 6.000 raportat la 21 octombrie 2026. Notele 10–20 adăugate.</td></tr>
+          <tr><td>1.3</td><td>29 noiembrie 2026</td><td>Blocul de navigare al seriei „Machine accessibility și agentic web” include articolul 6, „Dincolo de robots.txt: ce ne spune Google-Agent despre următoarea etapă a internetului?” (29 noiembrie 2026). Corpul analizei nu a fost modificat.</td></tr>
         </tbody>
       </table>
 

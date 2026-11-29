@@ -14,7 +14,7 @@ export const deLaMentionareLaTranzactieAgenticVisibilityMeta: LabArticleMeta = {
   category: "AI Ecosystem",
   articleType: "Analiză",
   datePublished: "2026-10-02T09:09:00+03:00",
-  dateModified: "2026-11-12",
+  dateModified: "2026-11-29",
   lastReviewed: "2026-10-01",
   about: [
     { name: "Machine Accessibility" },
@@ -107,7 +107,7 @@ export const deLaMentionareLaTranzactieAgenticVisibilityMeta: LabArticleMeta = {
 /** Conținutul propriu-zis al articolului — fără metadate tehnice. */
 export const deLaMentionareLaTranzactieAgenticVisibilityHtml = `
       <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-      <p>Actualizat: <time datetime="2026-11-12">12 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-10-01">1 octombrie 2026</time></p>
+      <p>Actualizat: <time datetime="2026-11-29">29 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-10-01">1 octombrie 2026</time></p>
 
       <nav class="article-toc" aria-labelledby="cuprins">
         <p id="cuprins" class="article-toc-title">Cuprins</p>
@@ -424,6 +424,7 @@ Can an authorized AI agent complete the relevant action?</code></pre>
         <li><a href="/lab/articole/site-ul-nu-dispare-isi-schimba-clientul">Site-ul nu dispare. Își schimbă clientul</a></li>
         <li><strong>De la menționare la tranzacție: ce înseamnă Agentic Visibility</strong> (acest articol)</li>
         <li><a href="/lab/articole/social-media-devine-strat-informational-pentru-ai">Social media devine strat informațional pentru AI</a></li>
+        <li><a href="/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent">Dincolo de robots.txt: ce ne spune Google-Agent</a></li>
       </ol>
       <hr />
       <h2 id="surse-si-metodologie">Surse și metodologie</h2>
@@ -468,6 +469,7 @@ Can an authorized AI agent complete the relevant action?</code></pre>
         <tbody>
           <tr><td>1.0</td><td>2 octombrie 2026</td><td>Publicare inițială.</td></tr>
           <tr><td>1.1</td><td>12 noiembrie 2026</td><td>Subsecțiune nouă în secțiunea 4, „Business Hub și Business Agents în ChatGPT”, cu Businesses in ChatGPT (beta, 10 noiembrie 2026) și caseta de disponibilitate pentru cititorii din România. Etapa Conversation adăugată în tabelul de măsurare din secțiunea 6. Subsecțiune nouă, „Ce trebuie înregistrat într-o observație”, cu opt câmpuri propuse. Notele 11–13 adăugate; notele 3 (ACP, parteneri aprobați) și 4 (UCP, waitlist) reconfirmate. Descrierea articolului menționează Businesses in ChatGPT.</td></tr>
+          <tr><td>1.2</td><td>29 noiembrie 2026</td><td>Blocul de navigare al seriei „Machine accessibility și agentic web” include articolul 6, „Dincolo de robots.txt: ce ne spune Google-Agent despre următoarea etapă a internetului?” (29 noiembrie 2026). Corpul analizei nu a fost modificat.</td></tr>
         </tbody>
       </table>
 

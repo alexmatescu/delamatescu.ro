@@ -17,6 +17,7 @@ import { deDeparteTotulParePerfectMeta } from "@/data/lab-content/28. de-departe
 import { scrisulDeManaSiAiVisibilityMeta } from "@/data/lab-content/29. scrisul-de-mana-si-ai-visibility";
 import { clientulAjungePeSiteMeta } from "@/data/lab-content/30. clientul-ajunge-pe-site-dupa-selectia-ai";
 import { viitorulPareEvidentMeta } from "@/data/lab-content/31. viitorul-pare-evident-abia-dupa-ce-s-a-intamplat";
+import { dincoloDeRobotsTxtGoogleAgentMeta } from "@/data/lab-content/32. dincolo-de-robots-txt-ce-ne-spune-google-agent";
 import { auditSiteFaraAccesCodMeta } from "@/data/lab-content/7. audit-site-fara-acces-cod";
 import { catDureazaIndexareCitareAiMeta } from "@/data/lab-content/4. cat-dureaza-indexare-citare-ai";
 import { ceEsteEntitateAiStudiuDeCazMeta } from "@/data/lab-content/10. ce-este-entitate-ai-studiu-de-caz";
@@ -171,6 +172,7 @@ export const labArticleMeta: LabArticleMeta[] = [
   scrisulDeManaSiAiVisibilityMeta,
   clientulAjungePeSiteMeta,
   viitorulPareEvidentMeta,
+  dincoloDeRobotsTxtGoogleAgentMeta,
 ];
 
 const findArticleMetaBySlug = (slug: string) =>

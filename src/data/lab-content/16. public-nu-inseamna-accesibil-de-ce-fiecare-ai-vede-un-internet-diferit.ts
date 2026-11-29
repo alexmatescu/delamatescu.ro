@@ -14,7 +14,7 @@ export const publicNuInseamnaAccesibilMeta: LabArticleMeta = {
   category: "AI Ecosystem",
   articleType: "Analiză",
   datePublished: "2026-10-02T09:07:00+03:00",
-  dateModified: "2026-11-12",
+  dateModified: "2026-11-29",
   lastReviewed: "2026-10-01",
   about: [
     { name: "Machine accessibility" },
@@ -91,7 +91,7 @@ export const publicNuInseamnaAccesibilMeta: LabArticleMeta = {
 /** Conținutul propriu-zis al articolului — fără metadate tehnice. */
 export const publicNuInseamnaAccesibilHtml = `
       <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-      <p>Actualizat: <time datetime="2026-11-12">12 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-10-01">1 octombrie 2026</time></p>
+      <p>Actualizat: <time datetime="2026-11-29">29 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-10-01">1 octombrie 2026</time></p>
 
       <nav class="article-toc" aria-labelledby="cuprins">
         <p id="cuprins" class="article-toc-title">Cuprins</p>
@@ -253,6 +253,7 @@ Interpretation</code></pre>
         <li><a href="/lab/articole/site-ul-nu-dispare-isi-schimba-clientul">Site-ul nu dispare. Își schimbă clientul</a></li>
         <li><a href="/lab/articole/de-la-mentionare-la-tranzactie-ce-inseamna-agentic-visibility">De la menționare la tranzacție: ce înseamnă Agentic Visibility</a></li>
         <li><a href="/lab/articole/social-media-devine-strat-informational-pentru-ai">Social media devine strat informațional pentru AI</a></li>
+        <li><a href="/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent">Dincolo de robots.txt: ce ne spune Google-Agent</a></li>
       </ol>
 
       <hr />
@@ -287,6 +288,7 @@ Interpretation</code></pre>
         <tbody>
           <tr><td>1.0</td><td>2 octombrie 2026</td><td>Publicare inițială.</td></tr>
           <tr><td>1.1</td><td>12 noiembrie 2026</td><td>Subsecțiune nouă în secțiunea 5, „Profiluri și feeduri declarate de firmă: o cale de acces distinctă”, cu Business Hub (OpenAI, 10 noiembrie 2026) ca exemplu și distincția dintre accesul unui agent la date private și vizibilitatea publică a firmei. În tabelul Source Accessibility Mapping, câmpul access_path include profilul sau feedul administrat de firmă. Nota 11 adăugată.</td></tr>
+          <tr><td>1.2</td><td>29 noiembrie 2026</td><td>Blocul de navigare al seriei „Machine accessibility și agentic web” include articolul 6, „Dincolo de robots.txt: ce ne spune Google-Agent despre următoarea etapă a internetului?” (29 noiembrie 2026). Corpul analizei nu a fost modificat.</td></tr>
         </tbody>
       </table>
 

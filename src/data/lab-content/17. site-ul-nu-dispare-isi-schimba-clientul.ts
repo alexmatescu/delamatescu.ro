@@ -14,7 +14,7 @@ export const siteulNuDispareIsiSchimbaClientulMeta: LabArticleMeta = {
   category: "AI Ecosystem",
   articleType: "Analiză",
   datePublished: "2026-10-02T09:08:00+03:00",
-  dateModified: "2026-11-12",
+  dateModified: "2026-11-29",
   lastReviewed: "2026-10-01",
   about: [
     { name: "Machine Accessibility" },
@@ -99,7 +99,7 @@ export const siteulNuDispareIsiSchimbaClientulMeta: LabArticleMeta = {
 /** Conținutul propriu-zis al articolului — fără metadate tehnice. */
 export const siteulNuDispareIsiSchimbaClientulHtml = `
       <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-      <p>Actualizat: <time datetime="2026-11-12">12 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-10-01">1 octombrie 2026</time></p>
+      <p>Actualizat: <time datetime="2026-11-29">29 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-10-01">1 octombrie 2026</time></p>
 
       <nav class="article-toc" aria-labelledby="cuprins">
         <p id="cuprins" class="article-toc-title">Cuprins</p>
@@ -360,6 +360,7 @@ If yes: can the authorized agent execute it safely?</code></pre>
         <li><strong>Site-ul nu dispare. Își schimbă clientul</strong> (acest articol)</li>
         <li><a href="/lab/articole/de-la-mentionare-la-tranzactie-ce-inseamna-agentic-visibility">De la menționare la tranzacție: ce înseamnă Agentic Visibility</a></li>
         <li><a href="/lab/articole/social-media-devine-strat-informational-pentru-ai">Social media devine strat informațional pentru AI</a></li>
+        <li><a href="/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent">Dincolo de robots.txt: ce ne spune Google-Agent</a></li>
       </ol>
       <hr />
       <h2 id="surse-si-metodologie">Surse și metodologie</h2>
@@ -392,6 +393,7 @@ If yes: can the authorized agent execute it safely?</code></pre>
           <tr><td>1.0</td><td>2 octombrie 2026</td><td>Publicare inițială.</td></tr>
           <tr><td>1.1</td><td>28 octombrie 2026</td><td>Exemplu măsurat după paragraful despre OAI-SearchBot și robots.txt: rezultatul rulării T0 AVL-203 pe delamatescu.ro, cu trimitere la studiul de caz CS-002. Restul textului nu a fost modificat.</td></tr>
           <tr><td>1.2</td><td>12 noiembrie 2026</td><td>Secțiunea 5: condițiile documentate pentru site tools/WebMCP (browserul integrat al aplicației desktop ChatGPT, model compatibil, politici de cont, permisiuni și confirmări care rămân valabile). Concluzie: paragraf despre relația dintre website, profilul administrat în platformă (Business Hub, OpenAI, 10 noiembrie 2026) și agentul firmei. Notele 11–12 adăugate.</td></tr>
+          <tr><td>1.3</td><td>29 noiembrie 2026</td><td>Blocul de navigare al seriei „Machine accessibility și agentic web” include articolul 6, „Dincolo de robots.txt: ce ne spune Google-Agent despre următoarea etapă a internetului?” (29 noiembrie 2026). Corpul analizei nu a fost modificat.</td></tr>
         </tbody>
       </table>
 

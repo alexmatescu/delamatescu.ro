@@ -335,6 +335,12 @@ export const labNav: LabPage[] = [
         label: "Viitorul pare evident abia după ce s-a întâmplat",
         lead: "De ce ezităm în fața tehnologiilor noi, ce au anticipat Tesla, Bush, Clarke și Goddard și de ce perspectiva trecutului nu garantează viitorul.",
       },
+      {
+        to: "/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent",
+        label:
+          "Dincolo de robots.txt: ce ne spune Google-Agent despre următoarea etapă a internetului?",
+        lead: "Ce documentează Google despre Google-Agent, de ce robots.txt și accesul la pagina principală nu descriu capacitatea unui agent AI de a îndeplini o sarcină pe un website și cum poate fi măsurată accesibilitatea operațională, separat de vizibilitate și recomandare.",
+      },
     ],
   },
   {
