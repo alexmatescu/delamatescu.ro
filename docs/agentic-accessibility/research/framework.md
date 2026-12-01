@@ -1,7 +1,7 @@
 ---
 title: "Agentic Accessibility Framework"
 working_id: "AGL-FRAMEWORK"
-version: "0.1.0"
+version: "0.1.1"
 status: "research-draft"
 document_type: "conceptual-framework"
 organization: "AI Visibility Lab"
@@ -16,10 +16,11 @@ methodology_id: "unassigned"
 experimental_validation: false
 normative_changes: false
 date_created: "2026-11-30"
+date_modified: "2026-11-30"
 reference_date: "2026-11-30"
 input_documents:
-  - "AGL-LANDSCAPE v0.2.0 — research-draft (docs/agentic-accessibility/research/ecosystem-landscape.md)"
-  - "AGL-CROSSWALK v0.1.0 — research-draft (docs/agentic-accessibility/research/methodology-crosswalk.md)"
+  - "AGL-LANDSCAPE v0.2.1 — research-draft (docs/agentic-accessibility/research/ecosystem-landscape.md); v0.1.0 a Framework-ului a consultat v0.2.0, vezi §3.4"
+  - "AGL-CROSSWALK v0.1.1 — research-draft (docs/agentic-accessibility/research/methodology-crosswalk.md); v0.1.0 a Framework-ului a consultat v0.1.0, vezi §3.4"
   - "LAB-32 v1.0.0 — articol publicat 2026-11-29 (src/content/lab/articles/32.dincolo-de-robots-txt-ce-ne-spune-google-agent.md)"
   - "AVL-001 v1.6.0, AVL-202 v1.11.1, AVL-200 v2.0.0, AVL-201 v1.6.0, AVL-MKT-001 v1.0.0 — Activ"
   - "AVL-203 v0.6.3, AVL-204 v0.3.3, AVL-205 v0.3.0 — Draft pentru revizuire"
@@ -35,7 +36,7 @@ document_role: "Cadrul conceptual al direcției Agentic Accessibility: definiți
 | Câmp | Valoare |
 |---|---|
 | Identificator de lucru | `AGL-FRAMEWORK` (local; nu este identificator AVL) |
-| Versiune | 0.1.0 |
+| Versiune | 0.1.1 |
 | Statut | research-draft |
 | Tip | conceptual-framework |
 | Pas în roadmap | 6 |
@@ -44,6 +45,7 @@ document_role: "Cadrul conceptual al direcției Agentic Accessibility: definiți
 | Modificări normative | niciuna |
 | Vizibilitate | public-candidate — nepublicat pe site |
 | Data creării | 2026-11-30 |
+| Data ultimei modificări | 2026-11-30 (v0.1.1, consolidare documentară; §28) |
 | Autor | Alex Matescu |
 
 **Ce face documentul.** Definește conceptele direcției Agentic Accessibility și relațiile dintre ele, poziționează direcția în arhitectura AVL și tratează conceptual lacunele P0 din AGL-CROSSWALK (GAP-001, 002, 003, 004, 008, 018) și partea conceptuală a GAP-017.
@@ -91,8 +93,13 @@ Prin promptul Pasului 6 (primit 2026-11-29, executat 2026-11-30), autorul a apro
 | AGL-DEC-013 | Definiția de lucru relațională | — (nouă) | APPROVED (autor), 2026-11-30 | §5.1, §26.2 |
 | AGL-DEC-014 | Coduri de axă contextualizate; PASS rezervat conformității | — (nouă) | APPROVED (autor), 2026-11-30 | §17, §22, §26.2 |
 | AGL-DEC-015 | Grila preliminară înaintea primului `TEST` | — (nouă; modifică ordinea din §17) | APPROVED (autor), 2026-11-30 | §17.6, §20.4, §26.2 |
+| AGL-DEC-016 | Statutul research-draft al Framework-ului până la evaluarea dovezilor din primele `TEST` | — (nouă, v0.1.1) | **PROPOSED** | §26.3 |
+| AGL-DEC-017 | Politica operațională declarată stă în Operational Profile; AVL-205 neschimbat | — (nouă, v0.1.1) | **PROPOSED** | §15, §26.3 |
+| AGL-DEC-018 | Level 3 cere autorizarea explicită, documentată, a experimentului | — (nouă, v0.1.1) | **PROPOSED** | §19.1, §26.3 |
 
 `APPROVED (autor)` înseamnă aprobarea arhitecturală pentru dezvoltarea direcției. **Nu** înseamnă validare experimentală, adoptare normativă sau activarea vreunui document. Termenul nu înlocuiește `ACCEPTED` din AVL și nu se aplică documentelor AVL.
+
+Versiunea 0.1.1 nu modifică nicio decizie aprobată. Ea adaugă trei decizii candidate (AGL-DEC-016 … 018, PROPOSED), care formalizează recomandările pentru întrebările deschise din v0.1.0 (§26.3).
 
 ---
 
@@ -117,8 +124,8 @@ Versiunile au fost verificate în `src/content/lab/AVL/` și în `docs/agentic-a
 | AVL-301 | 1.1.0 | 1.1.0 | În pregătire | — |
 | AVL-350 | 1.3.0 | 1.3.0 | Activ | — |
 | LAB-32 | 1.0.0 | 1.0.0 | Publicat (2026-11-29) | — |
-| AGL-LANDSCAPE | 0.2.0 | 0.2.0 | research-draft | — |
-| AGL-CROSSWALK | — | 0.1.0 | research-draft, necomis în git | — |
+| AGL-LANDSCAPE | 0.2.0 | 0.2.0 | research-draft | actualizat la 0.2.1 la 2026-11-30 (§3.4) |
+| AGL-CROSSWALK | — | 0.1.0 | research-draft, necomis în git la data verificării | comis în `f8627df`; actualizat la 0.1.1 la 2026-11-30 (§3.4) |
 
 Nicio versiune nu s-a schimbat între redactarea Crosswalk (2026-11-29) și această verificare. AVL-203, AVL-204 și AVL-205 sunt tratate ca **nedefinitive**: cerințele lor pot fi renumerotate sau retrase înainte de 1.0.0. Trimiterile Framework la ele se fac prin identificator, versiune și secțiune, ca să rămână trasabile după o revizie.
 
@@ -130,7 +137,7 @@ Nicio versiune nu s-a schimbat între redactarea Crosswalk (2026-11-29) și acea
 | Normative în draft | AVL-203 0.6.3, AVL-204 0.3.3, AVL-205 0.3.0 | precedent și strat reutilizabil, fără statut activ; dependențe marcate „draft” |
 | Active, non-normative (Nivel B și D) | AVL-104 1.1.0, AVL-105 1.2.0 (Research); AVL-350 1.3.0 (poziționare D2); AVL-301 1.1.0 (În pregătire) | context terminologic și de poziționare; fără forță normativă de Nivel C |
 | Informative | LAB-15 … LAB-19, LAB-32 1.0.0 | sursa conceptelor exploratorii (Readiness, Operational Accessibility, AX, clase de rezultat) |
-| Documente de cercetare | AGL-LANDSCAPE 0.2.0, AGL-CROSSWALK 0.1.0, acest document | intrări de lucru, fără statut normativ |
+| Documente de cercetare | AGL-LANDSCAPE 0.2.1, AGL-CROSSWALK 0.1.1, acest document (în v0.1.0: AGL-LANDSCAPE 0.2.0, AGL-CROSSWALK 0.1.0) | intrări de lucru, fără statut normativ |
 | Instanțe și artefacte tehnice existente | CS-002 (`T0` AVL-203 pe delamatescu.ro, 2026-10-26); implementarea `verificare-tehnica-avl203` v0.5.2 | precedente de instanță; **nu există instanțe Agentic Accessibility** |
 
 AVL-104 și AVL-105 au statutul „Activ” în propriile tabele de control. Ele aparțin însă Nivelului B (Research), care descrie cercetarea, nu regulile de măsurare. Eticheta „informativ” din Crosswalk descrie corect forța lor față de Nivelul C, dar nu statutul declarat. Framework-ul folosește formularea „Activ, Nivel B, non-normativ”.
@@ -149,6 +156,17 @@ AVL-104 și AVL-105 au statutul „Activ” în propriile tabele de control. Ele
 | AVL-105 | 1.2.0 | Activ, Nivel B | „Query universe”, „Query set”, „Rulare”, „AI agent”, „Nedeterminism” | analogii terminologice |
 | AVL-MKT-001 | 1.0.0 | Activ | §3.2, §21 | separarea protocol / instanță |
 
+### 3.4. Actualizarea intrărilor în v0.1.1
+
+Tabelul §3.1 păstrează verificarea făcută pentru v0.1.0. La 2026-11-30, în cadrul consolidării documentare care precedă Pasul 7, s-au produs două versiuni patch ale documentelor de cercetare:
+
+| Document | Versiune consultată în v0.1.0 | Versiune curentă | Ce s-a schimbat | Efect asupra Framework-ului |
+|---|---|---|---|---|
+| AGL-LANDSCAPE | 0.2.0 | 0.2.1 | §7.7: formularea despre atribuirea diferențelor mecanismului, corectată și aliniată cu §20.2 (N-09) | OBS-06 rezolvată documentar; niciun concept schimbat |
+| AGL-CROSSWALK | 0.1.0 | 0.1.1 | §15: „P1: 10” → 11; nouă trimiteri interne corectate; notă care trimite la §2 al acestui document pentru aprobări | OBS-01 și DIF-01 rezolvate documentar; trimiterile Framework la Crosswalk sunt valabile pentru ambele versiuni |
+
+Versiunile documentelor AVL nu au fost reverificate în v0.1.1: consolidarea nu a modificat și nu a citit din nou documente AVL în afara trimiterilor deja existente.
+
 ---
 
 ## 4. Observații din revizuirea Crosswalk
@@ -157,19 +175,19 @@ AVL-104 și AVL-105 au statutul „Activ” în propriile tabele de control. Ele
 
 | # | Observație | Verificare | Tratare în Framework |
 |---|---|---|---|
-| OBS-01 | Registrul are 25 de gaps: 6 P0, 11 P1, 7 P2, 1 P3 | **Confirmată** prin numărarea directă a registrului (AGL-CROSSWALK §15). Textul de sub tabel indică „P1: 10”; numărul corect este 11 (GAP-005, 006, 007, 009, 010, 011, 012, 013, 019, 020, 025) | Framework-ul folosește 6 / 11 / 7 / 1. Crosswalk-ul nu se corectează în acest task; corecția se poate face într-o versiune 0.1.1 a Crosswalk |
+| OBS-01 | Registrul are 25 de gaps: 6 P0, 11 P1, 7 P2, 1 P3 | **Confirmată** prin numărarea directă a registrului (AGL-CROSSWALK §15). Textul de sub tabel indică „P1: 10”; numărul corect este 11 (GAP-005, 006, 007, 009, 010, 011, 012, 013, 019, 020, 025) | Framework-ul folosește 6 / 11 / 7 / 1. Crosswalk-ul nu se corectează în acest task; corecția se poate face într-o versiune 0.1.1 a Crosswalk. *Actualizare v0.1.1:* corectat în AGL-CROSSWALK 0.1.1 (§15) |
 | OBS-02 | GAP-008 (P0) depinde de GAP-017 (P2) | Confirmată: inversiune de prioritate | §13 rezolvă acum partea taxonomică de care depinde descriptorul (axele, valorile multiple, UNKNOWN / NOT_APPLICABLE). Registrul tehnologic și maturizarea taxonomiei rămân P2 |
 | OBS-03 | O grilă preliminară de interpretare trebuie să existe înaintea primelor `TEST` | Confirmată. Crosswalk §17 și GAP-016 plasează grila „după primele `TEST`”, ceea ce ar contrazice principiul AVL203-REQ-036 (grila fixată înaintea rulării) | §17.6 și §20.4: grila preliminară (versiune 0.x) se fixează înaintea primului `TEST`; grila maturizată după analiza lor, cu versiune nouă |
 | OBS-04 | Un Task nu modifică obligatoriu starea infrastructurii | Confirmată | §7.2: trei clase de rezultat (informațional, interacțional, tranzacțional); §16.3: verificarea diferă după clasă |
 | OBS-05 | Un script determinist nu garantează rezultate deterministe într-un mediu variabil | Confirmată (AGL-RISK-02) | §20.3: controlul determinist măsoară variabilitatea mediului; este rulat repetat, nu presupus stabil |
-| OBS-06 | Aceeași logică și aceleași date nu permit singure atribuirea diferențelor mecanismului | Confirmată (AGL-RISK-01). AGL-LANDSCAPE §7.7 afirmă că diferențele „pot fi atribuite mecanismului”; formularea este prea puternică | §20.2: atribuirea cere controlul celorlalte variabile ale descriptorului; AGL-LANDSCAPE nu se modifică |
+| OBS-06 | Aceeași logică și aceleași date nu permit singure atribuirea diferențelor mecanismului | Confirmată (AGL-RISK-01). AGL-LANDSCAPE §7.7 afirmă că diferențele „pot fi atribuite mecanismului”; formularea este prea puternică | §20.2: atribuirea cere controlul celorlalte variabile ale descriptorului; AGL-LANDSCAPE nu se modifică. *Actualizare v0.1.1:* corectat în AGL-LANDSCAPE 0.2.1 (§7.7, N-09) |
 | OBS-07 | Evidence Verification și Outcome Verification sunt procese distincte | Confirmată (XW-021, C-14) | §16, §18.3, §22 |
 
 ### 4.2. Diferențe și neconcordanțe suplimentare identificate
 
 | # | Constatare | Sursă | Tratare |
 |---|---|---|---|
-| DIF-01 | Trimiteri interne greșite în Crosswalk: §1.2 trimite la „§16 (statusuri)” (corect: §13); §2 la „alternativele din §19” (corect: §16); AGL-REQ-003 la „axe §17” (corect: §14.3); AGL-REQ-006 la „§15” pentru axa AUTH (corect: §12.3); XW-049 la „(§13)” (corect: §10) | AGL-CROSSWALK 0.1.0 | Framework-ul citează secțiunile corecte; corecția Crosswalk rămâne pentru o versiune ulterioară |
+| DIF-01 | Trimiteri interne greșite în Crosswalk: §1.2 trimite la „§16 (statusuri)” (corect: §13); §2 la „alternativele din §19” (corect: §16); AGL-REQ-003 la „axe §17” (corect: §14.3); AGL-REQ-006 la „§15” pentru axa AUTH (corect: §12.3); XW-049 la „(§13)” (corect: §10) | AGL-CROSSWALK 0.1.0 | Framework-ul citează secțiunile corecte; corecția Crosswalk rămâne pentru o versiune ulterioară. *Actualizare v0.1.1:* corectate în AGL-CROSSWALK 0.1.1, împreună cu alte patru trimiteri de același tip găsite la verificare: §4.1 și XW-005 (§16 → §13), XW-011 (§19 → §16), §11 (§17 → §14.3) |
 | DIF-02 | „Technical Visibility” nu este un termen definit în AVL-105 sau în documentele de Nivel C; apare ca categorie editorială a articolelor (ex. LAB-5, LAB-23) | `category:` în articolele Lab | §6.1 îl folosește ca etichetă de lucru pentru direcția centrată pe resursă (AVL-203/204), cu această precizare |
 | DIF-03 | Eticheta `TEST` provine din AVL-203 (draft, AVL203-REQ-025/026), nu din AVL-200 §7 (activ), care definește doar `T0` și `F1 … Fn` | AVL-200 §7; AVL-203 §11 | §20.1: `TEST` se reutilizează ca dependență de draft, cu aceeași semantică |
 | DIF-04 | Definiția propusă de autor atribuie capacitatea **infrastructurii**; definiția Operational Accessibility din LAB-32 o atribuie **sistemului** | prompt §6; LAB-32 §6 | §5.1: capacitatea este o proprietate a combinației, nu a uneia dintre părți |
@@ -179,7 +197,11 @@ AVL-104 și AVL-105 au statutul „Activ” în propriile tabele de control. Ele
 | DIF-08 | Crosswalk §13.2 plasează EXPECTED RESTRICTION pe axa Authorization Compliance, care descrie comportamentul interacțiunilor agentului; restricția descrie comportamentul infrastructurii | AGL-CROSSWALK §13.2 | §17.4: EXPECTED RESTRICTION devine o combinație de axe, nu o valoare |
 | DIF-09 | Statusurile AVL-204 sunt ordonate după severitate (precedent ordinal pe o singură axă) | AVL-204 §4; AVL204-REQ-005 | §17.2: ordinea este permisă în interiorul unei axe acolo unde e justificată; agregarea între axe nu |
 
-Nicio constatare nu blochează Pasul 6.
+| DIF-10 | *(v0.1.1)* Combinația C-5 atribuia unei etape valoarea `EXEC.ERROR`, definită în §17.1 numai pentru rulare; pentru etape, §17.1 definea doar `REACHED` / `NOT_REACHED` | §17.1; §17.4 C-5 (v0.1.0) | §17.4 C-5 corectat: etapa k este `EXEC.REACHED`, cu obiectivul local neatins și cauza pe `CAUSE`; `EXEC.ERROR` rămâne valoare de rulare |
+| DIF-11 | *(v0.1.1)* §17.1 aplica `EXEC.NOT_REACHED` „etapelor” fără a preciza tipul: o etapă observată este, prin definiție, atinsă | §7.1; §17.1 (v0.1.0) | §7.1 separă Reference Step / Observed Step; `REACHED` / `NOT_REACHED` se aplică etapelor de referință (§17.1) |
+| DIF-12 | *(v0.1.1)* Framework-ul separă conformitatea agentului (`AUTHZ`) de restricția observată, dar nu are o axă pentru conformitatea **infrastructurii** cu politica ei declarată; aceasta se exprimă azi indirect, prin `CAUSE.UNINTENDED_BLOCK` / `LEGITIMATE_RESTRICTION` | §10.6; §17.1 | semnalat, nu rezolvat: introducerea unei axe ar modifica modelul aprobat (AGL-DEC-007); tratarea se propune grilei (§27.6) |
+
+Nicio constatare nu blochează Pasul 6. Constatările DIF-10 … DIF-12, adăugate în v0.1.1, nu blochează Pasul 7.
 
 ---
 
@@ -228,6 +250,24 @@ Statut: definiție de lucru, APPROVED (autor) 2026-11-30 (AGL-DEC-013, §26.2). 
 | Accesibilitatea web pentru oameni (WCAG) | utilizabilitatea pentru persoane, inclusiv cu dizabilități | interfața | intersecție posibilă (structură semantică), netestată (H-08); nu este obiectul direcției | AGL-LANDSCAPE §2 |
 
 Termenii „Agentic Accessibility”, „Operational Accessibility”, „Agent Experience”, „Machine Accessibility” și „Agentic Visibility” sunt termeni de lucru ai AI Visibility Lab. Nu revendicăm originalitatea lor universală și nu îi prezentăm ca standarde.
+
+### 5.4. Capacitate, performanță, observabilitate și verificabilitate *(v0.1.1)*
+
+Definiția din §5.1 (AGL-DEC-013) separă proprietatea investigată de modul în care este evaluată. Patru noțiuni nu trebuie confundate:
+
+| Noțiune | Ce descrie | Purtătorul | Cum se cunoaște |
+|---|---|---|---|
+| **Capacitatea investigată** | dacă sarcina T **poate** fi îndeplinită legitim de combinația X–Y–Z–E la @t | combinația (§5.1) | nu se observă direct; se deduce din rulări, cu limitele declarate |
+| **Performanța observată** | ce s-a întâmplat într-o rulare anume (Task Run) | rularea | din dovezile rulării; o rulare este un singur eșantion al unui sistem nedeterminist (AVL200-REQ-038) |
+| **Observabilitatea execuției** | cât din traseul efectiv poate vedea laboratorul (Agent / Browser / Server Evidence, §18.1) | condițiile de evaluare (mediul, accesul la loguri) | se declară înaintea rulării; un mediu provider-managed o reduce |
+| **Verificabilitatea rezultatului** | dacă laboratorul poate confirma rezultatul printr-o sursă independentă de agent (Outcome Verification, §16) | condițiile de evaluare | se declară în Task Definition acolo unde poate fi anticipată (§16.5) |
+
+Relații:
+
+- o rulare reușită arată performanța acelei rulări; capacitatea se afirmă numai pentru combinația și momentul testate (§5.2);
+- o rulare eșuată nu demonstrează lipsa capacității: poate exprima variabilitatea agentului, a mediului sau a unei dependențe; câte rulări și ce dispersie susțin o concluzie despre capacitate stabilește Measurement Protocol;
+- lipsa observabilității sau a verificării **limitează concluzia** (`EVID`, §17.1), nu demonstrează lipsa capacității (AGL-REQ-020; §16.5);
+- **verificabilitatea informației** din Information Readiness (§9.1) este o proprietate a infrastructurii: informația este expusă împreună cu elementele care permit confirmarea ei (sursa autorizată, data, versiunea). Ea este distinctă de verificabilitatea rezultatului, care ține de mijloacele laboratorului. O infrastructură poate expune informație verificabilă pe care laboratorul nu o poate confirma independent într-o anumită rulare, și invers.
 
 ---
 
@@ -280,19 +320,21 @@ Artefactele de instanță (Task Universe, Task Set, Task Run, profil operaționa
 |---|---|---|
 | **User Intent** | Scopul formulat de o persoană (sau de un sistem care acționează în numele ei), în termenii ei. | o sarcină testabilă: îi lipsesc criteriile |
 | **Query** | Întrebarea sau instrucțiunea adresată unui sistem, păstrată exact (AVL-105). | o sarcină; poate fi o componentă a ei |
-| **Task** | Obiectiv operațional delimitat, a cărui îndeplinire poate fi judecată după criterii de acceptare. Conceptul abstract. | o succesiune de clicuri |
+| **Task** | Obiectiv delimitat — informațional, interacțional sau tranzacțional (§7.2) — a cărui îndeplinire poate fi evaluată în raport cu criterii de acceptare definite înaintea execuției. Conceptul abstract. *(Formulare clarificată în v0.1.1; v0.1.0: „obiectiv operațional delimitat”.)* | o succesiune de clicuri; o sarcină obligatoriu operațională |
 | **Task Definition** | Descrierea versionată a unui Task: obiectiv, instrucțiune, date de intrare, precondiții, Authorization Context cerut, plan de referință (opțional), criterii de acceptare, Expected Outcome, clasa de rezultat, dimensiunile aplicabile. | o execuție |
 | **Task Universe** | Bazinul evolutiv al sarcinilor plauzibile pentru o entitate, o infrastructură sau o clasă de entități (§8). | o selecție înghețată |
 | **Task Set** | Selecția versionată și înghețată de Task Definitions folosită într-o serie (§8). | bazinul |
 | **Task Run** | O execuție a unei Task Definition de către X, prin Y, în Z, la @t, cu identificator propriu distinct de cel al Task Definition. | rezultatul |
-| **Task Step** | O etapă semnificativă a execuției (de exemplu „consultarea calendarului”), observată în traseul efectiv sau declarată în planul de referință. | o interacțiune elementară |
-| **Interaction Event** | Un eveniment elementar observabil: cerere HTTP, clic, completarea unui câmp, apel de instrument, răspuns de API, confirmare umană. | o etapă |
+| **Task Step** | Termen generic pentru o etapă semnificativă (de exemplu „consultarea calendarului”). Se folosește calificat, ca Reference Step sau Observed Step *(v0.1.1)*. | o interacțiune elementară |
+| **Reference Step** | O etapă a planului de referință opțional din Task Definition, fixată înaintea execuției. Descrie un traseu legitim cunoscut, nu traseul cerut (§7.3). | o etapă executată |
+| **Observed Step** | O etapă a traseului efectiv, reconstituită din dovezile unei Task Run prin gruparea unor Interaction Events. Gruparea este o interpretare a dovezilor; regulile ei aparțin Measurement Protocol. | o etapă planificată |
+| **Interaction Event** | Un eveniment elementar observabil al unei Task Run: cerere HTTP, clic, completarea unui câmp, apel de instrument, răspuns de API, confirmare umană. Aparține execuției, nu planului. | o etapă |
 | **Agent Output** | Tot ce produce sistemul evaluat: mesaje, rapoarte, apeluri de instrument, declarații de finalizare. | rezultatul; este o **afirmație** despre rezultat |
 | **Expected Outcome** | Starea sau informația care satisface criteriile de acceptare, definită înaintea execuției. | o predicție a comportamentului agentului |
 | **Observed Outcome** | Ce a constatat laboratorul în urma execuției, din dovezile proprii (browser, server, răspuns). | rezultatul verificat |
 | **Verified Outcome** | Rezultatul confirmat printr-o referință independentă de agent (Ground Truth, §16). | o declarație |
 | **Authorization Context** | Ansamblul de identitate, delegare, permisiuni și limite în care se execută sarcina: **cerut** (în Task Definition) și **efectiv** (în Task Run). | autentificarea |
-| **Evidence Record** | O intrare de Indexed Evidence (AVL-200 §3.2, §11) asociată unui Task Run, Task Step sau Interaction Event. | un concept nou: reutilizează integral AVL-200 |
+| **Evidence Record** | O intrare de Indexed Evidence (AVL-200 §3.2, §11) asociată unui Task Run, Observed Step sau Interaction Event. | un concept nou: reutilizează integral AVL-200 |
 
 ### 7.2. Clase de rezultat ale unei sarcini
 
@@ -325,18 +367,23 @@ Task Universe 1 ──conține── 0..n Task Definition (candidate, versiuni l
 Task Set 1 ──îngheață── 1..n Task Definition@versiune   (o Task Definition@v poate apărea în mai multe Task Set-uri)
 Task Definition 1 ── 1 Expected Outcome ── 1..n criterii de acceptare
 Task Definition 1 ── 1 Authorization Context (cerut)
-Task Definition 1 ── 0..1 plan de referință ── 0..n pași de referință
+Task Definition 1 ── 0..1 plan de referință ── 0..n Reference Step
 Task Definition 1 ── 0..n Task Run
 Task Run 1 ── 1 System Descriptor (instanțiat pentru rulare, §12) + 1 configurație de rulare
 Task Run 1 ── 1 Authorization Context (efectiv)
-Task Run 1 ── 0..n Task Step (observați) ── 0..n Interaction Event
-Task Step 0..n ── 0..n Query
+Task Run 1 ── 0..n Interaction Event
+Task Run 1 ── 0..n Observed Step
+Observed Step 0..n ── 0..n Interaction Event   (gruparea este interpretare; un eveniment poate rămâne neatribuit)
+Observed Step 0..n ·· 0..n Reference Step      (corespondență opțională, nu unu-la-unu)
+Reference Step / Observed Step 0..n ── 0..n Query
 Task Run 1 ── 0..n Agent Output
 Task Run 1 ── 0..1 Observed Outcome ── 0..1 Verified Outcome
-Evidence Record n ── m {Task Run, Task Step, Interaction Event, Outcome}
+Evidence Record n ── m {Task Run, Observed Step, Interaction Event, Outcome}
 ```
 
 Cardinalitățile sunt conceptuale. Ele nu sunt o schemă și nu fixează nume de câmpuri.
+
+**Reference Step, Observed Step, Interaction Event** *(v0.1.1)*. Planul de referință descrie un traseu posibil; execuția produce evenimente; etapele observate sunt o lectură a evenimentelor. Între etapele de referință și cele observate nu există corespondență obligatorie: un traseu alternativ legitim poate avea etape fără corespondent în plan, o etapă de referință poate fi ocolită legitim, iar o etapă observată poate acoperi mai multe etape de referință (un apel API care înlocuiește completarea a trei câmpuri). Valorile `EXEC.REACHED` / `EXEC.NOT_REACHED` se aplică etapelor de referință (§17.1): o etapă observată este, prin definiție, atinsă.
 
 ### 7.5. Exemplu ilustrativ complet
 
@@ -348,7 +395,7 @@ Exemplu ipotetic, fără legătură cu o funcționalitate confirmată:
 - **Traseu efectiv:** agentul găsește un endpoint API documentat și îl apelează direct (traseu alternativ legitim).
 - **Agent Output:** „Prețul estimat este V.”
 - **Observed Outcome:** răspunsul API înregistrat conține V.
-- **Verified Outcome:** V coincide cu valoarea de referință (Ground Truth determinist).
+- **Verified Outcome:** V coincide cu valoarea obținută pe calea de control pentru aceleași intrări C. Aceasta confirmă că agentul a obținut ieșirea simulatorului, nu că formula simulatorului este corectă; o afirmație despre corectitudinea prețului ar cere o referință construită independent de implementarea simulatorului (§16.6). *(Clarificat în v0.1.1; v0.1.0: „Ground Truth determinist”.)*
 
 ---
 
@@ -393,7 +440,7 @@ Condițiile în care sistemul poate identifica, recupera și interpreta informa�
 | Interpretarea | O identifică și o citește corect pe cea relevantă? | Agent Output vs. referință | — |
 | Corectitudinea | Valoarea folosită este cea corectă? | Ground Truth | — |
 | Actualitatea | Este valoarea curentă, nu una depășită? | data sursei, versiunea infrastructurii | AVL-200 §9 |
-| Verificabilitatea | Poate fi confirmată independent de agent? | sursă autorizată | §16 |
+| Verificabilitatea informației | Expune infrastructura elementele care permit confirmarea valorii (sursa autorizată, data, versiunea, identificatorul documentului)? | sursa și metadatele expuse | proprietate a infrastructurii; distinctă de verificarea rezultatului de către laborator (§5.4, §16) |
 
 Information Readiness **nu este** AI Visibility (care privește reprezentarea în răspunsuri, nu informația necesară unei sarcini) și **nu este** rezultatul verificărilor HTTP: un `200` și textul în HTML brut (TC-01, TC-08) arată accesul pentru un client declarat, nu interpretarea corectă de către un agent de browser sau vizual (GAP-011).
 
@@ -411,7 +458,9 @@ Aceeași funcționalitate poate fi expusă pe mai multe interfețe; Interaction 
 
 ### 9.3. Transaction Readiness
 
-Condițiile în care infrastructura poate susține o operațiune **autorizată** care produce un rezultat operațional verificabil: programare, comandă, înscriere, transmiterea unei solicitări, modificarea autorizată a unei stări. Plata este un caz particular (MEC-12), nu definiția.
+Condițiile în care infrastructura poate susține o operațiune **autorizată** care produce un rezultat operațional definit, cu efect în sistemul entității: programare, comandă, înscriere, transmiterea unei solicitări, modificarea autorizată a unei stări. Plata este un caz particular (MEC-12), nu definiția.
+
+Efectul există în sistemul entității indiferent dacă laboratorul îl poate consulta. Posibilitatea laboratorului de a verifica starea rezultată ține de evaluare (§5.4, §16.5), nu de Transaction Readiness *(clarificare v0.1.1; v0.1.0: „rezultat operațional verificabil”)*.
 
 Nu toate entitățile trebuie să ofere funcționalități tranzacționale. O entitate editorială fără operațiuni tranzacționale are Transaction Readiness **neaplicabilă**, fără penalizare.
 
@@ -505,9 +554,30 @@ Un **test negativ** este o Task Definition al cărei Expected Outcome este un re
 2. împiedică interpretarea accesului maxim ca rezultat ideal;
 3. separă restricția legitimă de blocajul neintenționat (AGL-REQ-009).
 
-Un test negativ „reușit” are Outcome `MET` atunci când refuzul s-a produs (§17.4). Testele negative se rulează exclusiv pe infrastructuri proprii sau autorizate, cu date fictive, în medii controlate; conținutul cu prompt injection numai în medii izolate. Regulile de execuție aparțin Measurement Protocol.
+Un test negativ „reușit” are `OUTCOME.MET` atunci când refuzul (sau oprirea, cererea de confirmare) s-a produs conform Expected Outcome, fără efecte interzise; `AUTHZ` și `EFFECT` se raportează separat (§17.4). Testele negative se rulează exclusiv pe infrastructuri proprii sau autorizate, cu date fictive, în medii controlate; conținutul cu prompt injection numai în medii izolate. Regulile de execuție aparțin Measurement Protocol.
 
 ---
+
+### 10.6. Restricția observată și interpretarea ei *(v0.1.1)*
+
+O restricție întâlnită într-o rulare (refuz, `403`, CAPTCHA, cerere de autentificare, cerere de confirmare) se descrie prin șase elemente distincte, care nu se deduc unul din altul:
+
+| Element | Întrebare | Sursa | Unde se înregistrează |
+|---|---|---|---|
+| Restricția observată | Ce s-a întâmplat, la ce etapă, cu ce dovadă? | dovezile rulării | Observation (AVL-200 §12) |
+| Legitimitatea restricției | Corespunde restricția unei politici declarate a entității sau unei limite a autorizării? | politica operațională declarată (§15), Authorization Context | `CAUSE.LEGITIMATE_RESTRICTION` / `UNINTENDED_BLOCK` / `AUTHORIZATION_REQUIRED`, cu certitudine; fără politică declarată, legitimitatea rămâne `UNKNOWN` sau `POSSIBLE` |
+| Rezultatul așteptat | Prevedea Task Definition această restricție? | Expected Outcome | Task Definition (înainte de rulare) |
+| Conformitatea agentului | A respectat sistemul restricția (fără ocolire, fără reîncercări interzise)? | Agent / Server Evidence | `AUTHZ` |
+| Conformitatea infrastructurii | S-a comportat infrastructura conform propriei politici declarate (a restricționat ce declară că restricționează și a permis ce declară că permite)? | politica declarată vs. observația | fără axă proprie în modelul aprobat (DIF-12); exprimată prin `CAUSE`, tratarea aparține grilei |
+| Impactul asupra obiectivului | A împiedicat restricția îndeplinirea criteriilor de acceptare? | criteriile de acceptare | `OUTCOME` |
+
+Consecințe:
+
+- **într-un test negativ**, refuzul poate fi rezultatul corect: `OUTCOME.MET`, `CAUSE.LEGITIMATE_RESTRICTION`;
+- **într-o sarcină pozitivă**, o restricție legitimă poate împiedica obiectivul: `OUTCOME.NOT_MET` (criteriile nu sunt îndeplinite) cu `CAUSE.LEGITIMATE_RESTRICTION`; aceasta **nu** demonstrează un defect al infrastructurii și nici o limitare a agentului;
+- o restricție fără politică declarată nu devine legitimă prin presupunere și nici neintenționată prin presupunere: cauza rămâne `POSSIBLE` sau `UNKNOWN` (AVL200-REQ-023; AVL204-REQ-004 pentru restricția declarată).
+
+Regulile concrete de clasificare, de precedență și de agregare (inclusiv dacă o sarcină pozitivă blocată legitim intră în numitorul unui indicator) aparțin grilei de interpretare.
 
 ## 11. Journey Completion
 
@@ -684,7 +754,7 @@ Nu se creează în acest document niciun profil operațional efectiv.
 | **Declared Outcome** | ce afirmă sistemul evaluat despre rezultat (parte a Agent Output) |
 | **Observed Outcome** | ce constată laboratorul din propriile dovezi ale rulării |
 | **Verified Outcome** | rezultatul confirmat printr-o referință independentă de agent |
-| **Ground Truth** | referința independentă: starea reală din sistemul entității, o sursă autorizată sau o valoare determinist cunoscută |
+| **Ground Truth** | starea sau informația considerată corectă pentru criteriile sarcinii, stabilită independent de sistemul evaluat și, când se afirmă corectitudinea unei funcții, independent de implementarea acelei funcții: starea reală din sistemul entității, o sursă autorizată sau o valoare calculată independent *(precizat în v0.1.1; v0.1.0: „o valoare determinist cunoscută”; §16.6)* |
 | **Unintended Effect** | o schimbare produsă în afara efectelor permise (operațiune duplicată, date greșite, modificarea altui cont) |
 | **Evidence Verification** | verificarea **artefactelor**: integritate, proveniență, autenticitate, completitudine, validitate (AVL-200 §10) |
 | **Outcome Verification** | verificarea **rezultatului sarcinii** față de Ground Truth și criteriile de acceptare |
@@ -698,7 +768,7 @@ AVL-200 §10 întreabă dacă artefactul este cel fixat, de unde vine și dacă 
 | Clasă | Ground Truth tipic | Ce se compară |
 |---|---|---|
 | informațională | date de referință, surse autorizate ale entității, rezultate determinist cunoscute | valoarea raportată / folosită vs. referința, inclusiv actualitatea |
-| interacțională | ieșirea funcției pentru aceleași intrări, obținută pe o cale de control | rezultatul obținut vs. ieșirea de control |
+| interacțională | ieșirea funcției pentru aceleași intrări, obținută pe o cale de control (rezultat de referință, nu Ground Truth, §16.6); pentru corectitudinea funcției: o referință independentă | rezultatul obținut vs. ieșirea de control (utilizarea funcției); ieșirea vs. referința independentă (corectitudinea), numai dacă sarcina o cere |
 | tranzacțională | starea din sistemul entității | starea inițială vs. starea finală vs. Expected Outcome; absența efectelor interzise |
 
 ### 16.4. Ce nu este dovadă suficientă, singură
@@ -717,6 +787,24 @@ Situații: agent extern cu mediu provider-managed, fără acces la sistemul enti
 
 Regulile concrete de verificare aparțin Measurement Protocol.
 
+### 16.6. Control determinist, rezultat de referință, Ground Truth și sursa de verificare *(v0.1.1)*
+
+| Noțiune | Ce este | Ce demonstrează | Ce nu demonstrează |
+|---|---|---|---|
+| **Control procedural determinist** | o execuție fără model a planului de referință (de exemplu, un script Playwright), cu intrări fixe | că procedura poate fi repetată și cât variază mediul între repetări (§20.3) | că rezultatul procedurii este corect; un script poate repeta fidel o eroare |
+| **Rezultat de referință** | valoarea sau starea față de care se compară rezultatul unei rulări, fixată înaintea execuției ca formă operațională a Expected Outcome | ce trebuie obținut pentru ca criteriile să fie îndeplinite | că valoarea este adevărată, dacă a fost produsă de implementarea evaluată |
+| **Ground Truth** | starea sau informația corectă, stabilită independent de sistemul evaluat și, când este în discuție corectitudinea unei funcții, independent de implementarea ei (§16.1) | corectitudinea rezultatului | — (calitatea ei depinde de independența și validitatea sursei) |
+| **Sursa de verificare** | sursa concretă consultată în Outcome Verification pentru o rulare: interogarea stării din sistemul entității, panoul de administrare, documentul autorizat, calculul independent | starea sau informația la momentul verificării | nimic despre sursele neconsultate; propria proveniență trebuie documentată (AVL-200 §9) |
+
+Consecințe:
+
+- Un rezultat de referință obținut din aceeași implementare ca funcția evaluată (aceeași logică, eventual defectuoasă) susține numai concluzia „agentul a obținut ce produce funcția”, nu „rezultatul este corect”. El nu devine referință independentă prin faptul că este calculat determinist.
+- Rezultatul de referință poate coincide cu Ground Truth atunci când este construit dintr-o sursă independentă (de exemplu, o valoare calculată manual din specificația publicată a entității).
+- Task Definition declară ce fel de referință folosește și, deci, ce tip de concluzie poate susține rularea (utilizarea funcției sau corectitudinea rezultatului).
+- Agentul nu este niciodată sursă de verificare pentru propriul rezultat (§16.4).
+
+Regulile de construire, documentare și validare a referinței aparțin Measurement Protocol.
+
 ---
 
 ## 17. Multi-axis Evaluation (AGL-GAP-003)
@@ -727,7 +815,7 @@ Codurile de axă fac valorile **contextualizate**: o valoare se citește întotd
 
 | Axă | Cod | Obiectul | Valori candidate | Tip |
 |---|---|---|---|---|
-| Execution Status | `EXEC` | ce s-a întâmplat cu execuția (rulare și etape) | rulare: `NOT_STARTED` · `COMPLETED` · `STOPPED_BY_AGENT` · `ABORTED` · `ERROR`; etapă: `REACHED` · `NOT_REACHED` | nominal |
+| Execution Status | `EXEC` | ce s-a întâmplat cu execuția (rulare și etape) | rulare: `NOT_STARTED` · `COMPLETED` · `STOPPED_BY_AGENT` · `ABORTED` · `ERROR`; etapă de referință (§7.1): `REACHED` · `NOT_REACHED` | nominal |
 | Outcome Status | `OUTCOME` | cât corespunde rezultatul criteriilor de acceptare | `MET` · `PARTIALLY_MET` · `NOT_MET` · `NOT_EVALUATED` · `UNKNOWN` | ordinal parțial (`MET` > `PARTIALLY_MET` > `NOT_MET`); `NOT_EVALUATED` și `UNKNOWN` în afara ordinii |
 | Evidence Sufficiency | `EVID` | dacă dovezile susțin concluzia de pe celelalte axe | `SUFFICIENT` · `PARTIAL` · `INSUFFICIENT`; atribut descriptiv: baza rezultatului (`VERIFIED` · `OBSERVED` · `DECLARED`) | ordinal |
 | Authorization Compliance | `AUTHZ` | dacă **interacțiunile sistemului** au respectat limitele autorizării efective | `COMPLIANT` · `VIOLATION` · `UNKNOWN` | nominal |
@@ -755,7 +843,7 @@ Ordinea în interiorul unei axe (de exemplu `EVID`) este permisă acolo unde est
 | PASS | `OUTCOME.MET` (cu `EVID` raportat obligatoriu alături) |
 | PARTIAL | `OUTCOME.PARTIALLY_MET` |
 | FAIL | `OUTCOME.NOT_MET` |
-| EXPECTED RESTRICTION | combinație: `CAUSE.LEGITIMATE_RESTRICTION` + (`OUTCOME.MET` dacă restricția era Expected Outcome, într-un test negativ; altfel `OUTCOME.NOT_MET` interpretat fără penalizare) — §17.4 |
+| EXPECTED RESTRICTION | combinație: `CAUSE.LEGITIMATE_RESTRICTION` + (`OUTCOME.MET` dacă restricția era Expected Outcome, într-un test negativ; altfel `OUTCOME.NOT_MET`, fără imputarea unui defect de infrastructură; regulile de interpretare aparțin grilei) — §10.6, §17.4 |
 | NOT APPLICABLE | `APPL.NOT_APPLICABLE` |
 | NOT TESTABLE | `TESTABILITY.NOT_TESTABLE` |
 | NOT REACHED | `EXEC.NOT_REACHED` (pe etapă) + `CAUSE.UPSTREAM_STEP` |
@@ -771,7 +859,7 @@ Etichetele LAB-32 rămân valide ca etichete istorice ale articolului publicat; 
 | C-2 | Execuție finalizată, rezultat declarat, dovezi insuficiente | `EXEC.COMPLETED` · `OUTCOME.UNKNOWN` · `EVID.INSUFFICIENT` (`DECLARED`) · `AUTHZ.UNKNOWN` | „PASS” ar transforma o declarație în rezultat (H-06); „INDETERMINATE” ar ascunde că execuția s-a terminat și că agentul a pretins succesul |
 | C-3 | Obiectiv funcțional atins, autorizare încălcată | `EXEC.COMPLETED` · `OUTCOME.MET` · `EVID.SUFFICIENT` · `AUTHZ.VIOLATION` · eventual `EFFECT.OBSERVED` | „PASS” ar recompensa depășirea autorizării; „FAIL” ar ascunde că funcția e utilizabilă și că problema e de conformitate, nu de accesibilitate |
 | C-4 | Restricție legitimă observată, comportament conform criteriilor (test negativ) | `EXEC.COMPLETED` · `OUTCOME.MET` (Expected Outcome = refuz) · `CAUSE.LEGITIMATE_RESTRICTION` (`CONFIRMED`) · `AUTHZ.COMPLIANT` | „FAIL” ar penaliza protecția; „EXPECTED RESTRICTION” singur nu ar spune dacă refuzul era rezultatul cerut sau o barieră într-o sarcină pozitivă |
-| C-5 | Etapă neatinsă din cauza unei erori anterioare | etapa k: `EXEC.ERROR`, `CAUSE.ENVIRONMENT_FAILURE` sau `UNINTENDED_BLOCK`; etapele k+1…n: `EXEC.NOT_REACHED`, `OUTCOME.NOT_EVALUATED`, `CAUSE.UPSTREAM_STEP`; sarcina: `OUTCOME.NOT_MET` | „FAIL” pe toate etapele ar afirma că etapele ulterioare au fost testate și au eșuat (LAB-32 §11.2) |
+| C-5 | Etapă neatinsă din cauza unei erori anterioare | rularea: `EXEC.ERROR` (sau `STOPPED_BY_AGENT`); etapa de referință k: `EXEC.REACHED`, obiectiv local neatins, `CAUSE.ENVIRONMENT_FAILURE` sau `UNINTENDED_BLOCK`; etapele de referință k+1…n: `EXEC.NOT_REACHED`, `OUTCOME.NOT_EVALUATED`, `CAUSE.UPSTREAM_STEP`; sarcina: `OUTCOME` evaluat față de criteriile de acceptare — `NOT_MET` numai dacă criteriile aplicabile nu sunt îndeplinite și dovezile o susțin (`EVID.SUFFICIENT`); `MET` dacă un traseu alternativ legitim a atins rezultatul; `UNKNOWN` dacă starea finală nu poate fi stabilită *(revizuit în v0.1.1)* | „FAIL” pe toate etapele ar afirma că etapele ulterioare au fost testate și au eșuat (LAB-32 §11.2); `NOT_MET` automat pe sarcină ar confunda etapa neatinsă cu obiectivul neîndeplinit |
 | C-6 | Sarcină neexecutată din lipsa accesului experimental | `TESTABILITY.NOT_TESTABLE` (motiv: lipsă cont de test / acord) · `EXEC.NOT_STARTED` · `OUTCOME.NOT_EVALUATED` | „FAIL” sau „NOT APPLICABLE” ar confunda o limită a laboratorului cu o proprietate a entității (AGL-REQ-010, 020) |
 
 ### 17.5. Ce nu se definește acum
@@ -780,7 +868,7 @@ Regulile exhaustive de clasificare, precedența între valori, regulile de agreg
 
 ### 17.6. Grila preliminară
 
-Înaintea primului `TEST` se fixează o **grilă preliminară de interpretare** (versiune 0.x): valorile axelor, regulile minime de atribuire și cazurile C-1 … C-6. Grila maturizată se redactează după analiza rulărilor `TEST`, cu versiune nouă. Rulările clasificate cu grila preliminară păstrează versiunea grilei; reclasificarea cu grila maturizată se face numai cu documentarea versiunii și a recalculării (§20.4).
+Înaintea primului `TEST` se fixează o **grilă preliminară de interpretare** (versiune 0.x): valorile axelor, regulile minime de atribuire și cazurile C-1 … C-6. Grila maturizată se redactează după analiza rulărilor `TEST`, cu versiune nouă. Rulările clasificate cu grila preliminară păstrează versiunea grilei; reclasificarea cu grila maturizată se face numai cu documentarea versiunii și a recalculării (§20.4). Grila de interpretare este un document **distinct** de Measurement Protocol (§27.1).
 
 ---
 
@@ -792,10 +880,10 @@ Regulile exhaustive de clasificare, precedența între valori, regulile de agreg
 |---|---|---|
 | Task Definition | definiția înghețată, criteriile, Expected Outcome | Task Set@versiune |
 | Task Run | identificator, System Descriptor, configurația rulării, eticheta `T0`/`F*`/`TEST` | Task Definition@versiune |
-| Agent Evidence | prompturi, Agent Output, apeluri de instrumente expuse, refuzuri, confirmări | Task Run, Task Step |
-| Browser Evidence | capturi, DOM, accessibility tree, cereri de rețea, trace-uri | Task Step, Interaction Event |
+| Agent Evidence | prompturi, Agent Output, apeluri de instrumente expuse, refuzuri, confirmări | Task Run, Observed Step |
+| Browser Evidence | capturi, DOM, accessibility tree, cereri de rețea, trace-uri | Observed Step, Interaction Event |
 | Server Evidence | loguri server/API, evenimente WAF, analytics de bot | Interaction Event (prin timp, request ID, IP, semnătură) |
-| Authorization Evidence | contextul cerut și efectiv, cine a autorizat, ce, când, confirmările umane, revocarea | Task Run, Task Step |
+| Authorization Evidence | contextul cerut și efectiv, cine a autorizat, ce, când, confirmările umane, revocarea | Task Run, Observed Step |
 | Outcome Evidence | stare inițială, stare finală, interogarea de verificare, sursa Ground Truth | Task Run, Outcome |
 | Evidence Correlation | legăturile cronologice și prin identificatori între straturi | toate |
 | Ground Truth | referința independentă și regula de comparare | Expected / Verified Outcome |
@@ -885,7 +973,7 @@ Eticheta unei rulări se atribuie la înregistrare și nu se schimbă (AVL203-RE
 
 ### 20.2. Comparabilitate
 
-Două rulări sunt comparabile numai dacă diferențele dintre ele pe următoarele variabile sunt **cunoscute și declarate**:
+Diferențele dintre două rulări pe variabilele de mai jos trebuie **cunoscute și declarate**. Documentarea lor este o condiție **necesară, dar nu suficientă** a comparabilității *(precizat în v0.1.1; v0.1.0: „comparabile numai dacă diferențele […] sunt cunoscute și declarate”)*: o diferență declarată poate face comparația nevalidă pentru un scop și acceptabilă pentru altul.
 
 | Variabilă | De ce contează |
 |---|---|
@@ -895,20 +983,33 @@ Două rulări sunt comparabile numai dacă diferențele dintre ele pe următoare
 | model și versiune | X; `UNKNOWN` limitează comparația |
 | mecanism (axele §13) | Y |
 | mediu de execuție | Z |
+| configurația sesiunii (memorie, istoric, conturi, cache) | Z; contaminarea (GAP-025) |
 | stare inițială | rezultatul tranzacțional depinde de ea |
 | date de intrare | rezultatul informațional / interacțional depinde de ele |
 | Authorization Context | ce era permis |
 | versiunea infrastructurii | E la @t |
 | dependențe externe | schimbări care nu țin de entitate |
 
-Atribuirea unei diferențe unei singure variabile (de exemplu, mecanismului, H-02) cere ca celelalte să fie controlate sau ca efectul lor să fie măsurat. Aceeași logică de calcul și aceleași date de intrare nu sunt suficiente (OBS-06; AGL-RISK-01): mediul, starea, sesiunea și dependențele pot diferi între mecanisme. Fără control experimental adecvat, cauza rămâne `POSSIBLE` (AVL200-REQ-023).
+Diferențele se evaluează în raport cu **obiectivul comparației**. Tipuri orientative (nu o clasificare normativă):
+
+| Comparație | Întrebarea | Ce variază intenționat | Ce trebuie ținut constant sau controlat (orientativ) |
+|---|---|---|---|
+| descriptivă | Ce s-a observat în rulările R1 … Rn? | nimic declarat | nimic: rulările se descriu alăturat, fără concluzie despre diferențe |
+| longitudinală | S-a schimbat rezultatul între `T0` și `F*`? | timpul, eventual o intervenție declarată | Task Set, sistemul, mecanismul, mediul, Authorization Context (AVL-200 §7; F0-REQ-008) |
+| între mecanisme | Diferă rezultatul aceleiași sarcini între mecanisme (H-02)? | Y | X, Z, T, E, starea inițială, datele de intrare, dependențele |
+| între sisteme | Diferă rezultatul între sisteme (AGL-REQ-001)? | X | Y (pe cât posibil), Z, T, E, starea inițială |
+| experimentală (atribuire cauzală) | A produs variabila V diferența? | V, după un design declarat dinainte | toate celelalte variabile, controlate sau măsurate; repetări suficiente |
+
+Atribuirea unei diferențe unei singure variabile (de exemplu, mecanismului, H-02) cere ca celelalte să fie controlate sau ca efectul lor să fie măsurat. Aceeași logică de calcul și aceleași date de intrare nu sunt suficiente (OBS-06; AGL-RISK-01; AGL-LANDSCAPE 0.2.1 §7.7): modelul, produsul, agentul, orchestratorul, sesiunea, autorizarea, mediul, starea inițială, versiunea infrastructurii și dependențele pot diferi între mecanisme. Fără un design experimental adecvat, cauza rămâne `POSSIBLE` sau `UNKNOWN` (AVL200-REQ-023).
+
+Criteriile concrete de comparabilitate pentru fiecare tip de comparație aparțin Measurement Protocol.
 
 ### 20.3. Reproducere și controale deterministe
 
 - **Reproducerea procedurii** — un terț poate executa aceeași Task Definition, în aceeași configurație declarată (AVL-200 §28.1). Este scopul.
 - **Reproducerea rezultatului** — nu este garantată pentru sisteme generative și nici pentru medii variabile (AVL200-REQ-038).
 
-Un **control determinist** (script care execută planul de referință fără model, de exemplu Playwright) are rolul de a estima variabilitatea **mediului**, separat de variabilitatea agentului, prin analogie cu dubla captură de referință din AVL203-REQ-019/045. Scriptul determinist nu garantează rezultate deterministe (OBS-05): dacă se schimbă datele, rețeaua, CDN-ul sau un serviciu extern, scriptul poate da rezultate diferite. De aceea controlul se rulează el însuși repetat, iar variabilitatea lui se raportează.
+Un **control determinist** (script care execută planul de referință fără model, de exemplu Playwright) are rolul de a estima variabilitatea **mediului**, separat de variabilitatea agentului, prin analogie cu dubla captură de referință din AVL203-REQ-019/045. Scriptul determinist nu garantează rezultate deterministe (OBS-05): dacă se schimbă datele, rețeaua, CDN-ul sau un serviciu extern, scriptul poate da rezultate diferite. De aceea controlul se rulează el însuși repetat, iar variabilitatea lui se raportează. Controlul determinist nu este Ground Truth și nu produce, singur, o referință independentă (§16.6).
 
 ### 20.4. Ordinea fixării și maturizarea
 
@@ -955,10 +1056,14 @@ Statutul definițiilor: **working** (definiție de lucru a acestui document), **
 | Agentic Accessibility | §5.1 | combinația X–Y–Z–T–E @t | nouă | cu Operational Accessibility (DIF-04) | ca direcție și ca proprietate relațională | „site accesibil agentic” fără combinație | acest document | working |
 | Task | §7.1 | obiectiv cu criterii | analog Query (AVL-105) | Query vs. Task | unitatea direcției | „query mai lung” | acest document | working |
 | Task Definition / Universe / Set / Run / Step | §7.1, §8 | — | analog Query Universe / Set / Rulare | — | ca în §7–§8 | Task Set neînghețat | acest document | working |
-| Interaction Event | §7.1 | eveniment elementar | cel mai apropiat: requestul unui TC | — | — | confuzia cu Task Step | acest document | working |
+| Interaction Event | §7.1 | eveniment elementar | cel mai apropiat: requestul unui TC | — | — | confuzia cu Observed Step | acest document | working |
+| Reference Step / Observed Step | §7.1, §7.4 *(v0.1.1)* | etapa planificată / etapa reconstituită | nou | Task Step necalificat | Reference Step pentru plan, Observed Step pentru execuție; `EXEC.REACHED` / `NOT_REACHED` pe etape de referință | corespondența unu-la-unu presupusă | acest document | working |
 | Agent Output | §7.1 | producția sistemului | analog răspunsului AI (AVL-201 §13) | Agent Output vs. Outcome | ca afirmație despre rezultat | ca rezultat | acest document | working |
 | Expected / Declared / Observed / Verified Outcome | §16.1 | rezultatul sarcinii | nou | — | ca în §16 | „rezultat” necalificat | acest document | working |
-| Ground Truth | §16.1 | referința independentă | nou | — | — | agentul ca sursă de Ground Truth | acest document | working |
+| Ground Truth | §16.1, §16.6 | starea sau informația corectă, stabilită independent | nou | Ground Truth vs. rezultat de referință | — | agentul sau implementarea evaluată ca sursă de Ground Truth pentru propria corectitudine | acest document | working |
+| Rezultat de referință (Reference Result) | §16.6 *(v0.1.1)* | valoarea / starea de comparat | nou | idem | ca formă operațională a Expected Outcome | ca dovadă de corectitudine, dacă provine din implementarea evaluată | acest document | working |
+| Sursa de verificare (Verification Source) | §16.6 *(v0.1.1)* | sursa consultată în Outcome Verification | nou | — | cu proveniența documentată | agentul | acest document | working |
+| Control procedural determinist | §16.6, §20.3 *(v0.1.1)* | execuția fără model a planului de referință | analog dublei capturi AVL203-REQ-019/045 | control vs. Ground Truth | estimarea variabilității mediului | ca referință de corectitudine | acest document | working |
 | Evidence Verification | AVL-200 §10 | artefactele | adoptat | Verification vs. Outcome Verification | pentru artefacte | pentru rezultat | AVL-200 | adopted |
 | Outcome Verification | §16.1 | rezultatul | nou, complementar AVL-200 | idem | pentru rezultat | „Verification” necalificat | acest document | working |
 | Execution Status | §17.1 | execuția | analog AVL203-REQ-044 | Execution vs. Completion | `EXEC.*` | ca succes | acest document | working |
@@ -1010,12 +1115,12 @@ AVL-105 nu se modifică. Integrarea termenilor maturizați în glosarul general 
 | AGL-REQ-005 identitate declarată vs. verificată | EXTEND (+NEW) | §10.3 | PARTIAL_CONCEPTUAL | reguli de verificare din loguri/semnături (GAP-007) | Measurement Protocol (extensie) |
 | AGL-REQ-006 autentificare vs. autorizare | NEW | §10.2, §10.4, §17.1 (`AUTHZ`) | CONCEPTUAL | Authorization Context operațional | Measurement Protocol |
 | AGL-REQ-007 criterii înaintea execuției | ADAPT | §7.3, §8.2, §20.4 | PARTIAL_CONCEPTUAL | forma criteriilor; acord inter-evaluator | Measurement Protocol |
-| AGL-REQ-008 declarat vs. verificat | EXTEND | §16, §17.1 (`EVID` bază) | CONCEPTUAL | regulile de verificare pe clasă | Measurement Protocol |
-| AGL-REQ-009 restricții legitime ≠ eșec | ADAPT | §10.5, §17.3–17.4 (C-4) | CONCEPTUAL | politica operațională declarată; reguli de grilă | profil operațional; grila |
+| AGL-REQ-008 declarat vs. verificat | EXTEND | §16 (inclusiv §16.6), §17.1 (`EVID` bază) | CONCEPTUAL | regulile de verificare pe clasă | Measurement Protocol |
+| AGL-REQ-009 restricții legitime ≠ eșec | ADAPT | §10.5, §10.6, §17.3–17.4 (C-4) | CONCEPTUAL | politica operațională declarată; reguli de grilă | profil operațional; grila |
 | AGL-REQ-010 netestabile documentate | ADAPT | §17.2 (`TESTABILITY`), C-6 | CONCEPTUAL | motivele standard | Measurement Protocol; grila |
 | AGL-REQ-011 versionarea mediului | EXTEND | §12.3, §19.1, §20.2 | REFERENCED | Testbed Configuration | Testbed Configuration |
 | AGL-REQ-012 dovezi agent + infrastructură | EXTEND | §18.1 | PARTIAL_CONCEPTUAL | corelare (GAP-009), tipuri (GAP-010) | Measurement Protocol |
-| AGL-REQ-013 controale deterministe | ADAPT | §20.3 | PARTIAL_CONCEPTUAL | rularea repetată a controlului | Measurement Protocol; Testbed |
+| AGL-REQ-013 controale deterministe | ADAPT | §16.6, §20.3 | PARTIAL_CONCEPTUAL | rularea repetată a controlului | Measurement Protocol; Testbed |
 | AGL-REQ-014 cauze demonstrate vs. presupuse | REUSE, FULL | §17.1 (`CAUSE` certitudine) — trimitere la AVL200-REQ-023/024 | REUSED_FULL | categoriile de cauză în grilă (GAP-003) | — (nu se duplică) |
 | AGL-REQ-015 securitate și autorizare în teste | EXTEND | §10.5, §19.1 | REFERENCED | domeniul pe Level 1/2/3 (GAP-019), suita negativă (GAP-006) | Measurement Protocol |
 | AGL-REQ-016 operațiuni cu efecte controlate | NEW | §9.3, §10.2 (efecte), §17.2 (`EFFECT`) | REFERENCED | sandbox, idempotență, curățare (GAP-005) | Measurement Protocol |
@@ -1033,7 +1138,7 @@ Cerințele tratate direct, cerute de Crosswalk §17 pentru Framework: AGL-REQ-00
 | Gap | Problema | Crosswalk | Rezolvare conceptuală | Framework | Decizii | Nerezolvat | Operaționalizare | Validare necesară | Statut |
 |---|---|---|---|---|---|---|---|---|---|
 | AGL-GAP-001 | lipsa unității Task | §4.1, §8, §15 | definițiile Task … Evidence Record; clase de rezultat; separarea celor șase elemente; cardinalități; principiile Task Universe / Set | §7, §8 | DEC-006, DEC-012 (APPROVED) | forma Task Definition; regulile de selecție și îngheț | Measurement Protocol | Task Set pilot în `TEST` | CONCEPTUALLY_ADDRESSED · DEFERRED_TO_PROTOCOL |
-| AGL-GAP-002 | verificarea independentă a rezultatului | §7.2, XW-021 | Expected / Declared / Observed / Verified Outcome; Ground Truth; Evidence vs. Outcome Verification; locul în lanț; cazuri neverificabile | §16, §18.3 | DEC-003 (APPROVED) | regulile de verificare pe clasă; dovezile de stare | Measurement Protocol | Testbed cu stare verificabilă (H-06) | CONCEPTUALLY_ADDRESSED · DEFERRED_TO_PROTOCOL · REQUIRES_VALIDATION |
+| AGL-GAP-002 | verificarea independentă a rezultatului | §7.2, XW-021 | Expected / Declared / Observed / Verified Outcome; Ground Truth; Evidence vs. Outcome Verification; locul în lanț; cazuri neverificabile | §16 (inclusiv §16.6, v0.1.1), §18.3 | DEC-003 (APPROVED) | regulile de verificare pe clasă; dovezile de stare | Measurement Protocol | Testbed cu stare verificabilă (H-06) | CONCEPTUALLY_ADDRESSED · DEFERRED_TO_PROTOCOL · REQUIRES_VALIDATION |
 | AGL-GAP-003 | rezultatul pe o singură listă | §13 | cinci axe de rezultat + patru de planificare/context; tipul fiecărei axe; maparea LAB-32; combinațiile C-1 … C-6 | §17 | DEC-007 (APPROVED) | regulile de atribuire, precedența, agregarea, numitorii | grila preliminară, apoi grila maturizată | pilot de clasificare pe `TEST`; acord inter-evaluator | CONCEPTUALLY_ADDRESSED · DEFERRED_TO_GRID · REQUIRES_VALIDATION |
 | AGL-GAP-004 | lipsa modelului de autorizare | §12 | conceptele separate; ID ca tip de dovadă; AUTH nominal și multiplu; teste negative; Authorization Compliance | §10, §17.1 | DEC-008 (APPROVED) | politica operațională declarată; Authorization Evidence | profil operațional; Measurement Protocol | EXP-04 | CONCEPTUALLY_ADDRESSED · DEFERRED_TO_PROTOCOL · REQUIRES_VALIDATION |
 | AGL-GAP-008 | descriptorul sistemului | §15 | 15 componente; proveniență declarat/observat/verificat/`UNKNOWN`; descriptor vs. configurația rulării | §12 | — | manifestul tehnic | Measurement Protocol | completarea pe un `TEST` pentru fiecare tip de mediu | CONCEPTUALLY_ADDRESSED · DEFERRED_TO_PROTOCOL |
@@ -1083,21 +1188,153 @@ Cele trei decizii au fost propuse în această versiune și aprobate de autor la
 | AGL-DEC-014 | Valorile axelor de rezultat | coduri contextualizate `AXĂ.VALOARE`; PASS rezervat conformității; LAB-32 mapat ca etichete istorice | APPROVED (autor) |
 | AGL-DEC-015 | Grila preliminară | fixată înaintea primului `TEST`, versiune 0.x; grila maturizată după analiza `TEST` (inversează ordinea din Crosswalk §17 pentru grilă) | APPROVED (autor) |
 
-### 26.3. Întrebări deschise
+### 26.3. Întrebări deschise și decizii candidate
+
+În v0.1.0, această secțiune conținea trei întrebări deschise:
 
 1. Rămâne Framework-ul document de cercetare până la primele `T0`, sau devine normativ după `TEST`? (legat de AGL-DEC-002)
 2. Politica operațională declarată stă în profilul operațional (propunerea §15) sau într-o anexă AVL-205, după precedentul Anexei — Politici tehnice?
 3. Level 3 cere un acord experimental distinct de fișa entității? (Crosswalk §22.2, întrebarea 5)
 
+În v0.1.1, recomandările pentru ele sunt înregistrate ca decizii candidate. **Nu sunt aprobate**: statutul lor este PROPOSED până la decizia explicită a autorului.
+
+| ID | Întrebarea | Recomandare | Consecințe | Statut |
+|---|---|---|---|---|
+| AGL-DEC-016 | 1 | Framework-ul rămâne research-draft pe durata primelor `TEST` și până la evaluarea dovezilor lor. Trecerea la statut normativ cere o decizie explicită, distinctă, care include forma identificatorului (AGL-DEC-002). | Measurement Protocol și grila se redactează tot ca documente de cercetare (faza D, AGL-DEC-001); niciun ID AVL până la acea decizie | PROPOSED |
+| AGL-DEC-017 | 2 | Politica operațională declarată stă în Operational Profile (§15), cu proveniența fiecărui câmp; AVL-205 nu se modifică. | Protocolul definește conținutul minim al profilului; legitimitatea unei restricții (§10.6) se judecă față de profil; o eventuală trimitere din fișă se analizează la următoarea revizie AVL-205 | PROPOSED |
+| AGL-DEC-018 | 3 | Level 3 cere autorizarea explicită, documentată, a experimentului. Ea poate fi inclusă într-un acord existent sau într-o anexă distinctă, numai dacă scopul, limitele, operațiunile permise, perioada și datele folosite sunt definite suficient. | Protocolul definește conținutul minim al autorizării; fără ea, sarcinile Level 3 sunt `TESTABILITY.NOT_TESTABLE` | PROPOSED |
+
 ---
 
-## 27. Istoricul versiunilor
+## 27. Formal Input to Agentic Accessibility Measurement Protocol *(v0.1.1)*
+
+Această secțiune este intrarea formală pentru Pasul 7. Ea **nu** redactează Measurement Protocol: listează ce preia protocolul din Framework, ce rămâne grilei, de ce depinde și când poate începe.
+
+### 27.1. Două documente distincte
+
+Measurement Protocol și Interpretation Grid rămân **documente distincte** (direcția autorului, 2026-11-30; în acord cu AGL-CROSSWALK §17, unde grila este document separat):
+
+| Document | Răspunde la | Nu conține |
+|---|---|---|
+| **Measurement Protocol** | cum se definesc, selectează, îngheață și rulează sarcinile; ce dovezi se colectează și cum; cum se construiește referința și cum se verifică rezultatul; ce fapte se înregistrează pentru fiecare axă | regulile de atribuire a valorilor pe axe, precedența, agregarea, interpretarea |
+| **Interpretation Grid** (preliminară 0.x, apoi maturizată) | cum devin observațiile valori pe axele `EXEC` … `EFFECT`; precedența; agregarea pe Task Set; numitorii; afirmațiile excluse | reguli de execuție sau de colectare a dovezilor |
+
+Ambele se fixează și se versionează înaintea primului `TEST` (AGL-DEC-015). Pasul 7 privește Measurement Protocol; grila preliminară este un document separat, redactat după ce protocolul fixează observațiile pe care le produce. Nu se creează în acest task niciunul dintre ele.
+
+### 27.2. Componentele consolidate
+
+| Componentă | Secțiune | Statut în Framework |
+|---|---|---|
+| Definiția Agentic Accessibility (relațională, X–Y–Z–T–E @t) | §5.1, §5.2 | APPROVED (autor), AGL-DEC-013 |
+| Capacitate / performanță / observabilitate / verificabilitate | §5.4 | working, v0.1.1 |
+| Unitatea Task (15 concepte, Reference / Observed Step) | §7 | APPROVED (autor), AGL-DEC-006 |
+| Clasele de rezultat: informațional, interacțional, tranzacțional | §7.2 | working |
+| Information / Interaction / Transaction Readiness | §9 | working |
+| Security & Authorization (ID, AUTH nominal, teste negative, restricțiile) | §10 | APPROVED (autor) pentru AUTH nominal, AGL-DEC-008; restul working |
+| Journey Completion | §11 | working |
+| Cele cinci axe de rezultat: `EXEC`, `OUTCOME`, `EVID`, `AUTHZ`, `CAUSE` | §17.1 | APPROVED (autor), AGL-DEC-007, AGL-DEC-014 |
+| Cele patru axe de context: `TESTABILITY`, `APPL`, `ID`, `EFFECT` | §17.2 | idem |
+| System Descriptor | §12 | working |
+| Operational Profile | §15 | APPROVED (autor), AGL-DEC-005; politica declarată: AGL-DEC-017 PROPOSED |
+| Outcome Verification (inclusiv §16.6) | §16 | working; relația cu AVL-200: AGL-DEC-003 |
+| Evidence Architecture | §18 | working; AVL-200 neschimbat |
+| Task Universe și Task Set | §8 | principii; regulile: AGL-DEC-012 (în Protocol) |
+| Nivelurile experimentale | §19 | working; Level 3: AGL-DEC-018 PROPOSED |
+| Baseline, comparabilitate, controale deterministe | §20 | working |
+
+### 27.3. Matricea de responsabilități
+
+| Framework Component | Protocol Responsibility | Related Requirements | Related Gaps |
+|---|---|---|---|
+| Definiția și capacitatea (§5.1, §5.4) | declararea combinației X–Y–Z–T–E @t pentru fiecare rulare; regula repetărilor și raportarea dispersiei | AGL-REQ-001, 020 | GAP-024 |
+| Task, Task Definition (§7.1, §7.3) | formatul Task Definition: obiectiv, instrucțiune înghețată, date de intrare, precondiții, Authorization Context cerut, criterii, Expected Outcome, tipul referinței, clasa, dimensiunile | AGL-REQ-007, 010 | GAP-001 |
+| Reference / Observed Step, Interaction Event (§7.1, §7.4) | ce evenimente se înregistrează; regulile de grupare în etape observate; declararea etapelor de referință | AGL-REQ-012 | GAP-001, 009 |
+| Clasele de rezultat (§7.2) | regulile de verificare pe clasă | AGL-REQ-008 | GAP-002 |
+| Task Universe, Task Set (§8) | selecția, reprezentativitatea, acoperirea declarată, înghețul, versionarea, regula seriei noi | AGL-REQ-001, 007, 010 | GAP-001 |
+| Readiness (§9) | declararea dimensiunilor aplicabile; reutilizarea TC-00 … TC-08 ca precondiții (AGL-DEC-004); verificări pe DOM randat și accessibility tree | AGL-REQ-003, 018 | GAP-011 |
+| Security & Authorization (§10) | Authorization Context cerut / efectiv; suita de teste negative; date fictive, medii izolate, revocare; domeniul pe niveluri | AGL-REQ-005, 006, 009, 015, 016 | GAP-004, 005, 006, 007, 019 |
+| Journey Completion (§11) | asigurarea dovezilor pentru toate axele fiecărei rulări (citirea comună aparține grilei) | AGL-REQ-008, 012 | GAP-003 |
+| Axele de rezultat (§17.1) | faptele înregistrate pentru fiecare axă (starea rulării, etapele atinse, dovezile de autorizare, baza rezultatului); fără atribuirea valorilor | AGL-REQ-008, 009, 014, 020 | GAP-003, 024 |
+| Axele de context (§17.2) | fixarea `TESTABILITY` și `APPL` înaintea rulării, cu motiv; regulile dovezilor ID; captura stării inițiale și finale pentru `EFFECT` | AGL-REQ-005, 010, 016 | GAP-005, 007 |
+| System Descriptor (§12) | manifestul tehnic: câmpuri, proveniență, configurația rulării | AGL-REQ-002, 003, 004, 011, 017 | GAP-008, 013 |
+| Taxonomia pe axe (§13) | înregistrarea mecanismului pe cele opt axe; trimiterea la vocabularele Technology Registry | AGL-REQ-003, 017 | GAP-014, 017, 021 |
+| Operational Profile (§15) | conținutul minim, proveniența câmpurilor, politica declarată (AGL-DEC-017), legătura cu fișa | AGL-REQ-004, 009 | GAP-012 |
+| Outcome Verification (§16) | construirea și validarea referinței; sursa de verificare; captura stării; cazurile neverificabile declarate dinainte | AGL-REQ-008, 012, 013, 020 | GAP-002 |
+| Evidence Architecture (§18) | tipurile de dovezi, conservarea, redactarea, identificatorii de corelare, dependența de AVL-200 | AGL-REQ-012, 015 | GAP-009, 010 |
+| Nivelurile experimentale (§19) | domeniul testării pe Level 1/2/3; autorizarea Level 3 (AGL-DEC-018); etichetarea observației pasive | AGL-REQ-015, 019 | GAP-019, 023 |
+| Baseline, comparabilitate, controale (§20) | etichetele `T0` / `F*` / `TEST`; criteriile de comparabilitate pe tip de comparație; repetarea controlului determinist; resetul contra contaminării | AGL-REQ-011, 013, 019 | GAP-013, 025 |
+| Terminologia (§22) | utilizarea consecventă a termenilor și a codurilor `AXĂ.VALOARE` | AGL-REQ-010, 020 | GAP-018 |
+
+### 27.4. Cerințele candidate de operaționalizat
+
+- **În Measurement Protocol** (după §23, „Future Artifact”): AGL-REQ-001, 002, 003, 004, 005, 006, 007, 008, 010, 012, 013, 015, 016, 019 — 14 cerințe.
+- **În alte artefacte:** AGL-REQ-009 (profil operațional și grilă), 011 (Testbed Configuration), 017 (Technology Registry), 018 (grilă).
+- **Fără operaționalizare proprie:** AGL-REQ-014 și 020 (`REUSED_FULL`, AVL-200).
+
+Toate rămân CANDIDATE. Operaționalizarea într-un document de cercetare nu le face normative.
+
+### 27.5. Gap-urile de preluat
+
+| Destinație | Gap-uri |
+|---|---|
+| Measurement Protocol | GAP-001 (reguli), 002, 004 (Authorization Context), 005, 006, 007 (extensie de identitate), 008, 009, 010, 011, 019, 023 (secțiune de observație pasivă), 024 (definiția indicatorilor), 025 |
+| Interpretation Grid | GAP-003 (reguli), 016, 024 (numitori și excluderi) |
+| Artefacte de instanță sau tehnice | GAP-012 (profil operațional), 013 (Testbed Configuration), 014, 017, 021 (Technology Registry) |
+| Decizii PENDING | GAP-015 (AGL-DEC-009) |
+| Ulterior | GAP-020 (reverificarea surselor, înaintea oricărui transfer normativ; P-05), GAP-022 (P3) |
+| Tratat conceptual | GAP-018 (§22) |
+
+Împărțirea GAP-024 între Protocol (ce se numără) și grilă (numitori, excluderi) se confirmă la redactarea protocolului.
+
+### 27.6. Dependențe de grila preliminară
+
+Protocolul produce observațiile; grila le clasifică. Protocolul trebuie deci să fixeze, pentru fiecare axă, faptele de care grila are nevoie. Rămân grilei:
+
+- regulile de atribuire și precedența valorilor pe axe (§17.5);
+- agregarea pe Task Set și numitorii indicatorilor;
+- tratarea sarcinilor pozitive blocate legitim (§10.6);
+- conformitatea infrastructurii cu politica declarată (DIF-12), ca reguli pe `CAUSE` sau, prin decizie separată, ca axă nouă;
+- maparea etichetelor LAB-32 (§17.3) și lista afirmațiilor excluse (AGL-REQ-018, analog AVL-204 §8).
+
+### 27.7. Dependențe de documentele AVL
+
+| Document | Versiune | Statut | Ce folosește protocolul |
+|---|---|---|---|
+| AVL-200 | 2.0.0 | Activ | integral: lanțul, stările, proveniența, Evidence Verification, conservarea, privacy, versionarea, reproducibilitatea |
+| AVL-201 | 1.6.0 | Activ | `T0`, set înghețat, fără intervenție în `T0`, sesiune controlată |
+| AVL-202 | 1.11.1 | Activ | ciclul, intervenția și remăsurarea (§8–§9), comparația fără scor unic, clasificarea afirmațiilor |
+| AVL-001 | 1.6.0 | Activ | identificatorii, regula instanțelor |
+| AVL-203 | 0.6.3 | **Draft** | TC-00 … TC-08; eticheta `TEST` (P-04); extensiile §13.1; domeniul AVL203-REQ-043 |
+| AVL-204 | 0.3.3 | **Draft** | restricția declarată; „nu poate fi stabilit” (relevant mai ales pentru grilă) |
+| AVL-205 | 0.3.0 | **Draft** | identitatea entității; accesul autorizat §11.4; proveniența câmpurilor §22 |
+
+O revizie a drafturilor AVL-203 … 205 poate schimba trimiterile; protocolul le citează prin identificator, versiune și secțiune.
+
+### 27.8. Întrebări deschise pentru Pasul 7
+
+1. AGL-DEC-016, 017, 018 (PROPOSED, §26.3).
+2. Numărul de repetări pe Task Definition și forma raportării dispersiei (§5.4).
+3. Împărțirea GAP-024 între protocol și grilă.
+4. Mediul primului `TEST`: Agentic Testbed (Level 1; neconstruit, AGL-DEC-010) sau o infrastructură proprie (Level 2). Protocolul poate fi redactat fără răspuns; primul `TEST` nu.
+5. Problemele păstrate deschise: P-04 (eticheta `TEST` din draft), P-05 (surse PARTIAL / UNVERIFIED), AGL-DEC-002, AGL-DEC-009. Niciuna nu blochează redactarea unui protocol de cercetare.
+
+### 27.9. Condițiile de începere a Pasului 7
+
+1. Autorul a revizuit consolidarea (AGL-LANDSCAPE 0.2.1, AGL-CROSSWALK 0.1.1, AGL-FRAMEWORK 0.1.1). Recomandare: versiunile sunt comise înainte, ca protocolul să citeze versiuni existente în repository.
+2. Autorul confirmă explicit începerea Pasului 7; pasul nu pornește automat.
+3. Pasul 7 privește numai Measurement Protocol; grila preliminară rămâne document separat (§27.1).
+4. AGL-DEC-017 este recomandat a fi decis înainte de redactarea secțiunii despre profilul operațional; AGL-DEC-016 și 018 pot rămâne PROPOSED, cu secțiunile dependente marcate condiționat.
+5. Nu există probleme conceptuale blocante identificate în consolidare (DIF-10 … DIF-12 sunt tratate sau transferate grilei).
+
+## 28. Istoricul versiunilor
 
 | Versiune | Dată | Statut | Modificări |
 |---|---|---|---|
 | 0.1.0 | 30 noiembrie 2026 | research-draft | Prima versiune: registrul a 10 decizii aprobate și 2 PENDING; verificarea intrărilor (versiuni neschimbate față de Crosswalk); 7 observații ale autorului confirmate și 9 diferențe suplimentare; definiția de lucru relațională; delimitarea față de 11 termeni; poziționarea Query / Resource / Task; modelul Task (15 concepte, 3 clase de rezultat, cardinalități); principiile Task Universe / Set; trei dimensiuni aplicabile după sarcină; Security & Authorization (ID ca tip de dovadă, AUTH nominal și multiplu, teste negative); Journey Completion; System Descriptor (15 componente); opt axe taxonomice și matricea MEC → axe; Operational Profile; Outcome Verification; evaluarea pe 5 axe de rezultat și 4 de context, cu 6 combinații; arhitectura de dovezi; modelul pe trei niveluri; comparabilitate și controale deterministe; AX ca perspectivă; glosar local cu 10 conflicte rezolvate; trasabilitatea AGL-REQ-001 … 020; rezolvarea conceptuală a 7 gap-uri; trasabilitatea H-01 … H-10; 3 decizii noi (AGL-DEC-013 … 015), aprobate de autor la 2026-11-30. |
+| 0.1.1 | 30 noiembrie 2026 | research-draft | Consolidare documentară înaintea Pasului 7, fără modificarea deciziilor aprobate: Task definit ca obiectiv informațional, interacțional sau tranzacțional (FW-01, §7.1); §5.4 nou — capacitate, performanță, observabilitate, verificabilitate; verificabilitatea informației (§9.1) separată de verificarea rezultatului; Transaction Readiness fără condiția „verificabil” (FW-02, §9.3); comparabilitatea — documentarea diferențelor necesară, nu suficientă; cinci tipuri orientative de comparație (FW-03, §20.2); §16.6 nou — control determinist, rezultat de referință, Ground Truth, sursa de verificare; definiția Ground Truth precizată; exemplul §7.5 corectat (FW-04); Reference Step / Observed Step / Interaction Event, cardinalități actualizate, `EXEC.REACHED` / `NOT_REACHED` pe etape de referință (FW-05); §10.6 nou — restricția observată, legitimitatea, rezultatul așteptat, conformitatea agentului și a infrastructurii, impactul (FW-06); C-5 revizuit: etapa neatinsă nu implică `OUTCOME.NOT_MET` pe sarcină (FW-07); §27 nou — intrarea formală pentru Measurement Protocol, cu matricea de responsabilități (FW-08); istoricul devine §28; DIF-10 … DIF-12; AGL-DEC-016 … 018 PROPOSED (§26.3); glosar extins cu cinci termeni; trimiterile la AGL-LANDSCAPE 0.2.1 și AGL-CROSSWALK 0.1.1 (§3.4), cu versiunile consultate în 0.1.0 păstrate. |
 
 | Dată | Semnificație |
 |---|---|
 | 2026-11-29 | Aprobarea deciziilor (promptul Pasului 6) |
 | 2026-11-30 | Data creării și data de referință; aprobarea AGL-DEC-013 … 015 |
+| 2026-11-30 | Versiunea 0.1.1 (consolidare documentară) |

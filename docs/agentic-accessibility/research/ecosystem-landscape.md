@@ -2,7 +2,7 @@
 title: "Agentic Web Ecosystem Landscape"
 subtitle: "Taxonomia mecanismelor de acces, interacțiune și execuție utilizate de sistemele AI agentice"
 working_id: "AGL-LANDSCAPE"
-version: "0.2.0"
+version: "0.2.1"
 status: "research-draft"
 document_type: "technology-landscape"
 organization: "AI Visibility Lab"
@@ -12,6 +12,7 @@ author: "Alex Matescu"
 author_url: "https://delamatescu.ro/despre"
 reference_date: "2026-11-29"
 date_created: "2026-11-29"
+date_modified: "2026-11-30"
 sources_last_verified: "2026-11-29"
 language: "ro-RO"
 visibility: "public-candidate"
@@ -41,7 +42,7 @@ related_articles:
 | Câmp | Valoare |
 |---|---|
 | Identificator de lucru | `AGL-LANDSCAPE` (local; nu este identificator AVL) |
-| Versiune | 0.2.0 |
+| Versiune | 0.2.1 |
 | Statut | research-draft |
 | Tip | technology-landscape |
 | Direcție de cercetare | Agentic Accessibility |
@@ -50,6 +51,7 @@ related_articles:
 | Organizație | AI Visibility Lab |
 | Data de referință a cercetării | 2026-11-29 |
 | Data creării efective | 2026-11-29 |
+| Data ultimei modificări | 2026-11-30 (v0.2.1, corecție de formulare în §7.7) |
 | Data ultimei verificări a surselor | 2026-11-29 (§20) |
 | Validare experimentală | nu (`experimental_validation: false`) |
 | Identificator metodologic | neatribuit (`methodology_id: unassigned`) |
@@ -447,7 +449,11 @@ Un simulator de preț poate fi utilizat prin cinci modalități:
 4. MCP (MEC-08);
 5. WebMCP (MEC-09).
 
-Dacă toate cele cinci folosesc **aceeași logică de calcul** și **aceleași date de intrare**, ele pot constitui baza unui experiment comparativ ulterior (EXP-03, H-02, H-04): rezultatul corect este cunoscut dinainte (ground truth), iar diferențele observate pot fi atribuite mecanismului.
+Dacă toate cele cinci folosesc **aceeași logică de calcul** și **aceleași date de intrare**, ele pot constitui baza unui experiment comparativ ulterior (EXP-03, H-02, H-04). Logica de calcul și datele de intrare comune sunt **condiții relevante de control**, dar nu sunt suficiente pentru a atribui diferențele observate exclusiv mecanismului de interacțiune:
+
+- trebuie controlate și celelalte variabile relevante: modelul, produsul, agentul, orchestratorul, sesiunea, contextul de autorizare, mediul de execuție, starea inițială, versiunea infrastructurii și dependențele externe — oricare dintre ele poate influența rezultatul;
+- valoarea de referință calculată de aceeași logică arată ce produce implementarea, nu că rezultatul este corect: o referință independentă se construiește și se validează separat (AGL-FRAMEWORK §16, §20.3);
+- atribuirea cauzală cere un design experimental adecvat; în absența dovezilor suficiente, cauza unei diferențe rămâne posibilă sau nedeterminată (AVL200-REQ-023; AGL-FRAMEWORK §20.2).
 
 **Statut:** exemplu conceptual. Niciuna dintre aceste modalități nu este implementată în cadrul acestui task. Ichnometria, delamatescu.ro și AI Visibility Lab rămân entități distincte.
 
@@ -922,6 +928,7 @@ Nu au fost inventate versiuni sau date: acolo unde sursa nu afișează o versiun
 | N-04 | AP2 v0.2 definește *Checkout Mandate* și *Payment Mandate*; descrieri anterioare din ecosistem folosesc alte denumiri (ex. Intent / Cart Mandate). | Documentul folosește terminologia din SRC-017. |
 | N-05 | Atribuirea ACP unor organizații (LAB-18 îl prezintă în contextul OpenAI) nu este confirmată de SRC-015, care nu numește organizațiile responsabile. | Organizațiile marcate UNVERIFIED. |
 | N-06 | Acronimul „ACP” desemnează două protocoale diferite: Agentic Commerce Protocol (SRC-015) și IBM Agent Communication Protocol, încorporat în A2A (SRC-014). | Explicitat în §7.3; în acest document „ACP” = Agentic Commerce Protocol. |
+| N-09 | În v0.2.0, §7.7 afirma că diferențele observate între modalități „pot fi atribuite mecanismului” dacă logica de calcul și datele de intrare sunt comune, iar rezultatul calculat ar fi „ground truth” (semnalat în AGL-CROSSWALK §21.1, AGL-RISK-01, și în AGL-FRAMEWORK §4.1, OBS-06). | **Rezolvată în v0.2.1:** formularea din §7.7 a fost corectată și aliniată cu AGL-FRAMEWORK §20.2. Ipotezele, cerințele candidate și experimentele candidate nu s-au schimbat. |
 | N-07 | Schema registrului tehnologic (§17) listează `authentication` și `evidence_status`, iar exemplul folosește `identity` și `evidence.status`. | Păstrate ambele ca în specificația taskului; armonizare la crearea YAML. |
 
 ---
@@ -932,9 +939,11 @@ Nu au fost inventate versiuni sau date: acolo unde sursa nu afișează o versiun
 |---|---|---|---|
 | 0.1.0 | 29 noiembrie 2026 | research-draft | Prima consolidare documentară a inventarului ecosistemului agentic și a direcțiilor candidate de cercetare: arhitectura conceptuală (6 componente), taxonomia MEC-01…12 și TRV-01…06, inventarul a cinci operatori și al infrastructurilor independente, șase protocoale, axele ID/AUTH, observabilitate, testabilitate T-A…T-D, familiile EXP-01…06, conceptul Agentic Testbed, AGL-REQ-001…020 (CANDIDATE), H-01…10 (UNTESTED), schema Technology Registry, relația preliminară cu AVL, registrul surselor SRC-001…025 verificat la 2026-11-29. |
 | 0.2.0 | 29 noiembrie 2026 | research-draft | Integrarea LAB-32 (Google-Agent și accesibilitatea operațională): termenii Operational / Informational Accessibility și Agent Experience (§2); cerințele SRC-001 privind CDN/WAF, acoperirea traseului și CAPTCHA, cu data „Last updated 2026-11-17 UTC” (§6.1); §12.1 nou — dimensiunile Readiness, unitatea de măsurare, cele opt clase de rezultat, indicatorii propuși, testul simulat vs. agentul autentic, experimentul candidat; LAB-32 în §18.3; SRC-026…028 adăugate; N-01 rezolvată, N-08 adăugată. |
+| 0.2.1 | 30 noiembrie 2026 | research-draft | Corecție de formulare (patch, problema P-03 din raportul de progres): §7.7 nu mai afirmă că logica de calcul și datele de intrare comune permit atribuirea diferențelor mecanismului; precizează variabilele care trebuie controlate, faptul că o valoare calculată de aceeași logică nu este automat referință independentă și că atribuirea cauzală cere un design experimental adecvat; aliniere cu AGL-FRAMEWORK §20.2; N-09 adăugată în §21. Fără modificări ale ipotezelor, cerințelor candidate, experimentelor sau surselor. Sursele **nu** au fost reverificate (data ultimei verificări rămâne 2026-11-29). |
 
 | Dată | Semnificație |
 |---|---|
 | 2026-11-29 | Data de referință a cercetării |
 | 2026-11-29 | Data creării efective a documentului |
 | 2026-11-29 | Data ultimei verificări a surselor (§20) |
+| 2026-11-30 | Versiunea 0.2.1 (corecția §7.7) |

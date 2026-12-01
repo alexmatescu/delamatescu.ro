@@ -1,7 +1,7 @@
 ---
 title: "Agentic Accessibility — AVL Methodology Crosswalk"
 working_id: "AGL-CROSSWALK"
-version: "0.1.0"
+version: "0.1.1"
 status: "research-draft"
 document_type: "methodology-crosswalk"
 organization: "AI Visibility Lab"
@@ -18,6 +18,7 @@ normative_changes: false
 input_documents:
   - "AGL-LANDSCAPE v0.2.0 (docs/agentic-accessibility/research/ecosystem-landscape.md); briefingul Pasului 5 indica v0.1.0, vezi §1.2"
 date_created: "2026-11-29"
+date_modified: "2026-11-30"
 reference_date: "2026-11-29"
 document_role: "Analiza formală a relației dintre metodologia AVL existentă și direcția Agentic Accessibility și propunerea unei arhitecturi metodologice. Nu adoptă decizii, nu modifică documente normative și nu atribuie identificatori AVL. Intrarea formală pentru Pasul 6 (Agentic Accessibility Framework)."
 analyzed_documents:
@@ -41,7 +42,7 @@ analyzed_documents:
 | Câmp | Valoare |
 |---|---|
 | Identificator de lucru | `AGL-CROSSWALK` (local; nu este identificator AVL) |
-| Versiune | 0.1.0 |
+| Versiune | 0.1.1 |
 | Statut | research-draft |
 | Tip | methodology-crosswalk |
 | Pas în roadmap | 5 |
@@ -50,11 +51,14 @@ analyzed_documents:
 | Validare experimentală | nu |
 | Vizibilitate | internal |
 | Data creării | 2026-11-29 |
+| Data ultimei modificări | 2026-11-30 (v0.1.1, corecții editoriale) |
 | Autor | Alex Matescu |
 
 **Ce face documentul.** Compară, componentă cu componentă și cerință cu cerință, metodologia AVL existentă cu cerințele direcției Agentic Accessibility consolidate în AGL-LANDSCAPE. Clasifică fiecare relație (REUSE / EXTEND / ADAPT / NEW / NOT APPLICABLE), identifică lacunele (AGL-GAP), compară alternativele de arhitectură și formulează decizii candidate (AGL-DEC).
 
 **Ce nu face.** Nu modifică AVL-001, AVL-200 … AVL-205, AVL-MKT-001, articolele Lab sau AGL-LANDSCAPE. Nu creează Framework, protocol, grilă, Task Set, registru sau scheme definitive. Toate deciziile noi au statut **PROPOSED** sau **PENDING**.
+
+**Notă de actualizare (v0.1.1, 2026-11-30).** Versiunea 0.1.1 corectează numai erori editoriale: numărul gap-urilor P1 (§15) și nouă trimiteri interne către secțiuni greșite (§24). Clasificarea relațiilor, cerințele, gap-urile, prioritățile și deciziile nu s-au schimbat. Deciziile rămân aici cu statutul din 29 noiembrie 2026 (PROPOSED / PENDING): aprobările ulterioare ale autorului (AGL-DEC-001, 003 … 008, 010 … 012, apoi AGL-DEC-013 … 015) sunt înregistrate în AGL-FRAMEWORK §2 și §26.2, nu în acest document.
 
 **Notă de vizibilitate.** `visibility: internal` descrie intenția editorială. Fișierul se află în `docs/`, într-un repository public: dacă este comis, devine vizibil pe GitHub. Nu este publicat pe site.
 
@@ -75,7 +79,7 @@ Briefingul Pasului 5 indică AGL-LANDSCAPE v0.1.0. Versiunea reală din reposito
 - §12.1 — intrările din LAB-32: dimensiunile Readiness, unitatea de măsurare, opt clase de rezultat, indicatori propuși;
 - sursele SRC-026 … SRC-028; N-01 rezolvată, N-08 adăugată.
 
-Cerințele AGL-REQ-001 … 020 și ipotezele H-01 … H-10 sunt **identice** în cele două versiuni. Analiza folosește v0.2.0; diferențele nu schimbă clasificarea cerințelor, dar §12.1 alimentează direct §16 (statusuri) al acestui document.
+Cerințele AGL-REQ-001 … 020 și ipotezele H-01 … H-10 sunt **identice** în cele două versiuni. Analiza folosește v0.2.0; diferențele nu schimbă clasificarea cerințelor, dar §12.1 alimentează direct §13 (statusuri) al acestui document.
 
 ### 1.3. Versiunile documentelor AVL
 
@@ -113,7 +117,7 @@ Toate versiunile indicate în briefing (preluate din AGL-LANDSCAPE) corespund ve
 | PENDING | Necesită informații, teste sau o decizie anterioară. |
 | ACCEPTED / REJECTED | Nefolosite pentru decizii noi. Apar numai pentru decizii AVL deja existente, citate ca atare. |
 
-„EXTEND” nu înseamnă că documentul AVL existent trebuie modificat. Extensia poate fi realizată și printr-un document complementar care declară dependența (vezi alternativele din §19). Destinația este indicată separat.
+„EXTEND” nu înseamnă că documentul AVL existent trebuie modificat. Extensia poate fi realizată și printr-un document complementar care declară dependența (vezi alternativele din §16). Destinația este indicată separat.
 
 ---
 
@@ -223,7 +227,7 @@ Corespondențele sunt puncte de plecare, nu echivalențe aprobate (decizie: PROP
 | Rezultat | Un răspuns de clasificat | O stare finală verificabilă, plus output-ul agentului |
 | Efecte | Fără efecte asupra entității | Poate produce efecte (rezervare, formular trimis) |
 | Dependență de stare | Starea sesiunii (AVL-201 §11) | Starea sesiunii, a contului, a infrastructurii și a datelor |
-| Evaluare | Taxonomie unidimensională (HIT … NULL) | Mai multe axe (§16) |
+| Evaluare | Taxonomie unidimensională (HIT … NULL) | Mai multe axe (§13) |
 | Reproductibilitate | Procedură reproductibilă, output nu (AVL200-REQ-038) | Procedură reproductibilă **și** stare inițială resetabilă |
 
 Un Task poate include interogări (de exemplu, „găsește clinica”), dar nu se reduce la ele. Concluzie: **Task este o unitate nouă** (AGL-GAP-001), care reutilizează regulile de îngheț, identificare și serie ale Query Set.
@@ -240,13 +244,13 @@ Identificatori locali de relație: `XW-NNN`. Toate deciziile sunt PROPOSED, cu e
 | XW-002 | AVL-001 1.6.0 | Regula instanțelor (fără ID AVL) | §17, Nivelul D2 | — | Task Set, Run, Testbed Config, rapoarte | FULL | REUSE | Regula se aplică direct | Aplicare | toate instanțele | — | PROPOSED |
 | XW-003 | AVL-202 1.11.1, Activ | Arhitectura și precedența | „Arhitectura metodologiei”; „Precedența normativă” | — | Locul documentelor noi | PARTIAL | EXTEND | Arhitectura are slot „viitoare documente metodologice / protocoale” | Actualizare ulterioară a arhitecturii după AGL-DEC-001 | AVL-202 | — | PENDING |
 | XW-004 | AVL-202 1.11.1 | Ciclul metodologic | §2.1–2.9 | — | Ciclul experimentelor agentice | FULL | REUSE | Întrebare, stare cunoscută, ipoteză, baseline, îngheț, intervenție, așteptare, remăsurare, comparație se aplică | Trimitere normativă | Framework | Perioada de așteptare (§2.7) nu se transferă literal | PROPOSED |
-| XW-005 | AVL-202 1.11.1 | Taxonomia rezultatelor | §6 | — | Statusurile agentice | NONE | NOT APPLICABLE | HIT … CONFABULARE clasifică reprezentarea, nu execuția; §6 permite stări suplimentare definite dinainte | Taxonomie proprie (§16) | Interpretation Grid | Confuzie între taxonomii | PROPOSED |
+| XW-005 | AVL-202 1.11.1 | Taxonomia rezultatelor | §6 | — | Statusurile agentice | NONE | NOT APPLICABLE | HIT … CONFABULARE clasifică reprezentarea, nu execuția; §6 permite stări suplimentare definite dinainte | Taxonomie proprie (§13) | Interpretation Grid | Confuzie între taxonomii | PROPOSED |
 | XW-006 | AVL-202 1.11.1 | Straturile auditului | §7 | — | Strat nou „acces operațional” | PARTIAL | EXTEND | §7 listează accesul tehnic (CDN/WAF), nu și operarea | Strat nou declarat în Framework | AVL-202 (ulterior) | — | PENDING |
 | XW-007 | AVL-202 1.11.1 | Intervenția | §8 | — | Agentic Intervention | PARTIAL | ADAPT | Regulile generale se aplică; tipurile sunt noi | Reutilizare + tipuri noi | Measurement Protocol | Atribuire cauzală falsă | PROPOSED |
 | XW-008 | AVL-202 1.11.1 | Comparația fără scor unic | §10 | — | Indicatorii LAB-32 | FULL | REUSE | Distribuția obligatorie se aplică | Trimitere | Measurement Protocol | Scor Agent Readiness | PROPOSED |
 | XW-009 | AVL-202 1.11.1 | Clasificarea afirmațiilor | §11 | — | Evidence Classification AGL-LANDSCAPE §3 | PARTIAL | ADAPT | Cinci categorii AVL vs. opt AGL; AGL adaugă PROPOSED CLASSIFICATION, CANDIDATE REQUIREMENT, UNVERIFIED, UNKNOWN | Aliniere în Framework | Framework | Două vocabulare paralele | PROPOSED |
 | XW-010 | AVL-202 1.11.1 | Metodologie ≠ experiment ≠ studiu de caz | §12 | — | Level 1 / 2 / 3 | FULL | REUSE | Separarea corespunde nivelurilor AGL-LANDSCAPE §14 | Trimitere | Framework | — | PROPOSED |
-| XW-011 | AVL-202 1.11.1 | Familia Market Measurement | §14 | — | Precedent de familie | PARTIAL | ADAPT | Model de familie cu protocol și instanțe | Analiză în §19 | — | Copiere mecanică | PROPOSED |
+| XW-011 | AVL-202 1.11.1 | Familia Market Measurement | §14 | — | Precedent de familie | PARTIAL | ADAPT | Model de familie cu protocol și instanțe | Analiză în §16 | — | Copiere mecanică | PROPOSED |
 | XW-012 | AVL-200 2.0.0, Activ | Domeniul de aplicare | §2 | — | Aplicarea la protocoalele agentice | FULL | REUSE | „orice viitor protocol care derivă o concluzie din artefacte observabile” | Dependență normativă declarată | toate | — | PROPOSED |
 | XW-013 | AVL-200 2.0.0 | Lanțul epistemic | §3 | AVL200-REQ-001, 002, 003, 004 | Dovezi agentice | FULL | REUSE | Lanțul este independent de tipul artefactului | Trimitere | Measurement Protocol | — | PROPOSED |
 | XW-014 | AVL-200 2.0.0 | Trasabilitatea evidence-to-claim | §4 | AVL200-REQ-005, 006, 007 | Afirmații despre sarcini | FULL | REUSE | — | Trimitere | — | — | PROPOSED |
@@ -284,7 +288,7 @@ Identificatori locali de relație: `XW-NNN`. Toate deciziile sunt PROPOSED, cu e
 | XW-046 | AVL-204 0.3.3 | Fetch la cererea utilizatorului în Z2 | §6.3 | AVL204-REQ-018 | MEC-04 | FULL (pentru Z2) | REUSE | Confirmă că robots.txt nu e criteriul pentru MEC-04 | — | — | — | PROPOSED |
 | XW-047 | AVL-204 0.3.3 | „Nu poate fi stabilit”, „neevaluată” | §4 | AVL204-REQ-016 | INDETERMINATE, NOT TESTABLE | PARTIAL | ADAPT | Vezi §16 | — | Grid | — | PROPOSED |
 | XW-048 | AVL-204 0.3.3 | Aplicare identică, versionare | §9–§10 | AVL204-REQ-011 … 014 | Grila agentică | FULL | REUSE | — | Trimitere | Grid | — | PROPOSED |
-| XW-049 | AVL-205 0.3.0, Draft | Fișa: identitate, nu măsurare | §1, §2 | (AVL203-REQ-043, AVL204-REQ-015) | Entity Infrastructure | PARTIAL | ADAPT | Fișa acoperă identitatea și activele oficiale, nu infrastructura operațională | Profil operațional separat (§13) | AVL-205 (eventual o trimitere) | Supraîncărcare | PROPOSED |
+| XW-049 | AVL-205 0.3.0, Draft | Fișa: identitate, nu măsurare | §1, §2 | (AVL203-REQ-043, AVL204-REQ-015) | Entity Infrastructure | PARTIAL | ADAPT | Fișa acoperă identitatea și activele oficiale, nu infrastructura operațională | Profil operațional separat (§10) | AVL-205 (eventual o trimitere) | Supraîncărcare | PROPOSED |
 | XW-050 | AVL-205 0.3.0 | Anexa — Politici tehnice | Anexa | — | Politica de acces operațional | PARTIAL | EXTEND | Precedent de anexă tehnică confirmată de client | Posibilă anexă sau profil asociat | AVL-205 | — | PENDING |
 | XW-051 | AVL-205 0.3.0 | Acces autorizat pentru măsurare | §11.4 | — | Dovezi de server, conturi de test | PARTIAL | EXTEND | Acoperă accesul la loguri; nu și conturi de test sau sandbox | Câmpuri în profilul operațional | profil operațional | Credențiale în fișă | PROPOSED |
 | XW-052 | AVL-MKT-001 1.0.0, Activ | Separarea protocol / instanță | §3.2, §21 | `AVLMKT001-REQ-*` | Task Set, Run | FULL (principiu) | REUSE (principiu) | — | — | — | — | PROPOSED |
@@ -330,7 +334,7 @@ Formulările sunt cele integrale din AGL-LANDSCAPE §15. Decizie: PROPOSED pentr
 - **Acoperire:** NONE · **Clasificare:** NEW
 - **Gap:** noțiunea de mecanism de interacțiune nu există în AVL.
 - **Rațiune:** AVL măsoară răspunsuri ale unor interfețe; mecanismul nu era o variabilă.
-- **Destinație:** Framework (taxonomie, axe §17) și Measurement Protocol (câmp obligatoriu al Task Run).
+- **Destinație:** Framework (taxonomie, axe §14.3) și Measurement Protocol (câmp obligatoriu al Task Run).
 - **Dependențe:** 002, 004; GAP-017.
 - **Validare necesară:** H-02.
 
@@ -360,7 +364,7 @@ Formulările sunt cele integrale din AGL-LANDSCAPE §15. Decizie: PROPOSED pentr
 - **Referințe AVL:** niciuna directă (AVL-205 §11.4 privește accesul operatorului la date, nu al agentului).
 - **Acoperire:** NONE · **Clasificare:** NEW
 - **Gap:** AVL nu are model de autorizare.
-- **Destinație:** Framework (axa AUTH, nominală — §15) și Measurement Protocol (Authorization Context).
+- **Destinație:** Framework (axa AUTH, nominală — §12.3) și Measurement Protocol (Authorization Context).
 - **Dependențe:** 005, 015, 016; GAP-004.
 - **Validare necesară:** EXP-04.
 
@@ -717,7 +721,7 @@ Recomandare: **C** (AGL-DEC-004, PROPOSED). AVL-203 rămâne protocol minim de a
 | Model | ID și versiune; `UNKNOWN` dacă produsul nu le expune |
 | Agent | implementare și versiune (harness, produs) |
 | Orchestrator | implementare, versiune, configurație |
-| Mecanism | MEC + axele din §17 |
+| Mecanism | MEC + axele din §14.3 |
 | Date de intrare | fixate în Task Definition |
 | Starea inițială | resetată și verificată înaintea fiecărei rulări |
 | Versiunea infrastructurii | versiunea Testbed / commit / configurație WAF |
@@ -865,7 +869,7 @@ Recomandări: identificatorii MEC/TRV se păstrează neschimbați ca etichete is
 | AGL-GAP-024 | Definirea indicatorilor | Indicatorii LAB-32 fără numitori | AVL200-REQ-021, 022; F0-REQ-007 | Definiții operaționale | 010, 018 | — | AVL-200 | Indicatori necomparabili | Measurement Protocol | P2 | GAP-003 | — | PROPOSED |
 | AGL-GAP-025 | Contaminare specifică agenților | Memorie, conturi refolosite, stare persistentă, cache | AVL-200 §17.1; F0-REQ-002 | Categorii și reguli de reset | 011, 013 | H-02 | AVL-200, AVL-201 | Comparații viciate | Measurement Protocol | P1 | GAP-013 | `TEST` repetat | PROPOSED |
 
-Număr: 25 de gap-uri. **P0 (blocante pentru definirea metodologiei):** GAP-001, 002, 003, 004, 008, 018. P1: 10 · P2: 7 · P3: 1. Alte P0 nu au rezultat din analiză.
+Număr: 25 de gap-uri. **P0 (blocante pentru definirea metodologiei):** GAP-001, 002, 003, 004, 008, 018. P1: 11 (GAP-005, 006, 007, 009, 010, 011, 012, 013, 019, 020, 025) · P2: 7 · P3: 1. Alte P0 nu au rezultat din analiză.
 
 ---
 
@@ -987,6 +991,8 @@ Toate ipotezele rămân **UNTESTED**.
 
 Nicio decizie nu este ACCEPTED.
 
+*Notă (v0.1.1):* statutul din tabel este cel din 29 noiembrie 2026 și nu se modifică retroactiv. Statutul curent al deciziilor (APPROVED (autor) pentru 001, 003 … 008, 010 … 012; PENDING pentru 002 și 009) și deciziile noi 013 … 015 sunt înregistrate în AGL-FRAMEWORK §2 și §26.2.
+
 ---
 
 ## 21. Tratarea neconcordanțelor din Pasul 4
@@ -1072,7 +1078,9 @@ AGL-DEC-002 și AGL-DEC-009 pot rămâne PENDING în timpul redactării Framewor
 | Versiune | Dată | Statut | Modificări |
 |---|---|---|---|
 | 0.1.0 | 29 noiembrie 2026 | research-draft | Prima versiune: inventarul a 12 documente AVL; 14 corespondențe conceptuale; 56 de relații XW; 20 de cerințe candidate analizate individual; 15 categorii de dovezi; 11 entități de măsurare; TC-00 … TC-08; 25 de gap-uri (6 P0); 4 alternative de arhitectură; 12 decizii candidate; 10 ipoteze trasate; 5 riscuri. Document de intrare: AGL-LANDSCAPE v0.2.0. |
+| 0.1.1 | 30 noiembrie 2026 | research-draft | Corecții editoriale (patch; problemele P-01 și P-02 din raportul de progres): §15 — „P1: 10” corectat la 11, cu lista gap-urilor (numărare directă: P0 6 · P1 11 · P2 7 · P3 1 · total 25); trimiteri interne corectate: §1.2 (§16 → §13), §2 (§19 → §16), AGL-REQ-003 (§17 → §14.3), AGL-REQ-006 (§15 → §12.3), XW-049 (§13 → §10) — cele cinci semnalate în AGL-FRAMEWORK §4.2, DIF-01 — și încă patru de același tip găsite la verificare: §4.1 (§16 → §13), XW-005 (§16 → §13), XW-011 (§19 → §16), §11 (§17 → §14.3); notă de actualizare în §0 și §20 care trimite la AGL-FRAMEWORK pentru aprobările ulterioare. Fără reclasificări, fără gap-uri eliminate, deciziile păstrează statutul istoric (PROPOSED / PENDING). Documentul de intrare rămâne AGL-LANDSCAPE v0.2.0 (analiza nu a fost refăcută pe v0.2.1, care modifică doar formularea §7.7). |
 
 | Dată | Semnificație |
 |---|---|
 | 2026-11-29 | Data de referință și data creării |
+| 2026-11-30 | Versiunea 0.1.1 (corecții editoriale) |
