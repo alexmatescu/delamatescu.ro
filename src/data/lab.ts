@@ -341,6 +341,12 @@ export const labNav: LabPage[] = [
           "Dincolo de robots.txt: ce ne spune Google-Agent despre următoarea etapă a internetului?",
         lead: "Ce documentează Google despre Google-Agent, de ce robots.txt și accesul la pagina principală nu descriu capacitatea unui agent AI de a îndeplini o sarcină pe un website și cum poate fi măsurată accesibilitatea operațională, separat de vizibilitate și recomandare.",
       },
+      {
+        to: "/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai",
+        label:
+          "Poate Google să știe că ai scris cu AI? Și ce ai promis omului care te plătește?",
+        lead: "Ce poate dovedi un filigran AI, cum tratează Google articolele generate și ce poate cere un client care plătește pentru analiza sau scrisul tău.",
+      },
     ],
   },
   {

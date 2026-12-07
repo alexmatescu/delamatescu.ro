@@ -61,6 +61,7 @@ import { scrisulDeManaSiAiVisibilityHtml } from "@/data/lab-content/29. scrisul-
 import { clientulAjungePeSiteHtml } from "@/data/lab-content/30. clientul-ajunge-pe-site-dupa-selectia-ai";
 import { viitorulPareEvidentHtml } from "@/data/lab-content/31. viitorul-pare-evident-abia-dupa-ce-s-a-intamplat";
 import { dincoloDeRobotsTxtGoogleAgentHtml } from "@/data/lab-content/32. dincolo-de-robots-txt-ce-ne-spune-google-agent";
+import { poateGoogleSaStieHtml } from "@/data/lab-content/33. poate-google-sa-stie-ca-ai-scris-cu-ai";
 import { auditSiteFaraAccesCodHtml } from "@/data/lab-content/7. audit-site-fara-acces-cod";
 import { catDureazaIndexareCitareAiHtml } from "@/data/lab-content/4. cat-dureaza-indexare-citare-ai";
 import { ceEsteEntitateAiStudiuDeCazHtml } from "@/data/lab-content/10. ce-este-entitate-ai-studiu-de-caz";
@@ -163,6 +164,7 @@ const labPageContent: Record<string, string> = {
     viitorulPareEvidentHtml,
   "/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent":
     dincoloDeRobotsTxtGoogleAgentHtml,
+  "/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai": poateGoogleSaStieHtml,
   "/lab/audit-ai-visibility": auditAiVisibilityHtml,
   "/lab/despre-laborator": avl501DespreLaboratorHtml,
 };

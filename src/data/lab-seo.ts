@@ -18,6 +18,7 @@ import { scrisulDeManaSiAiVisibilityMeta } from "@/data/lab-content/29. scrisul-
 import { clientulAjungePeSiteMeta } from "@/data/lab-content/30. clientul-ajunge-pe-site-dupa-selectia-ai";
 import { viitorulPareEvidentMeta } from "@/data/lab-content/31. viitorul-pare-evident-abia-dupa-ce-s-a-intamplat";
 import { dincoloDeRobotsTxtGoogleAgentMeta } from "@/data/lab-content/32. dincolo-de-robots-txt-ce-ne-spune-google-agent";
+import { poateGoogleSaStieMeta } from "@/data/lab-content/33. poate-google-sa-stie-ca-ai-scris-cu-ai";
 import { auditSiteFaraAccesCodMeta } from "@/data/lab-content/7. audit-site-fara-acces-cod";
 import { catDureazaIndexareCitareAiMeta } from "@/data/lab-content/4. cat-dureaza-indexare-citare-ai";
 import { ceEsteEntitateAiStudiuDeCazMeta } from "@/data/lab-content/10. ce-este-entitate-ai-studiu-de-caz";
@@ -126,10 +127,33 @@ export type LabArticleMeta = {
   lastReviewed?: string;
   /** Termeni descriptivi ai conținutului — NU keyword stuffing. */
   keywords?: string[];
-  /** Surse citate efectiv în articol, pentru schema.org `citation`. */
-  citations?: { name: string; url: string }[];
-  /** Imaginea principală a articolului, dacă există. */
-  image?: { url: string; alt: string };
+  /**
+   * Surse citate efectiv în articol, pentru schema.org `citation`. `type` și
+   * `author` sunt opționale: implicit `CreativeWork` fără autor (output-ul
+   * articolelor existente rămâne neschimbat); un material video citat poate fi
+   * `VideoObject` cu autorul lui (Person).
+   */
+  citations?: {
+    name: string;
+    url: string;
+    type?: "CreativeWork" | "VideoObject";
+    author?: string;
+  }[];
+  /** Persoane menționate efectiv în articol, pentru schema.org `mentions` (Person). */
+  mentions?: { name: string; url?: string }[];
+  /**
+   * Imaginea principală a articolului, dacă există. `name`, `caption`, `width`
+   * și `height` sunt opționale; fără `caption`, JSON-LD folosește `alt` ca
+   * înainte, deci articolele existente produc același output.
+   */
+  image?: {
+    url: string;
+    alt: string;
+    name?: string;
+    caption?: string;
+    width?: number;
+    height?: number;
+  };
 };
 
 /**
@@ -173,6 +197,7 @@ export const labArticleMeta: LabArticleMeta[] = [
   clientulAjungePeSiteMeta,
   viitorulPareEvidentMeta,
   dincoloDeRobotsTxtGoogleAgentMeta,
+  poateGoogleSaStieMeta,
 ];
 
 const findArticleMetaBySlug = (slug: string) =>
@@ -460,9 +485,21 @@ const buildGraphArticleJsonLd = (meta: LabArticleMeta) => {
       ...(meta.citations
         ? {
             citation: meta.citations.map((c) => ({
-              "@type": "CreativeWork",
+              "@type": c.type ?? "CreativeWork",
               name: c.name,
               url: c.url,
+              ...(c.author
+                ? { author: { "@type": "Person", name: c.author } }
+                : {}),
+            })),
+          }
+        : {}),
+      ...(meta.mentions
+        ? {
+            mentions: meta.mentions.map((m) => ({
+              "@type": "Person",
+              name: m.name,
+              ...(m.url ? { url: m.url } : {}),
             })),
           }
         : {}),
@@ -471,7 +508,10 @@ const buildGraphArticleJsonLd = (meta: LabArticleMeta) => {
             image: {
               "@type": "ImageObject",
               url: meta.image.url,
-              caption: meta.image.alt,
+              ...(meta.image.name ? { name: meta.image.name } : {}),
+              caption: meta.image.caption ?? meta.image.alt,
+              ...(meta.image.width ? { width: meta.image.width } : {}),
+              ...(meta.image.height ? { height: meta.image.height } : {}),
             },
           }
         : {}),

@@ -175,6 +175,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://delamatescu.ro/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
