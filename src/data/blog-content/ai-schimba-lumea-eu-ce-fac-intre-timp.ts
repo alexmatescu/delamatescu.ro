@@ -14,7 +14,7 @@ export const aiSchimbaLumeaEuCeFacIntreTimpPost = {
 
   // --- Date ---
   date: "2026-10-26",
-  dateModified: "2026-10-26",
+  dateModified: "2026-12-07",
   lastReviewed: "2026-10-26",
 
   // --- Clasificare editorială ---
@@ -152,6 +152,7 @@ export const aiSchimbaLumeaEuCeFacIntreTimpPost = {
 <h2 id="cum-integrez-ai-in-munca-fara-sa-renunt-la-judecata">Cum integrez AI în muncă fără să renunț la judecată</h2>
 <p>După mai bine de opt ani în corporație, am ajuns să observ câtă energie se consumă în jurul muncii propriu-zise. Cereri neclare, interpretări diferite, decizii luate în paralel, explicații repetate și corecții care apar fiindcă oamenii au pornit de la lucruri diferite fără să își dea seama. Un instrument mai rapid intră și el în această realitate. Dacă nu știu ce vreau, pot obține mai repede ceva ce nu îmi folosește.</p>
 <p>În proiectele mele personale, lucrul cu AI mă obligă tocmai la această claritate. Trebuie să explic ce urmăresc, să delimitez problema, să observ unde răspunsul doar sună bine și unde este susținut de ceva. Uneori mă simt din nou începător. Experiența acumulată mă ajută, dar nu mă scutește de învățare. Iar asta mă face să mă întreb dacă o parte din valoarea muncii noastre se va muta tot mai mult către capacitatea de a înțelege o situație, de a formula bine problema și de a judeca rezultatul.</p>
+<p>Mi-a rămas însă o întrebare. Eu știu ce i-am dat instrumentului și ce am verificat după aceea. <a href="/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai">Cât din munca asta mai vede omul care citește doar textul publicat?</a></p>
 <h2 id="juniorii-viitorului-mai-putin-training-mai-multa-miza">Juniorii viitorului: mai puțin training, mai multă miză</h2>
 <p>Această schimbare mă face să mă gândesc și la felul în care vom defini experiența profesională, mai ales la început de carieră. Astăzi, un junior este adesea evaluat după timpul petrecut într-o organizație, după numărul de traininguri parcurse sau după familiaritatea cu procesele interne ale unei corporații. Poți petrece doi ani în sesiuni de onboarding, proceduri, instrumente și fluxuri de aprobare și să acumulezi, în practică, mai puțin decât ai fi putut învăța în șase luni de creație concentrată pe un proiect real.</p>
 <p>Nu spun că trainingurile sunt inutile. Unele sunt necesare, iar procesele organizaționale pot proteja calitatea, siguranța și colaborarea. Dar durata petrecută într-un sistem nu este același lucru cu experiența. Un om poate sta mult timp aproape de muncă fără să fi fost nevoit să ducă ceva important până la capăt.</p>

@@ -6,11 +6,11 @@ status: published
 draft: false
 dateCreated: '2026-10-23'
 datePublished: '2026-10-26'
-dateModified: '2026-10-26'
+dateModified: '2026-12-07'
 canonical: https://delamatescu.ro/blog/ai-schimba-lumea-eu-ce-fac-intre-timp
 article_type: Eseu
 date_published: '2026-10-26'
-date_modified: '2026-10-26'
+date_modified: '2026-12-07'
 language: ro-RO
 category: Reflecții
 contentType: personal-essay
@@ -272,6 +272,8 @@ Același principiu mi se pare aplicabil unui raport, unei analize sau unui proie
 După mai bine de opt ani în corporație, am ajuns să observ câtă energie se consumă în jurul muncii propriu-zise. Cereri neclare, interpretări diferite, decizii luate în paralel, explicații repetate și corecții care apar fiindcă oamenii au pornit de la lucruri diferite fără să își dea seama. Un instrument mai rapid intră și el în această realitate. Dacă nu știu ce vreau, pot obține mai repede ceva ce nu îmi folosește.
 
 În proiectele mele personale, lucrul cu AI mă obligă tocmai la această claritate. Trebuie să explic ce urmăresc, să delimitez problema, să observ unde răspunsul doar sună bine și unde este susținut de ceva. Uneori mă simt din nou începător. Experiența acumulată mă ajută, dar nu mă scutește de învățare. Iar asta mă face să mă întreb dacă o parte din valoarea muncii noastre se va muta tot mai mult către capacitatea de a înțelege o situație, de a formula bine problema și de a judeca rezultatul.
+
+Mi-a rămas însă o întrebare. Eu știu ce i-am dat instrumentului și ce am verificat după aceea. [Cât din munca asta mai vede omul care citește doar textul publicat?](https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai)
 
 ## Juniorii viitorului: mai puțin training, mai multă miză
 

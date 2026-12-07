@@ -13,7 +13,7 @@ export const cumAlegiFurnizorulDeServiciiMeta: LabArticleMeta = {
   category: "AI Ecosystem",
   articleType: "Ghid",
   datePublished: "2026-11-03T09:20:00+02:00",
-  dateModified: "2026-11-09",
+  dateModified: "2026-12-07",
   lastReviewed: "2026-11-03",
   image: {
     url: "https://delamatescu.ro/images/lab/cum-aleg-furnizorul-de-servicii.webp",
@@ -54,7 +54,7 @@ export const cumAlegiFurnizorulDeServiciiMeta: LabArticleMeta = {
 /** Conținutul propriu-zis al articolului — fără metadate tehnice. */
 export const cumAlegiFurnizorulDeServiciiHtml = `
       <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-      <p>Actualizat: <time datetime="2026-11-09">9 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-11-03">3 noiembrie 2026</time></p>
+      <p>Actualizat: <time datetime="2026-12-07">7 decembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-11-03">3 noiembrie 2026</time></p>
 
       <figure>
         <img src="/images/lab/cum-aleg-furnizorul-de-servicii.webp" alt="Într-un birou din Sibiu, o antreprenoare indică sursa unei recomandări AI de pe laptop. Consultantul din fața ei ține palma deschisă, repetând gestul creatorului de pe ecranul YouTube din fundal." width="1672" height="941" loading="lazy" />
@@ -75,6 +75,7 @@ export const cumAlegiFurnizorulDeServiciiHtml = `
               <li><a href="#nota-de-volatilitate">Notă de volatilitate</a></li>
             </ol>
           </li>
+          <li><a href="#istoricul-versiunilor">Istoricul versiunilor</a></li>
         </ol>
       </nav>
 
@@ -126,6 +127,8 @@ export const cumAlegiFurnizorulDeServiciiHtml = `
 
       <p>Și mai e întrebarea pe care aș pune-o din scaunul directorului de vânzări. „Dacă apar mai des, cum aflăm dacă discuțiile cu potențialii clienți se schimbă?” Pentru firma de instalații, un indiciu ar fi cererile de ofertă în care cumpărătorul spune cum a găsit-o. Poți înregistra acele răspunsuri. Dacă nu le ai, poți raporta ce ai văzut în sistemele AI și poți lăsa deschisă întrebarea despre vânzări. Mi-ar inspira încredere furnizorul care știe unde se termină măsurătoarea lui.</p>
 
+      <p>Aceeași întrebare mi se poate pune și mie, din partea cealaltă a mesei, când predau un raport. Am scris despre asta în <a href="/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai">„Poate Google să știe că ai scris cu AI? Și ce ai promis omului care te plătește?”</a>.</p>
+
       <h2 id="cum-compari-preturile-cand-ofertele-par-sa-vanda-acelasi-lucru">Cum compari prețurile când ofertele par să vândă același lucru?</h2>
 
       <p>Absența prețului de pe site îmi lasă o întrebare comercială deschisă. Nu e criteriu formal de excludere din setul de referință al laboratorului. În schimb, înainte să semnez, vreau să știu cât mă costă să ajung de la diagnostic la o schimbare pe care o putem verifica.</p>
@@ -167,6 +170,16 @@ export const cumAlegiFurnizorulDeServiciiHtml = `
       <h3 id="nota-de-volatilitate">Notă de volatilitate</h3>
 
       <p>Ofertele și precizările de pe site-ul Acquisition.com se pot schimba. AVL-MKT-001 este activ din 9 noiembrie 2026 (v1.0.0), iar orice schimbare a criteriilor lui se publică într-o versiune nouă. Informațiile au fost verificate la 3 noiembrie 2026.</p>
+
+      <h2 id="istoricul-versiunilor">Istoricul versiunilor</h2>
+      <table>
+        <thead><tr><th>Versiune</th><th>Dată</th><th>Modificări</th></tr></thead>
+        <tbody>
+          <tr><td>1.0</td><td>3 noiembrie 2026</td><td>Publicare inițială.</td></tr>
+          <tr><td>1.1</td><td>9 noiembrie 2026</td><td>Nota de volatilitate: AVL-MKT-001 trecut din draft în Activ (v1.0.0).</td></tr>
+          <tr><td>1.2</td><td>7 decembrie 2026</td><td>Secțiunea „Ce întrebi când ți se prezintă un rezultat?”: paragraf nou, cu trimitere la <a href="/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai">LAB-33</a>.</td></tr>
+        </tbody>
+      </table>
 
       <p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 3 noiembrie 2026.</em></p>
 `;

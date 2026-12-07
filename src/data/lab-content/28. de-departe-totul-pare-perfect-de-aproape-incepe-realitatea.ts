@@ -14,7 +14,7 @@ export const deDeparteTotulParePerfectMeta: LabArticleMeta = {
   category: "Entities & Citations",
   articleType: "Analiză",
   datePublished: "2026-11-09T13:07:00+02:00",
-  dateModified: "2026-11-09",
+  dateModified: "2026-12-07",
   lastReviewed: "2026-11-09",
   image: {
     url: "https://delamatescu.ro/images/lab/de-departe-totul-pare-perfect-de-aproape-incepe-realitatea.webp",
@@ -102,7 +102,7 @@ export const deDeparteTotulParePerfectMeta: LabArticleMeta = {
 /** Conținutul propriu-zis al articolului — fără metadate tehnice. */
 export const deDeparteTotulParePerfectHtml = `
       <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-      <p>Ultima verificare factuală: <time datetime="2026-11-09">9 noiembrie 2026</time></p>
+      <p>Actualizat: <time datetime="2026-12-07">7 decembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-11-09">9 noiembrie 2026</time></p>
 
       <figure>
         <img src="/images/lab/de-departe-totul-pare-perfect-de-aproape-incepe-realitatea.webp" alt="Un deal înverzit la apus, cu un copac singuratic și o stână de piatră părăsită, cu acoperișul prăbușit. Dedesubt, în vale, un oraș cu blocuri, un stadion și un bulevard, sub un cer cu nori." width="1600" height="901" loading="eager" />
@@ -184,6 +184,7 @@ export const deDeparteTotulParePerfectHtml = `
               <li><a href="#nota-de-volatilitate">Notă de volatilitate</a></li>
             </ol>
           </li>
+          <li><a href="#istoricul-versiunilor">Istoricul versiunilor</a></li>
         </ol>
       </nav>
 
@@ -857,6 +858,8 @@ export const deDeparteTotulParePerfectHtml = `
 
       <p>Invizibilitatea nu demonstrează lipsa valorii, așa cum vizibilitatea nu demonstrează existența ei.</p>
 
+      <p>Uneori nici imaginea cea mai clară nu spune unde a fost făcută. Am scris despre o fotografie dintr-un avion privat, realizată de fapt într-un studio, în <a href="/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai">„Poate Google să știe că ai scris cu AI? Și ce ai promis omului care te plătește?”</a>.</p>
+
       <p>Putem întâlni afaceri remarcabile despre care internetul știe foarte puțin și afaceri mediocre care beneficiază de o reprezentare digitală excelentă.</p>
 
       <p>Putem găsi servicii valoroase ascunse în spatele unor descrieri neclare și oferte slabe prezentate prin mesaje impecabil construite.</p>
@@ -949,6 +952,15 @@ export const deDeparteTotulParePerfectHtml = `
       <h3 id="nota-de-volatilitate">Notă de volatilitate</h3>
 
       <p>Documentația Google, comportamentul sistemelor AI și serviciile Ichnometria se pot schimba. Sursele au fost verificate la 8 și 9 noiembrie 2026.</p>
+
+      <h2 id="istoricul-versiunilor">Istoricul versiunilor</h2>
+      <table>
+        <thead><tr><th>Versiune</th><th>Dată</th><th>Modificări</th></tr></thead>
+        <tbody>
+          <tr><td>1.0</td><td>9 noiembrie 2026</td><td>Publicare inițială.</td></tr>
+          <tr><td>1.1</td><td>7 decembrie 2026</td><td>Secțiunea „13. Ce nu se vede de departe poate conta cel mai mult”: paragraf nou, cu trimitere la <a href="/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai">LAB-33</a>.</td></tr>
+        </tbody>
+      </table>
 
       <p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 9 noiembrie 2026.</em></p>
 `;
