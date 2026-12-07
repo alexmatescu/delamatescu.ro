@@ -1,7 +1,7 @@
 {
   "generat": "2026-12-07",
   "pragReverificareZile": 180,
-  "totalIntrari": 195,
+  "totalIntrari": 196,
   "totalAnomalii": 2,
   "anomaliiGlobale": [],
   "intrari": [
@@ -1553,6 +1553,34 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
+      "zileDeLaVerificare": null,
+      "anomalii": []
+    },
+    {
+      "id": "fotografia-unui-om-in-miscare",
+      "titlu": "Fotografia unui om în mișcare",
+      "suprafata": "blog",
+      "ruta": "/blog/fotografia-unui-om-in-miscare",
+      "slug": "fotografia-unui-om-in-miscare",
+      "categorie": "Reflecții",
+      "tip": "Eseu",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-07",
+      "dataModificare": "2026-12-07",
+      "ultimaVerificare": null,
+      "fisierMd": "src/content/blog/fotografia-unui-om-in-miscare.md",
+      "fisierTs": "src/data/blog-content/fotografia-unui-om-in-miscare.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": null,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-07",
+      "imagine": "/images/blog/fotografia-unui-om-in-miscare.webp",
       "zileDeLaVerificare": null,
       "anomalii": []
     },

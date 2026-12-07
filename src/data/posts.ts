@@ -5,6 +5,7 @@ import { capcanaPerfectiuniiPost } from "@/data/blog-content/capcana-perfectiuni
 import { cumConstruimInRomaniaPost } from "@/data/blog-content/cum-construim-in-romania-ceea-ce-admiram-in-strainatate";
 import { douaBlocuriDePiatraPost } from "@/data/blog-content/doua-blocuri-de-piatra";
 import { aiSchimbaLumeaEuCeFacIntreTimpPost } from "@/data/blog-content/ai-schimba-lumea-eu-ce-fac-intre-timp";
+import { fotografiaUnuiOmInMiscarePost } from "@/data/blog-content/fotografia-unui-om-in-miscare";
 import { imbatranesteSiSufletulOdataCuTrupulPost } from "@/data/blog-content/imbatraneste-si-sufletul-odata-cu-trupul";
 import { amCrezutCaLucrurileAuUnSingurSensPost } from "@/data/blog-content/am-crezut-ca-lucrurile-au-un-singur-sens";
 import { toataLumeaStieToataLumeaPoatePost } from "@/data/blog-content/toata-lumea-stie-toata-lumea-poate";
@@ -156,6 +157,7 @@ const newPosts: Post[] = (
     nuNeAmPierdutMemoriaPost,
     trenulSiUrcareaInTrenPost,
     abundentaAbundentaPost,
+    fotografiaUnuiOmInMiscarePost,
   ] satisfies NewPost[]
 ).map(withReadingTime);
 
