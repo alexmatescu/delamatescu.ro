@@ -1,7 +1,7 @@
 {
   "generat": "2026-12-08",
   "pragReverificareZile": 180,
-  "totalIntrari": 197,
+  "totalIntrari": 198,
   "totalAnomalii": 2,
   "anomaliiGlobale": [],
   "intrari": [
@@ -1567,7 +1567,7 @@
       "status": "publicat",
       "statusNormativ": null,
       "versiune": null,
-      "dataCreare": null,
+      "dataCreare": "2026-12-08",
       "dataPublicare": "2026-12-08",
       "dataModificare": "2026-12-08",
       "ultimaVerificare": null,
@@ -1582,6 +1582,34 @@
       "sitemapLastmod": "2026-12-08",
       "imagine": "/images/blog/indicator-drum-aparent-inchis.webp",
       "zileDeLaVerificare": null,
+      "anomalii": []
+    },
+    {
+      "id": "intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale",
+      "titlu": "Între bancnota de 10 lei și portofelul inteligenței artificiale",
+      "suprafata": "blog",
+      "ruta": "/blog/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale",
+      "slug": "intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale",
+      "categorie": "Tehnologie și societate",
+      "tip": "Eseu documentat",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-08",
+      "dataModificare": "2026-12-08",
+      "ultimaVerificare": "2026-12-08",
+      "fisierMd": "src/content/blog/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale.md",
+      "fisierTs": "src/data/blog-content/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": null,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-08",
+      "imagine": "/images/blog/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale.webp",
+      "zileDeLaVerificare": 0,
       "anomalii": []
     },
     {

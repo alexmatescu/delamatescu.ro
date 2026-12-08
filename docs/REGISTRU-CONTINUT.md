@@ -7,7 +7,7 @@
 > `public/sitemap.xml`. O modificare făcută aici se pierde la următoarea rulare;
 > corectează sursa, nu registrul.
 
-Generat: 2026-12-08 · 197 intrări · **2 anomalii** în 2 intrări
+Generat: 2026-12-08 · 198 intrări · **2 anomalii** în 2 intrări
 
 ## Sinteză
 
@@ -19,9 +19,9 @@ Generat: 2026-12-08 · 197 intrări · **2 anomalii** în 2 intrări
 | `lab/foundation` | 1 | 0 | 1 | 0 |
 | `lab/cercetare` | 5 | 0 | 5 | 0 |
 | `lab/secțiuni` | 4 | 0 | 4 | 0 |
-| `blog` | 13 | 0 | 13 | 0 |
+| `blog` | 14 | 0 | 14 | 0 |
 | `blog (arhivă)` | 132 | 0 | 132 | 0 |
-| **Total** | **197** | **0** | **197** | **2** |
+| **Total** | **198** | **0** | **198** | **2** |
 
 ## Legendă
 
@@ -116,11 +116,12 @@ Generat: 2026-12-08 · 197 intrări · **2 anomalii** în 2 intrări
 | `AVL-401` | AVL-401 — Articole | E — Articole | 2.0.1 | În derulare | 2026-11-05 | — | 2026-08-26 | — | `·✓✓✓` | `src/content/lab/AVL/AVL-401_Articole_v2.0.1.md` | `src/data/lab-content/avl-401.ts` |
 | `AVL-501` | AVL-501 — Despre AI Visibility Lab | F — Despre laborator | 2.0.0 | Activ | 2026-10-13 | 2026-07-22 | 2026-10-13 | — | `·✓✓✓` | `src/content/lab/AVL/AVL-501_Despre_AI_Visibility_Lab.md` | `src/data/lab-content/avl-501.ts` |
 
-## `blog` — 13 intrări
+## `blog` — 14 intrări
 
 | ID | Titlu | Categorie | Tip | Status | Creat | Publicat | Modificat | Verificat | Wiring | Sursă `.md` | Wiring `.ts` |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat` | [Indicatoare care nu indică și drumuri care se termină înainte de capăt](/blog/indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat) | Reflecții | Eseu | publicat | — | 2026-12-08 | 2026-12-08 | — | `✓✓·✓` | `src/content/blog/indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat.md` | `src/data/blog-content/indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat.ts` |
+| `indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat` | [Indicatoare care nu indică și drumuri care se termină înainte de capăt](/blog/indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat) | Reflecții | Eseu | publicat | 2026-12-08 | 2026-12-08 | 2026-12-08 | — | `✓✓·✓` | `src/content/blog/indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat.md` | `src/data/blog-content/indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat.ts` |
+| `intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale` | [Între bancnota de 10 lei și portofelul inteligenței artificiale](/blog/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale) | Tehnologie și societate | Eseu documentat | publicat | — | 2026-12-08 | 2026-12-08 | 2026-12-08 (0z) | `✓✓·✓` | `src/content/blog/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale.md` | `src/data/blog-content/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale.ts` |
 | `fotografia-unui-om-in-miscare` | [Fotografia unui om în mișcare](/blog/fotografia-unui-om-in-miscare) | Reflecții | Eseu | publicat | 2026-12-07 | 2026-12-07 | 2026-12-07 | — | `✓✓·✓` | `src/content/blog/fotografia-unui-om-in-miscare.md` | `src/data/blog-content/fotografia-unui-om-in-miscare.ts` |
 | `abundenta-abundenta` | [Abundența abundentă](/blog/abundenta-abundenta) | Reflecții | Eseu de opinie | publicat | 2026-11-24 | 2026-11-24 | 2026-11-24 | — | `✓✓·✓` | `src/content/blog/abundenta-abundenta.md` | `src/data/blog-content/abundenta-abundenta.ts` |
 | `nu-ne-am-pierdut-memoria-am-uitat-sa-privim-contextul` | [Nu ne-am pierdut memoria. Am uitat să privim contextul.](/blog/nu-ne-am-pierdut-memoria-am-uitat-sa-privim-contextul) | Reflecții | Eseu | publicat | 2026-11-22 | 2026-11-22 | 2026-11-22 | 2026-11-22 (16z) | `✓✓·✓` | `src/content/blog/nu-ne-am-pierdut-memoria-am-uitat-sa-privim-contextul.md` | `src/data/blog-content/nu-ne-am-pierdut-memoria-am-uitat-sa-privim-contextul.ts` |

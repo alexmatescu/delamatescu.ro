@@ -13,6 +13,7 @@ import { nuNeAmPierdutMemoriaPost } from "@/data/blog-content/nu-ne-am-pierdut-m
 import { trenulSiUrcareaInTrenPost } from "@/data/blog-content/trenul-si-urcarea-in-tren";
 import { abundentaAbundentaPost } from "@/data/blog-content/abundenta-abundenta";
 import { indicatoareCareNuIndicaPost } from "@/data/blog-content/indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat";
+import { intreBancnotaDe10LeiPost } from "@/data/blog-content/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale";
 
 /**
  * Structura articolelor de blog — câmpurile de mai jos sunt grupate și ordonate
@@ -160,6 +161,7 @@ const newPosts: Post[] = (
     abundentaAbundentaPost,
     fotografiaUnuiOmInMiscarePost,
     indicatoareCareNuIndicaPost,
+    intreBancnotaDe10LeiPost,
   ] satisfies NewPost[]
 ).map(withReadingTime);
 
