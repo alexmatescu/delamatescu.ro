@@ -153,21 +153,9 @@ Poate că una dintre dificultățile vieții este să descoperim dacă scara pe 
 
 Societatea operează adesea cu fotografii, în timp ce omul își trăiește existența sub forma unui film.
 
-Îl întâlnim pe cineva într-un anumit moment, îi observăm comportamentele, îi evaluăm resursele și îl poziționăm într-o categorie. Nu cunoaștem însă toate cadrele anterioare și, evident, nu avem acces la cele care urmează.
+Întâlnim pe cineva într-un anumit moment, îi observăm comportamentele, îi evaluăm resursele și îl poziționăm într-o categorie, însă nu cunoaștem toate cadrele anterioare și, evident, nu avem acces la cele care urmează. Cu toate acestea, ne comportăm uneori ca și cum fotografia pe care am făcut-o ar conține întregul film. Poate că am întâlnit un om în cea mai dificilă perioadă a existenței sale și am ajuns la concluzia că este incapabil. Poate că am întâlnit un altul în cea mai prosperă perioadă a existenței sale și am ajuns la concluzia că este extraordinar. Poate că, dacă i-am fi întâlnit pe cei doi cu zece ani înainte sau dacă îi vom întâlni peste zece ani, evaluările noastre vor arăta cu totul altfel, iar toate acestea nu pentru că evaluarea inițială a fost în mod necesar greșită, ci pentru că realitatea pe care am evaluat-o între timp s-a schimbat.
 
-Cu toate acestea, ne comportăm uneori ca și cum fotografia pe care am făcut-o ar conține întregul film.
-
-Poate că am întâlnit un om în cea mai dificilă perioadă a existenței sale și am ajuns la concluzia că este incapabil. Poate că am întâlnit un altul în cea mai prosperă perioadă a existenței sale și am ajuns la concluzia că este extraordinar.
-
-Poate că, dacă i-am fi întâlnit pe cei doi cu zece ani înainte sau dacă îi vom întâlni peste zece ani, evaluările noastre vor arăta cu totul altfel.
-
-Nu pentru că evaluarea inițială a fost în mod necesar greșită, ci pentru că realitatea pe care am evaluat-o între timp s-a schimbat.
-
-Și totuși, sunt oameni pe care continuăm să îi privim prin intermediul unei fotografii făcute în urmă cu ani de zile. Între timp, ei au mai trăit, au mai învățat, au mai pierdut și au mai câștigat câte ceva. Noi însă continuăm să interacționăm cu imaginea pe care ne-am construit-o despre ei.
-
-Mă întreb câți dintre oamenii pe care consider că îi cunosc au devenit între timp alți oameni, fără ca eu să îmi fi actualizat vreodată percepția asupra lor.
-
-Și mă întreb câți oameni mă privesc astăzi prin intermediul unei fotografii de-ale mele în care nici eu nu mă mai recunosc.
+Sunt, totuși, oameni pe care continuăm să îi privim prin intermediul unei fotografii făcute în urmă cu ani de zile, dar care, între timp, au mai trăit, au mai învățat, au mai pierdut și au mai câștigat câte ceva. Noi însă continuăm să interacționăm cu imaginea pe care ne-am construit-o despre ei. Mă întreb câți dintre oamenii pe care consider că îi cunosc au devenit între timp alți oameni, fără ca eu să îmi fi actualizat vreodată percepția asupra lor. Și mă mai întreb câți oameni mă privesc astăzi prin intermediul unei fotografii de-ale mele în care nici eu nu mă mai recunosc.
 
 ## Categoriile din care am făcut cândva parte
 
