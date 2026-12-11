@@ -55,3 +55,8 @@ __pycache__/
 # Manuscrisul cărții CRANDIT (privat, nu se publică)
 src/content/CRANDIT - mitul succesului peste noapte/
 docs/drafts/CRANDIT - Mitul succesului peste noapte/
+
+# Material pentru cartea „AI sau n-ai” din seria Infrastructurile puterii
+# (privat; se comite doar la cererea explicită a lui Alex, cu git add -f)
+docs/editorial/infrastructurile-puterii/REUTILIZARE-CARTE.md
+docs/editorial/infrastructurile-puterii/IDEI-NEUTILIZATE.md
