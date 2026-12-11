@@ -1,5 +1,7 @@
 import NewsletterForm from "@/components/NewsletterForm";
 import Seo from "@/components/Seo";
+import { Link } from "@tanstack/react-router";
+import { recomandariPublice } from "@/data/crandit-recomandari";
 import {
   Accordion,
   AccordionContent,
@@ -260,6 +262,10 @@ const faqs = [
   },
   { q: "Cine este autorul?", a: "Alexandru Matescu." },
   {
+    q: "Când apare cartea CRANDIT?",
+    a: "Manuscrisul este finalizat și corectat. În decembrie 2026 a început pregătirea la tipografie a unei ediții de prepublicare (Advance Reader Copy) în 50 de exemplare, destinate lecturii, evaluării și recomandărilor înainte de publicarea oficială. Data publicării oficiale nu a fost anunțată încă.",
+  },
+  {
     q: "Ce înseamnă CRANDIT?",
     a: "Un sistem format din șapte legi și șapte instrumente: Costurile + Claritatea, Răbdarea + Repetiția, Asimetria + Acțiunea, Norocul + Navigarea, Direcția + Disciplina, Identitatea + Integritatea și Timpul + Toposul.",
   },
@@ -306,6 +312,10 @@ const quickFacts = [
   },
   { k: "Structură", v: "7 legi și 7 instrumente" },
   {
+    k: "Stadiu",
+    v: "Manuscris finalizat și corectat. Ediție de prepublicare (ARC) în 50 de exemplare, în pregătire la tipografie din decembrie 2026, pentru recomandări înainte de publicarea oficială.",
+  },
+  {
     k: "Public",
     v: "Cititori interesați de dezvoltare personală, carieră, antreprenoriat, disciplină și leadership personal",
   },
@@ -349,7 +359,8 @@ const Book = () => {
       <section className="bg-[#151515] text-[#c9a86c]">
         <div className="container-editorial pt-20 md:pt-32 pb-20 md:pb-28 flex flex-col items-center text-center">
           <p className="text-xs uppercase tracking-[0.22em] text-[#c9a86c] mb-8 font-sans">
-            Carte · Manuscris finalizat · În corectură · 2026
+            Carte · Manuscris finalizat și corectat · Ediție de prepublicare ·
+            2026
           </p>
           <h1 className="font-trajan text-3xl md:text-5xl text-[#c9a86c] text-balance leading-tight mb-10">
             CRANDIT — Mitul succesului peste noapte
@@ -801,13 +812,25 @@ const Book = () => {
         </div>
       </Section>
 
+      {/* RECOMANDĂRI — legătura apare doar de la pragul de recomandări publicate */}
+      {recomandariPublice() && (
+        <section className="bg-[#151515] container-editorial pt-20 text-center">
+          <Link
+            to="/carte/recomandari"
+            className="font-trajan text-xl text-[#c9a86c] underline underline-offset-8 decoration-[#c9a86c]/40 hover:decoration-[#c9a86c]"
+          >
+            Recomandări de la cititorii ediției de prepublicare
+          </Link>
+        </section>
+      )}
+
       {/* WAITLIST */}
       <section className="bg-[#151515] container-editorial pb-24 pt-20">
         <NewsletterForm
           theme="crandit"
           list="crandit"
           title="Intră pe lista de așteptare."
-          description="Primii cititori vor primi un fragment înainte de lansare și actualizări despre evoluția manuscrisului. Doar conținut despre carte — nimic altceva."
+          description="Primii cititori vor primi un fragment înainte de lansare și actualizări despre drumul cărții până la publicarea oficială. Doar conținut despre carte — nimic altceva."
         />
       </section>
     </div>

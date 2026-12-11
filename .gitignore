@@ -51,3 +51,7 @@ public/baselines/*.zip
 
 # Python
 __pycache__/
+
+# Manuscrisul cărții CRANDIT (privat, nu se publică)
+src/content/CRANDIT - mitul succesului peste noapte/
+docs/drafts/CRANDIT - Mitul succesului peste noapte/

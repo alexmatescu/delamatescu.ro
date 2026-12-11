@@ -13,7 +13,6 @@ import { Route as SiteRouteImport } from './routes/_site'
 import { Route as SiteIndexRouteImport } from './routes/_site/index'
 import { Route as SiteAiVisibilityRouteImport } from './routes/_site/ai-visibility'
 import { Route as SiteCalatoriaRouteImport } from './routes/_site/calatoria'
-import { Route as SiteCarteRouteImport } from './routes/_site/carte'
 import { Route as SiteContactRouteImport } from './routes/_site/contact'
 import { Route as SiteDespreRouteImport } from './routes/_site/despre'
 import { Route as SitePresaRouteImport } from './routes/_site/presa'
@@ -22,11 +21,14 @@ import { Route as SiteAdminCranditRouteImport } from './routes/_site/admin/crand
 import { Route as SiteAdminMesajeRouteImport } from './routes/_site/admin/mesaje'
 import { Route as SiteBlogIndexRouteImport } from './routes/_site/blog/index'
 import { Route as SiteBlogSlugRouteImport } from './routes/_site/blog/$slug'
+import { Route as SiteCarteIndexRouteImport } from './routes/_site/carte/index'
 import { Route as SiteLabIndexRouteImport } from './routes/_site/lab/index'
 import { Route as SiteLabSlugRouteImport } from './routes/_site/lab/$slug'
 import { Route as SiteProiecteIndexRouteImport } from './routes/_site/proiecte/index'
 import { Route as SiteProiecteSlugRouteImport } from './routes/_site/proiecte/$slug'
 import { Route as SiteProiecteGeoAiVisibilityRouteImport } from './routes/_site/proiecte/geo-ai-visibility'
+import { Route as SiteCarteRecomandariIndexRouteImport } from './routes/_site/carte/recomandari.index'
+import { Route as SiteCarteRecomandariTrimiteRouteImport } from './routes/_site/carte/recomandari.trimite'
 import { Route as SiteLabParentSlugRouteImport } from './routes/_site/lab/$parent.$slug'
 import { Route as SiteLabMarketDiscoveryIndexRouteImport } from './routes/_site/lab/market-discovery.index'
 import { Route as SiteLabMarketDiscoveryRunRouteImport } from './routes/_site/lab/market-discovery.$run'
@@ -50,11 +52,6 @@ const SiteAiVisibilityRoute = SiteAiVisibilityRouteImport.update({
 const SiteCalatoriaRoute = SiteCalatoriaRouteImport.update({
   id: '/calatoria',
   path: '/calatoria',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteCarteRoute = SiteCarteRouteImport.update({
-  id: '/carte',
-  path: '/carte',
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteContactRoute = SiteContactRouteImport.update({
@@ -97,6 +94,11 @@ const SiteBlogSlugRoute = SiteBlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => SiteRoute,
 } as any)
+const SiteCarteIndexRoute = SiteCarteIndexRouteImport.update({
+  id: '/carte/',
+  path: '/carte/',
+  getParentRoute: () => SiteRoute,
+} as any)
 const SiteLabIndexRoute = SiteLabIndexRouteImport.update({
   id: '/lab/',
   path: '/lab/',
@@ -121,6 +123,18 @@ const SiteProiecteGeoAiVisibilityRoute =
   SiteProiecteGeoAiVisibilityRouteImport.update({
     id: '/proiecte/geo-ai-visibility',
     path: '/proiecte/geo-ai-visibility',
+    getParentRoute: () => SiteRoute,
+  } as any)
+const SiteCarteRecomandariIndexRoute =
+  SiteCarteRecomandariIndexRouteImport.update({
+    id: '/carte/recomandari/',
+    path: '/carte/recomandari/',
+    getParentRoute: () => SiteRoute,
+  } as any)
+const SiteCarteRecomandariTrimiteRoute =
+  SiteCarteRecomandariTrimiteRouteImport.update({
+    id: '/carte/recomandari/trimite',
+    path: '/carte/recomandari/trimite',
     getParentRoute: () => SiteRoute,
   } as any)
 const SiteLabParentSlugRoute = SiteLabParentSlugRouteImport.update({
@@ -157,7 +171,6 @@ export interface FileRoutesByFullPath {
   '/': typeof SiteIndexRoute
   '/ai-visibility': typeof SiteAiVisibilityRoute
   '/calatoria': typeof SiteCalatoriaRoute
-  '/carte': typeof SiteCarteRoute
   '/contact': typeof SiteContactRoute
   '/despre': typeof SiteDespreRoute
   '/presa': typeof SitePresaRoute
@@ -169,18 +182,20 @@ export interface FileRoutesByFullPath {
   '/proiecte/$slug': typeof SiteProiecteSlugRoute
   '/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
   '/blog/': typeof SiteBlogIndexRoute
+  '/carte/': typeof SiteCarteIndexRoute
   '/lab/': typeof SiteLabIndexRoute
   '/proiecte/': typeof SiteProiecteIndexRoute
+  '/carte/recomandari/trimite': typeof SiteCarteRecomandariTrimiteRoute
   '/lab/$parent/$slug': typeof SiteLabParentSlugRoute
   '/lab/market-discovery/$run': typeof SiteLabMarketDiscoveryRunRoute
   '/lab/market-discovery/verificare-pilot-2026q4': typeof SiteLabMarketDiscoveryVerificarePilot2026q4Route
   '/lab/studii-de-caz/tabula-rasa-identitate-search-ai-search': typeof SiteLabStudiiDeCazTabulaRasaIdentitateSearchAiSearchRoute
+  '/carte/recomandari/': typeof SiteCarteRecomandariIndexRoute
   '/lab/market-discovery/': typeof SiteLabMarketDiscoveryIndexRoute
 }
 export interface FileRoutesByTo {
   '/ai-visibility': typeof SiteAiVisibilityRoute
   '/calatoria': typeof SiteCalatoriaRoute
-  '/carte': typeof SiteCarteRoute
   '/contact': typeof SiteContactRoute
   '/despre': typeof SiteDespreRoute
   '/presa': typeof SitePresaRoute
@@ -193,12 +208,15 @@ export interface FileRoutesByTo {
   '/proiecte/$slug': typeof SiteProiecteSlugRoute
   '/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
   '/blog': typeof SiteBlogIndexRoute
+  '/carte': typeof SiteCarteIndexRoute
   '/lab': typeof SiteLabIndexRoute
   '/proiecte': typeof SiteProiecteIndexRoute
+  '/carte/recomandari/trimite': typeof SiteCarteRecomandariTrimiteRoute
   '/lab/$parent/$slug': typeof SiteLabParentSlugRoute
   '/lab/market-discovery/$run': typeof SiteLabMarketDiscoveryRunRoute
   '/lab/market-discovery/verificare-pilot-2026q4': typeof SiteLabMarketDiscoveryVerificarePilot2026q4Route
   '/lab/studii-de-caz/tabula-rasa-identitate-search-ai-search': typeof SiteLabStudiiDeCazTabulaRasaIdentitateSearchAiSearchRoute
+  '/carte/recomandari': typeof SiteCarteRecomandariIndexRoute
   '/lab/market-discovery': typeof SiteLabMarketDiscoveryIndexRoute
 }
 export interface FileRoutesById {
@@ -206,7 +224,6 @@ export interface FileRoutesById {
   '/_site': typeof SiteRouteWithChildren
   '/_site/ai-visibility': typeof SiteAiVisibilityRoute
   '/_site/calatoria': typeof SiteCalatoriaRoute
-  '/_site/carte': typeof SiteCarteRoute
   '/_site/contact': typeof SiteContactRoute
   '/_site/despre': typeof SiteDespreRoute
   '/_site/presa': typeof SitePresaRoute
@@ -219,12 +236,15 @@ export interface FileRoutesById {
   '/_site/proiecte/$slug': typeof SiteProiecteSlugRoute
   '/_site/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
   '/_site/blog/': typeof SiteBlogIndexRoute
+  '/_site/carte/': typeof SiteCarteIndexRoute
   '/_site/lab/': typeof SiteLabIndexRoute
   '/_site/proiecte/': typeof SiteProiecteIndexRoute
+  '/_site/carte/recomandari/trimite': typeof SiteCarteRecomandariTrimiteRoute
   '/_site/lab/$parent/$slug': typeof SiteLabParentSlugRoute
   '/_site/lab/market-discovery/$run': typeof SiteLabMarketDiscoveryRunRoute
   '/_site/lab/market-discovery/verificare-pilot-2026q4': typeof SiteLabMarketDiscoveryVerificarePilot2026q4Route
   '/_site/lab/studii-de-caz/tabula-rasa-identitate-search-ai-search': typeof SiteLabStudiiDeCazTabulaRasaIdentitateSearchAiSearchRoute
+  '/_site/carte/recomandari/': typeof SiteCarteRecomandariIndexRoute
   '/_site/lab/market-discovery/': typeof SiteLabMarketDiscoveryIndexRoute
 }
 export interface FileRouteTypes {
@@ -233,7 +253,6 @@ export interface FileRouteTypes {
     | '/'
     | '/ai-visibility'
     | '/calatoria'
-    | '/carte'
     | '/contact'
     | '/despre'
     | '/presa'
@@ -245,18 +264,20 @@ export interface FileRouteTypes {
     | '/proiecte/$slug'
     | '/proiecte/geo-ai-visibility'
     | '/blog/'
+    | '/carte/'
     | '/lab/'
     | '/proiecte/'
+    | '/carte/recomandari/trimite'
     | '/lab/$parent/$slug'
     | '/lab/market-discovery/$run'
     | '/lab/market-discovery/verificare-pilot-2026q4'
     | '/lab/studii-de-caz/tabula-rasa-identitate-search-ai-search'
+    | '/carte/recomandari/'
     | '/lab/market-discovery/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/ai-visibility'
     | '/calatoria'
-    | '/carte'
     | '/contact'
     | '/despre'
     | '/presa'
@@ -269,19 +290,21 @@ export interface FileRouteTypes {
     | '/proiecte/$slug'
     | '/proiecte/geo-ai-visibility'
     | '/blog'
+    | '/carte'
     | '/lab'
     | '/proiecte'
+    | '/carte/recomandari/trimite'
     | '/lab/$parent/$slug'
     | '/lab/market-discovery/$run'
     | '/lab/market-discovery/verificare-pilot-2026q4'
     | '/lab/studii-de-caz/tabula-rasa-identitate-search-ai-search'
+    | '/carte/recomandari'
     | '/lab/market-discovery'
   id:
     | '__root__'
     | '/_site'
     | '/_site/ai-visibility'
     | '/_site/calatoria'
-    | '/_site/carte'
     | '/_site/contact'
     | '/_site/despre'
     | '/_site/presa'
@@ -294,12 +317,15 @@ export interface FileRouteTypes {
     | '/_site/proiecte/$slug'
     | '/_site/proiecte/geo-ai-visibility'
     | '/_site/blog/'
+    | '/_site/carte/'
     | '/_site/lab/'
     | '/_site/proiecte/'
+    | '/_site/carte/recomandari/trimite'
     | '/_site/lab/$parent/$slug'
     | '/_site/lab/market-discovery/$run'
     | '/_site/lab/market-discovery/verificare-pilot-2026q4'
     | '/_site/lab/studii-de-caz/tabula-rasa-identitate-search-ai-search'
+    | '/_site/carte/recomandari/'
     | '/_site/lab/market-discovery/'
   fileRoutesById: FileRoutesById
 }
@@ -335,13 +361,6 @@ declare module '@tanstack/react-router' {
       path: '/calatoria'
       fullPath: '/calatoria'
       preLoaderRoute: typeof SiteCalatoriaRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/carte': {
-      id: '/_site/carte'
-      path: '/carte'
-      fullPath: '/carte'
-      preLoaderRoute: typeof SiteCarteRouteImport
       parentRoute: typeof SiteRoute
     }
     '/_site/contact': {
@@ -400,6 +419,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteBlogSlugRouteImport
       parentRoute: typeof SiteRoute
     }
+    '/_site/carte/': {
+      id: '/_site/carte/'
+      path: '/carte'
+      fullPath: '/carte/'
+      preLoaderRoute: typeof SiteCarteIndexRouteImport
+      parentRoute: typeof SiteRoute
+    }
     '/_site/lab/': {
       id: '/_site/lab/'
       path: '/lab'
@@ -433,6 +459,20 @@ declare module '@tanstack/react-router' {
       path: '/proiecte/geo-ai-visibility'
       fullPath: '/proiecte/geo-ai-visibility'
       preLoaderRoute: typeof SiteProiecteGeoAiVisibilityRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/carte/recomandari/': {
+      id: '/_site/carte/recomandari/'
+      path: '/carte/recomandari'
+      fullPath: '/carte/recomandari/'
+      preLoaderRoute: typeof SiteCarteRecomandariIndexRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/carte/recomandari/trimite': {
+      id: '/_site/carte/recomandari/trimite'
+      path: '/carte/recomandari/trimite'
+      fullPath: '/carte/recomandari/trimite'
+      preLoaderRoute: typeof SiteCarteRecomandariTrimiteRouteImport
       parentRoute: typeof SiteRoute
     }
     '/_site/lab/$parent/$slug': {
@@ -476,7 +516,6 @@ declare module '@tanstack/react-router' {
 interface SiteRouteChildren {
   SiteAiVisibilityRoute: typeof SiteAiVisibilityRoute
   SiteCalatoriaRoute: typeof SiteCalatoriaRoute
-  SiteCarteRoute: typeof SiteCarteRoute
   SiteContactRoute: typeof SiteContactRoute
   SiteDespreRoute: typeof SiteDespreRoute
   SitePresaRoute: typeof SitePresaRoute
@@ -489,19 +528,21 @@ interface SiteRouteChildren {
   SiteProiecteSlugRoute: typeof SiteProiecteSlugRoute
   SiteProiecteGeoAiVisibilityRoute: typeof SiteProiecteGeoAiVisibilityRoute
   SiteBlogIndexRoute: typeof SiteBlogIndexRoute
+  SiteCarteIndexRoute: typeof SiteCarteIndexRoute
   SiteLabIndexRoute: typeof SiteLabIndexRoute
   SiteProiecteIndexRoute: typeof SiteProiecteIndexRoute
+  SiteCarteRecomandariTrimiteRoute: typeof SiteCarteRecomandariTrimiteRoute
   SiteLabParentSlugRoute: typeof SiteLabParentSlugRoute
   SiteLabMarketDiscoveryRunRoute: typeof SiteLabMarketDiscoveryRunRoute
   SiteLabMarketDiscoveryVerificarePilot2026q4Route: typeof SiteLabMarketDiscoveryVerificarePilot2026q4Route
   SiteLabStudiiDeCazTabulaRasaIdentitateSearchAiSearchRoute: typeof SiteLabStudiiDeCazTabulaRasaIdentitateSearchAiSearchRoute
+  SiteCarteRecomandariIndexRoute: typeof SiteCarteRecomandariIndexRoute
   SiteLabMarketDiscoveryIndexRoute: typeof SiteLabMarketDiscoveryIndexRoute
 }
 
 const SiteRouteChildren: SiteRouteChildren = {
   SiteAiVisibilityRoute: SiteAiVisibilityRoute,
   SiteCalatoriaRoute: SiteCalatoriaRoute,
-  SiteCarteRoute: SiteCarteRoute,
   SiteContactRoute: SiteContactRoute,
   SiteDespreRoute: SiteDespreRoute,
   SitePresaRoute: SitePresaRoute,
@@ -514,14 +555,17 @@ const SiteRouteChildren: SiteRouteChildren = {
   SiteProiecteSlugRoute: SiteProiecteSlugRoute,
   SiteProiecteGeoAiVisibilityRoute: SiteProiecteGeoAiVisibilityRoute,
   SiteBlogIndexRoute: SiteBlogIndexRoute,
+  SiteCarteIndexRoute: SiteCarteIndexRoute,
   SiteLabIndexRoute: SiteLabIndexRoute,
   SiteProiecteIndexRoute: SiteProiecteIndexRoute,
+  SiteCarteRecomandariTrimiteRoute: SiteCarteRecomandariTrimiteRoute,
   SiteLabParentSlugRoute: SiteLabParentSlugRoute,
   SiteLabMarketDiscoveryRunRoute: SiteLabMarketDiscoveryRunRoute,
   SiteLabMarketDiscoveryVerificarePilot2026q4Route:
     SiteLabMarketDiscoveryVerificarePilot2026q4Route,
   SiteLabStudiiDeCazTabulaRasaIdentitateSearchAiSearchRoute:
     SiteLabStudiiDeCazTabulaRasaIdentitateSearchAiSearchRoute,
+  SiteCarteRecomandariIndexRoute: SiteCarteRecomandariIndexRoute,
   SiteLabMarketDiscoveryIndexRoute: SiteLabMarketDiscoveryIndexRoute,
 }
 

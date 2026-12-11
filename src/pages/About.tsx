@@ -26,7 +26,7 @@ const values = [
 const mainProjects = [
   {
     name: "CRANDIT",
-    desc: "Carte în corectură — Mitul succesului peste noapte (2026)",
+    desc: "Carte — Mitul succesului peste noapte · ediție de prepublicare (decembrie 2026)",
     to: "/carte",
   },
   {
@@ -286,10 +286,11 @@ const About = () => {
               <p className="eyebrow mb-4">Activitate editorială</p>
               <p className="text-muted-foreground">
                 Autor al cărții{" "}
-                <strong>CRANDIT – Mitul succesului peste noapte</strong> (în
-                lucru, 2026) și autor al blogului <em>delamatescu.ro/blog</em>,
-                început în decembrie 2014 și relansat în 2025 ca spațiu central
-                de gândire și scriere.
+                <strong>CRANDIT – Mitul succesului peste noapte</strong>
+                (manuscris finalizat și corectat; ediție de prepublicare în
+                decembrie 2026) și autor al blogului{" "}
+                <em>delamatescu.ro/blog</em>, început în decembrie 2014 și
+                relansat în 2025 ca spațiu central de gândire și scriere.
               </p>
             </div>
           </div>
@@ -400,7 +401,10 @@ const About = () => {
             În 2026 am finalizat manuscrisul cărții{" "}
             <strong>CRANDIT – Mitul succesului peste noapte</strong>, un proiect
             construit în jurul ideii că majoritatea rezultatelor valoroase apar
-            prin răbdare, repetiție și construcție pe termen lung.
+            prin răbdare, repetiție și construcție pe termen lung. După
+            corectură, în decembrie 2026 am început pregătirea unei ediții de
+            prepublicare în 50 de exemplare, pentru primele recomandări înainte
+            de publicarea oficială.
           </p>
 
           <h3 className="font-serif text-2xl mt-12 mb-4">Antreprenoriat</h3>
@@ -549,8 +553,8 @@ const About = () => {
           </p>
           <ul>
             <li>
-              corectura manuscrisului și construirea comunității în jurul cărții
-              CRANDIT;
+              ediția de prepublicare a cărții CRANDIT, recomandările primilor
+              cititori și construirea comunității în jurul cărții;
             </li>
             <li>
               dezvoltarea AI Visibility Lab prin cercetare aplicată, măsurători,

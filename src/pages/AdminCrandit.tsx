@@ -3,6 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { toast } from "@/hooks/use-toast";
 import type { Session } from "@supabase/supabase-js";
 import { useSeo } from "@/components/Seo";
+import AdminCranditArc from "@/components/AdminCranditArc";
 
 type Entry = {
   id: string;
@@ -262,6 +263,8 @@ const AdminCrandit = () => {
           </table>
         </div>
       )}
+
+      <AdminCranditArc />
     </div>
   );
 };

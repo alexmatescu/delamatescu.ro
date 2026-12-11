@@ -6,7 +6,7 @@ import { buildSeoHead } from "@/lib/seo-head";
 
 const BASE = "https://delamatescu.ro";
 
-export const Route = createFileRoute("/_site/carte")({
+export const Route = createFileRoute("/_site/carte/")({
   component: Book,
   head: () =>
     buildSeoHead({
