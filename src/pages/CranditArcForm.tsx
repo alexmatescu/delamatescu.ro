@@ -110,12 +110,12 @@ const CranditArcForm = () => {
     const { data, error } = await supabase.rpc("submit_crandit_arc_response", {
       _code: d.code,
       _reader_name: d.name,
-      _reader_email: d.email || null,
-      _feedback: d.feedback || null,
-      _recommendation: d.recommendation || null,
+      _reader_email: d.email,
+      _feedback: d.feedback,
+      _recommendation: d.recommendation,
       _publish_consent: d.consent,
-      _display_mode: d.consent ? d.mode : null,
-      _display_role: d.consent && d.mode === "nume_rol" ? d.role : null,
+      _display_mode: d.consent ? d.mode : "",
+      _display_role: d.consent && d.mode === "nume_rol" ? d.role : "",
     });
     setSubmitting(false);
     if (error || data !== "ok") {

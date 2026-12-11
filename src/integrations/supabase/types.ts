@@ -42,6 +42,82 @@ export type Database = {
         }
         Relationships: []
       }
+      crandit_arc_copies: {
+        Row: {
+          code: string
+          copy_number: number
+          created_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          code: string
+          copy_number: number
+          created_at?: string
+        }
+        Update: {
+          code?: string
+          copy_number?: number
+          created_at?: string
+        }
+        Relationships: []
+      }
+      crandit_arc_responses: {
+        Row: {
+          admin_note: string | null
+          copy_code: string
+          created_at: string
+          display_mode: string | null
+          display_role: string | null
+          feedback: string | null
+          id: string
+          publish_consent: boolean
+          reader_email: string | null
+          reader_name: string
+          recommendation: string | null
+          status: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          admin_note?: string | null
+          copy_code: string
+          created_at?: string
+          display_mode?: string | null
+          display_role?: string | null
+          feedback?: string | null
+          id?: string
+          publish_consent?: boolean
+          reader_email?: string | null
+          reader_name: string
+          recommendation?: string | null
+          status?: string
+          updated_at?: string
+        }
+        Update: {
+          admin_note?: string | null
+          copy_code?: string
+          created_at?: string
+          display_mode?: string | null
+          display_role?: string | null
+          feedback?: string | null
+          id?: string
+          publish_consent?: boolean
+          reader_email?: string | null
+          reader_name?: string
+          recommendation?: string | null
+          status?: string
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "crandit_arc_responses_copy_code_fkey"
+            columns: ["copy_code"]
+            isOneToOne: true
+            referencedRelation: "crandit_arc_copies"
+            referencedColumns: ["code"]
+          },
+        ]
+      }
       crandit_waitlist: {
         Row: {
           created_at: string
@@ -113,12 +189,26 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      check_crandit_arc_code: { Args: { _code: string }; Returns: string }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
           _user_id: string
         }
         Returns: boolean
+      }
+      submit_crandit_arc_response: {
+        Args: {
+          _code: string
+          _display_mode: string
+          _display_role: string
+          _feedback: string
+          _publish_consent: boolean
+          _reader_email: string
+          _reader_name: string
+          _recommendation: string
+        }
+        Returns: string
       }
     }
     Enums: {
