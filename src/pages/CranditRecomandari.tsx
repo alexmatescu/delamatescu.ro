@@ -30,8 +30,8 @@ const CranditRecomandari = () => {
           <p>
             Înainte de publicarea oficială,{" "}
             <em>CRANDIT — Mitul succesului peste noapte</em> are o ediție de
-            prepublicare (Advance Reader Copy) de 50 de exemplare, destinată
-            unor cititori pentru lectură, evaluare și recomandări.
+            prepublicare (ARC) de 50 de exemplare, destinată unor cititori
+            pentru lectură, evaluare și recomandări.
           </p>
           <p className="text-sm text-[#f5f0e8]/55">
             Recomandările de aici vin de la cititorii ediției de prepublicare

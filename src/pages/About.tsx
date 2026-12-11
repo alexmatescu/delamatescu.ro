@@ -1,6 +1,10 @@
 import { Link } from "@/lib/router-compat";
 import { ArrowRight } from "lucide-react";
 import Seo from "@/components/Seo";
+import {
+  CRANDIT_STATUS,
+  CRANDIT_STATUS_SCURT_INLINE,
+} from "@/data/crandit-status";
 
 const values = [
   { word: "Claritate", note: "A vedea ce este, nu ce vrem să fie." },
@@ -26,7 +30,7 @@ const values = [
 const mainProjects = [
   {
     name: "CRANDIT",
-    desc: "Carte — Mitul succesului peste noapte · ediție de prepublicare (decembrie 2026)",
+    desc: `Carte — Mitul succesului peste noapte · ${CRANDIT_STATUS_SCURT_INLINE}`,
     to: "/carte",
   },
   {
@@ -286,9 +290,8 @@ const About = () => {
               <p className="eyebrow mb-4">Activitate editorială</p>
               <p className="text-muted-foreground">
                 Autor al cărții{" "}
-                <strong>CRANDIT – Mitul succesului peste noapte</strong>
-                (manuscris finalizat și corectat; ediție de prepublicare în
-                decembrie 2026) și autor al blogului{" "}
+                <strong>CRANDIT – Mitul succesului peste noapte</strong> (
+                {CRANDIT_STATUS_SCURT_INLINE}) și autor al blogului{" "}
                 <em>delamatescu.ro/blog</em>, început în decembrie 2014 și
                 relansat în 2025 ca spațiu central de gândire și scriere.
               </p>
@@ -401,10 +404,10 @@ const About = () => {
             În 2026 am finalizat manuscrisul cărții{" "}
             <strong>CRANDIT – Mitul succesului peste noapte</strong>, un proiect
             construit în jurul ideii că majoritatea rezultatelor valoroase apar
-            prin răbdare, repetiție și construcție pe termen lung. După
-            corectură, în decembrie 2026 am început pregătirea unei ediții de
-            prepublicare în 50 de exemplare, pentru primele recomandări înainte
-            de publicarea oficială.
+            prin răbdare, repetiție și construcție pe termen lung.
+          </p>
+          <p>
+            <strong>Stadiul cărții:</strong> {CRANDIT_STATUS}
           </p>
 
           <h3 className="font-serif text-2xl mt-12 mb-4">Antreprenoriat</h3>

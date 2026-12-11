@@ -1,3 +1,4 @@
+import { CRANDIT_STATUS } from "@/data/crandit-status";
 const tasteTheCornLogo = "/images/blog/taste-the-corn-logo.webp";
 const ovbLogo = "/images/blog/ovb-logo.webp";
 const ichnometriaLogo = "/images/proiecte/ichnometria-logo.webp";
@@ -64,8 +65,7 @@ export const projects: Project[] = [
       "Cititorul simte imediat când autorul se preface.",
       "Disciplina de a scrie zilnic contează mai mult decât inspirația.",
     ],
-    currentStatus:
-      "Manuscris finalizat și corectat. Ediție de prepublicare (ARC) în 50 de exemplare, în pregătire la tipografie din decembrie 2026, pentru recomandări înainte de publicarea oficială. Lista de așteptare rămâne deschisă pentru primii cititori.",
+    currentStatus: `${CRANDIT_STATUS} Lista de așteptare rămâne deschisă pentru primii cititori.`,
     related: ["mitul-succesului-peste-noapte", "disciplina-ca-mecanism"],
   },
   {

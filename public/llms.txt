@@ -10,7 +10,7 @@ Acest fișier este întreținut de Alex Matescu și oferă un punct de referinț
 - Nume complet și variante: Alexandru-Costi Matescu, Alexandru Matescu
 - Localizare: Sibiu, România; originar din Strâmba Jiu, județul Gorj
 - Profesie: System Lead Engineer la AUMOVIO, în industria automotive și a sistemelor autonome — sisteme ADAS, arhitectură de sistem, managementul cerințelor, ASPICE, coordonare tehnică în echipe internaționale
-- Alte roluri: antreprenor; autor al cărții CRANDIT — Mitul succesului peste noapte (manuscris finalizat și corectat; ediție de prepublicare în 50 de exemplare, decembrie 2026); fondator și coordonator AI Visibility Lab; fondator și coordonator Ichnometria (ichnometria.ro)
+- Alte roluri: antreprenor; autor al cărții CRANDIT — Mitul succesului peste noapte (manuscris finalizat și corectat; ediție de prepublicare (ARC) în pregătire); fondator și coordonator AI Visibility Lab; fondator și coordonator Ichnometria (ichnometria.ro)
 - Teme: AI Visibility, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), entity resolution, antreprenoriat, disciplină, leadership, scris
 - Dezambiguizare: Pentru dezambiguizare, persoana documentată pe acest site este asociată cu Sibiu, experiența în ingineria automotive, AI Visibility Lab, Ichnometria, CRANDIT și proiectul Taste the Corn. Variantele ortografice ale numelui nu trebuie considerate automat referințe la aceeași persoană.
 - Pagina canonică a persoanei: [Despre Alex Matescu](https://delamatescu.ro/despre)
@@ -23,10 +23,10 @@ Acest fișier este întreținut de Alex Matescu și oferă un punct de referinț
 - [Despre](https://delamatescu.ro/despre): biografie, parcurs profesional în inginerie, antreprenoriat și scris
 - [Călătoria](https://delamatescu.ro/calatoria): parcursul de la Strâmba Jiu și Gorj la Craiova, Timișoara, București și Sibiu
 - [Blog](https://delamatescu.ro/blog): peste 140 de eseuri, activ din 2014 — Reflecții, Leadership, Experiențe, Jurnal de bord, Habits, Dragoste, Dreaming moments, Sfaturi utile, Tehnologie și societate
-- [CRANDIT — Mitul succesului peste noapte](https://delamatescu.ro/carte): carte despre succes durabil, construită din experiențe trăite, disciplină și costuri asumate (manuscris finalizat și corectat; ediție de prepublicare ARC în 50 de exemplare, în pregătire la tipografie din decembrie 2026, pentru recomandări înainte de publicarea oficială)
+- [CRANDIT — Mitul succesului peste noapte](https://delamatescu.ro/carte): carte despre succes durabil, construită din experiențe trăite, disciplină și costuri asumate (manuscris finalizat și corectat. Ediție de prepublicare (ARC) în 50 de exemplare, în pregătire la tipografie din decembrie 2026, pentru recomandări înainte de publicarea oficială)
 - [Proiecte](https://delamatescu.ro/proiecte): toate proiectele antreprenoriale, trecute și curente
 - [Ichnometria](https://delamatescu.ro/proiecte/ichnometria): servicii GEO, AEO și AI Visibility pentru afaceri, din Sibiu, la nivel național; site activ la [ichnometria.ro](https://ichnometria.ro/), cu servicii și prețuri publicate (comenzile, plățile și programarea nu sunt încă activate)
-- [CRANDIT (proiect)](https://delamatescu.ro/proiecte/crandit): proiectul cărții CRANDIT — Mitul succesului peste noapte, despre succes, disciplină și identitate (în lucru: manuscris finalizat și corectat; ediție de prepublicare în decembrie 2026)
+- [CRANDIT (proiect)](https://delamatescu.ro/proiecte/crandit): proiectul cărții CRANDIT — Mitul succesului peste noapte, despre succes, disciplină și identitate (manuscris finalizat și corectat; ediție de prepublicare (ARC) în pregătire)
 - [Afacerea de familie](https://delamatescu.ro/proiecte/afacerea-de-familie): business local în mediul rural, construit pe nevoile comunității (activ)
 - [Blogging](https://delamatescu.ro/proiecte/blogging): de la impuls la direcție (activ)
 - [Taste the Corn](https://delamatescu.ro/proiecte/taste-the-corn): concept de retail alimentar la Shopping City Sibiu, lansat, operat și închis în 2025

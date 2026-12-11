@@ -1,5 +1,6 @@
 import NewsletterForm from "@/components/NewsletterForm";
 import Seo from "@/components/Seo";
+import { CRANDIT_STATUS, CRANDIT_STATUS_SCURT } from "@/data/crandit-status";
 import { Link } from "@tanstack/react-router";
 import { recomandariPublice } from "@/data/crandit-recomandari";
 import {
@@ -263,7 +264,7 @@ const faqs = [
   { q: "Cine este autorul?", a: "Alexandru Matescu." },
   {
     q: "Când apare cartea CRANDIT?",
-    a: "Manuscrisul este finalizat și corectat. În decembrie 2026 a început pregătirea la tipografie a unei ediții de prepublicare (Advance Reader Copy) în 50 de exemplare, destinate lecturii, evaluării și recomandărilor înainte de publicarea oficială. Data publicării oficiale nu a fost anunțată încă.",
+    a: `${CRANDIT_STATUS} Data publicării oficiale nu a fost anunțată încă.`,
   },
   {
     q: "Ce înseamnă CRANDIT?",
@@ -313,7 +314,7 @@ const quickFacts = [
   { k: "Structură", v: "7 legi și 7 instrumente" },
   {
     k: "Stadiu",
-    v: "Manuscris finalizat și corectat. Ediție de prepublicare (ARC) în 50 de exemplare, în pregătire la tipografie din decembrie 2026, pentru recomandări înainte de publicarea oficială.",
+    v: CRANDIT_STATUS,
   },
   {
     k: "Public",
@@ -359,8 +360,7 @@ const Book = () => {
       <section className="bg-[#151515] text-[#c9a86c]">
         <div className="container-editorial pt-20 md:pt-32 pb-20 md:pb-28 flex flex-col items-center text-center">
           <p className="text-xs uppercase tracking-[0.22em] text-[#c9a86c] mb-8 font-sans">
-            Carte · Manuscris finalizat și corectat · Ediție de prepublicare ·
-            2026
+            Carte · {CRANDIT_STATUS_SCURT}
           </p>
           <h1 className="font-trajan text-3xl md:text-5xl text-[#c9a86c] text-balance leading-tight mb-10">
             CRANDIT — Mitul succesului peste noapte

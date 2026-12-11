@@ -2,6 +2,7 @@ import { Link } from "@/lib/router-compat";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import NewsletterForm from "@/components/NewsletterForm";
 import Seo from "@/components/Seo";
+import { CRANDIT_STATUS_SCURT } from "@/data/crandit-status";
 import { posts } from "@/data/posts";
 import { projects } from "@/data/projects";
 
@@ -159,7 +160,7 @@ const Home = () => {
         <div className="container-editorial py-20 md:py-32 grid md:grid-cols-12 gap-10 items-center">
           <div className="md:col-span-7">
             <p className="text-xs uppercase tracking-[0.22em] text-[#c9a86c]/70 mb-6">
-              Proiect principal · Carte în lucru
+              Proiect principal · {CRANDIT_STATUS_SCURT}
             </p>
             <h2 className="font-trajan text-4xl md:text-6xl leading-[1.05] tracking-tight text-balance text-[#c9a86c]">
               CRANDIT
