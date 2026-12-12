@@ -17,6 +17,15 @@ Agent de execuție pentru `src/content/lab/AVL/AVL-203_Protocol_minim_verificare
 - **Domeniul (AVL203-REQ-043, AVL204-REQ-015):** verificarea se face numai pentru site-ul unei entități evaluate ca proiect sau client al laboratorului (inclusiv site-urile proprii), cu fișa entității completată de reprezentant. Nu pentru concurenți și nici pentru entitățile din Market Discovery; o verificare din afara domeniului nu se documentează ca rulare.
 - `scripts/run_avl203.sh` și `scripts/analyze_avl203.py` (v0.2.x) rămân doar pentru reproducerea rulărilor vechi. Nu le folosi pentru rulări noi.
 
+## Copia Ichnometria (excepție aprobată)
+
+Acest skill are o singură copie, în repo-ul privat Ichnometria (`.claude/skills/verificare-tehnica-avl203`, versiunea `v0.5.2-ichnometria.1`). Este singura excepție de la regula „un agent, un singur loc” (decizia lui Alex, 12 decembrie 2026):
+
+- **aici** se rulează verificările pe site-urile proprii ale laboratorului, adică cercetarea publicată pe /lab;
+- **în Ichnometria** se rulează auditele pentru clienți, aplicarea comercială. Datele clienților nu intră în acest repo, care este public.
+
+Copia își documentează proveniența și modificările locale în SKILL.md-ul ei. Cu `sync-check.sh` se compară cu acest original. După orice schimbare de cod, configurație sau versiune făcută aici, semnalează că trebuie adusă manual și în copia Ichnometria. Nu se creează alte copii.
+
 ## Fișiere
 
 | Fișier | Rol |
