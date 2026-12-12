@@ -113,6 +113,11 @@ const BlogPost = () => {
                   fetchPriority="high"
                 />
               </button>
+              {post.heroImage.caption && (
+                <figcaption className="mt-3 text-center text-sm text-muted-foreground leading-snug">
+                  {post.heroImage.caption}
+                </figcaption>
+              )}
             </figure>
           </div>
         )}
@@ -122,7 +127,7 @@ const BlogPost = () => {
               {
                 src: post.heroImage.src,
                 alt: post.heroImage.alt,
-                caption: undefined,
+                caption: post.heroImage.caption,
               },
             ]}
             index={0}

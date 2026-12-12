@@ -14,6 +14,8 @@ import { trenulSiUrcareaInTrenPost } from "@/data/blog-content/trenul-si-urcarea
 import { abundentaAbundentaPost } from "@/data/blog-content/abundenta-abundenta";
 import { indicatoareCareNuIndicaPost } from "@/data/blog-content/indicatoare-care-nu-indica-si-drumuri-care-se-termina-inainte-de-capat";
 import { intreBancnotaDe10LeiPost } from "@/data/blog-content/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale";
+import { ceAVrutAutorulSaSpunaPost } from "@/data/blog-content/ce-a-vrut-autorul-sa-spuna";
+import { vremOAltaLumePost } from "@/data/blog-content/vrem-o-alta-lume-ce-parte-din-ea-suntem-dispusi-sa-construim";
 
 /**
  * Structura articolelor de blog — câmpurile de mai jos sunt grupate și ordonate
@@ -85,6 +87,12 @@ export type Post = {
     alt: string;
     width: number;
     height: number;
+    /**
+     * Legendă vizibilă sub imaginea hero (și în lightbox). Opțională; folosită
+     * când imaginea are nevoie de context, de ex. o ilustrație generată cu AI
+     * cu elemente fictive.
+     */
+    caption?: string;
   };
   /** Override pentru alt text-ul din OG/Twitter, dacă diferă de `heroImage.alt`. */
   imageAlt?: string;
@@ -162,6 +170,8 @@ const newPosts: Post[] = (
     fotografiaUnuiOmInMiscarePost,
     indicatoareCareNuIndicaPost,
     intreBancnotaDe10LeiPost,
+    ceAVrutAutorulSaSpunaPost,
+    vremOAltaLumePost,
   ] satisfies NewPost[]
 ).map(withReadingTime);
 
