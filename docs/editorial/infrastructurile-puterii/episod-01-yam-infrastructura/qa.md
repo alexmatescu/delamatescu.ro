@@ -1,127 +1,171 @@
 # Episodul 1 — Raport QA
 
-**Draft verificat:** `draft.md` v0.9.0
+**Draft verificat:** `draft.md` v0.9.1
 **Data verificării:** 2026-12-11
-**Verificator:** agentul `infrastructurile-puterii` (mod INIT)
-**Statut final:** `READY_FOR_EDITORIAL_REVIEW`. Asta nu înseamnă publicat și nici aprobat pentru publicare. Rămân de făcut auditul editorial în context separat (secțiunea 8), decizia autorului și fact-check-ul live final din `publica-articol-lab`.
+**Verificator:** agentul `infrastructurile-puterii` (mod RESUME), rulat în sesiunea principală
+**Versiunea anterioară a acestui raport** (v0.9.0, mod INIT) e păstrată în Git, în commitul 55cea5b.
 
 ---
+
+## 0. Trei stări, ținute separat
+
+| Ce | Starea | Cine o stabilește |
+|---|---|---|
+| **Draftul** | `Draft` v0.9.1, `date_published: null`, nepublicat | agentul |
+| **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: toate problemele P1–P16 au fost tratate, iar cele trei verificări au fost reluate | agentul |
+| **Verdictul editorial curent** | `NEEDS_REVISION`, dat pentru **v0.9.0** de auditul independent (`audit-editorial.md`). **v0.9.1 nu a fost încă reevaluată.** Agentul nu își poate audita propria revizie în context separat. | un auditor independent, la cererea sesiunii principale |
+| **Aprobarea autorului** | Nu există. `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
 
 ## 1. Rezumatul verificărilor
 
 | Domeniu | Rezultat | Observații |
 |---|---|---|
-| Cronologie | PASS | Domnii (Ginghis 1206–1227, Ögödei 1229–1241, Möngke 1251–1259, Kublai 1260–1294, Ghazan 1295–1304), reforme (1229/1234, 1251), războaie civile (1248, 1259–1264) confruntate cu Vér și cu *Istoria secretă*. Fragmentarea nu e plasată după 1294. |
-| Cifre | PASS cu nuanță | Toate cifrele mari sunt atribuite sursei lor (Polo, Herodot, Morgan, Painter). Suprafața de 24 mil. km² are definiție și an. Cifra Adevărul (33 mil.) și cifrele Kalkan au fost eliminate. |
-| Citări | PASS | 16 note, toate folosite în text; fiecare susține o afirmație identificabilă (`claims.csv`). Nota 8 (Vér) susține 15 trimiteri, deci există o dependență de o singură sinteză (vezi secțiunea 7). |
-| Analogii | PASS | O singură analogie centrală (ștafetă ↔ orchestrare), cu tabel de limite și formula „analogie de funcție, nu de mecanism” în diagramă. Fără „internet medieval”, fără „agent = curier”. |
-| Unicitatea episodului | PASS | Costul, telegraful, codificarea și autorizarea sunt doar atinse și trimise la E2–E5 (vezi `MATRICE-ANTI-REPETITII.md`). |
-| Coerența seriei | PASS | Finalul deschide exact întrebarea E2 („cine plătește viteza”). |
-| Linkuri reale | PASS | Linkurile interne testate live (200): blogul Ep. 3 și LAB-15. Toate URL-urile externe au fost deschise în sesiune; excepția e Minetti (DOI, neaccesat, citat doar prin Vér și neinclus ca notă separată). |
-| Drepturi imagini | BLOCKED (pentru publicare) | Nicio imagine produsă sau verificată (`imagini.md`). Nu blochează revizia editorială. |
-| Metadata | PASS cu decizii | Frontmatter §0.3 complet. `subtitle` și `seoTitle` așteaptă decizia autorului (secțiunea 12). |
-| Build | N/A | Draftul stă în `docs/editorial/`, iar build-ul nu îl citește. Nu s-a rulat niciun script de publicare. |
+| Cronologie | PASS | Domnii, reformele (1229/1234), războaiele civile (1248, 1259–1264, 1263 pentru coridorul Gansu) reverificate la Vér pp. 20–21 și 49–50. Carpini 1246 (26 feb.–4 apr.; 8 apr.–22 iul.) confirmat la Rockhill pp. 8 și 18. |
+| Cifre | PASS cu nuanțe | Fiecare cifră e atribuită sursei ei, iar unitățile urmează sursa (§5). Cifrele ORF despre Minetti (20–25 km, ~16 km/h) au fost lăsate deliberat în afara articolului. |
+| Citări | PASS | 17 note, toate folosite; 46 de trimiteri numerotate. Vér: 11/46 (24%), iar pe partea istorică 11/33 (33%, la pragul X.A.10). |
+| Analogii | PASS | O analogie centrală (ștafetă ↔ lanț de agenți), cu mecanismul explicat înaintea terminologiei, cele patru operații și tabelul de limite. Fără „internet medieval” și fără „curier = agent”. |
+| Unicitatea episodului | PASS | Materialul E2 (cote, „nu-l costă nimic”, rotația cailor, pedepse) și E5 (gerfalcon, abuzuri, Möngke 1251) a fost scos. AWS (E3) a fost scos. Vezi `MATRICE-ANTI-REPETITII.md` C. |
+| Coerența seriei | PASS | Finalul deschide exact întrebarea E2. Un singur anunț E5 în corp (S6). |
+| Linkuri reale | PASS | §10 |
+| Drepturi imagini | BLOCKED (pentru publicare) | Nicio imagine produsă sau verificată. Nu blochează revizia editorială. |
+| Metadata | PASS | Frontmatter §0.3 valid (YAML parsat). `description` are 133 de caractere. `seoTitle` stă în meta `.ts` (§12). |
+| Build | N/A | Draftul stă în `docs/editorial/`, care nu trece prin build. |
 
-## 2. Surse efectiv deschise
+## 2. Surse efectiv deschise în această sesiune
 
-Lista completă, cu nivelul de acces, e în `../surse/registru-surse.md`. Pe scurt:
-- **Text integral citit:** *Istoria secretă* §279–281; Vér 2016 (cap. I, III, VI); Marco Polo II.26 (Yule–Cordier); Herodot 5.52–53, 8.98; Suetonius, *Aug.* 49.3; Turchin et al. 2006; fișa Heurist a edictului de la Sagalassos; Anthropic 2024 și 2025; specificația MCP (latest și 2025-06-18); OpenAI Handoffs; raportul AWS; Adevărul; Eğilmez & Bayram Kalkan 2023; blogul Ep. 3 (local și live).
-- **Doar rezumat sau extras:** Silverstein 2007; Morgan 2009; Mitchell 1976; Hyland 2019; Cemri et al. 2025.
-- **Inaccesibile:** Encyclopaedia Iranica (403), Britannica (403), Perseus (503), Comparativ (offline), Kim/SNU (404), Minetti/Nature (autentificare), Jackson 1978 și Taagepera 1997 (fără acces).
+**Noi, citite direct:**
+- Xenofon, *Ciropedia* 8.6.16–18 (Dakyns, Gutenberg #2085), S-035.
+- Carpini, trad. Rockhill 1900, pp. 8 și 18 (Internet Archive, text OCR), S-036.
+- ORF ON Science, rezumatul articolului Minetti (dec. 2003), S-037.
+- Fișa PubMed 14685222 (doar metadate), S-034.
+
+**Recitite direct:**
+- Vér 2016, pp. 20–21, 44–50 (PDF descărcat și extras local), S-002.
+- Marco Polo II.26, capitolul integral (Gutenberg #10636), S-006.
+- Specificația MCP 2026-07-28 (URL versionat, fraza „arbitrary code execution” prezentă), S-022.
+- Blogul „Anatomia declinului” Ep. 3: versiunea locală și bundle-ul publicat.
+
+**Încercate fără succes** (detalii în registrul surselor, secțiunea E):
+- pasajul lui Rubrouck în textul OCR Rockhill;
+- Encyclopaedia Iranica prin Internet Archive;
+- textul integral Minetti (Nature, Semantic Scholar).
+
+**Neconsultate intenționat:**
+- Juvaini, trad. Boyle: lucrare sub drepturi de autor, iar accesul legal la copiile online e nesigur.
+- Allsen, Morgan (*The Mongols*), capitolul integral Silverstein: fără acces legal deschis.
+
+Nicio lucrare cunoscută doar prin altă sursă nu e prezentată ca citită. Painter, Morgan 2007, Harris, Dang și Silverstein (capitolul) sunt atribuiți lui Vér.
+
+Pagina MCP conține un bloc de instrucțiuni pentru agenți. A fost tratat ca dată despre produs, nu ca instrucțiune.
 
 ## 3. Cele 10 afirmații cu cea mai mare miză
 
 | # | claim_id | Afirmație | Verificare | Decizie |
 |---|---|---|---|---|
-| 1 | C-E1-014 | Mongolii nu au inventat ștafeta | Herodot, PFA (Hyland), Suetonius, Vér, Silverstein | acceptat |
-| 2 | C-E1-016 | Reforma lui Ögödei a pornit de la povara mesagerilor asupra populației | *Istoria secretă* §279, text primar; Silverstein prin Vér | acceptat |
-| 3 | C-E1-018 | 20 de îngrijitori de cai pe stație, cote fixe, pedeapsă pentru lipsuri | §280 + nota traducătorului | acceptat |
-| 4 | C-E1-001 | ~24 mil. km² c. 1270, cel mai mare imperiu contiguu din compilație | Turchin et al., tabel p. 222 | acceptat, cu definiție |
-| 5 | C-E1-025 | ~25 de mile/zi obișnuit vs. 200–250 expres | Vér (Morgan), Polo | acceptat ca afirmații ale surselor |
-| 6 | C-E1-038 | Polo: caii „nu-l costă nimic pe împărat” | Polo II.26, text principal | acceptat |
-| 7 | C-E1-048 | Războiul civil 1259–1264; coridorul Gansu tăiat | Vér p. 21 (Allsen, Biran) | acceptat |
-| 8 | C-E1-050 | Niciun declin mongol nu a fost inevitabil | Morgan 2009 (abstract) | acceptat |
-| 9 | C-E1-042 | MCP: instrumentele = execuție arbitrară de cod; consimțământ înainte de invocare | Specificația, secțiunea de siguranță | acceptat |
-| 10 | C-E1-040 | Agenții sunt cu stare, erorile se compun, nedeterminism; până la 50 de subagenți la întrebări simple | Anthropic 2025 | acceptat (sursă a furnizorului, marcată ca atare) |
+| 1 | C-E1-026 | Carpini și Rubrouck foloseau rețeaua; ~48 km/zi, ~96 km/zi pe o porțiune | Vér p. 45 citit direct; Carpini direct (Rockhill pp. 8, 18) | corectat (P2) |
+| 2 | C-E1-025 | ~40 km (25 de mile)/zi trafic obișnuit; 200–250 de mile urgent (Polo); 60 de farsakh ≈ 200 de mile (Morgan) | Vér p. 46; Polo II.26 | acceptat, discrepanța Vér/Polo notată |
+| 3 | C-E1-072 | Alergători pe jos la 3 mile; zece zile de drum într-o zi și o noapte | Polo II.26, text principal; Harris prin Vér p. 46–47 | acceptat ca afirmație a sursei |
+| 4 | C-E1-068 | Cirus a calculat cât poate merge un cal pe zi și a pus stații la o zi de drum | Xenofon 8.6.17 | acceptat ca tradiție, cu limita *Ciropediei* |
+| 5 | C-E1-069 / 027 | Limita fiziologică (căldură, șchiopătare) și optimul atins empiric | ORF + Vér n. 76; articolul nu a fost citit | nuanțat („potrivit rezumatelor”) |
+| 6 | C-E1-016 | Reforma lui Ögödei: lentoarea și povara mesagerilor | *Istoria secretă* §279 | acceptat |
+| 7 | C-E1-048 | Coridorul Gansu tăiat; ocolul până în 1263 | Vér p. 21 recitit | acceptat |
+| 8 | C-E1-049 / 053 | Fragmentarea începută înainte de 1294; blogul nu mai e corectat | Vér; blog local și publicat | reformulat (P1) |
+| 9 | C-E1-042 | MCP: execuție arbitrară de cod, consimțământ, protocolul nu poate impune | Specificația 2026-07-28 | acceptat |
+| 10 | C-E1-076 | Lanțul de agenți amplifică și capacitatea, și erorile | Anthropic 2024/2025, Cemri et al. | acceptat ca interpretare |
 
 ## 4. Cifre discutabile
 
-- **Suprafața imperiului:** 24 mil. km² (Turchin, după Taagepera) față de 33 mil. km² (Adevărul). Cifra mai mare nu are sursă, iar definiția ei e necunoscută. Articolul o menționează doar generic.
-- **Cifrele lui Marco Polo** (10.000 de clădiri, 300.000 de cai, 400 de cai la unele stații, 200–250 de mile/zi): sunt prezentate ca impresii ale unui călător. Pasajele din versiunea Ramusio (rotația cailor, fructele, noaptea) sunt marcate în registru.
-- **Datarea reformei** (1218? 1229? 1234? 1235?): articolul dă 1229 și 1234 după izvoarele chineze citate de Vér. Anul 1235 (Kalkan, Adevărul) a fost eliminat.
-- **Vitezele lui Carpini și Rubrouck** sunt calculele lui Painter (1965), rezumate de Vér.
+- **Polo, 200–250 vs. 200–300 de mile:** Vér îl redă pe Morgan cu 200–300; textul Yule-Cordier al lui Polo spune 200–250. Articolul folosește textul primar.
+- **60 de farsakh:** cu 1 farsakh = 3 mile (Yāqūt, după Morgan) rezultă 180 de mile. „Aproximativ 200” e calculul lui Morgan și e atribuit lui.
+- **Distanța dintre stații:** Polo dă 25–30 de mile (35–45 în pustiu). ORF îl rezumă pe Minetti cu 20–25 km pentru toate sistemele. Diferența nu poate fi lămurită fără textul lui Minetti, așa că articolul nu dă distanțe în km pentru Minetti.
+- **Rubrouck, 96 km/zi:** valabil pentru o porțiune (țara Kangit), nu pentru toată călătoria. Articolul spune „pe o porțiune a drumului”.
+- **Suprafața imperiului:** 24 mil. km² (Turchin, după Taagepera). Neschimbat.
 
-## 5. Eliminate sau reformulate
+## 5. Consistența dimensională a comparațiilor cantitative
 
-- C-E1-002 (33 mil. km²), C-E1-060 („prima rețea globală”), C-E1-061 („internetul de mare viteză”), C-E1-062 (200–300 km/zi), C-E1-063 (avanposturi la maximum 60 km), C-E1-064 (1235, 37 de stații, 1.000 de soldați): **eliminate**.
-- C-E1-065 („20 de mesageri”): **corectat** în „20 de îngrijitori de cai”.
-- C-E1-010: „romanii au acceptat o viteză mai mică” → **reformulat** („au prețuit nu doar viteza”), pentru că Suetonius nu compară vitezele.
-- C-E1-027 (Minetti): **atribuit** explicit rezumatului lui Vér.
-- C-E1-037 (*Pax Mongolica*): **restrâns** la „pentru mulți dintre cei care țineau caii pregătiți”, fără discuție istoriografică a termenului (sursele critice au fost inaccesibile).
-- C-E1-054: „Viteza a avut întotdeauna un preț” → „Viteza a avut un preț”.
-- Superlative scoase la auditul final: „la o scară fără precedent”, „cel mai citat precedent”.
-- Formulare corectată la auditul logic: „curierul mongol care nu știa ce duce nu putea strica sensul mesajului”. Mesagerii purtau uneori și mesaje orale, deci formularea a devenit „un purtător care doar predă mesajul mai departe nu îi schimbă, în principiu, conținutul”.
+| Comparație | Unități | Rezultat |
+|---|---|---|
+| Trafic obișnuit ~40 km/zi vs. Carpini ~48 km/zi vs. Rubrouck ~96 km/zi | km pe zi de călătorie (conversiile sunt date de Vér) | Compatibile. Ordinea e corectă: Carpini > trafic obișnuit. |
+| Polo 200–250 mile/zi; Rashīd ~200 mile | mile pe zi | Compatibile între ele. Nu sunt convertite în km, pentru că mila lui Polo nu are o echivalență sigură. Nu sunt comparate numeric cu cifrele în km, ci doar ca ordin de mărime („urgențe”). |
+| „Cam o etapă” pe zi (trafic obișnuit) | 25 de mile/zi vs. o stație la 25–30 de mile (Polo: „drumul unei zile”) | Compatibile: aceeași unitate, aceeași sursă de distanță |
+| Rubrouck: 2–3 schimburi de cai = 2–3 etape | etape pe zi | Din Vér, textual |
+| Alergători: zece zile de drum într-o zi și o noapte | zile de drum / zi | Raport adimensional al sursei; nu e convertit |
+| Schema: durata = mers + predări; viteza = distanță ÷ durată | timp = timp + timp; lungime ÷ timp | Corectă (P11) |
+| Exemplul cu un sfert de oră la fiecare predare | timp pe etapă × număr de etape | Ipotetic, marcat „de pildă”; nu dă cifre istorice |
+| Minetti (~16 km/h, după ORF) | km pe oră | **Exclus din articol:** km/h (viteza în mers) nu e comparabil direct cu km/zi (care include opririle). |
 
-## 6. Ce este numai analogie
+## 6. Eliminate sau reformulate în v0.9.1
 
-- Ștafeta Yam ↔ orchestrarea multi-agent (C-E1-044), cu limita explicită (C-E1-045) și tabelul de diferențe.
-- Dependența de stații ↔ dependența de servicii cloud (C-E1-052). E o comparație de **dependență**, nu de cauze: un incident DNS nu e un război civil.
-- Mesagerul roman „care poate fi întrebat” ↔ purtător vs. interpret: fir conceptual, nu echivalență.
-- Niciun enunț nu afirmă descendență tehnică între Yam și rețelele digitale.
+Lista completă, cu motivul pentru fiecare problemă, e în `change-log.md` (v0.9.1, secțiunile A–C). Pe scurt:
+- **Afirmații eliminate:** C-E1-003, 004, 011, 029, 036, 038, 052, 053.
+- **Nuanțate:** C-E1-018, 023, 024, 035, 051.
+- **Corectate:** C-E1-026 (logica Carpini/Rubrouck), 033 (fructele), 040 („50” nu e plafon), 049 (formulare afirmativă).
 
-## 7. Audit logic și al analogiilor
+## 7. Ce este numai analogie sau interpretare
 
-| Verificare | Rezultat |
+- Ștafeta Yam ↔ lanțul de agenți (C-E1-044), cu limitele C-E1-045 și tabelul.
+- Cele patru operații (C-E1-075): cadru explicativ propriu, nu taxonomie dintr-o sursă.
+- Amplificarea capacității și a erorilor (C-E1-076): interpretare sprijinită de surse tehnice, nu măsurătoare.
+- Dependența de administratorii serviciilor externe (C-E1-077): punte instituțională, fără sursă anume.
+- „Cel mai probabil, prioritatea mesajului…” (C-E1-030): inferență marcată ca atare.
+
+## 8. Audit editorial propriu (nu în context separat)
+
+**Lungime:** **2.916 cuvinte de proză**. Se numără deschiderea, cele 8 secțiuni și frazele îngroșate. Nu se numără frontmatter-ul, nota în italic, titlurile H2, tabelul, schema și „Surse și metodologie”. Metoda e calibrată pe v0.9.0: 3.086 de cuvinte, față de ~3.080 la auditul independent. Textul e la ~0,5% peste ținta orientativă de 2.700–2.900 și sub plafonul brief-ului (3.000). Nu am tăiat mai mult, ca să nu sacrific precizia.
+
+| Secțiune | Cuvinte |
 |---|---|
-| Analogii false (identitate tehnică) | Niciuna. „Internet medieval” a fost eliminat. |
-| Cauzalitate speculativă | Fragmentarea: nu i se atribuie o cauză unică; Morgan citat împotriva inevitabilității. Infrastructura nu e prezentată drept cauză a fragmentării, ci ca dependentă de acordul politic. |
-| Anacronisme | „Pașaport” pentru paiza a fost evitat. „Competențele utilizatorului” și „contestarea” nu au fost proiectate asupra istoriei (`plan.md`, X.E 8 și 10). |
-| Unități incompatibile | Mile (Polo, Morgan) și km (Painter prin Vér) rămân în unitatea sursei. Nu s-au făcut conversii proprii, pentru că mila lui Polo nu are o echivalență sigură. |
-| Observație vs. explicație | „Cât din performanță aparține rețelei” e marcată ca interpretare și sprijinită pe contrastul de viteze, nu prezentată ca măsurătoare. |
-| Dependență de o singură sinteză | **Risc.** Vér (o teză de doctorat) susține 15 trimiteri, multe ca rezumat al altor autori (Allsen, Morgan, Silverstein). E o sursă academică solidă, dar fact-check-ul final ar trebui să confrunte cel puțin 3–4 afirmații-cheie (C-E1-035, 036, 048, 051) cu Allsen sau Morgan direct, dacă devin accesibile. |
-| Răspunderea | Articolul nu sugerează că delegarea transferă răspunderea. Întrebarea „cine îi dă voie și cine răspunde” e lăsată deschisă pentru E5. |
+| Deschidere | 555 |
+| S1 Un imperiu mai mare… | 133 |
+| S2 Mongolii nu au inventat ștafeta | 274 |
+| S3 Cum funcționa Yam | 352 |
+| S4 Viteza aparține rețelei | 415 |
+| S5 Aceeași rețea, două fețe | 149 |
+| S6 De la curier la agent | 698 |
+| S7 Infrastructură puternică… | 248 |
+| S8 Cine ține caii pregătiți? | 92 |
 
-## 8. Audit editorial (propriu, nu în context separat)
-
-**Auditul editorial în context separat NU a avut loc.** Agentul nu poate lansa alt agent. Sesiunea principală trebuie să-l ceară înainte de decizia de publicare.
-
-Constatări proprii:
-- **Scena de deschidere** e bazată exclusiv pe gesturi descrise de Polo și e marcată ca reconstrucție. Nu are nume, dată sau loc precis. PASS.
-- **Lungimea:** ~3.230 de cuvinte de proză (~3.410 cu tabelul și schema; ~4.250 cu sursele), peste intervalul orientativ de 2.400–3.000. Tăieturi candidate, dacă autorul vrea textul mai scurt: paragraful Sagalassos (S2), paragraful Ghazan (S7), paragraful AWS (S7, mutabil în E2 sau E3). Fiecare economisește 60–90 de cuvinte.
-- **Ritm:** fiecare H2 începe cu o frază-răspuns îngroșată (stilul Lab-ului, answer-first). La lectura continuă, asta poate părea mecanic. Varianta de discutat: îngroșare doar la H2-urile care răspund unei întrebări (S1, S4, S6).
-- **Repetiții interne:** „povară” apare de mai multe ori (S3, S5). E acceptabil, fiind termenul surselor, dar se poate varia.
-- **Introducere/final:** finalul revine la imaginea din deschidere (curierul pleacă) și deschide E2. Nu are întrebări retorice în serie.
-- **Englezisme:** „orchestrator–executanți” e tradus; „handoff” e evitat (s-a folosit „predare”); „condiție de cursă” e explicat.
+**Alte constatări:**
+- **Deschiderea** pornește de la întrebare și ajunge la mecanism în patru pași (o zi de drum, corpul calului, solul pe caii rețelei, curierul urgent). Teza nu e enunțată înaintea scenei.
+- **Scena** e marcată ca reconstrucție după Polo, fără nume, dată sau loc.
+- **Nota metodologică:** o frază în italic sus (convenția Lab, modelul LAB-24), iar metodologia completă în „Surse și metodologie”.
+- **Fraze îngroșate:** două (S4, S6), plus cei patru termeni-cheie din S6.
+- **Risc rămas:** S6 e cea mai lungă secțiune (~24% din text). Auditorul poate propune tăieturi în paragraful cu documentația furnizorilor.
+- **Formule repetitive verificate:** v. `change-log.md` P8. Nu există întrebări retorice în serie la final de secțiune.
 
 ## 9. Comparație cu articolele existente
 
-| Material | Suprapunere | Tratare |
+| Material | Suprapunere | Tratare în v0.9.1 |
 |---|---|---|
-| Blog „Anatomia declinului” Ep. 3 | Aceeași istorie (Ginghis, Kublai, hanatele) | E1 nu repetă cronologia cuceririlor. Trimite la blog și corectează nuanța „după Kublai”. |
-| LAB-15 Machine accessibility | Agenți care acționează, acces la servicii | Un singur link, fără reluarea cadrului în șapte niveluri. |
-| LAB-17 „Site-ul nu dispare…” | MCP descris mai pe larg | E1 citează MCP doar pentru principiul de siguranță. Fără link (nu adaugă la argumentul E1). |
-| LAB-18 Agentic Visibility | Lanțul descoperire → tranzacție | Nefolosit; rezervat pentru E5. |
-| LAB-24 Costurile AI | Energie, costuri | Neatins, cu excepția rândului din tabel („infrastructură de calcul și energie”). Trimiterea vine în E2. |
-| LAB-14 Anthropic oglindă | Agenți și abuz | Nefolosit; rezervat pentru E5. |
+| Blog „Anatomia declinului” Ep. 3 (revizuit 2026-12-11) | Războiul Kublai–Ariq Böke e acum și în blog | E1 păstrează doar unghiul infrastructurii (coridorul Gansu tăiat, ocolul) și nu mai corectează blogul. Trimiterea e la unghiul leadership/succesiune. |
+| LAB-15 Machine accessibility | Agenți care acționează | Un singur link, motivat |
+| LAB-17 (MCP) | Descrierea protocolului | E1 citează doar principiul de siguranță |
+| LAB-18, LAB-14 | — | Neatinse; rezervate pentru E5 |
+| LAB-24 Costurile AI | — | Neatins; trimiterea vine în E2 |
 
-## 10. Linkuri testate (2026-12-11)
+## 10. Linkuri testate (2026-12-11, curl, cu redirecționări)
 
 | URL | Rezultat |
 |---|---|
-| https://delamatescu.ro/blog/anatomia-declinului-ep-3-mongolii-si | 200; conținutul live = sursa locală |
-| https://delamatescu.ro/lab/articole/de-la-web-visibility-la-machine-accessibility | 200 |
-| https://delamatescu.ro/lab/articole/de-la-reteaua-yam-la-agentii-ai | 404 (slug liber) |
-| Cele 16 surse externe | Deschise în sesiune (vezi registrul); Cambridge/JRS, Morgan și Silverstein doar la nivel de rezumat |
+| /blog/anatomia-declinului-ep-3-mongolii-si | 200 (conținutul revizuit e în bundle-ul servit) |
+| /lab/articole/de-la-web-visibility-la-machine-accessibility | 200 |
+| /lab/articole/de-la-reteaua-yam-la-agentii-ai | 404 (slugul e încă liber) |
+| Turchin, Herodot, Hyland, Suetonius, Vér, Polo, Xenofon, Archive (Rockhill), ORF, Anthropic ×2, OpenAI, arXiv, MCP 2026-07-28, Cambridge ×2 | 200 |
+| PubMed 14685222 | 203 (pagina se servește) |
+| Western CEDAR (*Istoria secretă*) | 401 pentru clientul automat; deschisă la INIT prin PDF-ul oglindă Fordham. De reverificat manual în browser la publicare. |
 
 ## 11. Imagini
 
-Specificațiile sunt în `imagini.md`: copertă conceptuală, imagine documentară cu trei variante (niciuna verificată), două diagrame. **Nicio imagine nu e disponibilă pentru publicare.**
+`imagini.md` a fost actualizat: diagrama 3a are timpul de predare și formula, fără cote și rotație; diagrama 3b are cele patru operații și amplificarea. Coperta și imaginea documentară nu s-au schimbat. **Nicio imagine nu e disponibilă pentru publicare.** Nu s-au generat imagini finale.
 
-## 12. Decizii pentru publicare (input pentru `publica-articol-lab`)
+## 12. Input pentru `publica-articol-lab`
 
-- **`seoTitle`** e obligatoriu (titlul are 79 de caractere). Propunere: „De la rețeaua Yam la agenții AI: infrastructura puterii” (55 de caractere).
-- **`subtitle`:** „Infrastructurile puterii, episodul 1 din 5”. Câmpul e opțional, iar schema `LabArticleMeta` nu are un câmp de serie. Autorul decide dacă subtitlul se afișează.
-- **„Continuă explorarea”:** secțiunea nu există ca convenție în repo. Trimite la E2 „în pregătire”; la publicare, intrarea E2 rămâne fără link sau se scoate.
-- **`related_articles`** include blogul (nu e articol Lab). Skill-ul cere „articole publicate la care textul trimite efectiv”, condiție îndeplinită, dar autorul poate prefera doar articole Lab.
-- **`date_published: null`:** se completează la commit, conform §0.4.
-- **Fact-check live final:** reverificarea afirmațiilor `HIGH` (C-E1-040, 041, 042) și a versiunii MCP.
+- **`seoTitle`** (câmp din meta `.ts`, Faza 5, nu din frontmatter-ul `.md`): **„De la rețeaua Yam la agenții AI: infrastructura puterii”** (55 de caractere), **aprobat de autor la 2026-12-11**.
+  - Auditul a observat că varianta schimbă ideea titlului, iar Faza 4 a skill-ului cere un titlu scurtat. A contrapropus „De la Yam la agenții AI: cum infrastructura extinde puterea” (59).
+  - Agentul aplică decizia aprobată. Skill-ul își va face propria evaluare la publicare. Dacă o respinge, decizia revine autorului.
+  - `<title>` rezultat: `fitSeoTitle` adaugă sufixul de brand care încape în 60 de caractere. La 55 de caractere, niciun sufix nu încape, deci rămâne titlul de bază.
+- **`subtitle`:** „Infrastructurile puterii, episodul 1 din 5” (decizie aprobată).
+- **„Continuă explorarea”:** eliminată. E2 e anunțat în text ca „(în pregătire)”.
+- **`related_articles`:** blogul și LAB-15, ambele publicate și citate în text.
+- **`date_published: null`** până la publicare (§0.4).
+- **Fact-check-ul live final:** C-E1-040, 041, 042 (volatilitate HIGH) și CEDAR (401 la clientul automat).

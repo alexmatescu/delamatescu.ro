@@ -2,17 +2,23 @@
 
 Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agentului `infrastructurile-puterii`. Se actualizează la finalul fiecărei sesiuni (în orice mod) și la orice schimbare de status, decizie sau configurație. Stadiul de mai jos se rescrie ca să reflecte realitatea. Jurnalul doar crește, cu cea mai recentă intrare sus.
 
-**Ultima actualizare:** 2026-12-11 · sesiunea principală · audit editorial E1 încheiat (`NEEDS_REVISION`)
+**Ultima actualizare:** 2026-12-11 · agentul `infrastructurile-puterii` · RESUME · E1 v0.9.1 predat pentru o nouă evaluare editorială
 
 ---
 
 ## 1. Stadiul curent
 
-Seria e inițializată. Episodul 1 e redactat integral (v0.9.0) și verificat intern. Episoadele 2–5 nu au început.
+Seria e inițializată. Episodul 1 a fost revizuit după auditul editorial independent și e la **v0.9.1**. Episoadele 2–5 nu au început.
+
+**E1, trei stări separate:**
+- **Draftul:** v0.9.1, `Draft`, `date_published: null`, nepublicat.
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW`. P1–P16 au fost tratate, iar cele trei verificări au fost reluate (`qa.md`).
+- **Verdictul editorial curent:** `NEEDS_REVISION`, dat pentru **v0.9.0** (`audit-editorial.md`, păstrat neschimbat). **v0.9.1 nu a fost încă reevaluată.**
+- **Aprobarea autorului:** nu există.
 
 | Episod | Cercetare | Registru afirmații | Draft | Verificare factuală | Audit logic | Audit editorial | Material reutilizabil | Ultima actualizare | Următoarea acțiune |
 |---|---|---|---|---|---|---|---|---|---|
-| E1 Infrastructura | DONE | DONE (62 de rânduri) | DONE · v0.9.0 · `READY_FOR_EDITORIAL_REVIEW` | DONE | DONE | DONE · `NEEDS_REVISION` (audit în context separat, `audit-editorial.md`) | DONE (9 RC, 16 IN) | 2026-12-11 | `mod RESUME`: revizia E1 după `audit-editorial.md` |
+| E1 Infrastructura | DONE (+3 surse noi la RESUME) | DONE (72 de rânduri) | DONE · v0.9.1 | DONE (reluată la RESUME) | DONE (reluat) | v0.9.0: `NEEDS_REVISION`; v0.9.1: neevaluată | v0.9.0 (9 RC, 16 IN); neactualizat pentru v0.9.1 | 2026-12-11 | audit editorial nou, în context separat, pe v0.9.1 |
 | E2 Economia | — | — | — | — | — | — | — | — | după aprobarea E1 (sau la cerere explicită) |
 | E3 Comunicația | — | — | — | — | — | — | — | — | după E2 |
 | E4 Reprezentarea | — | — | — | — | — | — | — | — | după E3 |
@@ -21,63 +27,89 @@ Seria e inițializată. Episodul 1 e redactat integral (v0.9.0) și verificat in
 Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · `BLOCKED`. Statusul final al draftului folosește valorile din `qa.md` (`DRAFT`, `NEEDS_REVISION`, `READY_FOR_EDITORIAL_REVIEW`).
 
 **Probleme deschise pentru E1:**
-- Auditul editorial în context separat: `NEEDS_REVISION` (2 critice, 5 majore). Vezi `episod-01-yam-infrastructura/audit-editorial.md`.
-- Lungimea: ~3.230 de cuvinte de proză, peste intervalul orientativ de 2.400–3.000. Tăieturile candidate sunt în `qa.md`, secțiunea 8.
-- Imagini: nimic produs sau verificat pentru drepturi (`imagini.md`). Blochează publicarea, nu revizia.
-- Dependența de o singură sinteză (Vér 2016) pentru 15 trimiteri. La fact-check-ul final se recomandă confruntarea a 3–4 afirmații cu Allsen sau Morgan direct.
-- Surse inaccesibile: Encyclopaedia Iranica, Britannica, *Comparativ*, Minetti/*Nature* (vezi registrul surselor, secțiunea E).
+- Evaluarea editorială a v0.9.1 lipsește (agentul nu își poate audita propria revizie în context separat).
+- Lungimea: **2.916** cuvinte de proză, în intervalul brief-ului (2.400–3.000), ~0,5% peste ținta RESUME (2.700–2.900). S6 e cea mai lungă secțiune (698).
+- Imagini: nimic produs sau verificat pentru drepturi. Specificațiile 3a/3b sunt actualizate (`imagini.md`). Blochează publicarea, nu revizia.
+- Vér 2016: 11 din 46 de trimiteri (24%; 33% pe partea istorică, la pragul regulii). Pasajul lui Rubrouck rămâne cunoscut doar prin Vér/Painter. Minetti e cunoscut doar prin două rezumate (Vér, ORF).
+- Surse inaccesibile: Encyclopaedia Iranica (nici prin Internet Archive), Britannica, *Comparativ*, Minetti/*Nature*, Allsen, Morgan (*The Mongols*). Juvaini/Boyle neconsultat (accesul legal la copiile online e nesigur).
 
-**Fișiere existente** (toate în `docs/editorial/infrastructurile-puterii/`, neurmărite în Git):
+**Fișiere** (în `docs/editorial/infrastructurile-puterii/`). Versiunea v0.9.0 a fost comisă și împinsă în 55cea5b. Modificările v0.9.1 sunt **necomise**.
 
 | Fișier | Stare |
 |---|---|
 | `STATUS.md` | Acest fișier |
-| `MASTER-SERIE.md` | Creat (INIT) |
-| `MATRICE-ANTI-REPETITII.md` | Creat; secțiunea C completată pentru E1 |
-| `surse/registru-surse.md` | Creat; S-001…S-034 + încercările eșuate |
-| `episod-01-yam-infrastructura/plan.md` | Creat (inclusiv X.E) |
-| `episod-01-yam-infrastructura/claims.csv` | Creat; 62 de rânduri, 19 coloane (schema din brief + câmpurile de stabilitate) |
-| `episod-01-yam-infrastructura/draft.md` | v0.9.0, frontmatter §0.3, `date_published: null` |
-| `episod-01-yam-infrastructura/qa.md` | `READY_FOR_EDITORIAL_REVIEW` |
-| `episod-01-yam-infrastructura/imagini.md` | Specificații; nicio imagine |
-| `episod-01-yam-infrastructura/change-log.md` | v0.9.0 |
-| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Create; **ignorate de Git** (verificat cu `git status --ignored`) |
+| `MASTER-SERIE.md` | Actualizat pentru v0.9.1 |
+| `MATRICE-ANTI-REPETITII.md` | Secțiunile B, C, D actualizate pentru v0.9.1 (consumat vs. neconsumat) |
+| `surse/registru-surse.md` | S-001…S-037 + încercările eșuate |
+| `episod-01-yam-infrastructura/plan.md` | v0.9.1 |
+| `episod-01-yam-infrastructura/claims.csv` | 72 de rânduri, 19 coloane (C-E1-068…077 noi; rândurile eliminate păstrate cu decizia) |
+| `episod-01-yam-infrastructura/draft.md` | v0.9.1, frontmatter §0.3, `date_published: null` |
+| `episod-01-yam-infrastructura/qa.md` | v0.9.1, cu stările separate |
+| `episod-01-yam-infrastructura/imagini.md` | Specificații actualizate; nicio imagine |
+| `episod-01-yam-infrastructura/change-log.md` | v0.9.1 (P1–P16) peste v0.9.0 |
+| `episod-01-yam-infrastructura/audit-editorial.md` | Auditul pe v0.9.0, **neschimbat** |
+| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; neatinse în sesiunea RESUME |
 
 ## 2. Configurare
 
 - **Agentul** are obiectiv principal cele 5 articole Lab. Obiectivul secundar e conservarea cercetării reutilizabile pentru cartea „AI sau n-ai”, fără redactarea capitolelor și fără modificarea manuscrisului.
 - **Proiecte separate:** ebook-ul AI Visibility și CRANDIT nu se ating.
 - **Moduri operaționale:** AUDIT, INIT, RESUME, EPISODE, SERIES_REVIEW, RESEARCH_ONLY. Fără mod specificat, agentul alege între INIT și RESUME după inspecție.
-- **Git:**
+- **Git** (verificat 2026-12-11):
   - `REUTILIZARE-CARTE.md` și `IDEI-NEUTILIZATE.md` sunt în `.gitignore`. Se comit doar la cererea explicită a lui Alex, cu `git add -f`; o cerere generală de commit nu le include.
-  - Restul dosarului nu e ignorat, iar repo-ul e public. Nimic nu a fost adăugat în Git sau comis.
+  - Restul dosarului nu e ignorat, iar repo-ul e public. Seria (cu `audit-editorial.md`) a fost comisă în **55cea5b**, iar revizia blogului în **520a118**. Amândouă sunt împinse (`main` = `origin/main`). Revizia v0.9.1 nu e comisă: agentul nu face `git add`, commit sau push.
 - **Publicarea** se face numai prin `publica-articol-lab`, după aprobarea autorului. Fără commit, push sau deploy din agent.
 
 ## 3. Decizii care așteaptă autorul
 
+- **E1, evaluare editorială nouă** pe v0.9.1 (în context separat), apoi aprobarea.
+- **Titlul blogului „Anatomia declinului” Ep. 3:** corpul a fost revizuit, dar titlul și subtitlul spun încă „…imperiul sfâșiat după Kublai Han”. E o neconcordanță reziduală cu corpul și cu E1. Decizia e a autorului.
+- **`seoTitle` E1:** decizia aprobată („De la rețeaua Yam la agenții AI: infrastructura puterii”) e aplicată în `qa.md` §12. Auditul a semnalat că varianta schimbă ideea titlului, iar Faza 4 a skill-ului cere un titlu scurtat. Dacă skill-ul o respinge la publicare, decizia revine autorului.
+- **Lungimea E1:** 2.916 cuvinte. Fie acceptată, fie se taie ~20–100 de cuvinte din S6 la auditul următor.
+- **Material de carte:** `REUTILIZARE-CARTE.md` și `IDEI-NEUTILIZATE.md` nu au fost atinse (constrângerea sesiunii). Unele trimiteri la claim_id-uri (C-E1-038, 052, 053) pot fi învechite. Se actualizează la cerere.
+- **Exemplu contemporan propus (doar notă editorială, nu în articol):** procesul real de documentare al acestui episod (un agent care caută, citește, transformă și propune, cu un audit independent care a găsit o comparație întoarsă) ar putea ilustra amplificarea capacității și a erorilor. Nu e folosit în text. Ar cere aprobarea autorului și o descriere documentată, fără experiențe autobiografice inventate.
+- **Imaginile** (după aprobarea textului).
 - **Manuscrisul „AI sau n-ai”:** Alex revine cu el. Până atunci niciun element nu poate primi statusul `USED_IN_BOOK`. Nu blochează seria.
-- **E1, aprobare editorială:** după auditul în context separat (lansat 2026-12-11).
-- **E1, lungime:** regula nouă numără doar proza, cu toleranță de ~10% (până la ~3.300 de cuvinte pentru E1). Draftul (~3.230) intră în toleranță; auditul poate propune totuși tăieturi.
-- **Subiecte noi în matrice** (secțiunea B din `MATRICE-ANTI-REPETITII.md`): proprietarii propuși au fost acceptați de Alex odată cu propunerile agentului; se consideră confirmați.
 
 **Decizii luate de Alex pe 2026-12-11** (aprobarea propunerilor agentului):
 - `seoTitle` E1: „De la rețeaua Yam la agenții AI: infrastructura puterii”.
 - `subtitle` = „Infrastructurile puterii, episodul {n} din 5”, afișat, ca semnal de serie.
-- Fără secțiunea „Continuă explorarea” în corp: legături în text și `related_articles` (doar publicate). **E1 trebuie ajustat** la revizia de după audit.
-- Fraza-răspuns îngroșată la începutul H2 devine opțională în serie.
+- Fără secțiunea „Continuă explorarea” în corp: legături în text și `related_articles` (doar publicate). **Aplicat în E1 v0.9.1.**
+- Fraza-răspuns îngroșată la începutul H2 devine opțională în serie. **Aplicat:** în E1 doar S4 și S6.
 - Blogul „Anatomia declinului” Ep. 3 a fost revizuit (vezi jurnalul).
+- Subiectele noi din matrice (secțiunea B) se consideră confirmate.
 
 ## 4. Următorul pas recomandat
 
-Înregistrat în `docs/BACKLOG.md` ca **BL-016** (amânat la cererea autorului, 2026-12-11).
+Înregistrat în `docs/BACKLOG.md` ca **BL-016**.
 
-1. Auditul editorial e încheiat: `episod-01-yam-infrastructura/audit-editorial.md`.
-2. `mod RESUME`: revizia E1 după audit și după deciziile de format (scoaterea „Continuă explorarea”, `seoTitle`), apoi `qa.md` actualizat.
-3. Alex aprobă E1 → `publica-articol-lab`. Abia apoi, la cerere: `mod EPISODE 2`.
+1. Audit editorial în context separat pe **v0.9.1** (agent critic independent), cu `audit-editorial.md` (v0.9.0) și `change-log.md` v0.9.1 ca intrare. Rezultatul se scrie într-un fișier nou, fără rescrierea auditului inițial.
+2. Dacă e nevoie, o revizie scurtă (`mod RESUME`).
+3. Alex aprobă E1 → `publica-articol-lab` (cu fact-check-ul live final al C-E1-040…042 și CEDAR). Abia apoi, la cerere: `mod EPISODE 2`.
 
 ---
 
 ## Jurnal de activitate
+
+### 2026-12-11 · agentul `infrastructurile-puterii` · RESUME (E1 v0.9.0 → v0.9.1)
+
+- **Mod:** RESUME, la cererea lui Alex, numai pentru E1. Agentul nu era disponibil ca tip de subagent în sesiune, așa că definiția lui a fost urmată direct în sesiunea principală.
+- **Citite integral:** STATUS, MASTER, MATRICE, `audit-editorial.md`, draftul, claims, QA, jurnalul de modificări, registrul surselor.
+- **Git verificat:** 55cea5b (seria + audit) și 520a118 (blogul), împinse. Afirmațiile vechi din acest fișier („neurmărite”, „nimic comis”) au fost corectate în stadiu; intrările de jurnal de mai jos au rămas cum au fost scrise.
+- **P1–P16:** toate tratate (detaliile în `change-log.md` v0.9.1).
+  - P1: blogul local și cel publicat verificate ca identice și revizuite; E1 nu îl mai corectează.
+  - P2: Vér p. 45 citit direct. Carpini și Rubrouck foloseau rețeaua; comparația a fost refăcută ca trepte de prioritate pe aceeași rețea.
+- **Surse noi consultate direct:** Xenofon, *Ciropedia* 8.6.17–18; Carpini, trad. Rockhill 1900 (pp. 8, 18); rezumatul ORF despre Minetti; fișa PubMed. **Recitite:** Vér pp. 20–21 și 44–50; Polo II.26 integral; MCP 2026-07-28 (URL versionat).
+- **Discrepanță găsită:** Vér îl redă pe Morgan cu 200–300 de mile pentru Polo; textul lui Polo spune 200–250.
+- **Draft:**
+  - deschidere nouă („Cât de repede poate alerga un cal?”);
+  - formula corectată (durata = mers + predări; viteza = distanță ÷ durată);
+  - S6: întâi cele patru operații și amplificarea, apoi terminologia;
+  - scos: materialul E2/E5, AWS, Sagalassos, populația, „Continuă explorarea”, rezumatul îngroșat.
+  - Lungime: 3.086 → 2.916. Note: 16 → 17. Vér: 29% → 24%.
+- **Actualizate:** draftul, claims (72 de rânduri), QA, jurnalul de modificări, planul, MASTER, MATRICE, registrul surselor, `imagini.md`, acest fișier. **Neatinse:** `audit-editorial.md`, materialul de carte, `.ts`, sitemap, registrul de conținut, alte episoade.
+- **Necomis:** toate modificările v0.9.1. Fără `git add`, commit sau push.
+- **Oprit** după predarea v0.9.1, conform cererii. E2 nu a început; nicio imagine finală generată.
 
 ### 2026-12-11 · sesiunea principală · oprire, backlog, commit
 
@@ -100,7 +132,6 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 - **Vér:** ~29% din note, ~41% pe partea istorică.
 - **Criterii XV:** PASS 3, 4, 5, 6, 8, 11, 13; NEEDS_REVISION 1, 2, 7, 9, 10, 12.
 
-
 ### 2026-12-11 · sesiunea principală · decizii, blog, audit editorial
 
 - **Decizii:** Alex a aprobat propunerile și îmbunătățirile raportate de agent la INIT (vezi secțiunea 3).
@@ -122,7 +153,6 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 - **Audit editorial E1 în context separat:** lansat (agent critic independent, fără modificări în draft).
 - **Necomis:** agentul, `.gitignore`, blogul, sitemap-ul, registrul, dosarul seriei.
 
-
 ### 2026-12-11 · agentul `infrastructurile-puterii` · INIT
 
 - **Mod ales:** INIT. Dosarul conținea doar `STATUS.md`, fără master, matrice, registre sau drafturi.
@@ -140,7 +170,6 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 - **Rămas incomplet:** auditul editorial în context separat; imaginile; fact-check-ul live final (la publicare).
 - **Necomis:** tot dosarul. Fișierele de carte sunt ignorate de Git.
 - **Fișiere din afara dosarului:** niciunul modificat.
-
 
 ### 2026-12-11 · sesiunea principală · actualizarea agentului
 

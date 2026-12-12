@@ -1,5 +1,7 @@
 # Episodul 1 — Specificații vizuale
 
+*Actualizat pentru draftul v0.9.1 (2026-12-11): diagramele 3a și 3b urmează textul revizuit. Copertele și imaginea documentară nu s-au schimbat.*
+
 Nu s-a generat și nu s-a descărcat nicio imagine. La publicare, imaginile devin WebP (`cwebp -q 80`) în `public/images/lab/{slug}.webp` (skill-ul `publica-articol-lab`, §5.3.1). Nicio imagine cu drepturi incerte nu se publică.
 
 **Fir vizual al seriei (E1):** drumul și stațiile, adică un traseu punctat de noduri. În episoadele următoare devine flux de resurse (E2), semnal și cablu (E3), fir cu noduri (E4), cale de autorizare (E5). Firul sugerează o temă comună, nu o descendență tehnică.
@@ -38,20 +40,27 @@ Niciuna nu e încă verificată pentru drepturi și conținut. Variante, în ord
 Elemente, de la stânga la dreapta:
 - trei stații (A, B, C), fiecare cu trei pictograme: cai odihniți, îngrijitori, provizii;
 - săgeată A→B: „cal 1 + curier 1”; săgeată B→C: „cal 2 + curier 2”;
-- sub fiecare stație, o săgeată verticală dinspre o casetă „gospodării din jur (cote)”;
-- la fiecare stație, un cal obosit care iese din traseu.
+- la fiecare stație, un cal obosit care iese din traseu;
+- la fiecare stație, un mic ceas cu eticheta „predare”, separat de săgeata etapei.
 
-Etichete: „mesajul continuă”, „calul rămâne”, „rezervă: cai la pășune”.
+Etichete: „mesajul continuă”, „calul rămâne”, „timp de mers pe etapă”, „timp de predare”.
+
+Sub schemă, două rânduri de text simplu (fără formule suplimentare):
+- „Durata totală = timpul de mers pe toate etapele + timpul pierdut la fiecare predare”;
+- „Viteza medie = distanța totală ÷ durata totală”.
+
+Cotele gospodăriilor și rotația cailor la pășune nu apar în diagramă: aparțin episodului 2 (vezi `MATRICE-ANTI-REPETITII.md`).
 
 Legendă: „Schemă simplificată după *Istoria secretă a mongolilor* §279–280 și Marco Polo, cartea a II-a, cap. 26. Distanțele și numărul cailor variau; schema nu e la scară.”
 
 ### 3b. Ștafetă vs. orchestrare (analogie, cu limită)
 
 Două benzi paralele.
-- **Sus (istoric):** stație → stație → stație; pe fiecare săgeată scrie „predă”.
-- **Jos (contemporan):** orchestrator → subagent 1 / subagent 2 (în paralel) → instrument (căutare, API) → rezultat sintetizat; pe săgeți scrie „interpretează”, „decide”, „execută”.
+- **Sus (istoric):** stație → stație → stație; pe fiecare săgeată scrie „transportă”. La capete, două casete: „hanul scrie ordinul” (stânga), „guvernatorul îl citește și îl execută” (dreapta).
+- **Jos (contemporan):** orchestrator → subagent 1 / subagent 2 (în paralel) → instrument (căutare, document, mesaj) → rezultat; pe săgeți scrie „interpretează”, „transformă”, „execută”.
+- O bandă îngustă între cele două, cu cele patru operații ale textului: transport · interpretare · transformare · acțiune. Sus e marcată doar prima; jos, toate patru.
 - Între benzi, linii punctate doar între elementele cu funcție corespondentă: segmentare ↔ segmentare, nod pregătit ↔ instrument disponibil.
-- Pe banda de jos, o casetă roșie mică: „erorile se pot compune”; o casetă: „consimțământ/permisiuni înainte de execuție”.
+- Pe banda de jos, o săgeată care se îngroașă de la stânga la dreapta, cu eticheta „aceeași amplificare pentru capacitate și pentru erori”; o casetă: „consimțământ/permisiuni înainte de execuție”.
 
 Legendă obligatorie: „Analogie de funcție, nu de mecanism și nici descendență tehnică. Curierul predă mesajul; agentul îl poate transforma și poate executa operații.”
 
