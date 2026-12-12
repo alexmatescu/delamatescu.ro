@@ -32,8 +32,8 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 
 | Ep. | Dosar | Versiune | Statut QA |
 |---|---|---|---|
-| E1 | `episod-01-yam-infrastructura/` | 0.9.1 | QA intern `READY_FOR_EDITORIAL_REVIEW`; verdictul editorial curent (pe v0.9.0) `NEEDS_REVISION`; v0.9.1 neevaluată; neaprobat |
-| E2 | `episod-02-economia/` (de creat) | — | — |
+| E1 | `episod-01-yam-infrastructura/` | 0.9.2 | QA intern `READY_FOR_EDITORIAL_REVIEW`; audit extern pe v0.9.1 `NEEDS_REVISION` (intervenții locale, tratate în v0.9.2); v0.9.2 neevaluată; neaprobat |
+| E2 | `episod-02-economia/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1 |
 | E3 | `episod-03-comunicatia/` (de creat) | — | — |
 | E4 | `episod-04-reprezentarea/` (de creat) | — | — |
 | E5 | `episod-05-autorizarea/` (de creat) | — | — |
@@ -48,10 +48,22 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - **Stilul fixat:** frază îngroșată la început de H2 doar unde răspunde unei întrebări (opțională, decizia autorului; în E1 doar S4 și S6); fără rezumat îngroșat înaintea scenei; notă scurtă în italic sus (data documentării), metodologia completă în „Surse și metodologie”; note numerotate; notă de volatilitate; footerul standard. Termenii tehnici se explică la prima apariție.
 - **Forme de nume:** Ögödei, Chagatai (ca în blog), Möngke, Kublai, Ariq Böke, Rashīd al-Dīn, Carpini (Giovanni da Pian del Carpine), Rubrouck (Guillaume de Rubrouck).
 
+## 4b. Ce a stabilit E2 (nu se reia)
+
+- **Teza locală, ajustată după cercetare:** viteza se plătește în mare parte pentru capacitatea ținută pregătită, nu pentru drumul făcut. Costul nu dispare când pare gratuit pentru beneficiar: se mută (la comunități, într-un impozit la care se renunță, la rețeaua electrică, la locurile unde stau stațiile), iar alocarea lui e o decizie instituțională.
+- **Slug propus:** `pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date` (liber).
+- **Contribuții distincte:** registrul UlReg07 (cine a dat caii, pe nume); cele patru tipuri de cost (construcție, disponibilitate, funcționare, marginal); costul „gratuit” al lui Polo reapărut ca impozit *kupčir* la care se renunță; scutirile care mută povara; *šigüsü*, darea devenită cuvânt; 1312, plătitorul care nu mai poate; Roma după Kolb (plătitori care și câștigau; Hadrian plafonează prețul); Pony Express (utilizatorul plătește, faliment); tarifele cablului care scad cu capacitatea nefolosită; Jevons și Sorrell; tiparul IEA (energie per sarcină −10×/an, total ×2) și multiplicatorul de tokeni al agenților; Irlanda 23%; apa (LBNL); proporțiile (WEO 600 TWh); cei trei roluri (beneficiar, plătitor, purtător de risc); tariful din Ohio ca alocare a costului disponibilității.
+- **Formule de deschidere și închidere folosite:** deschidere documentară (un rând de registru, nume reale, fără scenă reconstruită); închidere „corpuri ținute gata → douăzeci de cuvinte care traversează Atlanticul fără om” → întrebarea E3. Episoadele următoare nu reiau deschiderea cu un document citat rând cu rând.
+- **Metafore:** dominantă, capacitatea care așteaptă (caii la păscut ↔ conexiunea supradimensionată); secundară, nota de plată care nu ajunge la beneficiar.
+- **Fără** fraze îngroșate la H2 (opțional în serie).
+- **Exemple consumate:** `MATRICE-ANTI-REPETITII.md`, secțiunea E.
+
 ## 5. Legături viitoare deja pregătite
 
 - E1 → E2: „cine ține caii pregătiți / cine plătește viteza” (finalul E1, cu E2 anunțat ca *Prețul vitezei* „(în pregătire)”).
 - E1 → E5: paiza menționată într-o frază (fără anunț); mesagerul care poate fi întrebat; operația de „acțiune”; consimțământul MCP; un singur anunț explicit al E5, în S6.
+- E2 → E3: finalul E2 pune întrebarea E3 („ce se schimbă când mesajul nu mai are nevoie de un purtător”) și anunță *Mesajul fără mesager* „(în pregătire)”. E2 a consumat doar tarifele cablului (1866–1884) și gradul de utilizare din 1867; mecanismul, 1858 vs. 1866 și efectele sunt ale E3.
+- E2 → E5: „purtătorul de risc” (rolul) poate fi folosit în lanțul răspunderii, cu trimitere; scutirile religioase și cotele pe rang pot reveni ca privilegiu de acces.
 - E1 → E3: niciuna explicită. Operația de „transport” (vs. interpretare) e punctul de plecare natural. Alergătorii pe jos ai lui Polo au fost consumați în E1. Incidentul AWS 2025 a fost scos din E1 și e disponibil.
 
 ## 6. Afirmații controversate și premise de risc (pentru toată seria)
@@ -62,9 +74,11 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - **Cifrele lui Marco Polo** sunt impresii de călător; pasajele dintre paranteze din ediția Yule provin din versiunea Ramusio.
 - ***Pax Mongolica*:** termen discutat. Sursele critice (Kim, Favereau) au fost inaccesibile la E1. De reîncercat la E5.
 - **Fragmentarea mongolă:** nu începe după 1294 și nu e inevitabilă (Morgan 2009).
-- **Energie (E2):** LAB-24 citează IEA aprilie 2026 (~485 TWh în 2025, ~950 TWh în 2030, toate centrele de date). Se verifică ediția curentă.
+- **Energie (E2):** IEA aprilie 2026 (~485 TWh în 2025, ~950 TWh în 2030, toate centrele de date) rămâne ediția curentă la 2026-12-12; WEO 2026 (19 nov. 2026) nu o actualizează. E2 o folosește cu anul de referință și trimite la LAB-24. Se reverifică la publicare.
+- **Compensarea prin impozit (E2):** lectura formulei *kupčir* e a lui Matsui, adoptată de Vér; Clark o citise altfel. E2 o atribuie și restrânge generalizarea la actele citate.
+- **Cifrele cablului (E2):** tarifele PBS în dolari nu se potrivesc exact cu lirele (Glover, *Scientific American*); E2 folosește lirele.
 - **Răspundere (E5):** delegarea execuției nu transferă răspunderea. Se separă capacitate, autorizare, execuție, control, responsabilitate organizațională și răspundere juridică.
-- **Dependență de o singură sinteză:** în E1 v0.9.1, Vér 2016 susține 11 din 46 de trimiteri (24%; 33% pe partea istorică), după adăugarea surselor primare directe (Xenofon, Carpini) și a rezumatului ORF despre Minetti. Seria ar trebui să-și diversifice sursele istorice mongole (Allsen, Morgan, Atwood) în E5.
+- **Dependență de o singură sinteză:** în E2 v0.9.0, Vér susține 9 din 42 de trimiteri (21%; 35% pe partea istorică, ușor peste prag). În E1 v0.9.1, Vér 2016 susține 11 din 46 de trimiteri (24%; 33% pe partea istorică), după adăugarea surselor primare directe (Xenofon, Carpini) și a rezumatului ORF despre Minetti. Seria ar trebui să-și diversifice sursele istorice mongole (Allsen, Morgan, Atwood) în E5.
 - **Vitezele:** Carpini și Rubrouck *foloseau* rețeaua; nu sunt exemple de deplasare fără infrastructură. Vér îl redă pe Morgan cu 200–300 de mile pentru Polo; textul lui Polo spune 200–250.
 
 ## 7. Materiale existente și relația cu seria
@@ -75,7 +89,7 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 | LAB-15 Machine accessibility | /lab/articole/de-la-web-visibility-la-machine-accessibility | E1 (link), E4 | — |
 | LAB-17 „Site-ul nu dispare…” | /lab/articole/site-ul-nu-dispare-isi-schimba-clientul | E5 (MCP, WebMCP) | E1 nu a legat |
 | LAB-18 Agentic Visibility | /lab/articole/de-la-mentionare-la-tranzactie-ce-inseamna-agentic-visibility | E5 | — |
-| LAB-24 Costurile AI | /lab/articole/costurile-ai-variatii-finantari-plata-la-cine | E2 | Trimitere, fără reluarea analizei |
+| LAB-24 Costurile AI | /lab/articole/costurile-ai-variatii-finantari-plata-la-cine | E2 (link în S5, singurul `related_articles`) | Trimitere; E2 nu reia energia per prompt, antrenarea, finanțarea, prețurile API |
 | LAB-10 Entitate / porumb | /lab/articole/ce-este-entitate-ai-studiu-de-caz | E4 | — |
 | CS-001 Tabula Rasa; LAB-22 | /lab/studii-de-caz/tabula-rasa-entity-resolution-studiu-de-caz | E4 | — |
 | LAB-14 Anthropic oglindă | /lab/articole/ai-oglinda-amplificator-intentie-context-anthropic | E5 | — |
@@ -90,3 +104,4 @@ Decizii aprobate de autor la 2026-12-11 (detaliile în `STATUS.md` §3): materia
 
 - `REUTILIZARE-CARTE.md` și `IDEI-NEUTILIZATE.md` sunt inițializate și completate pentru E1. Ambele sunt ignorate de Git; se comit numai la cererea explicită a autorului, cu `git add -f`.
 - Starea: completate pentru E1 v0.9.0 (9 intrări RC, 16 idei). Niciun element nu e `USED_IN_BOOK`. **Neactualizate pentru v0.9.1** (nu s-au atins în sesiunea RESUME): trimiterile la claim_id-uri eliminate (de ex. C-E1-038, 052, 053) pot fi învechite; materialul scos din articol (Sagalassos, „nu-l costă nimic”, AWS) e disponibil pentru carte.
+- **E2 (2026-12-12):** RC-E2-01…06 și IN-E2-01…08 adăugate; IN-E1-03, IN-E1-11 și IN-E1-14 marcate ca folosite în E2. Starea materialului E1 rămâne cea de mai sus (neactualizat pentru v0.9.1/v0.9.2).

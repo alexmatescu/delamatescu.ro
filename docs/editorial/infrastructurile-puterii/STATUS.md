@@ -2,13 +2,19 @@
 
 Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agentului `infrastructurile-puterii`. Se actualizează la finalul fiecărei sesiuni (în orice mod) și la orice schimbare de status, decizie sau configurație. Stadiul de mai jos se rescrie ca să reflecte realitatea. Jurnalul doar crește, cu cea mai recentă intrare sus.
 
-**Ultima actualizare:** 2026-12-12 · sesiunea principală · revizie punctuală E1 v0.9.1 → v0.9.2 după auditul extern (A1–A6), predată lui Alex
+**Ultima actualizare:** 2026-12-12 · agentul `infrastructurile-puterii` · mod EPISODE 2 (E2 v0.9.0 complet, predat; necomis)
 
 ---
 
 ## 1. Stadiul curent
 
-Seria e inițializată. Episodul 1 e la **v0.9.2**: revizia punctuală după auditul editorial extern al v0.9.1 (A1–A6). Episoadele 2–5 nu au început.
+Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.0**, scris la cererea explicită a lui Alex din 2026-12-12, înainte de aprobarea E1. Episoadele 3–5 nu au început.
+
+**E2, trei stări separate:**
+- **Draftul:** v0.9.0, `Draft`, `date_published: null`, nepublicat; 2.997 de cuvinte de proză (ținta 2.200–2.800, sub toleranța de 10%).
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-02-economia/qa.md`).
+- **Audit editorial extern:** nu a avut loc.
+- **Aprobarea autorului:** nu există. **Dependență:** dacă E1 se schimbă la aprobare, anti-repetiția E2 se reverifică.
 
 **E1, trei stări separate:**
 - **Draftul:** v0.9.2, `Draft`, `date_published: null`, nepublicat; deciziile A3/A4/A5 aprobate de Alex (2026-12-12).
@@ -20,7 +26,7 @@ Seria e inițializată. Episodul 1 e la **v0.9.2**: revizia punctuală după aud
 | Episod | Cercetare | Registru afirmații | Draft | Verificare factuală | Audit logic | Audit editorial | Material reutilizabil | Ultima actualizare | Următoarea acțiune |
 |---|---|---|---|---|---|---|---|---|---|
 | E1 Infrastructura | DONE (+3 surse noi la RESUME) | DONE (74 de rânduri) | DONE · v0.9.2 | DONE (pasajele A1–A6 redeschise 2026-12-12) | DONE (reluat) | v0.9.0 și v0.9.1: `NEEDS_REVISION`; v0.9.2: neevaluată | v0.9.0 (9 RC, 16 IN); neactualizat | 2026-12-12 | deciziile lui Alex (§3), apoi aprobarea |
-| E2 Economia | — | — | — | — | — | — | — | — | după aprobarea E1 (sau la cerere explicită) |
+| E2 Economia | DONE (16 surse noi, S-038…S-053) | DONE (53 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 8 IN) | 2026-12-12 | audit extern (sesiunea principală) și deciziile din §3 |
 | E3 Comunicația | — | — | — | — | — | — | — | — | după E2 |
 | E4 Reprezentarea | — | — | — | — | — | — | — | — | după E3 |
 | E5 Autoritatea și acțiunea | — | — | — | — | — | — | — | — | după E4 |
@@ -39,9 +45,10 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 | Fișier | Stare |
 |---|---|
 | `STATUS.md` | Acest fișier |
-| `MASTER-SERIE.md` | Actualizat pentru v0.9.1 |
-| `MATRICE-ANTI-REPETITII.md` | Secțiunile B, C, D actualizate pentru v0.9.1 (consumat vs. neconsumat) |
-| `surse/registru-surse.md` | S-001…S-037 + încercările eșuate |
+| `MASTER-SERIE.md` | Actualizat pentru E2 v0.9.0 (§3, §4b, §5, §6, §7, §9) |
+| `MATRICE-ANTI-REPETITII.md` | B, C, D (E1 v0.9.1) + B extins, E (consumat în E2), F (verificări pentru E3) |
+| `surse/registru-surse.md` | S-001…S-053 + încercările eșuate (inclusiv E2) |
+| `episod-02-economia/` | `plan.md`, `claims.csv` (53 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; **necomis** |
 | `episod-01-yam-infrastructura/plan.md` | v0.9.1 |
 | `episod-01-yam-infrastructura/claims.csv` | 72 de rânduri, 19 coloane (C-E1-068…077 noi; rândurile eliminate păstrate cu decizia) |
 | `episod-01-yam-infrastructura/draft.md` | v0.9.1, frontmatter §0.3, `date_published: null` |
@@ -49,7 +56,7 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 | `episod-01-yam-infrastructura/imagini.md` | Specificații actualizate; nicio imagine |
 | `episod-01-yam-infrastructura/change-log.md` | v0.9.1 (P1–P16) peste v0.9.0 |
 | `episod-01-yam-infrastructura/audit-editorial.md` | Auditul pe v0.9.0, **neschimbat** |
-| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; neatinse în sesiunea RESUME |
+| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; completate pentru E2 (RC-E2-01…06, IN-E2-01…08); intrările E1 neactualizate pentru v0.9.1/v0.9.2 |
 
 ## 2. Configurare
 
@@ -62,6 +69,14 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 - **Publicarea** se face numai prin `publica-articol-lab`, după aprobarea autorului. Fără commit, push sau deploy din agent.
 
 ## 3. Decizii care așteaptă autorul
+
+**E2 v0.9.0 (2026-12-12), decizii:**
+1. ~~Tariful AEP Ohio ca exemplu contemporan~~ **Decis de Alex (2026-12-12): rămâne ca exemplu, cu observațiile documentate** (`qa.md` §3, „Observații AEP Ohio”).
+2. ~~Lungimea~~ **Decis de Alex (2026-12-12): 2.997 de cuvinte rămân.** Propunerile de tăiere din `qa.md` §8 nu se aplică.
+3. **Deschiderea documentară cu nume reale** din registrul UlReg07 („Intu a dat unul. Kulutı, unul…”), în locul unei scene reconstruite. Schimbă formula seriei (E1 deschide cu o scenă reconstruită). Documentul e editat și tradus de Vér; numele sunt reale, nu inventate. Dacă preferi scena din brief (stația după plecarea curierului), se poate rescrie deschiderea, cu registrul mutat în S1. **Deschisă:** detaliile au fost date autorului pe 2026-12-12; E3 nu depinde de ea.
+
+**Propunere pentru E1 (neaplicată):** niciuna obligatorie. Finalul E1 anunță deja *Prețul vitezei* (în pregătire), compatibil cu E2. La publicarea ambelor, trimiterile textuale din E2 („Primul episod…”, în deschidere și în S3) pot primi link spre E1.
+
 
 - **E1 v0.9.2, trei decizii din revizie: aprobate de Alex la 2026-12-12** (detalii în `change-log.md` v0.9.2): (1) A3, Carpini citat numai din p. 18 (segmentul lui Painter), în loc de tranziția cap. IX → Painter propusă de audit; (2) A4, prima frază a paragrafului de viteze din S4, rescrisă de autor în f71dacd, înlocuită cu formularea auditului; (3) A5, paragraful „Corespondența funcțională există…” păstrat. Rămâne: evaluare externă a v0.9.2 sau aprobarea textului.
 - **Titlul blogului „Anatomia declinului” Ep. 3:** corpul a fost revizuit, dar titlul și subtitlul spun încă „…imperiul sfâșiat după Kublai Han”. E o neconcordanță reziduală cu corpul și cu E1. Decizia e a autorului.
@@ -82,7 +97,7 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 
 ## 4. Următorul pas recomandat
 
-Înregistrat în `docs/BACKLOG.md` ca **BL-016**.
+Înregistrat în `docs/BACKLOG.md` ca **BL-016** (E1). Pentru E2: sesiunea principală poate cere auditul editorial extern al `episod-02-economia/draft.md` v0.9.0; Alex decide punctele E2 din §3; commitul dosarului E2 doar la cererea lui (fișierele de carte doar cu `git add -f`, la cerere separată). E3 (`mod EPISODE 3`) doar la cerere explicită.
 
 1. Alex decide dacă cere o evaluare externă a v0.9.2 (cele trei decizii din revizie sunt aprobate, v0.9.2 e comisă).
 3. Alex aprobă E1 → `publica-articol-lab` (cu fact-check-ul live final al C-E1-040…042 și CEDAR). Abia apoi, la cerere: `mod EPISODE 2`.
@@ -90,6 +105,17 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 ---
 
 ## Jurnal de activitate
+
+### 2026-12-12 · agentul `infrastructurile-puterii` · EPISODE 2 (E2 v0.9.0)
+
+- **Mod:** EPISODE 2, la cererea explicită a lui Alex (E1 încă neaprobat, v0.9.2). Bază anti-repetiție: E1 v0.9.2, `claims.csv` E1, matricea, LAB-24. **Nimic modificat în `episod-01-yam-infrastructura/`.**
+- **Cercetare:** 16 surse noi (S-038…S-053): Kolb 2018 (Tracia), Harvard (moneda lui Nerva), USPS (Pony Express), *Scientific American* 1866, Glover (Wayback), PBS, Jevons 1865, Sorrell 2009 (rezumat), IEA aprilie 2026 și WEO 2026, LBNL 2024 și 2025, CSO Irlanda 2026, PUCO, *Utility Dive*, POWER. Recitite cu pasaje noi: Vér (pp. 24–25, 44–57, 64–71, 104–106, 226–230), *Istoria secretă* §280, Polo II.26 cu notele.
+- **Ediția IEA:** *Key Questions on Energy and AI* (aprilie 2026) rămâne ediția curentă cu cifre pentru centrele de date; WEO 2026 nu o actualizează.
+- **Descoperiri:** costul „gratuit” al lui Polo reapare în actele de la Turfan ca impozit (*kupčir*) la care vistieria renunța; registrul UlReg07 dă numele celor care au dat caii; *šigüsü* devine dare și cuvânt împrumutat; în 1312 garnizoanele Yuan nu mai pot plăti stațiile; Kolb: plătitorii romani și câștigau, iar Hadrian a plafonat prețurile; IEA descrie singură un tipar de tip Jevons; tariful din Ohio ca alocare a costului disponibilității.
+- **Produse:** `plan.md`, `claims.csv` (53 de rânduri), `draft.md` v0.9.0 (2.997 de cuvinte, 20 de note, 42 de trimiteri), `qa.md`, `imagini.md`, `change-log.md`; registrul surselor, MASTER, MATRICE, acest fișier; RC-E2-01…06 și IN-E2-01…08 în fișierele de carte (ignorate de Git).
+- **Verificări:** factuală (F1–F18), anti-repetiție față de E1 (R1–R2), logică/dimensională (`qa.md` §5), editorială proprie. Linkuri testate (toate 200, CEDAR 401 pentru clientul automat). YAML valid. Auditul extern în context separat: neefectuat.
+- **Corecție la o notă anterioară:** `claims.csv` E1 nu conține ID-uri duplicate (74 de rânduri, verificat).
+- **Necomis:** tot dosarul E2 și actualizările de azi. Fără `git add`, commit, push sau publicare. Nicio imagine generată.
 
 ### 2026-12-12 · sesiunea principală · revizie punctuală E1 v0.9.1 → v0.9.2 (audit extern A1–A6)
 
