@@ -14,7 +14,7 @@ de **piață**, nu de entitate. Cele două skill-uri sunt independente: nu se
 importă cod unul din altul, nu se modifică unul pe altul.
 
 ```
-WEBP CONVERSION → SEAL → INVENTORY → QUERY SET → SESSION CONTEXT → REVIEW (0) → CAPTURE CLASSIFICATION → REVIEW (1)
+WEBP CONVERSION → SEAL → INVENTORY → [OCR LOCAL — opțional, în fundal] → QUERY SET → SESSION CONTEXT → REVIEW (0) → CAPTURE CLASSIFICATION → REVIEW (1)
   → OBSERVATION EXTRACTION → REVIEW (2) → ARTIFACTS → VALIDATION → FREEZE
   → CHECKSUMS → VERIFICATION → [GITHUB DRAFT RELEASE — opțional, dezactivat implicit]
 ```
@@ -173,6 +173,20 @@ Re-rularea pe un folder deja sigilat: dacă manifestul existent coincide → no-
 ### STEP 3 — INVENTORY
 `inventory_archive.mjs` — extrage o copie de inspecție din zip (nu din folder) în `evidence/work/mkt/<instance-slug>/extracted/`, dimensiuni imagine, duplicate byte-identice (marcate, nu șterse), skeleton `capture-classification.csv` cu Evidence ID și coloanele deterministe precompletate.
 
+### STEP 3b — OCR LOCAL (opțional, în fundal)
+```
+nohup node .claude/skills/mkt-evidence-package/scripts/ocr_local.mjs <config> \
+  > evidence/work/mkt/<instance-slug>/ocr.log 2>&1 &
+```
+Transcrie local (Ollama, `glm-ocr:q8_0`) textul fiecărei capturi sigilate în `evidence/work/mkt/<instance-slug>/ocr/<Evidence ID>.txt`: OCR pe captura întreagă + OCR separat pe panoul din dreapta (de la 58% din lățime), pentru că pe captura întreagă modelul sare peste coloana de surse. Scopul e economia de tokeni: la STEP 9, Claude citește transcrierea și deschide imaginea doar la nepotriviri, la text din imagini/carduri și pentru fiecare valoare verbatim pe care o trece în registru.
+
+- **Ajutor de lucru, nu dovadă.** Transcrierile nu intră în pachet și nu se citează. Valorile `observed_name`, `title_displayed`, `url_displayed`, `snippet_or_description_observed` rămân verbatim după imagine (§2.1). Scriptul corectează doar erorile OCR sistematice (ş/ţ → ș/ț, „Al” → „AI”) și le numără în antetul fiecărui fișier.
+- **Integritate.** Fiecare captură se re-hash-uiește și se compară cu `capture-manifest.json` înainte de OCR; o nepotrivire e eroare pe captura respectivă.
+- **Rulare lungă.** ~1 min/captură pe MacBook Air M3 8 GB (o rulare de ~400 de capturi ≈ 6–7 ore). Se pornește imediat după SEAL/INVENTORY, cu `nohup` (supraviețuiește închiderii terminalului), pe încărcător. Scriptul ține sistemul treaz cu `caffeinate -i -m -s -w <pid>`; pe baterie avertizează și se oprește curat sub 25% (`--min-battery`), cod de ieșire 3. **Capacul închis oprește rularea** indiferent de caffeinate. Ollama trebuie să ruleze (`ollama serve` / aplicația).
+- **Reluabil.** Re-rularea sare capturile cu `.txt` existent pentru același SHA-256 și model; erorile pe capturi se loghează și rularea continuă (cod 1). Sumar în `ocr/ocr-summary.json` + o intrare `ocr_local` în `processing-log.jsonl`.
+- Opțiuni: `--only E002,E005`, `--limit N`, `--model`, `--panel-from 0.58`, `--no-panel`, `--out <dir>`.
+- Validat pe PILOT-5 (10 capturi, toate suprafețele): 83/85 nume și URL-uri din registru regăsite; cele 2 lipsă erau text din miniaturi de imagine (`AI_IMAGE_TEXT`).
+
 ### STEP 4 — QUERY SET
 `build_query_set.mjs` — verifică SHA-256 al fișierului `.md` declarat, extrage tabelele de query-uri în `query-set.csv` (`query_set_id`, `query_id`, `query_exact`, `subgroup`, `class`, `layer`, `source_sha256`). Textul nu se normalizează. Lista `queries_executed` din config trebuie să fie un subset al setului.
 
@@ -232,6 +246,7 @@ toate maparea `REVIEW_REQUIRED` se arată userului. **Nu se trece la STEP 9 făr
 confirmarea explicită.** Corecțiile → înapoi la STEP 7.
 
 ### STEP 9 — OBSERVATION EXTRACTION (Claude)
+Dacă există transcrieri de la STEP 3b, pornește de la `ocr/<Evidence ID>.txt` și deschide captura cu `Read` pentru confirmarea valorilor verbatim, pentru text din imagini și pentru orice nepotrivire (ordine, poziție, bloc SERP). Fără transcrieri, deschide fiecare captură.
 Pentru fiecare execuție confirmată, completează `observation-staging.csv`
 (`references/observation-register-schema.md`):
 
@@ -318,6 +333,8 @@ Fiecare script scrie în `evidence/work/mkt/<instance-slug>/processing-log.jsonl
 - **2026-10-16** — AVL-200 2.0.0 (AVL200-REQ-041): STEP 1b nou, conversia PNG → WebP q80 înainte de sigilare (`convert_capture_folder.mjs`, care folosește `evidence-release/scripts/convert_to_webp.mjs`). Se sigilează folderul convertit; manifestul conversiei intră în pachet. Tiparele de timestamp din nume acceptă `.webp`. Rulările deja sigilate rămân pe PNG (`webp_conversion.enabled: false`).
 
 - **2026-10-14** — după pilotul 3 (MKT-RO-AIV-2026Q4-PILOT-3): numerotarea secțiunilor README e consecutivă (`build_readme.mjs`). Înainte, secțiunea opțională „Incidente și anomalii” omisă lăsa un gol (§9 → §11). În `build_register.mjs`, regula 4 de includere: `entity_kind_observed = UNCERTAIN` devine `EXCLUDE_UNCERTAIN` după decizia userului, ca la regula 2.
+
+- **2026-12-12** — STEP 3b opțional, OCR LOCAL (`ocr_local.mjs`, Ollama `glm-ocr:q8_0`, captură întreagă + panoul din dreapta, `caffeinate`, oprire pe baterie, reluabil), pentru reducerea consumului de tokeni la STEP 9. Testat pe 10 capturi PILOT-5 (83/85). Transcrierile sunt ajutor de lucru, nu dovezi.
 
 ## 8. Checklist final
 
