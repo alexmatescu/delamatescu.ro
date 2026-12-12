@@ -60,7 +60,7 @@ Două benzi paralele.
 - **Jos (contemporan):** orchestrator → subagent 1 / subagent 2 (în paralel) → instrument (căutare, document, mesaj) → rezultat; pe săgeți scrie „interpretează”, „transformă”, „execută”.
 - O bandă îngustă între cele două, cu cele patru operații ale textului: transport · interpretare · transformare · acțiune. Sus e marcată doar prima; jos, toate patru.
 - Între benzi, linii punctate doar între elementele cu funcție corespondentă: segmentare ↔ segmentare, nod pregătit ↔ instrument disponibil.
-- Pe banda de jos, o săgeată care se îngroașă de la stânga la dreapta, cu eticheta „aceeași amplificare pentru capacitate și pentru erori”; o casetă: „consimțământ/permisiuni înainte de execuție”.
+- Pe banda de jos, o săgeată care se îngroașă de la stânga la dreapta, cu eticheta „capacitate mai mare; erori care se pot propaga” (v0.9.2: textul nu mai spune că orice sistem amplifică erorile); o casetă: „consimțământ/permisiuni înainte de execuție”.
 
 Legendă obligatorie: „Analogie de funcție, nu de mecanism și nici descendență tehnică. Curierul predă mesajul; agentul îl poate transforma și poate executa operații.”
 

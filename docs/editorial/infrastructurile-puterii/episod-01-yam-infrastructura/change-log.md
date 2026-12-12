@@ -2,6 +2,53 @@
 
 Cea mai recentă intrare sus.
 
+## v0.9.2 · 2026-12-12 · revizie punctuală după auditul editorial extern al v0.9.1
+
+Baza: `draft.md` v0.9.1 cu cele două paragrafe rescrise de autor (viteza din S4, lanțul de agenți din S6), comise în f71dacd peste 2b2ff15. Intrarea: `E1-Yam-audit-si-prompt-Claude-Code.md` (audit extern, 12 decembrie 2026, verdict `NEEDS_REVISION` cu intervenții locale). Executată în sesiunea principală, fără subagenți și fără reluarea cercetării. Lungime (numărare automată, aceeași metodă pe ambele versiuni): 2.947 → 2.893 de cuvinte de proză (−54).
+
+**A1 · S6 · Cum au fost identificate cele 14 moduri de eșec** — acceptat integral.
+- **Modificarea:** fraza care lega cele 14 moduri de toate cele 1.600+ de execuții a fost înlocuită cu textul propus: 150 de execuții din cinci programe-cadru → 14 moduri în trei categorii; setul complet = 1.600+ execuții din șapte. Cele trei categorii păstrate ca exemple. „Medii de dezvoltare” → „programe-cadru”, termenul folosit deja în articol.
+- **Reverificare:** arXiv v3, abstract și versiunea HTML §3.1 („we first collect 150 traces from five MAS frameworks… six human experts”) și §3.4 (1.642 de trasee, șapte cadre). §1 spune „over 150”; articolul folosește 150, ca abstractul și §3.1.
+- **Registre:** C-E1-043 (corectat, localizator nou), S-024; bibliografia [17] menționează §3.1.
+
+**A2 · S2 · Tăblițele de la Persepolis** — acceptat integral.
+- **Modificarea:** „consemnează rații de drum pentru mesageri expres… inclusiv între” → „consemnează mai multe călătorii ale unor mesageri expres… între”.
+- **Reverificare:** abstractul Hyland pe Biblioiranica, recitit: vorbește de „multiple messengers’ journeys”, nu de rații. Rândul S-011 din registru afirma greșit „un mic dosar de rații de drum” și a fost corectat. Nu s-a căutat o sursă nouă.
+- **Registre:** C-E1-008, S-011.
+
+**A3 · Deschidere · Două etape ale călătoriei lui Carpini** — acceptat, implementat altfel decât textul propus (**decizie pentru Alex**).
+- **Constatare la reverificare:** v0.9.1 combina două pasaje. „Cai proaspeți de trei-patru ori pe zi” e în cap. IX (p. 8, drumul spre Batu, 26 februarie–4 aprilie). „Din zori până noaptea” și „as fast as the horses could trot… usually fresh horses during the day” sunt în cap. XIX (p. 18), pe ultima parte a drumului de la Batu la curtea lui Güyük, adică în segmentul pentru care Painter dă media (8 aprilie–22 iulie).
+- **Modificarea:** în loc să marchez trecerea de la cap. IX la segmentul lui Painter, am păstrat doar pasajul din p. 18, care aparține aceluiași segment ca media. Painter e numit, „potrivit lui Márton Vér”. Fără paranteze de lucru și fără elipsă. Bibliografia [4]: „p. 18 (cap. XIX)”.
+- **De ce:** citatul și cifra descriu astfel aceeași porțiune de drum, fără tranziție și fără a pune laolaltă două segmente.
+- **Reverificare:** transcrierea Rockhill pe Silk Road Seattle (cu paginile ediției marcate), cap. IX și XIX.
+- **Registre:** C-E1-070 (rescris), C-E1-026, S-036.
+
+**A4 · Deschidere, S3, S4 · Ce poate demonstra ștafeta** — acceptat.
+- Deschidere: „Viteza calului are o limită… Viteza unui mesaj poate trece de ea” → distincția propusă (schimbarea calului nu mărește viteza de galop; mesajul înaintează și în orele de odihnă). Eliminate „una dintre cele mai bine documentate” și „tot mai des întâlnită”. C-E1-078 (nou).
+- S3: „o stație = o zi” e atribuită descrierii lui Polo, nu prezentată ca regulă. C-E1-071.
+- S4: fraza îngroșată „Același drum…” → „O rețea de stații…”. Prima frază a paragrafului de viteze (rescrisă de autor în f71dacd: „În interiorul rețelei mongole, viteza deplasării varia considerabil, în funcție de împrejurări…”) → „Relatările despre Yam descriu ritmuri de deplasare foarte diferite.” (formularea auditului; **decizie pentru Alex**, fiindcă înlocuiește textul lui). 200–250 de mile atribuite ștafetei călare din relatarea lui Polo. „Caii erau, în linii mari, aceiași…” → factorii indicați de surse, cu precizarea că sursele nu izolează efectul fiecăruia. C-E1-025, C-E1-079 (nou).
+- S4: eliminate „Niciunul dintre acești oameni nu întrecea un cal…” și „orice călăreț singur”; paragraful se încheie la „zece zile de drum. [12]”. C-E1-072.
+- S4: exemplul întârzierii nu mai numără de două ori: „Dacă la fiecare schimb s-ar pierde, de pildă, un sfert de oră, patru schimburi ar adăuga o oră la drum.” Formula din schemă neschimbată. C-E1-073.
+- **Reverificare:** nu; s-au folosit localizatorii existenți (Vér pp. 45–46, Polo II.26), deja în registru.
+
+**A5 · S2, S6 · Limitele analogiei** — acceptat.
+- Augustus: „a prețuit un mesager care știa mai mult decât scrisoarea lui” → „Un asemenea mesager putea oferi lămuriri, nu doar o scrisoare”; în S6, „putea oferi asemenea lămuriri”, fără teorie a interpretării. C-E1-009, C-E1-075.
+- Cele patru operații: „În rețeaua Yam, ultimele trei se petreceau la capete” → „În cazul cel mai simplu, al unei scrisori duse prin stații, …”; „mesajul” → „scrisoarea”. C-E1-075.
+- Colaborarea secvențială și paralelă: păstrate cele două fraze ale autorului (f71dacd), care spun deja ce propune auditul, cu [13][14] adăugate. „Lanțul acesta amplifică puterea… Amplifică însă și erorile” → „Împărțirea sarcinii mărește ce poate face sistemul. Poate însă și propaga erorile…”. Observația despre greșeala care la capăt nu mai arată ca o greșeală, păstrată. C-E1-076.
+- Paragraful „Corespondența funcțională există…” e **păstrat**: e singura formulare concretă a corespondenței (fraza îngroșată e generală) și susține C-E1-044.
+- Tabel: „Decretul imperial, prin stații fixe” → „Rutele și stațiile organizate de administrație”; coloana AI → „Pașii pot fi stabiliți în cod sau aleși dinamic de model, în limitele instrumentelor disponibile [13][14]”. C-E1-039.
+- Eliminat „Al doilea rând contează cel mai mult”. Exemplul celor 50 de subagenți rămâne atribuit lui Anthropic, despre propriile versiuni timpurii. C-E1-045, C-E1-040.
+- MCP: formularea precizează că permisiunile și implementarea limitează operațiile efective; consimțământul cerut aplicației gazdă; „Aplicarea acestei reguli depinde de implementare”. C-E1-042, S-022 (pasaj reverificat).
+
+**A6 · Deschidere, S8, subsol · Claritate și stare editorială** — acceptat.
+- Fiziologia condensată într-o frază cu atribuire indirectă („Potrivit rezumatelor studiului lui Alberto Minetti…” [3][9]); precizarea din bibliografie despre accesul indirect, păstrată. C-E1-027 mutat la Deschidere; C-E1-069 marcat eliminat (rând păstrat).
+- S8: „gospodăriile obligate să le furnizeze” → „gospodăriile care trebuiau să asigure caii pentru stații. [12]”. C-E1-038: obligația rămâne în E1, analiza costului în E2. C-E1-054 (formularea finală actualizată).
+- Subsolul „Articol publicat de AI Visibility Lab…” e formula obligatorie din `publica-articol-lab` §6.1 (copiată exact în articolele Lab). **Păstrat** și semnalat în `qa.md`. Nu declară publicarea: frontmatter-ul are `status: "Draft"` și `date_published: null`. Data verificării din subsol a rămas 11 decembrie 2026, pentru că nu toate sursele au fost redeschise. Metodologia notează sursele redeschise la 12 decembrie: [4], [6], [15], [17].
+
+**Bibliografie [10], [11]:** linkurile Cambridge înlocuite cu varianta de rezumat (`www.cambridge.org/core/…/abs/…`), la care redirecționau; testate la 2026-12-12 (200).
+
+**Alte fișiere:** `imagini.md` 3b („aceeași amplificare pentru capacitate și pentru erori” → „capacitate mai mare; erori care se pot propaga”), `surse/registru-surse.md` (S-011, S-022, S-024, S-036), `qa.md`, `STATUS.md`, BL-016 în `docs/BACKLOG.md`. **Neatinse:** `audit-editorial.md` (v0.9.0), `plan.md`, `MASTER-SERIE.md`, `MATRICE-ANTI-REPETITII.md`, materialul de carte, E2–E5, blogul, site-ul.
+
 ## v0.9.1 · 2026-12-11 · RESUME (revizia după auditul editorial independent)
 
 Baza: `draft.md` v0.9.0 (commit 55cea5b) și `audit-editorial.md` (păstrat neschimbat, pentru trasabilitate). Lungime: 3.086 → **2.916** cuvinte de proză (aceeași metodă de numărare ca auditul; vezi `qa.md` §8).

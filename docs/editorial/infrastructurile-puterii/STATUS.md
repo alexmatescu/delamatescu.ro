@@ -2,23 +2,24 @@
 
 Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agentului `infrastructurile-puterii`. Se actualizează la finalul fiecărei sesiuni (în orice mod) și la orice schimbare de status, decizie sau configurație. Stadiul de mai jos se rescrie ca să reflecte realitatea. Jurnalul doar crește, cu cea mai recentă intrare sus.
 
-**Ultima actualizare:** 2026-12-11 · agentul `infrastructurile-puterii` · RESUME · E1 v0.9.1 predat pentru o nouă evaluare editorială
+**Ultima actualizare:** 2026-12-12 · sesiunea principală · revizie punctuală E1 v0.9.1 → v0.9.2 după auditul extern (A1–A6), predată lui Alex
 
 ---
 
 ## 1. Stadiul curent
 
-Seria e inițializată. Episodul 1 a fost revizuit după auditul editorial independent și e la **v0.9.1**. Episoadele 2–5 nu au început.
+Seria e inițializată. Episodul 1 e la **v0.9.2**: revizia punctuală după auditul editorial extern al v0.9.1 (A1–A6). Episoadele 2–5 nu au început.
 
 **E1, trei stări separate:**
-- **Draftul:** v0.9.1, `Draft`, `date_published: null`, nepublicat.
-- **QA intern:** `READY_FOR_EDITORIAL_REVIEW`. P1–P16 au fost tratate, iar cele trei verificări au fost reluate (`qa.md`).
-- **Verdictul editorial curent:** `NEEDS_REVISION`, dat pentru **v0.9.0** (`audit-editorial.md`, păstrat neschimbat). **v0.9.1 nu a fost încă reevaluată.**
-- **Aprobarea autorului:** nu există.
+- **Draftul:** v0.9.2, `Draft`, `date_published: null`, nepublicat; deciziile A3/A4/A5 aprobate de Alex (2026-12-12).
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW`. A1–A6 tratate, validările locale reluate (`qa.md` §13).
+- **Audit editorial extern:** v0.9.0 `NEEDS_REVISION` (`audit-editorial.md`, neschimbat); v0.9.1 (bază 2b2ff15) `NEEDS_REVISION` cu intervenții locale (`E1-Yam-audit-si-prompt-Claude-Code.md`, 12 decembrie 2026, comis în f71dacd). **v0.9.2 nu a fost reevaluată.**
+- **Aprobarea autorului:** nu există. Așteaptă deciziile din §3.
+- **Publicarea:** nu.
 
 | Episod | Cercetare | Registru afirmații | Draft | Verificare factuală | Audit logic | Audit editorial | Material reutilizabil | Ultima actualizare | Următoarea acțiune |
 |---|---|---|---|---|---|---|---|---|---|
-| E1 Infrastructura | DONE (+3 surse noi la RESUME) | DONE (72 de rânduri) | DONE · v0.9.1 | DONE (reluată la RESUME) | DONE (reluat) | v0.9.0: `NEEDS_REVISION`; v0.9.1: neevaluată | v0.9.0 (9 RC, 16 IN); neactualizat pentru v0.9.1 | 2026-12-11 | audit editorial nou, în context separat, pe v0.9.1 |
+| E1 Infrastructura | DONE (+3 surse noi la RESUME) | DONE (74 de rânduri) | DONE · v0.9.2 | DONE (pasajele A1–A6 redeschise 2026-12-12) | DONE (reluat) | v0.9.0 și v0.9.1: `NEEDS_REVISION`; v0.9.2: neevaluată | v0.9.0 (9 RC, 16 IN); neactualizat | 2026-12-12 | deciziile lui Alex (§3), apoi aprobarea |
 | E2 Economia | — | — | — | — | — | — | — | — | după aprobarea E1 (sau la cerere explicită) |
 | E3 Comunicația | — | — | — | — | — | — | — | — | după E2 |
 | E4 Reprezentarea | — | — | — | — | — | — | — | — | după E3 |
@@ -27,13 +28,13 @@ Seria e inițializată. Episodul 1 a fost revizuit după auditul editorial indep
 Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · `BLOCKED`. Statusul final al draftului folosește valorile din `qa.md` (`DRAFT`, `NEEDS_REVISION`, `READY_FOR_EDITORIAL_REVIEW`).
 
 **Probleme deschise pentru E1:**
-- Evaluarea editorială a v0.9.1 lipsește (agentul nu își poate audita propria revizie în context separat).
-- Lungimea: **2.916** cuvinte de proză, în intervalul brief-ului (2.400–3.000), ~0,5% peste ținta RESUME (2.700–2.900). S6 e cea mai lungă secțiune (698).
+- v0.9.2 nu are evaluare externă; revizia nu se auto-certifică.
+- Lungimea: 2.893 de cuvinte de proză (numărare automată; 2.947 pe baza f71dacd cu aceeași metodă). S6 rămâne cea mai lungă secțiune.
 - Imagini: nimic produs sau verificat pentru drepturi. Specificațiile 3a/3b sunt actualizate (`imagini.md`). Blochează publicarea, nu revizia.
-- Vér 2016: 11 din 46 de trimiteri (24%; 33% pe partea istorică, la pragul regulii). Pasajul lui Rubrouck rămâne cunoscut doar prin Vér/Painter. Minetti e cunoscut doar prin două rezumate (Vér, ORF).
+- Vér 2016: 12 din 52 de trimiteri (23%). Pasajul lui Rubrouck rămâne cunoscut doar prin Vér/Painter. Minetti e cunoscut doar prin două rezumate (Vér, ORF).
 - Surse inaccesibile: Encyclopaedia Iranica (nici prin Internet Archive), Britannica, *Comparativ*, Minetti/*Nature*, Allsen, Morgan (*The Mongols*). Juvaini/Boyle neconsultat (accesul legal la copiile online e nesigur).
 
-**Fișiere** (în `docs/editorial/infrastructurile-puterii/`). Versiunea v0.9.0 a fost comisă și împinsă în 55cea5b. Modificările v0.9.1 sunt **necomise**.
+**Fișiere** (în `docs/editorial/infrastructurile-puterii/`). v0.9.0: 55cea5b. v0.9.1: 2b2ff15. Corecturile autorului + auditul extern: f71dacd. v0.9.2: comisă la cererea lui Alex (2026-12-12).
 
 | Fișier | Stare |
 |---|---|
@@ -62,7 +63,7 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 
 ## 3. Decizii care așteaptă autorul
 
-- **E1, evaluare editorială nouă** pe v0.9.1 (în context separat), apoi aprobarea.
+- **E1 v0.9.2, trei decizii din revizie: aprobate de Alex la 2026-12-12** (detalii în `change-log.md` v0.9.2): (1) A3, Carpini citat numai din p. 18 (segmentul lui Painter), în loc de tranziția cap. IX → Painter propusă de audit; (2) A4, prima frază a paragrafului de viteze din S4, rescrisă de autor în f71dacd, înlocuită cu formularea auditului; (3) A5, paragraful „Corespondența funcțională există…” păstrat. Rămâne: evaluare externă a v0.9.2 sau aprobarea textului.
 - **Titlul blogului „Anatomia declinului” Ep. 3:** corpul a fost revizuit, dar titlul și subtitlul spun încă „…imperiul sfâșiat după Kublai Han”. E o neconcordanță reziduală cu corpul și cu E1. Decizia e a autorului.
 - **`seoTitle` E1:** decizia aprobată („De la rețeaua Yam la agenții AI: infrastructura puterii”) e aplicată în `qa.md` §12. Auditul a semnalat că varianta schimbă ideea titlului, iar Faza 4 a skill-ului cere un titlu scurtat. Dacă skill-ul o respinge la publicare, decizia revine autorului.
 - **Lungimea E1:** 2.916 cuvinte. Fie acceptată, fie se taie ~20–100 de cuvinte din S6 la auditul următor.
@@ -83,13 +84,21 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 
 Înregistrat în `docs/BACKLOG.md` ca **BL-016**.
 
-1. Audit editorial în context separat pe **v0.9.1** (agent critic independent), cu `audit-editorial.md` (v0.9.0) și `change-log.md` v0.9.1 ca intrare. Rezultatul se scrie într-un fișier nou, fără rescrierea auditului inițial.
-2. Dacă e nevoie, o revizie scurtă (`mod RESUME`).
+1. Alex decide dacă cere o evaluare externă a v0.9.2 (cele trei decizii din revizie sunt aprobate, v0.9.2 e comisă).
 3. Alex aprobă E1 → `publica-articol-lab` (cu fact-check-ul live final al C-E1-040…042 și CEDAR). Abia apoi, la cerere: `mod EPISODE 2`.
 
 ---
 
 ## Jurnal de activitate
+
+### 2026-12-12 · sesiunea principală · revizie punctuală E1 v0.9.1 → v0.9.2 (audit extern A1–A6)
+
+- **Intrare:** `E1-Yam-audit-si-prompt-Claude-Code.md` (audit extern țintit al v0.9.1, bază 2b2ff15, verdict `NEEDS_REVISION` cu intervenții locale). Commitul f71dacd, făcut la cererea lui Alex înainte de revizie, conține auditul și cele două paragrafe rescrise de autor.
+- **Fără** subagenți, INIT, reluarea cercetării sau un audit general. Rânduri consultate: doar cele vizate din `claims.csv` și registru.
+- **Reverificat la sursă:** arXiv 2503.13657v3 §3.1 (A1); abstractul Hyland (A2: fără rații de drum; rândul S-011 corectat); Carpini cap. IX și XIX (A3: v0.9.1 combina două segmente); MCP Security and Trust & Safety (A5); linkurile Cambridge [10], [11] (varianta de rezumat).
+- **Draft:** v0.9.2, toate cele șase puncte tratate (tabelul în `change-log.md`). `claims.csv`: 18 rânduri actualizate, 2 noi (C-E1-078, 079), C-E1-069 marcat eliminat. Registru: S-003, S-004 (URL), S-011, S-022, S-024, S-036.
+- **Actualizate:** `draft.md`, `claims.csv`, `surse/registru-surse.md`, `change-log.md`, `qa.md`, `imagini.md` (eticheta 3b), acest fișier, BL-016. **Neatinse:** `audit-editorial.md`, `plan.md`, MASTER, MATRICE, materialul de carte, E2–E5, blogul, site-ul.
+- **Ulterior:** Alex a aprobat cele trei decizii (A3, A4, A5) și a cerut commit și push. Fără deploy sau publicare. E2 nu a început; nicio imagine generată.
 
 ### 2026-12-11 · agentul `infrastructurile-puterii` · RESUME (E1 v0.9.0 → v0.9.1)
 

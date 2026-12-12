@@ -1,8 +1,8 @@
 # Episodul 1 — Raport QA
 
-**Draft verificat:** `draft.md` v0.9.1
-**Data verificării:** 2026-12-11
-**Verificator:** agentul `infrastructurile-puterii` (mod RESUME), rulat în sesiunea principală
+**Draft verificat:** `draft.md` v0.9.2 (revizie punctuală A1–A6; restul raportului descrie verificarea v0.9.1 din 2026-12-11, cu actualizările marcate „v0.9.2”)
+**Data verificării:** 2026-12-12 pentru A1–A6; 2026-12-11 pentru restul
+**Verificator:** sesiunea principală (Claude Code), fără subagenți, pe baza `E1-Yam-audit-si-prompt-Claude-Code.md`; v0.9.1: agentul `infrastructurile-puterii` (mod RESUME)
 **Versiunea anterioară a acestui raport** (v0.9.0, mod INIT) e păstrată în Git, în commitul 55cea5b.
 
 ---
@@ -11,9 +11,9 @@
 
 | Ce | Starea | Cine o stabilește |
 |---|---|---|
-| **Draftul** | `Draft` v0.9.1, `date_published: null`, nepublicat | agentul |
-| **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: toate problemele P1–P16 au fost tratate, iar cele trei verificări au fost reluate | agentul |
-| **Verdictul editorial curent** | `NEEDS_REVISION`, dat pentru **v0.9.0** de auditul independent (`audit-editorial.md`). **v0.9.1 nu a fost încă reevaluată.** Agentul nu își poate audita propria revizie în context separat. | un auditor independent, la cererea sesiunii principale |
+| **Draftul** | `Draft` v0.9.2, `date_published: null`, nepublicat | sesiunea principală |
+| **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: A1–A6 tratate (v0.9.2), P1–P16 tratate (v0.9.1); validările locale reluate (§13) | sesiunea principală |
+| **Audit editorial extern** | v0.9.0: `NEEDS_REVISION` (`audit-editorial.md`). v0.9.1: `NEEDS_REVISION` cu intervenții locale (`E1-Yam-audit-si-prompt-Claude-Code.md`, 12 decembrie 2026). **v0.9.2 nu a fost reevaluată**; revizia nu e un audit independent al ei însăși. | auditorul extern |
 | **Aprobarea autorului** | Nu există. `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
 
 ## 1. Rezumatul verificărilor
@@ -169,3 +169,21 @@ Lista completă, cu motivul pentru fiecare problemă, e în `change-log.md` (v0.
 - **`related_articles`:** blogul și LAB-15, ambele publicate și citate în text.
 - **`date_published: null`** până la publicare (§0.4).
 - **Fact-check-ul live final:** C-E1-040, 041, 042 (volatilitate HIGH) și CEDAR (401 la clientul automat).
+
+## 13. Revizia v0.9.2 (A1–A6), 2026-12-12
+
+**Validări locale:**
+- YAML frontmatter parsat (Ruby `YAML.safe_load`): OK, `version: 0.9.2`, `date_modified: 2026-12-12`, `last_reviewed` neschimbat (2026-12-11).
+- `claims.csv`: 74 de rânduri (72 + C-E1-078, C-E1-079), toate cu 19 coloane, ID-uri unice; terminații de linie LF, ca înainte.
+- Citări: 17 referințe bibliografice, toate folosite în corp, niciun număr fără intrare. Trimiteri în corp: 46 → 52 (noi: [13][14] în paragraful despre colaborarea secvențială/paralelă și în tabel, [9][12] la factorii vitezei, [12] în S8). Vér [9]: 11 → 12 din 52 (23%).
+- Linkuri interne: `/lab/articole/de-la-web-visibility-la-machine-accessibility` și `/blog/anatomia-declinului-ep-3-mongolii-si` există în sursă (`src/content/lab/articles/`, `src/data/blogger-posts.json`).
+- Text ↔ schemă ↔ `imagini.md`: formula din schemă neschimbată; eticheta 3b aliniată la „poate propaga erorile”; 3a neafectată.
+- `git diff --check`: curat.
+
+**Lungime:** 2.893 de cuvinte de proză după numărarea automată a sesiunii (aceeași numărare dă 2.947 pentru baza f71dacd; metoda nu e identică cu cea din §8, care dăduse 2.916 pentru v0.9.1). Diferența v0.9.2 − bază: −54. Pe secțiuni (numărare automată): Deschidere 514, S1 141, S2 278, S3 363, S4 400, S5 153, S6 734, S7 253, S8 99.
+
+**Surse redeschise la 2026-12-12 (doar pasajele vizate):** arXiv 2503.13657v3 (abstract, §1, §3.1, §3.4); Hyland, abstract Biblioiranica; Carpini, Rockhill cap. IX și XIX (transcriere Silk Road Seattle cu paginile ediției); MCP 2026-07-28, Security and Trust & Safety. **Nereverificate în această revizie:** Vér, Polo, Suetonius, Anthropic [13][14], Minetti/ORF; s-au folosit localizatorii din registru.
+
+**Subsolul „Articol publicat de AI Visibility Lab…”:** formula e obligatorie (`publica-articol-lab` §6.1, copiată exact în articolele Lab), deci a fost păstrată. Nu declară publicarea: `status: "Draft"`, `date_published: null`. Data din subsol rămâne 11 decembrie 2026 până la fact-check-ul live final de la publicare.
+
+**Rămân deschise:** imaginile și drepturile lor (nimic produs); fact-check-ul live final (C-E1-040…042, CEDAR); sursele inaccesibile din `STATUS.md`. [10] și [11]: linkurile `cambridge.org/core/…` redirecționau către varianta de rezumat `www.cambridge.org/core/…/abs/…`; în v0.9.2 bibliografia folosește direct varianta de rezumat, testată la 2026-12-12 (200, curl cu redirecționări).
