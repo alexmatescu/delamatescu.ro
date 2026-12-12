@@ -2,13 +2,19 @@
 
 Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agentului `infrastructurile-puterii`. Se actualizează la finalul fiecărei sesiuni (în orice mod) și la orice schimbare de status, decizie sau configurație. Stadiul de mai jos se rescrie ca să reflecte realitatea. Jurnalul doar crește, cu cea mai recentă intrare sus.
 
-**Ultima actualizare:** 2026-12-12 · agentul `infrastructurile-puterii` · mod EPISODE 2 (E2 v0.9.0 complet, predat; necomis)
+**Ultima actualizare:** 2026-12-12 · agentul `infrastructurile-puterii` · mod EPISODE 3 (E3 v0.9.0 complet, predat; necomis)
 
 ---
 
 ## 1. Stadiul curent
 
-Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.0**, scris la cererea explicită a lui Alex din 2026-12-12, înainte de aprobarea E1. Episoadele 3–5 nu au început.
+Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.0** (comis în aa0b6f8, neaprobat). Episodul 3 e la **v0.9.0**, scris la cererea explicită a lui Alex din 2026-12-12, înainte de aprobarea E1 și E2. Episoadele 4–5 nu au început.
+
+**E3, stări separate:**
+- **Draftul:** v0.9.0, `Draft`, `date_published: null`, nepublicat. Are 3.055 de cuvinte de proză (ținta e 2.300–3.000, deci ~2% peste, sub toleranța de 10%).
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-03-comunicatia/qa.md`).
+- **Audit editorial extern:** nu a avut loc.
+- **Aprobarea autorului:** nu există. **Dependență:** dacă E1 (definiția agentului) sau finalul E2 se schimbă la aprobare, anti-repetiția E3 trebuie reverificată.
 
 **E2, trei stări separate:**
 - **Draftul:** v0.9.0, `Draft`, `date_published: null`, nepublicat; 2.997 de cuvinte de proză (ținta 2.200–2.800, sub toleranța de 10%).
@@ -27,7 +33,7 @@ Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la 
 |---|---|---|---|---|---|---|---|---|---|
 | E1 Infrastructura | DONE (+3 surse noi la RESUME) | DONE (74 de rânduri) | DONE · v0.9.2 | DONE (pasajele A1–A6 redeschise 2026-12-12) | DONE (reluat) | v0.9.0 și v0.9.1: `NEEDS_REVISION`; v0.9.2: neevaluată | v0.9.0 (9 RC, 16 IN); neactualizat | 2026-12-12 | deciziile lui Alex (§3), apoi aprobarea |
 | E2 Economia | DONE (16 surse noi, S-038…S-053) | DONE (53 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 8 IN) | 2026-12-12 | audit extern (sesiunea principală) și deciziile din §3 |
-| E3 Comunicația | — | — | — | — | — | — | — | — | după E2 |
+| E3 Comunicația | DONE (19 surse noi, S-054…S-072) | DONE (78 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 12 IN) | 2026-12-12 | audit extern (sesiunea principală) și deciziile din §3 |
 | E4 Reprezentarea | — | — | — | — | — | — | — | — | după E3 |
 | E5 Autoritatea și acțiunea | — | — | — | — | — | — | — | — | după E4 |
 
@@ -45,10 +51,11 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 | Fișier | Stare |
 |---|---|
 | `STATUS.md` | Acest fișier |
-| `MASTER-SERIE.md` | Actualizat pentru E2 v0.9.0 (§3, §4b, §5, §6, §7, §9) |
-| `MATRICE-ANTI-REPETITII.md` | B, C, D (E1 v0.9.1) + B extins, E (consumat în E2), F (verificări pentru E3) |
-| `surse/registru-surse.md` | S-001…S-053 + încercările eșuate (inclusiv E2) |
-| `episod-02-economia/` | `plan.md`, `claims.csv` (53 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; **necomis** |
+| `MASTER-SERIE.md` | Actualizat pentru E3 v0.9.0 (§3, §4c, §5, §6, §7, §9) |
+| `MATRICE-ANTI-REPETITII.md` | B, C, D (E1 v0.9.1) + E, F (E2) + G (consumat în E3), H (verificări pentru E4) |
+| `surse/registru-surse.md` | S-001…S-072 + încercările eșuate (inclusiv E3) |
+| `episod-03-comunicatia/` | `plan.md`, `claims.csv` (78 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; **necomis** |
+| `episod-02-economia/` | `plan.md`, `claims.csv` (53 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; comis în aa0b6f8 |
 | `episod-01-yam-infrastructura/plan.md` | v0.9.1 |
 | `episod-01-yam-infrastructura/claims.csv` | 72 de rânduri, 19 coloane (C-E1-068…077 noi; rândurile eliminate păstrate cu decizia) |
 | `episod-01-yam-infrastructura/draft.md` | v0.9.1, frontmatter §0.3, `date_published: null` |
@@ -56,7 +63,7 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 | `episod-01-yam-infrastructura/imagini.md` | Specificații actualizate; nicio imagine |
 | `episod-01-yam-infrastructura/change-log.md` | v0.9.1 (P1–P16) peste v0.9.0 |
 | `episod-01-yam-infrastructura/audit-editorial.md` | Auditul pe v0.9.0, **neschimbat** |
-| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; completate pentru E2 (RC-E2-01…06, IN-E2-01…08); intrările E1 neactualizate pentru v0.9.1/v0.9.2 |
+| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; completate pentru E2 (RC-E2-01…06, IN-E2-01…08) și E3 (RC-E3-01…06, IN-E3-01…12); intrările E1 neactualizate pentru v0.9.1/v0.9.2 |
 
 ## 2. Configurare
 
@@ -69,6 +76,19 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 - **Publicarea** se face numai prin `publica-articol-lab`, după aprobarea autorului. Fără commit, push sau deploy din agent.
 
 ## 3. Decizii care așteaptă autorul
+
+**Deciziile lui Alex, 2026-12-12 (seara), pentru E2–E5. Se aplică în sesiunea următoare:**
+- **Formula deschiderilor: documentară.** E2 păstrează deschiderea cu registrul UlReg07 (decizie închisă). E3 trece la deschidere strict documentară: se scoate paragraful reconstruit (operatorul Chappe la lunetă) și se pornește direct de la procesul-verbal al Convenției din 30 august 1794. E4 și E5 deschid tot cu un document, „mai aproape de istorie”. E1 rămâne cum e (scenă reconstruită); diferența e asumată.
+- **Frauda Blanc:** în E3 se reduce la cât e nevoie pentru argument (operatorii transmit fără să înțeleagă, deci un semnal fals trece), iar cazul se dezvoltă în E5, ca precedent pentru prompt injection. Materialul scos din E3 trece în registrul E5 (matrice).
+- **Nivelurile lui Weaver** (tehnic → semantic → efect) devin cadrul explicit pentru E4 și E5, **cu condiția** să fie sănătos pentru serie: fără schemă forțată, fără să rescrie retroactiv E1–E2. Dacă la scrierea E4/E5 cadrul strică textul, se folosește doar ca diagnostic și se notează motivul aici.
+
+
+**E3 v0.9.0 (2026-12-12), trei decizii:**
+1. **Formula deschiderii.** E3 deschide hibrid: un paragraf de scenă reconstruită (operatorul Chappe, fără nume, vreme sau replici, marcat explicit), urmat imediat de procesul-verbal al Convenției din 30 aug. 1794 (Carnot, Condé, scrisoarea lui Chappe de la 18:30). Varianta e compatibilă cu oricare decizie pentru E2 (scenă din brief sau document). Dacă alegi deschiderea strict documentară pentru serie, paragraful reconstruit se poate scoate fără să se piardă nimic factual. Dacă alegi scena din brief, E3 e deja conform.
+2. **Frauda fraților Blanc** (~200 de cuvinte în S6) e cel mai puternic contraexemplu al episodului: un semnal fals trece prin turnuri tocmai pentru că operatorii nu înțeleg ce transmit. Atinge însă tema E5 (semnal injectat). Acum e păstrată integral, cu o singură frază de anunț spre E5. Alternativa e să fie redusă la două fraze și dezvoltată în E5 ca precedent pentru prompt injection.
+3. **Cele trei niveluri ale lui Weaver** (tehnic, semantic, al efectului) se suprapun peste E3 → E4 → E5. Deocamdată sunt folosite doar ca diagnostic în finalul E3. Alternativa e să devină cadrul explicit al seriei, numit în E4 și E5 (și, eventual, în finalul E5). Schimbă unghiul, nu teza.
+
+**Propunere pentru E2 (neaplicată):** niciuna obligatorie. Finalul E2 e compatibil cu deschiderea E3; formularea E2 („fără ca vreun om să-l traverseze”) nu e repetată în E3.
 
 **E2 v0.9.0 (2026-12-12), decizii:**
 1. ~~Tariful AEP Ohio ca exemplu contemporan~~ **Decis de Alex (2026-12-12): rămâne ca exemplu, cu observațiile documentate** (`qa.md` §3, „Observații AEP Ohio”).
@@ -97,6 +117,8 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 
 ## 4. Următorul pas recomandat
 
+**După E3 (2026-12-12):** sesiunea principală poate cere auditul editorial extern al `episod-03-comunicatia/draft.md` v0.9.0 (și al E2). Alex decide cele trei puncte E3 din §3 și punctul E2 deschis (formula deschiderii, legat de E3/1). Commitul dosarului E3 se face doar la cererea lui; fișierele de carte doar cu `git add -f`, la cerere separată. E4 (`mod EPISODE 4`) doar la cerere explicită; verificările pregătitoare sunt în matrice, secțiunea H.
+
 Înregistrat în `docs/BACKLOG.md` ca **BL-016** (E1). Pentru E2: sesiunea principală poate cere auditul editorial extern al `episod-02-economia/draft.md` v0.9.0; Alex decide punctele E2 din §3; commitul dosarului E2 doar la cererea lui (fișierele de carte doar cu `git add -f`, la cerere separată). E3 (`mod EPISODE 3`) doar la cerere explicită.
 
 1. Alex decide dacă cere o evaluare externă a v0.9.2 (cele trei decizii din revizie sunt aprobate, v0.9.2 e comisă).
@@ -105,6 +127,24 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 ---
 
 ## Jurnal de activitate
+
+### 2026-12-12 · agentul `infrastructurile-puterii` · EPISODE 3 (E3 v0.9.0)
+
+- **Realizat:**
+  - cercetare cu 19 surse noi (S-054…S-072), dintre care 18 citate;
+  - `claims.csv` cu 78 de rânduri;
+  - draft integral v0.9.0 (3.055 de cuvinte de proză, 21 de note, 77 de trimiteri);
+  - cele trei verificări, cu 17 corecturi factuale (F1–F17) și 4 anti-repetiție (R1–R4);
+  - `qa.md` (`READY_FOR_EDITORIAL_REVIEW` intern), `plan.md`, `imagini.md`, `change-log.md`;
+  - actualizate MASTER-SERIE (§4c), matricea (G, H), registrul surselor (secțiunea I) și fișierele de carte (RC-E3-01…06, IN-E3-01…12).
+- **Deschiderea:** hibridă (scenă reconstruită scurtă + procesul-verbal din 30 aug. 1794). Motivul e în §3/1.
+- **Incomplet:**
+  - audit editorial extern neefectuat;
+  - imagini neverificate pentru drepturi;
+  - Field 1994 (singura sinteză academică independentă căutată pentru Chappe) inaccesibil;
+  - detaliile fraudei Blanc provin dintr-o singură sursă detaliată (Du Camp 1867).
+- **E1 și E2:** neatinse.
+- **Git:** fără add, commit sau push.
 
 ### 2026-12-12 · agentul `infrastructurile-puterii` · EPISODE 2 (E2 v0.9.0)
 

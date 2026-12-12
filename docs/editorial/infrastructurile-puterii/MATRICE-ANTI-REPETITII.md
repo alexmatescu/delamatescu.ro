@@ -2,7 +2,7 @@
 
 Cine „deține” fiecare subiect și ce au voie să facă celelalte episoade. Se citește la începutul fiecărui episod, împreună cu drafturile anterioare. Se actualizează după fiecare episod, la secțiunea C.
 
-Ultima actualizare: 2026-12-12 (după E2 v0.9.0: secțiunile B, D și noile E, F). Anterior: 2026-12-11 (după E1 v0.9.1).
+Ultima actualizare: 2026-12-12 (după E3 v0.9.0: F marcată ca aplicată, noile G, H). Anterior: 2026-12-12 (după E2 v0.9.0: secțiunile B, D și noile E, F). Anterior: 2026-12-11 (după E1 v0.9.1).
 
 ---
 
@@ -95,7 +95,7 @@ Ultima actualizare: 2026-12-12 (după E2 v0.9.0: secțiunile B, D și noile E, F
 | Formula „Curierul pleacă. Costul rămâne.” (H2); cele patru tipuri de cost; cele trei roluri (beneficiar, plătitor, purtător de risc) | Structura E2 | E5 poate folosi „purtătorul de risc” în lanțul răspunderii, cu trimitere, fără a redefini rolurile |
 | Deschiderea cu un document real (rând de registru) și finalul „corpuri ținute gata” → „mesajul fără purtător” | Deschiderea și puntea E2 → E3 | E3 nu începe tot cu un document de arhivă citat rând cu rând; scena Chappe (brief) e potrivită |
 
-## F. Verificări pentru E3 (înainte de redactare)
+## F. Verificări pentru E3 (înainte de redactare) — aplicate la E3 v0.9.0
 
 - Puntea E2 → E3 a fixat întrebarea: „ce se schimbă când mesajul nu mai are nevoie de un purtător”. Deschiderea E3 (turnul Chappe, 1794) răspunde direct.
 - E2 a spus „Pentru cea mai mare parte a mesajelor din istorie… trebuia să miști un corp”. E3 trebuie să trateze precedentele de semnalizare (focuri, semnale optice) fără să contrazică formularea.
@@ -103,4 +103,36 @@ Ultima actualizare: 2026-12-12 (după E2 v0.9.0: secțiunile B, D și noile E, F
 - Pony Express: E2 a consumat economia; E3 îl poate folosi doar ca ultimă ștafetă, înlocuită de linia transcontinentală (USPS: sfârșit la 26 oct. 1861).
 - Cifrele PBS în dolari și Greeley (C-E2-052, `IDEI-NEUTILIZATE.md`) pot servi E3 doar după confirmare independentă.
 - Harris 2015 (separarea comunicării de transport la Ming/Yuan, IN-E1-04) și incidentul AWS 2025 rămân disponibile pentru E3.
+- **Aplicare (E3 v0.9.0):** deschiderea e hibridă (scenă Chappe reconstruită + procesul-verbal din 30 aug. 1794), nu un document citat rând cu rând. Precedentele (Polibiu, focurile incașe) sunt tratate ca excepții limitate, compatibile cu formularea E2. Tarifele și utilizarea cablului nu sunt reluate. Pony Express apare într-o frază. Cifrele PBS și Harris 2015 nu sunt folosite. AWS e folosit (disponibilitate).
 
+## G. Consumat în E3 (nu se reia, ci se trimite la E3)
+
+| Element | Cum a fost folosit în E3 | Ce pot face episoadele următoare |
+|---|---|---|
+| Aparatul Chappe (regulator, indicatori, lunete, manivelă); valabilitatea semnalului doar la verticală/orizontală | Scena și mecanismul | Doar link |
+| Operatorii care nu cunoșteau valoarea semnelor (Du Camp); semnalele de serviciu (Chappe 1840) | Axa episodului: transmitere fără înțelegere | E4 și E5 pot trimite la ea într-o frază, fără a o reexplica |
+| Convenția, 30 aug. 1794 (Condé, Nord-Libre, semnalul de recepție, curierul extraordinar); Le Quesnoy, 15 aug. 1794 | Deschiderea; S1 | Doar link |
+| Vocabularele Chappe (9.999 de cuvinte; 92×92 din 1796); René Chappe ascunde vocabularul (1830); traducătorii care suprimă cuvinte | Sensul stă în dicționar, la capete | **E4** poate relua *ideea* vocabularului ca alegere a ce primește un număr (puntea E3 → E4 o anunță), cu altă întrebare (ce se reprezintă), fără a reexplica mecanismul |
+| Chasqui (Cieza, Garcilaso), Qhapaq Ñan (UNESCO), fum și foc pentru răscoală | Mesajul care avea nevoie de un corp | **E4**: khipu e doar menționat în E3 (ca obiect transportat de chasqui), fără decodare; culorile după Garcilaso sunt neconsumate. Sistemul de alergători nu se reexplică. |
+| Polibiu 10.43–47 (codul convenit; alfabetul cu torțe) | Limita semnalului convenit | Doar link |
+| Morse 1837–1845; poștașii; Franța 1846–1855; sfârșitul Pony Express | Trecerea la telegraful electric | Doar link |
+| Cablul din 1858 („Send faster”, mesajul reginei, Whitehouse, sfârșitul disputat) și din 1866 (*Great Eastern*, două linii, 8 → 15–17 cuvinte/min, Clark) | Mecanism și performanță | Doar link |
+| Cele șase mărimi (latență, debit, disponibilitate, fiabilitate, reziliență, securitate) și tabelul calitativ | Viteza ≠ performanța completă | E5 poate folosi „securitatea” sau „fiabilitatea” cu trimitere, fără a redefini |
+| Nijmegen (oct. 1794): rețeaua e cât de rapidă e accesul la ea | Ultimul segment uman | Doar link |
+| Regimentele din 1858 (50.000–60.000 £) | Avantajul informațional | Doar link |
+| Frauda fraților Blanc (1834–1836), absolvirea, legea monopolului din 1837 | Contraexemplul: injectarea unui semnal fals într-un canal care nu înțelege | **E5** poate trimite la caz într-o frază, ca precedent pentru prompt injection. Legea din 1837 poate fi folosită ca *autorizare* (cine are dreptul să transmită semnale), fără a reconta frauda. |
+| MCP *Transports* (2026-07-28): transportul „nu definește ce înseamnă mesajele” | Paralela cu operatorii Chappe | E5 folosește alte pagini MCP (autorizare, consimțământ), nu pe aceasta |
+| AWS 19–20 oct. 2025 (DNS, DynamoDB) | Dependența de stratul de transmisie | Doar link |
+| Shannon 1948; Weaver 1949 (trei niveluri) | Diagnostic: nivelul tehnic e rezolvat, celelalte nu | **E4** e nivelul semantic, **E5** nivelul efectului. Ambele pot trimite la Weaver *fără a-l redefini*. Decizia autorului: dacă cadrul se numește explicit ca structură a seriei (STATUS §3). |
+| Cemri, fig. 3 (formatul numelui de utilizator) | Mesaj livrat, sens pierdut | E5 nu reia exemplul; poate folosi alte moduri de eșec din taxonomie |
+| Formula „Omul copiază o formă. Sensul ei stă în altă parte.”; „La capetele liniei, cineva tot trebuia să încalece.” | Metafora dominantă și cea secundară | Nu se reiau ca formulă |
+
+## H. Verificări pentru E4 (înainte de redactare)
+
+- Puntea E3 → E4 a fixat întrebarea: „ce anume alegem să punem în semnal și cât din realitate supraviețuiește acestei alegeri?”. Deschiderea E4 (khipu) trebuie să o preia fără a repeta vocabularul Chappe.
+- Khipu: E3 l-a menționat o dată, ca obiect purtat de chasqui (Garcilaso). E4 îl explică integral; nu reia sistemul de alergători.
+- Weaver: E3 a definit cele trei niveluri. E4 le poate invoca („nivelul semantic”) cu trimitere la E3, fără o nouă definiție.
+- Deschiderea E4 să fie diferită de E1 (întrebare + scenă), E2 (rând de registru) și E3 (scenă scurtă + proces-verbal). Opțiune: un obiect descris fizic (khipu), cu precizarea a ce nu se știe.
+- E4 nu reia MCP *Transports*, AWS, Cemri fig. 3. Pentru entity resolution, sursele sunt LAB-10, CS-001, LAB-22 (doar link și limitări).
+- UlReg07 (E2) poate servi E4 ca exemplu de reprezentare (vezi E).
+- Diversitatea surselor: E3 s-a sprijinit pe Du Camp pentru frauda Blanc (sursă unică detaliată); E4 nu are nevoie de el.

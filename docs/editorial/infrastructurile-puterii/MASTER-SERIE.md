@@ -34,7 +34,7 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 |---|---|---|---|
 | E1 | `episod-01-yam-infrastructura/` | 0.9.2 | QA intern `READY_FOR_EDITORIAL_REVIEW`; audit extern pe v0.9.1 `NEEDS_REVISION` (intervenții locale, tratate în v0.9.2); v0.9.2 neevaluată; neaprobat |
 | E2 | `episod-02-economia/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1 |
-| E3 | `episod-03-comunicatia/` (de creat) | — | — |
+| E3 | `episod-03-comunicatia/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1 și E2 |
 | E4 | `episod-04-reprezentarea/` (de creat) | — | — |
 | E5 | `episod-05-autorizarea/` (de creat) | — | — |
 
@@ -58,13 +58,36 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - **Fără** fraze îngroșate la H2 (opțional în serie).
 - **Exemple consumate:** `MATRICE-ANTI-REPETITII.md`, secțiunea E.
 
+## 4c. Ce a stabilit E3 (nu se reia)
+
+- **Teza locală, ajustată după cercetare:** când mesajul se desparte de purtător, se despart și transmiterea și înțelegerea. Rețeaua de semnal poate funcționa fără să știe ce transmite (rapidă, discretă, dar oarbă la semnalele false). „Rapid” ascunde șase mărimi distincte. Rețeaua e cât de rapidă e accesul la ea; capetele au rămas mult timp ale unui om.
+- **Slug propus:** `mesajul-fara-mesager-informatia-care-calatoreste-singura` (liber).
+- **Contribuții distincte:**
+  - operatorii Chappe care nu cunoșteau valoarea semnelor (Du Camp) și sensul închis în vocabular (René Chappe, 1830);
+  - procesul-verbal din 30 aug. 1794 (Condé, semnalul de recepție, curierul extraordinar);
+  - latența vs. debitul din surse primare (Abraham Chappe; Clark 1866);
+  - Nijmegen și poștașii lui Morse (ultimul segment uman);
+  - frauda fraților Blanc ca injectare într-un canal care nu înțelege, absolvirea și legea din 1837;
+  - Polibiu și limita codului convenit;
+  - MCP *Transports*: transportul „nu definește ce înseamnă mesajele”;
+  - AWS 2025 ca dependență de stratul de adresare;
+  - Shannon și Weaver (trei niveluri: tehnic, semantic, al efectului);
+  - Cemri fig. 3 (mesaj livrat, sens pierdut).
+- **Descoperire de arhitectură:** cele trei niveluri ale lui Weaver se suprapun peste arcul E3 (tehnic) → E4 (semantic) → E5 (efect). E3 le folosește doar ca diagnostic. Dacă devin cadru explicit al seriei e o decizie a autorului (STATUS §3).
+- **Formule de deschidere și închidere folosite:** deschidere hibridă (scenă reconstruită scurtă, marcată, urmată de procesul-verbal citat); închidere cu întrebarea E4 („ce anume alegem să punem în semnal…?”) și anunțul *Când realitatea devine date* „(în pregătire)”. Episoadele următoare nu reiau „Omul copiază o formă. Sensul ei stă în altă parte.” și nici „La capetele liniei, cineva tot trebuia să încalece.”
+- **Metafore:** dominantă, operatorul care copiază o formă fără sens; secundare, capetele liniei și vocabularul ca loc al sensului.
+- **Fără** fraze îngroșate la H2; termenii îngroșați din S3 și S5 sunt definiții.
+- **Exemple consumate:** `MATRICE-ANTI-REPETITII.md`, secțiunea G.
+
 ## 5. Legături viitoare deja pregătite
 
 - E1 → E2: „cine ține caii pregătiți / cine plătește viteza” (finalul E1, cu E2 anunțat ca *Prețul vitezei* „(în pregătire)”).
 - E1 → E5: paiza menționată într-o frază (fără anunț); mesagerul care poate fi întrebat; operația de „acțiune”; consimțământul MCP; un singur anunț explicit al E5, în S6.
 - E2 → E3: finalul E2 pune întrebarea E3 („ce se schimbă când mesajul nu mai are nevoie de un purtător”) și anunță *Mesajul fără mesager* „(în pregătire)”. E2 a consumat doar tarifele cablului (1866–1884) și gradul de utilizare din 1867; mecanismul, 1858 vs. 1866 și efectele sunt ale E3.
 - E2 → E5: „purtătorul de risc” (rolul) poate fi folosit în lanțul răspunderii, cu trimitere; scutirile religioase și cotele pe rang pot reveni ca privilegiu de acces.
-- E1 → E3: niciuna explicită. Operația de „transport” (vs. interpretare) e punctul de plecare natural. Alergătorii pe jos ai lui Polo au fost consumați în E1. Incidentul AWS 2025 a fost scos din E1 și e disponibil.
+- E3 → E4: finalul E3 pune întrebarea E4 și anunță *Când realitatea devine date* „(în pregătire)”. Khipu e doar menționat (Garcilaso); vocabularul Chappe pregătește ideea că cineva alege ce primește un număr; Weaver a definit nivelul semantic.
+- E3 → E5: frauda Blanc anunță, într-o frază, problema semnalului introdus din afară care ajunge la un sistem care acționează; legea din 1837 (cine are voie să transmită semnale) e disponibilă ca autorizare.
+- E1 → E3 (realizat): E3 trimite la operația de „transport” vs. „interpretare” din E1 („În termenii primului episod al seriei”). Înainte de E3: niciuna explicită. Operația de „transport” (vs. interpretare) e punctul de plecare natural. Alergătorii pe jos ai lui Polo au fost consumați în E1. Incidentul AWS 2025 a fost scos din E1 și e disponibil.
 
 ## 6. Afirmații controversate și premise de risc (pentru toată seria)
 
@@ -77,6 +100,7 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - **Energie (E2):** IEA aprilie 2026 (~485 TWh în 2025, ~950 TWh în 2030, toate centrele de date) rămâne ediția curentă la 2026-12-12; WEO 2026 (19 nov. 2026) nu o actualizează. E2 o folosește cu anul de referință și trimite la LAB-24. Se reverifică la publicare.
 - **Compensarea prin impozit (E2):** lectura formulei *kupčir* e a lui Matsui, adoptată de Vér; Clark o citise altfel. E2 o atribuie și restrânge generalizarea la actele citate.
 - **Cifrele cablului (E2):** tarifele PBS în dolari nu se potrivesc exact cu lirele (Glover, *Scientific American*); E2 folosește lirele.
+- **Telegraful (E3):** sfârșitul cablului din 1858 e disputat (Bright: 20 oct.; IEEE: până la 18 sept.); E3 le redă pe amândouă. Cifrele lui Abraham Chappe sunt ale unei surse polemice; cele ale lui Du Camp (frauda Blanc, 44.400 de mișcări) provin dintr-o sursă jurnalistică unică, atribuite. Amenda din 1837 diferă între surse (nefolosită).
 - **Răspundere (E5):** delegarea execuției nu transferă răspunderea. Se separă capacitate, autorizare, execuție, control, responsabilitate organizațională și răspundere juridică.
 - **Dependență de o singură sinteză:** în E2 v0.9.0, Vér susține 9 din 42 de trimiteri (21%; 35% pe partea istorică, ușor peste prag). În E1 v0.9.1, Vér 2016 susține 11 din 46 de trimiteri (24%; 33% pe partea istorică), după adăugarea surselor primare directe (Xenofon, Carpini) și a rezumatului ORF despre Minetti. Seria ar trebui să-și diversifice sursele istorice mongole (Allsen, Morgan, Atwood) în E5.
 - **Vitezele:** Carpini și Rubrouck *foloseau* rețeaua; nu sunt exemple de deplasare fără infrastructură. Vér îl redă pe Morgan cu 200–300 de mile pentru Polo; textul lui Polo spune 200–250.
@@ -93,7 +117,7 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 | LAB-10 Entitate / porumb | /lab/articole/ce-este-entitate-ai-studiu-de-caz | E4 | — |
 | CS-001 Tabula Rasa; LAB-22 | /lab/studii-de-caz/tabula-rasa-entity-resolution-studiu-de-caz | E4 | — |
 | LAB-14 Anthropic oglindă | /lab/articole/ai-oglinda-amplificator-intentie-context-anthropic | E5 | — |
-| LAB-16 Public ≠ accesibil | /lab/articole/public-nu-inseamna-accesibil-de-ce-fiecare-ai-vede-un-internet-diferit | E4 | — |
+| LAB-16 Public ≠ accesibil | /lab/articole/public-nu-inseamna-accesibil-de-ce-fiecare-ai-vede-un-internet-diferit | E3 (link în S7, singurul `related_articles`), E4 | Trimitere într-o frază; E3 nu reia analiza accesului diferit |
 | LAB-01 Istoria căutării | /lab/articole/istoria-cautarii-internet-evolutia-seo | E4 | — |
 
 ## 8. Schimbări aprobate de autor
@@ -105,3 +129,4 @@ Decizii aprobate de autor la 2026-12-11 (detaliile în `STATUS.md` §3): materia
 - `REUTILIZARE-CARTE.md` și `IDEI-NEUTILIZATE.md` sunt inițializate și completate pentru E1. Ambele sunt ignorate de Git; se comit numai la cererea explicită a autorului, cu `git add -f`.
 - Starea: completate pentru E1 v0.9.0 (9 intrări RC, 16 idei). Niciun element nu e `USED_IN_BOOK`. **Neactualizate pentru v0.9.1** (nu s-au atins în sesiunea RESUME): trimiterile la claim_id-uri eliminate (de ex. C-E1-038, 052, 053) pot fi învechite; materialul scos din articol (Sagalassos, „nu-l costă nimic”, AWS) e disponibil pentru carte.
 - **E2 (2026-12-12):** RC-E2-01…06 și IN-E2-01…08 adăugate; IN-E1-03, IN-E1-11 și IN-E1-14 marcate ca folosite în E2. Starea materialului E1 rămâne cea de mai sus (neactualizat pentru v0.9.1/v0.9.2).
+- **E3 (2026-12-12):** RC-E3-01…06 și IN-E3-01…12 adăugate. Niciun element `USED_IN_BOOK`.
