@@ -47,6 +47,8 @@ Baza: `draft.md` v0.9.1 cu cele două paragrafe rescrise de autor (viteza din S4
 
 **Bibliografie [10], [11]:** linkurile Cambridge înlocuite cu varianta de rezumat (`www.cambridge.org/core/…/abs/…`), la care redirecționau; testate la 2026-12-12 (200).
 
+**Aprobare:** Alex a aprobat la 2026-12-12 cele trei decizii marcate (A3 Carpini din p. 18; A4 prima frază din S4; A5 paragraful păstrat).
+
 **Alte fișiere:** `imagini.md` 3b („aceeași amplificare pentru capacitate și pentru erori” → „capacitate mai mare; erori care se pot propaga”), `surse/registru-surse.md` (S-011, S-022, S-024, S-036), `qa.md`, `STATUS.md`, BL-016 în `docs/BACKLOG.md`. **Neatinse:** `audit-editorial.md` (v0.9.0), `plan.md`, `MASTER-SERIE.md`, `MATRICE-ANTI-REPETITII.md`, materialul de carte, E2–E5, blogul, site-ul.
 
 ## v0.9.1 · 2026-12-11 · RESUME (revizia după auditul editorial independent)
