@@ -1,7 +1,7 @@
 # Episodul 3 — Raport QA
 
-**Draft verificat:** `draft.md` v0.9.0
-**Data verificării:** 2026-12-12
+**Draft verificat:** `draft.md` v0.9.1 (revizie punctuală peste v0.9.0; restul raportului e al v0.9.0, cu modificările din §15)
+**Data verificării:** 2026-12-12 (v0.9.0); 2026-12-12 seara (v0.9.1)
 **Verificator:** agentul `infrastructurile-puterii` (mod EPISODE 3), fără subagenți. Auditul editorial în context separat **nu a avut loc**: agentul nu poate lansa alt agent, iar auditul îl cere sesiunea principală, după predare.
 
 ---
@@ -10,7 +10,7 @@
 
 | Ce | Starea | Cine o stabilește |
 |---|---|---|
-| **Draftul** | `Draft` v0.9.0, `date_published: null`, nepublicat | agentul |
+| **Draftul** | `Draft` v0.9.1, `date_published: null`, nepublicat | agentul |
 | **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: cele trei verificări sunt făcute, corecturile aplicate (`change-log.md` A–C) și validările locale trecute (§13) | agentul |
 | **Audit editorial extern** | Nu a avut loc. QA-ul intern nu e un audit independent. | sesiunea principală / auditorul extern |
 | **Dependențe** | E1 (v0.9.2) și E2 (v0.9.0) nu sunt aprobate. Dacă finalul E2 sau definiția agentului din E1 se schimbă, anti-repetiția E3 trebuie reverificată (§9). | Alex |
@@ -200,7 +200,7 @@ Drepturile nu sunt verificate pentru niciuna.
 
 | # | Criteriu | Stare |
 |---|---|---|
-| 1 | Scenă vie, credibilă, neprezentată fals | PASS (reconstruită, marcată, ancorată într-un document) |
+| 1 | Scenă vie, credibilă, neprezentată fals | PASS (v0.9.1: deschidere strict documentară, procesul-verbal din 30 aug. 1794; fără reconstrucție) |
 | 2 | Întrebarea și diferențiatorul episodului | PASS |
 | 3 | Mecanism istoric concret | PASS (aparat, vocabulare, doi oameni pe post, registre, traducere la capete; cablu, debit, condensatoare) |
 | 4 | Contraexemplu / nuanță | PASS (frauda Blanc; Nijmegen; „Send faster”; traducătorii care taie; capetele liniei) |
@@ -213,3 +213,33 @@ Drepturile nu sunt verificate pentru niciuna.
 | 11 | Propuneri de imagini cu verificarea iconografiei marcată | PASS |
 | 12 | MASTER-SERIE și STATUS actualizate | PASS |
 | 13 | Fără mențiunea cărții, fără CTA; delegarea nu transferă răspunderea | PASS (textul nu discută răspunderea; o lasă pentru E5) |
+
+## 15. Revizia v0.9.1 (2026-12-12, seara)
+
+Aplică deciziile lui Alex din `STATUS.md` §3 (detaliile în `change-log.md` v0.9.1).
+
+| Verificare | Rezultat |
+|---|---|
+| Factuală | PASS. Singura afirmație nouă de formă („Carnot a urcat la tribună”) a fost reverificată în procesul-verbal: „Carnot monte à la tribune” (p. 111). Descrierea aparatului mutată în S1 folosește aceleași surse (C-E3-001…004). Formularea despre frauda Blanc e acum mai exactă: semnul nu era „fals” ca informație, ci străin depeșei (C-E3-060). |
+| Logică | PASS. Argumentul „operatorii nu înțeleg, deci nu pot deosebi un semn străin” e intact. Puntea spre E5 e păstrată, fără mecanismul prompt injection. |
+| Anti-repetiție | PASS. Absolvirea, legea din 1837, codul obiectelor, cele 121 de treceri și turnul Saint-Michel nu mai apar în E3. Sunt rezervate pentru E5 (MATRICE §G2). Deschiderea E3 nu mai seamănă cu formula E1 (scena reconstruită). Rămâne o apropiere de formula E2 (document la deschidere), asumată prin decizia lui Alex: E2 citează un rând de registru, E3 un proces-verbal de ședință. |
+| Editorială proprie | Deschiderea e mai scurtă (176 de cuvinte față de ~300) și intră direct în eveniment. Riscul este că primul contact cu aparatul vine abia în S1. L-am compensat cu paragraful mutat acolo. S6 e acum una dintre secțiunile scurte (290 de cuvinte). |
+| Lungime | **2.871 de cuvinte de proză**, în intervalul 2.300–3.000 (vezi tabelul de mai jos). Tăieturile propuse în §8 nu mai sunt necesare. |
+| Citări | 21 de note, toate folosite; 75 de trimiteri. Du Camp: 12/75 (16%). |
+| YAML | Valid (`version: 0.9.1`, `date_published: null`). |
+| Audit editorial extern | Tot neefectuat. |
+| Status intern | `READY_FOR_EDITORIAL_REVIEW` (neschimbat; neaprobat, nepublicat). |
+
+| Secțiune (v0.9.1) | Cuvinte |
+|---|---|
+| Deschidere | 176 |
+| S1 | 331 |
+| S2 | 406 |
+| S3 | 306 |
+| S4 | 399 |
+| S5 | 270 |
+| S6 | 290 |
+| S7 | 338 |
+| S8 | 355 |
+
+Metoda de numărare e aceeași ca la E4: scriptul exclude frontmatter-ul, tabelele, nota în italic și secțiunea „Surse și metodologie”. Pe v0.9.0 dă 3.047, față de 3.055 raportat anterior.

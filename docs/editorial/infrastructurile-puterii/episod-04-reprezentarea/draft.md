@@ -1,0 +1,184 @@
+---
+title: "Când realitatea devine date: de la nodurile incașilor la reprezentările inteligenței artificiale"
+subtitle: "Infrastructurile puterii, episodul 4 din 5"
+description: "Ce păstrează și ce pierde o înregistrare: de la sforile cu noduri ale incașilor și cartelele din 1890 la felul în care AI stabilește despre cine vorbește."
+document_type: "article"
+version: "0.9.0"
+status: "Draft"
+author: "Alex Matescu"
+author_url: "https://delamatescu.ro/despre"
+organization: "AI Visibility Lab"
+organization_url: "https://delamatescu.ro/lab"
+
+date_created: "2026-12-12"
+date_published: null
+date_modified: "2026-12-12"
+last_reviewed: "2026-12-12"
+
+language: "ro-RO"
+canonical: "https://delamatescu.ro/lab/articole/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai"
+
+category: "AI Ecosystem"
+article_type: "Analiză"
+purpose: "Al patrulea episod al seriei „Infrastructurile puterii”: analiză editorială despre transformarea realității în înregistrări prelucrabile, de la khipu-urile incașe și recensământul american din 1890 la bazele de date și la felul în care sistemele AI asociază informații cu entități. Distinge sursa, recuperarea, asocierea și interpretarea ca locuri diferite de eroare. Nu este un experiment nou al AI Visibility Lab, nu descrie mecanisme interne nepublice ale furnizorilor și nu susține că khipu sau cartelele perforate sunt strămoși tehnici ai sistemelor AI."
+
+audience:
+  - "cititori interesați de istoria înregistrării informației și de AI"
+  - "profesioniști care lucrează cu date, identitate digitală și sisteme AI"
+keywords:
+  - "khipu"
+  - "quipu"
+  - "Herman Hollerith"
+  - "recensământul din 1890"
+  - "cartele perforate"
+  - "reprezentarea datelor"
+  - "entity resolution"
+  - "identitate digitală"
+  - "Warren Weaver"
+  - "agenți AI"
+related_topics:
+  - "istoria înregistrării informației"
+  - "date și realitate"
+  - "identificarea entităților de către sistemele AI"
+related_articles:
+  - title: "Ce este o entitate pentru AI și motoarele de căutare. Studiu de caz: de ce internetul mă asociază cu porumbul"
+    url: "https://delamatescu.ro/lab/articole/ce-este-entitate-ai-studiu-de-caz"
+  - title: "Când internetul nu știe cine ești: un studiu longitudinal despre identitate în Search și AI Search"
+    url: "https://delamatescu.ro/lab/studii-de-caz/tabula-rasa-entity-resolution-studiu-de-caz"
+  - title: "Când internetul încearcă să afle cine ești: ce arată a patra măsurare Tabula Rasa"
+    url: "https://delamatescu.ro/lab/articole/tabula-rasa-f3-cand-internetul-incearca-sa-afle-cine-esti"
+version_history:
+  - version: "0.9.0"
+    date: "2026-12-12"
+    status: "Draft"
+    change: "Prima versiune completă, cu registru de afirmații și verificare factuală internă."
+---
+
+*Documentare încheiată la 12 decembrie 2026. Analiză editorială bazată pe cronici, documente ale recensământului american, colecții muzeale, cercetare academică și studiile de caz publicate de AI Visibility Lab; nu este un experiment nou al Lab-ului.*
+
+În Peru, spre sfârșitul secolului al XVI-lea, un funcționar al coroanei spaniole putea fi tras la socoteală cu sfori. Iezuitul José de Acosta descrie procedura într-o carte tipărită la Sevilla în 1590. După doi-trei ani de mandat, un *corregidor* era supus unei cercetări a purtării sale în funcție, numită *residencia*. Atunci, indienii veneau „cu socotelile lor mărunte și verificate”: „în cutare sat i-au dat șase ouă și nu le-a plătit, în cutare casă o găină, dincolo doi snopi de iarbă pentru cai, și n-a plătit decât atâția bani și a rămas dator cu atâția”. Dovada se făcea pe loc, cu „o mulțime de noduri și mănunchiuri de sfori”, pe care le dădeau „drept martori și scriere sigură”. [1]
+
+Câteva rânduri mai jos, Acosta notează altceva. Văzuse „un mănunchi din aceste fire” în care o femeie „purta scrisă o mărturisire generală a întregii sale vieți” și se spovedea după ele „cum aș fi făcut-o eu după o hârtie scrisă”. A întrebat-o despre câteva firicele care i se păreau puțin diferite. Erau, i-a spus ea, împrejurări pe care păcatul le cerea ca să fie mărturisit întreg. [1]
+
+Preotul vedea sforile, dar nu le putea citi. Femeia le citea. Între cei doi stă întrebarea acestui episod: cât din realitate intră într-o înregistrare și cine mai poate scoate ce a intrat.
+
+## Sfori în care stă o parte dintr-un imperiu
+
+Obiectul pe care îl descrie Acosta se numește *khipu*, „nod” în limba quechua. Are un șnur principal de care atârnă șnururi mai subțiri, iar de acestea pot atârna altele, pe mai multe niveluri. Aproape fiecare trăsătură poate purta informație: tipul, poziția și sensul de răsucire al nodurilor, grosimea, culoarea și materialul firelor (bumbac, păr de cămilide și altele), felul în care un șnur e prins de altul. [2] Tradiția e mai veche decât Imperiul Inca: incașii au preluat-o, cel mai probabil, de la civilizația Wari și au standardizat-o. [2]
+
+Partea care se poate citi astăzi este cea numerică. Pe khipu-urile incașe, poziția unui nod pe șnur indică o putere a lui zece: unitățile stau cel mai jos, deasupra lor zecile, apoi sutele. Unu se face cu un nod în formă de opt, doi până la nouă cu noduri lungi. [2] Că nodurile sunt cifre într-un sistem zecimal se știe de la începutul secolului XX, din lucrările lui Leland Locke. [3] Unele khipu-uri adună: un khipu incomplet din colecția Dumbarton Oaks, cu 438 de șnururi, e organizat în grupuri de câte zece plus unul, în care al unsprezecelea șnur, îndreptat în sus, rezumă grupul. [2]
+
+Cronicarii spun cam aceleași lucruri despre folosire. Inca Garcilaso de la Vega, care a scris la decenii după cucerire, din Spania, descrie un recensământ pe vârste: pe primul șnur bărbații de șaizeci de ani și peste, pe al doilea cei de cincizeci, și tot așa până la copiii de țâță, apoi femeile în aceeași ordine. Culoarea arăta despre ce era vorba: galbenul însemna aur, albul argint, roșul oameni de război. [4] Înregistrările le țineau specialiști numiți *khipukamayuq*. Garcilaso susține că în fiecare sat erau cel puțin patru, chiar dacă unul ar fi fost de ajuns, ca să se verifice unul pe altul. [4] Antropologul Gary Urton a găsit perechi și triplete de khipu-uri cu aproape aceleași valori numerice, ceea ce s-ar potrivi cu o asemenea practică a dublurilor. [3]
+
+## Sfoara a rămas, cititorul nu
+
+Cei doi cronicari nu sunt de acord asupra lucrului esențial. Acosta crede că, așa cum din douăzeci și patru de litere se fac nenumărate cuvinte, din noduri și culori se scot „nenumărate semnificații”. [1] Garcilaso spune opusul: nodurile exprimau doar numere, nu cuvinte, iar istoria, solii și discursurile se păstrau în memoria khipukamayuq-ilor, prin fraze scurte învățate pe de rost și transmise mai departe. [4]
+
+Cercetarea modernă nu a închis disputa. Expoziția „Written in Knots” de la Dumbarton Oaks (2019) rezumă stadiul: cronicarii atestă khipu-uri cu conținut narativ (legi, istorie, poezie), dar caracteristicile lor nu au fost încă identificate. [2] Urton scria în 2005 că nu se știe ce sens aveau culorile, materialele sau sensul de răsucire, nici luate separat, nici în combinație. [3]
+
+Există câteva excepții, toate parțiale. Într-un studiu anunțat în 2017 și publicat în 2018, Urton și studentul său Manuel Medrano au pus șase khipu-uri din valea Santa, pe coasta Peruului, alături de un recensământ spaniol din 1670, cu circa 132 de tributari. Benzile de culoare par să corespundă persoanelor, iar felul în care sunt prinse șnururile, celor două jumătăți în care era împărțită comunitatea. [2][5] Potrivit expoziției, e singurul caz cunoscut în care același conținut există și pe sfori, și în scris alfabetic. [2] Un preprint din 2026 a reprodus tiparul pornind de la aceleași transcrieri, dar precizează că nu e o confirmare independentă. [6]
+
+Ce s-a pierdut nu sunt sforile. Sute de khipu-uri se află astăzi în muzee. [5] S-a pierdut convenția, adică regula după care un om instruit știa ce înseamnă o culoare pe un anumit tip de khipu, într-un anumit sat, într-un anumit an. Biserica a contribuit și ea: al treilea Conciliu de la Lima (1583) a cerut distrugerea khipu-urilor socotite idolatre, încurajând în același timp folosirea lor pentru spovedanie și catehism. [2] Mărturisirea văzută de Acosta ține de a doua folosire.
+
+În termenii folosiți de Warren Weaver în 1949, la care s-a oprit episodul anterior, problema khipu nu mai e una tehnică. Sforile au ajuns până la noi întregi. Problema e semantică: între ce a vrut să spună cel care a făcut nodurile și ce putem înțelege noi stă o convenție dispărută. [7]
+
+## Recensământul care nu mai încăpea în mâinile oamenilor
+
+Trei secole mai târziu, problema era inversă. Statul american nu pierduse convenția. Avea atât de multe înregistrări, încât nu le mai putea număra.
+
+Prelucrarea recensământului din 1880 a durat aproape un deceniu. [8] Pentru 1890, Biroul Recensământului a organizat în 1888 un concurs: fiecare concurent trebuia să prelucreze datele din 1880 pentru patru zone din St. Louis. Ceilalți doi au transcris datele în 144,5 și 100,5 ore. Herman Hollerith, un fost angajat al biroului, a avut nevoie de 72,5 ore. La sortarea pe categorii (vârstă, rasă, sex), ceilalți au avut nevoie de 44,5 și 55,5 ore, iar el de 5,5. [9] A primit brevetul pe 8 ianuarie 1889, iar recensământul din 1890 a fost primul numărat electric. [10][8]
+
+Mecanismul pornea de la o cartelă de hârtie. Funcționarii transferau răspunsurile de pe formularele recenzorilor pe cartele, cu un pantograf: așezau un stilet deasupra unei găuri dintr-un șablon și apăsau. Fiecare gaură din șablon corespundea unei anumite categorii, iar caracteristicile perforate includeau vârsta, sexul, culoarea și starea civilă. [8] Un funcționar pregătea cam 500 de cartele pe zi. [9] Cartela era apoi pusă într-un cititor care se închidea ca un fier de vafe: acolo unde exista o gaură, un ac cu arc trecea prin hârtie și atingea mercurul de dedesubt, închidea un circuit și avansa unul dintre cele patruzeci de cadrane ale mașinii. Un clopoțel anunța că citirea s-a încheiat. [9] Aproape toate găurile celor circa 60 de milioane de cartele au fost perforate una câte una, iar cartelele erau mutate și stivuite cu mâna. [11]
+
+Rezultatul a fost cel promis. Au fost prelucrate datele pentru aproape 63 de milioane de oameni, iar publicarea rezultatelor s-a încheiat cu optsprezece luni mai devreme decât în 1880, deși datele erau mai multe. [10] Biroul a folosit variante ale sistemului până în anii 1950. [10]
+
+## O gaură pentru fiecare categorie
+
+Pe primele cartele ale lui Hollerith, sensul fiecărei găuri era tipărit pe carton. În 1890, găurile erau împrăștiate pe toată cartela, iar sensul lor nu mai era scris pe ea. [12] Stătea în șablonul de perforare, în cablajul mașinii și în mintea funcționarilor. Muzeul Smithsonian descrie o cartelă de probă din 1887, folosită pentru statisticile de mortalitate din Baltimore, cu prudența unui arheolog: patru rânduri de găuri numerotate de la 1 la 12 „s-ar putea referi” la luna decesului. [13] Peste mai bine de un secol, și o cartelă perforată cere o convenție ca să fie citită.
+
+Cartela nu putea conține decât ce avea o gaură. Iar cineva trebuia să hotărască dinainte ce găuri există. Instrucțiunile pentru recenzorii din 1890 cereau ca, la rubrica „culoare sau rasă”, să fie scris unul dintre opt cuvinte: alb, negru, mulatru, *quadroon*, *octoroon*, chinez, japonez sau indian. Recenzorul trebuia să fie „deosebit de atent” la diferența dintre negri, mulatri, *quadroons* și *octoroons*: „negru” pentru cine avea trei sferturi sau mai mult „sânge negru”, „mulatru” între trei optimi și cinci optimi, *quadroon* pentru un sfert, *octoroon* pentru o optime „sau orice urmă”. [14] Instrucțiunile nu spun cum ar fi putut un recenzor, la ușa unei case, să măsoare o fracțiune de ascendență.
+
+Categoriile fuseseră cerute de Congres. Statisticianul Walter Willcox scria în 1904 că o asemenea precizie „nu poate fi obținută” și că, după rezultatele „înșelătoare” din 1890, Biroul a renunțat cu totul la întrebare în 1900. [15] Odată perforată, însă, gaura pentru *octoroon* era numărată cu aceeași exactitate mecanică precum cea pentru vârstă. Mașina nu avea cum să știe ce fel de judecată stătea în spatele fiecărei găuri.
+
+Aici se vede și limita cadrului lui Weaver. Modelul lui începe cu o sursă care „alege un mesaj dorit dintr-un set de mesaje posibile”. [7] Nu întreabă cine a făcut setul. Recenzorul din 1890 alegea între opt cuvinte, iar alegerea lui putea fi transmisă, perforată și numărată fără nicio pierdere tehnică. Prima deformare se produsese deja, înainte ca diagrama lui Weaver să înceapă: atunci când s-a decis ce cuvinte există.
+
+Al doilea episod al seriei a pornit de la un registru din epoca mongolă care spune despre un om pe nume Intu un singur lucru: că a dat un cal. Despre milioanele de americani din 1890 știm, în mare parte, și mai puțin. Pe 10 ianuarie 1921, un incendiu în subsolul Departamentului Comerțului de la Washington a distrus cea mai mare parte a formularelor originale ale recensământului. [16] Tabelele rezultate din numărătoare au supraviețuit. Oamenii, rând cu rând, aproape deloc.
+
+## Harta și teritoriul, în baza de date
+
+Cartelele au fost înlocuite de benzi magnetice și apoi de baze de date, dar problema a rămas aceeași. În 1978, informaticianul William Kent, care lucra la proiectarea bazelor de date, își începea cartea *Data and Reality* cu un „mesaj pentru cartografi”: autostrăzile nu sunt vopsite cu roșu, râurile nu au granițe de județ trase pe mijloc, iar pe un munte nu se văd curbele de nivel. Câteva paragrafe mai jos, după proverbul despre hartă și teritoriu, întreba cum e de fapt teritoriul și își răspundea singur: orice descriere ar da, ea „e doar o altă hartă”. [17]
+
+Kent observa că pentru a pune ceva într-un calculator avem nevoie de câteva construcții: *entități* (lucrurile despre care vorbim), *categorii*, *nume*, *relații* și *atribute*. Sunt utile. Dar, scria el, fiecare devine greu de definit exact când încerci s-o aplici. Ipoteza lui, susținută prin exemple, nu prin demonstrație, era că probabil nu există un sistem formal de modelare adecvat. [17] O bază de date bună nu e una care redă lumea. E una suficient de bună pentru un scop. Pentru evidența unui depozit, spunea Kent, oamenii cad ușor de acord asupra realității, iar acordul e „destul de mare cât să facă sistemul acceptabil” pentru cei care decid. Pentru toate datele unei corporații multinaționale, acordul e mai greu. Iar tehnologia, adăuga el, tinde să pună în legătură tot mai mulți oameni și să integreze procese care servesc scopuri tot mai largi. Exact în acest mediu, prevedea el, diferențele dintre presupunerile de bază vor ieși tot mai mult la iveală. [17]
+
+Un identificator, de pildă numărul unei fișe, spune doar că o înregistrare e alta decât celelalte. Nu spune că omul din fișă e același cu omul dintr-o altă fișă, din altă bază de date, făcută de altcineva, cu alt scop. Această legătură trebuie stabilită separat, iar stabilirea ei poate fi greșită.
+
+## Aceeași persoană, în o sută de locuri
+
+Internetul e mediul pe care Kent îl anticipa. Despre aceeași persoană sau firmă există un profil scris de ea însăși, articole de presă scrise de alții, fișe în directoare completate automat, pagini despre omonimi, fotografii fără nume. Fiecare e o reprezentare făcută cu alt scop, în alt moment, cu alte categorii. Niciuna nu e persoana.
+
+Uneori, una dintre ele domină. AI Visibility Lab a documentat un asemenea caz: căutarea unui nume împreună cu un oraș aducea întâi articolele de presă despre un stand de porumb, un episod antreprenorial real, în timp ce alte activități ale aceleiași persoane, între care cea profesională principală, apăreau mult mai puțin. Studiul arată și ce *nu* demonstrează observația: nu dovedește cum clasifică intern vreun sistem acea persoană. Analiza completă e în [Ce este o entitate pentru AI și motoarele de căutare](/lab/articole/ce-este-entitate-ai-studiu-de-caz).
+
+Chiar și khipu-urile trăiesc astăzi ca reprezentări ale unor reprezentări. Cea mai mare bază de date publică, Open Khipu Repository, cuprinde fișe întocmite de-a lungul deceniilor de cercetători și catalogatori diferiți. Un audit publicat ca preprint în 2026 a lucrat pe 619 khipu-uri din această bază, cu peste 54.000 de șnururi și peste 110.000 de noduri, și a încercat să le grupeze automat după structură și după proveniență. Concluzia lui: grupurile găsite reflectă mai mult felul în care au fost *înregistrate* khipu-urile decât felul în care au fost *făcute*. De pildă, toate cele 18 khipu-uri etichetate cu o anumită perioadă provin de la un singur muzeu și au prefixul unui singur catalogator, așa că perioada nu poate fi despărțită de cine a întocmit fișa. Autorul precizează că nu acuză de eroare pe niciunul dintre contribuitori. [6] Cel care transcrie lasă urme în transcriere.
+
+## Despre cine vorbește răspunsul?
+
+Când un sistem AI răspunde la o întrebare despre o persoană, el lucrează, de regulă, tot cu asemenea reprezentări: pagini, profiluri, articole, date structurate, uneori și ce a reținut din antrenare. Trebuie să stabilească, implicit sau explicit, că mențiunile găsite se referă la aceeași entitate. Operația are un nume tehnic, *entity resolution*, adică rezolvarea identității: a decide care înregistrări descriu același lucru din lume și care doar seamănă.
+
+Răspunsul pe care îl citim e, așadar, o reprezentare a unor reprezentări. Furnizorii nu publică în detaliu felul în care sistemele lor fac această operație. Ce se poate observa e rezultatul.
+
+Studiul longitudinal Tabula Rasa al AI Visibility Lab urmărește de mai multe luni cum identifică motoarele de căutare și asistenții AI o singură persoană. La măsurarea din octombrie 2026, la interogarea care punea față în față numele urmărit și numele, apropiat, al unui avocat, patru dintre cele nouă suprafețe testate au afirmat că cele două nume desemnează aceeași persoană. Doar una le-a separat corect. Rezultatele și limitele lor sunt în [articolul despre a patra măsurare](/lab/articole/tabula-rasa-f3-cand-internetul-incearca-sa-afle-cine-esti).
+
+Fenomenul nu e o particularitate a unui singur caz. Trei cercetători au construit un set de teste din documente despre entități diferite care poartă același nume, pornind de la paginile de dezambiguizare ale Wikipediei. Modelele testate au produs adesea răspunsuri ambigue sau au contopit informații care aparțineau unor entități diferite. Autorii numesc acest ultim tip de răspuns „cel mai problematic”, pentru că poate oferi informații confuze sau înșelătoare. [18]
+
+Analogia cu khipu are o limită clară. Femeia din Peru și khipukamayuq-ii împărtășeau convenția sforilor lor. Un sistem AI nu împărtășește convenția fiecărei surse pe care o citește. Le reunește pe toate în același răspuns, iar sursele au fost scrise de oameni care nu s-au pus niciodată de acord între ei.
+
+## Patru locuri în care se poate rupe firul
+
+Același simptom, un răspuns greșit despre cineva, poate avea cauze foarte diferite. Pentru diagnostic contează să le ținem separate.
+
+**Sursa poate fi greșită.** O pagină poate conține o informație falsă sau învechită, iar sistemul o poate reda corect. Weaver își imagina, în 1949, o căsuță suplimentară în diagrama lui, numită „zgomot semantic”, pentru distorsiunile de sens introduse chiar de sursă, fără intenție. [7]
+
+**Recuperarea poate eșua.** Sistemul poate să nu găsească sursa potrivită sau să nu caute deloc. La aceeași măsurare Tabula Rasa, unul dintre asistenți nu a căutat pe web la cinci dintre interogări și nu a identificat persoana decât atunci când întrebarea conținea numele domeniului. (Detaliile sunt în articolul citat mai sus.)
+
+**Asocierea poate fi greșită.** Sursele pot fi corecte, dar legate de entitatea greșită. Studiul de caz Tabula Rasa consemnează un asistent care a prezentat o afacere de familie din 2021 drept un alt proiect al aceleiași persoane și asistenți care au pus, lângă un text corect, fotografia altui om.
+
+**Interpretarea poate fi greșită**, iar aici greșește uneori omul. La începutul studiului, autorul lui a etichetat drept invenție a sistemelor asocierea propriului nume cu standul de porumb, pentru că detaliul „nu se potrivea” cu profilul cunoscut. Asocierea era corectă. Studiul a păstrat eroarea și a descris-o: verdictul fusese dat după plauzibilitate, nu după dovezi. Totul e documentat în [studiul de caz Tabula Rasa](/lab/studii-de-caz/tabula-rasa-entity-resolution-studiu-de-caz).
+
+Din răspunsul final, cele patru nu se pot deosebi. Studiile Lab-ului insistă asupra acestui lucru: o contaminare a identității e un rezultat observabil, dar mecanismul care a produs-o nu poate fi dedus automat din răspuns. Nimeni nu poate spune, doar citind un rând greșit, unde s-a rupt firul.
+
+## Când reprezentarea pune ceva în mișcare
+
+Sforile din *residencia* descrisă de Acosta nu erau doar memorie. Intrau într-o procedură, ca „martori”, iar procedura privea un om și banii pe care îi datora. [1] O reprezentare devenea probă, cu urmări pentru cineva.
+
+Weaver avea un nume și pentru acest pas: al treilea nivel al comunicării, cel al efectului, adică măsura în care sensul primit duce la comportamentul dorit. [7] Cât timp o eroare de reprezentare rămâne un răspuns pe un ecran, cineva o poate citi, verifica și corecta. Când același răspuns devine punctul de plecare al unei acțiuni, precum un mesaj trimis, o rezervare, o plată sau o decizie despre cineva, întrebarea se schimbă. Nu mai e doar dacă sistemul a înțeles corect. Devine și cine i-a dat voie să acționeze pe baza a ceea ce a înțeles, și cine răspunde dacă a înțeles greșit.
+
+Este întrebarea ultimului episod al seriei, *Cine îi dă voie agentului să acționeze?* (în pregătire).
+
+## Surse și metodologie
+
+Articolul este o analiză editorială, nu o cercetare istorică originală și nici un experiment nou al AI Visibility Lab. Pentru partea istorică au fost preferate sursele primare (cronica lui Acosta în ediția spaniolă din 1590 retipărită în 1894, comparată cu traducerea engleză din 1604; Garcilaso de la Vega; instrucțiunile recensământului din 1890) și sinteze instituționale (Dumbarton Oaks, Biroul Recensământului SUA, Smithsonian, Computer History Museum), plus cercetarea academică despre khipu (Urton). Cronicile sunt tratate ca mărturii, nu ca descrieri neutre: Acosta și Garcilaso au scris din perspectiva Spaniei catolice, la decenii după cucerire, iar cei doi se contrazic asupra conținutului khipu-urilor. Descifrarea din valea Santa e cunoscută aici prin expoziția Dumbarton Oaks și prin presa universitară, nu prin articolul din *Ethnohistory*, care nu a putut fi consultat. Pentru partea contemporană au fost folosite o carte de referință despre modelarea datelor, un preprint despre ambiguitatea entităților și studiile de caz publicate de AI Visibility Lab, care descriu rezultate observate, nu mecanisme interne. Afirmațiile despre sistemele AI nu descriu funcționarea internă a vreunui produs. Citatele din spaniolă și engleză sunt traduse de autor. Sursele au fost consultate la 12 decembrie 2026.
+
+1. **José de Acosta**, *Historia natural y moral de las Indias*, Sevilla, 1590, cartea a VI-a, cap. VIII („De los memoriales y cuentas que usaron los Indios del Perú”), retipărire fidelă după prima ediție, Madrid, 1894, vol. II, [Project Gutenberg](https://www.gutenberg.org/ebooks/50430); comparată cu traducerea lui Edward Grimston (1604), ed. Clements R. Markham, Hakluyt Society, 1880, vol. II, pp. 406–408, [Internet Archive](https://archive.org/details/naturalmoralhist61acosrich).
+2. **Dumbarton Oaks**, *Written in Knots: Undeciphered Accounts of Andean Life*, expoziție online (curatori Juan Antonio Murro și Jeffrey Splitstoser, 2019), paginile [The Khipu](https://www.doaks.org/resources/online-exhibits/written-in-knots/the-khipu), [The Role of Knots](https://www.doaks.org/resources/online-exhibits/written-in-knots/the-role-of-knots), [The Role of Color](https://www.doaks.org/resources/online-exhibits/written-in-knots/the-role-of-color), [Inka Khipus](https://www.doaks.org/resources/online-exhibits/written-in-knots/inka/inka-khipus-145020131534-ce-1), [Post-Inka Khipus](https://www.doaks.org/resources/online-exhibits/written-in-knots/post-inka/post-inka-khipus-1534-ce2013present-1) și fișa obiectului PC.WBC.2016.072, [Khipu with summary cords](https://www.doaks.org/resources/online-exhibits/written-in-knots-undeciphered-accounts-of-andean-life/inka/khipu-with-summary-cords).
+3. **Gary Urton**, „Khipu Archives: Duplicate Accounts and Identity Labels in the Inka Knotted String Records”, *Latin American Antiquity* 16(2), 2005, pp. 147–167, [Harvard DASH](https://dash.harvard.edu/server/api/core/bitstreams/7312037e-6b09-6bd4-e053-0100007fdf3b/content).
+4. **Inca Garcilaso de la Vega**, *First Part of the Royal Commentaries of the Yncas*, vol. II, cartea a VI-a, cap. VIII–IX, traducere Clements R. Markham, Hakluyt Society, 1871, pp. 121–125, [Internet Archive](https://archive.org/details/firstpartofroyal02vega). Scrisă în Spania, la decenii după cucerire.
+5. **Jill Radsken**, „A student mines voices from the Incan past”, *Harvard Gazette*, 25 august 2017, [pagina](https://news.harvard.edu/gazette/story/2017/08/a-students-mines-voices-from-the-incan-past/). Articol de presă universitară despre studiul Medrano și Urton, publicat ulterior în *Ethnohistory* 65(1), 2018.
+6. **Maria Contreras**, *Structural Pattern Mining in Inka Khipus: An Audit of Clustering and Provenance Classification in the Open Khipu Repository*, arXiv:2607.00185, versiunea 2, 24 noiembrie 2026, §3.1, §4.2, §5.3, §6, [versiunea HTML](https://arxiv.org/html/2607.00185v2). Preprint.
+7. **Warren Weaver**, *The Mathematics of Communication*, *Scientific American* 181(1), iulie 1949, pp. 11–15, [PDF](https://mt-archive.net/50/SciAm-1949-Weaver.pdf).
+8. **U.S. Census Bureau**, *About the 1890 Decennial Census*, [pagina](https://www.census.gov/programs-surveys/decennial-census/decade/1890/about-1890.html).
+9. **U.S. Census Bureau**, *The Hollerith Machine*, [pagina](https://www.census.gov/about/history/bureau-history/census-innovations/technology/hollerith-machine.html).
+10. **Jason G. Gauthier, U.S. Census Bureau**, *History and the Census: Herman Hollerith and Mechanical Tabulation*, ianuarie 2016, [pagina](https://www.census.gov/about/history/stories/monthly/2016/january-2016.html).
+11. **Computer History Museum**, *Making Sense of the Census: Hollerith's Punched Card Solution*, expoziția *Revolution*, [pagina](https://www.computerhistory.org/revolution/punched-cards/2/2).
+12. **Smithsonian, National Museum of American History**, *Punch Cards for Data Processing*, [instantaneu Internet Archive din 9 ianuarie 2026](https://web.archive.org/web/20260109101155/https://www.si.edu/spotlight/punch-cards/punch-cards-data-processing) (pagina originală refuză clienții automați).
+13. **Smithsonian, National Museum of American History**, *Hollerith Punch Card for Use in the Baltimore Census of Mortality*, obiectul nmah_694416, [instantaneu Internet Archive din 17 aprilie 2025](https://web.archive.org/web/20250417150509/https://www.si.edu/object/nmah_694416).
+14. **Eleventh Census of the United States (1890)**, *Instructions to Enumerators*, rubrica „Color, sex, and age”, transcriere IPUMS USA, University of Minnesota, [pagina](https://usa.ipums.org/usa/voliii/inst1890.shtml).
+15. **Walter F. Willcox**, *Census Statistics of the Negro*, *Yale Review*, noiembrie 1904, [Project Gutenberg](https://www.gutenberg.org/ebooks/59802). Titlul păstrează terminologia epocii.
+16. **U.S. Census Bureau**, *History and the Census: 1890 Census Fire*, ianuarie 2021, [pagina](https://www.census.gov/about/history/stories/monthly/2021/january-2021.html).
+17. **William Kent**, *Data and Reality*, North Holland, 1978; ed. a II-a, 1stBooks, 1998: prefața ediției originale și cap. 12, extrase publicate de autor, [bkent.net](https://www.bkent.net/Doc/darxrp.htm).
+18. **Yoonsang Lee, Xi Ye, Eunsol Choi**, *AmbigDocs: Reasoning across Documents on Different Entities under the Same Name*, arXiv:2404.12447, versiunea 3, 9 august 2024, [versiunea HTML](https://arxiv.org/html/2404.12447v3). Preprint.
+
+### Notă de volatilitate
+
+Partea istorică se bazează pe cronici, documente oficiale și sinteze muzeale stabile, dar cercetarea despre khipu evoluează: descifrările parțiale și bazele de date se pot schimba odată cu noi descoperiri. Cifrele despre Open Khipu Repository se referă la versiunea folosită de preprintul citat. Rezultatele observate în studiile Tabula Rasa descriu o singură entitate, un singur set de interogări și ferestre de măsurare precise, iar sistemele AI se schimbă des. Toate au fost verificate la 12 decembrie 2026.
+
+*Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 12 decembrie 2026.*

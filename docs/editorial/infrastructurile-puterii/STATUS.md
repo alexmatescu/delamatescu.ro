@@ -2,17 +2,23 @@
 
 Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agentului `infrastructurile-puterii`. Se actualizează la finalul fiecărei sesiuni (în orice mod) și la orice schimbare de status, decizie sau configurație. Stadiul de mai jos se rescrie ca să reflecte realitatea. Jurnalul doar crește, cu cea mai recentă intrare sus.
 
-**Ultima actualizare:** 2026-12-12 · agentul `infrastructurile-puterii` · mod EPISODE 3 (E3 v0.9.0 complet, predat; necomis)
+**Ultima actualizare:** 2026-12-12 (seara) · agentul `infrastructurile-puterii` · RESUME E3 (v0.9.0 → v0.9.1) + EPISODE 4 (E4 v0.9.0 complet, predat; necomis)
 
 ---
 
 ## 1. Stadiul curent
 
-Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.0** (comis în aa0b6f8, neaprobat). Episodul 3 e la **v0.9.0**, scris la cererea explicită a lui Alex din 2026-12-12, înainte de aprobarea E1 și E2. Episoadele 4–5 nu au început.
+Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.0** (comis în aa0b6f8, neaprobat). Episodul 3 e la **v0.9.1** (v0.9.0 comisă în be05ede; v0.9.1 necomisă), cu deciziile lui Alex din seara de 2026-12-12 aplicate. Episodul 4 e la **v0.9.0** (necomis), scris la cererea explicită a lui Alex, înainte de aprobarea E1–E3. Episodul 5 nu a început.
+
+**E4, stări separate:**
+- **Draftul:** v0.9.0, `Draft`, `date_published: null`, nepublicat. Are 2.888 de cuvinte de proză (ținta e 2.600–3.200), 18 note și 45 de trimiteri.
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-04-reprezentarea/qa.md`).
+- **Audit editorial extern:** nu a avut loc.
+- **Aprobarea autorului:** nu există. **Dependențe:** trimiterile la E2 (UlReg07, o frază) și la E3 (Weaver) se reverifică dacă acestea se schimbă la aprobare.
 
 **E3, stări separate:**
-- **Draftul:** v0.9.0, `Draft`, `date_published: null`, nepublicat. Are 3.055 de cuvinte de proză (ținta e 2.300–3.000, deci ~2% peste, sub toleranța de 10%).
-- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-03-comunicatia/qa.md`).
+- **Draftul:** v0.9.1, `Draft`, `date_published: null`, nepublicat. Are 2.871 de cuvinte de proză (v0.9.0: 3.047 cu același script; 3.055 raportat anterior cu o metodă care dădea +8). Acum e în intervalul 2.300–3.000.
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-03-comunicatia/qa.md`, §15 pentru v0.9.1).
 - **Audit editorial extern:** nu a avut loc.
 - **Aprobarea autorului:** nu există. **Dependență:** dacă E1 (definiția agentului) sau finalul E2 se schimbă la aprobare, anti-repetiția E3 trebuie reverificată.
 
@@ -33,9 +39,9 @@ Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la 
 |---|---|---|---|---|---|---|---|---|---|
 | E1 Infrastructura | DONE (+3 surse noi la RESUME) | DONE (74 de rânduri) | DONE · v0.9.2 | DONE (pasajele A1–A6 redeschise 2026-12-12) | DONE (reluat) | v0.9.0 și v0.9.1: `NEEDS_REVISION`; v0.9.2: neevaluată | v0.9.0 (9 RC, 16 IN); neactualizat | 2026-12-12 | deciziile lui Alex (§3), apoi aprobarea |
 | E2 Economia | DONE (16 surse noi, S-038…S-053) | DONE (53 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 8 IN) | 2026-12-12 | audit extern (sesiunea principală) și deciziile din §3 |
-| E3 Comunicația | DONE (19 surse noi, S-054…S-072) | DONE (78 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 12 IN) | 2026-12-12 | audit extern (sesiunea principală) și deciziile din §3 |
-| E4 Reprezentarea | — | — | — | — | — | — | — | — | după E3 |
-| E5 Autoritatea și acțiunea | — | — | — | — | — | — | — | — | după E4 |
+| E3 Comunicația | DONE (19 surse noi, S-054…S-072) | DONE (78 de rânduri; 10 actualizate la v0.9.1) | DONE · v0.9.1 | DONE (v0.9.1: o reverificare) | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 13 IN) | 2026-12-12 | audit extern (sesiunea principală); aprobarea |
+| E4 Reprezentarea | DONE (17 surse noi, S-073…S-089) | DONE (66 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 7 IN) | 2026-12-12 | audit extern (sesiunea principală); deciziile din §3 |
+| E5 Autoritatea și acțiunea | — | — | — | — | — | — | — | — | la cerere explicită (`mod EPISODE 5`); pregătirea în MATRICE §G2 și §J |
 
 Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · `BLOCKED`. Statusul final al draftului folosește valorile din `qa.md` (`DRAFT`, `NEEDS_REVISION`, `READY_FOR_EDITORIAL_REVIEW`).
 
@@ -52,9 +58,10 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 |---|---|
 | `STATUS.md` | Acest fișier |
 | `MASTER-SERIE.md` | Actualizat pentru E3 v0.9.0 (§3, §4c, §5, §6, §7, §9) |
-| `MATRICE-ANTI-REPETITII.md` | B, C, D (E1 v0.9.1) + E, F (E2) + G (consumat în E3), H (verificări pentru E4) |
-| `surse/registru-surse.md` | S-001…S-072 + încercările eșuate (inclusiv E3) |
-| `episod-03-comunicatia/` | `plan.md`, `claims.csv` (78 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; **necomis** |
+| `MATRICE-ANTI-REPETITII.md` | B, C, D (E1 v0.9.1) + E, F (E2) + G (consumat în E3) + G2 (rezervat pentru E5 din E3 v0.9.1) + H (aplicat la E4) + I (consumat în E4) + J (verificări pentru E5) |
+| `surse/registru-surse.md` | S-001…S-089 + încercările eșuate (inclusiv E3, E4) |
+| `episod-04-reprezentarea/` | `plan.md`, `claims.csv` (66 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; **necomis** |
+| `episod-03-comunicatia/` | v0.9.0 comisă în be05ede; v0.9.1 (`draft.md`, `claims.csv`, `qa.md` §15, `change-log.md`) **necomisă** |
 | `episod-02-economia/` | `plan.md`, `claims.csv` (53 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; comis în aa0b6f8 |
 | `episod-01-yam-infrastructura/plan.md` | v0.9.1 |
 | `episod-01-yam-infrastructura/claims.csv` | 72 de rânduri, 19 coloane (C-E1-068…077 noi; rândurile eliminate păstrate cu decizia) |
@@ -63,7 +70,7 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 | `episod-01-yam-infrastructura/imagini.md` | Specificații actualizate; nicio imagine |
 | `episod-01-yam-infrastructura/change-log.md` | v0.9.1 (P1–P16) peste v0.9.0 |
 | `episod-01-yam-infrastructura/audit-editorial.md` | Auditul pe v0.9.0, **neschimbat** |
-| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; completate pentru E2 (RC-E2-01…06, IN-E2-01…08) și E3 (RC-E3-01…06, IN-E3-01…12); intrările E1 neactualizate pentru v0.9.1/v0.9.2 |
+| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; completate pentru E2 (RC-E2-01…06, IN-E2-01…08), E3 (RC-E3-01…06, IN-E3-01…13) și E4 (RC-E4-01…06, IN-E4-01…07); intrările E1 neactualizate pentru v0.9.1/v0.9.2 |
 
 ## 2. Configurare
 
@@ -77,13 +84,18 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 
 ## 3. Decizii care așteaptă autorul
 
-**Deciziile lui Alex, 2026-12-12 (seara), pentru E2–E5. Se aplică în sesiunea următoare:**
-- **Formula deschiderilor: documentară.** E2 păstrează deschiderea cu registrul UlReg07 (decizie închisă). E3 trece la deschidere strict documentară: se scoate paragraful reconstruit (operatorul Chappe la lunetă) și se pornește direct de la procesul-verbal al Convenției din 30 august 1794. E4 și E5 deschid tot cu un document, „mai aproape de istorie”. E1 rămâne cum e (scenă reconstruită); diferența e asumată.
-- **Frauda Blanc:** în E3 se reduce la cât e nevoie pentru argument (operatorii transmit fără să înțeleagă, deci un semnal fals trece), iar cazul se dezvoltă în E5, ca precedent pentru prompt injection. Materialul scos din E3 trece în registrul E5 (matrice).
-- **Nivelurile lui Weaver** (tehnic → semantic → efect) devin cadrul explicit pentru E4 și E5, **cu condiția** să fie sănătos pentru serie: fără schemă forțată, fără să rescrie retroactiv E1–E2. Dacă la scrierea E4/E5 cadrul strică textul, se folosește doar ca diagnostic și se notează motivul aici.
+**Decizii noi (E3 v0.9.1 și E4 v0.9.0, 2026-12-12 seara), trei, pentru Alex:**
+1. **Unghiul fraudei Blanc în E5.** Cercetarea arată că operatorul de la Tours era **complice** (mituit), nu păcălit. Ca „precedent pentru prompt injection”, analogia e deci inexactă: în prompt injection, sistemul e indus în eroare de un conținut străin, nu cumpărat. Mai exact ar fi un **participant compromis** sau un **canal de comandă paralel** (instrucțiunea venea prin poștă, pe altă cale decât depeșa). Rămâne valabil că semnul străin a trecut prin turnurile intermediare pentru că nu-l înțelegea nimeni. **Propunerea mea:** E5 folosește cazul pentru două mecanisme reale, (a) corectura de la capăt care nu oprește propagarea și (b) legea care vine după abuz, și spune explicit că analogia cu prompt injection e parțială. Alternativa e să rămână „precedent pentru prompt injection”, cu limita într-o frază.
+2. **Documentul de deschidere al E5.** Variante „aproape de istorie”, neconsumate: (a) **inscripția de pe o paiza** păstrată într-un muzeu (autoritatea scrisă pe obiectul însuși; de verificat textul și fișa muzeului); (b) pasajul lui Polo despre tăblița cu gerfalcon și dreptul de a lua calul oricui; (c) legea franceză din 1837 despre semnale (textul din *Bulletin des lois*, de găsit). **Recomandare: (a)**, pentru că pune autorizarea pe obiect și leagă E5 de E1 fără a relua Yam. Finalul E5 revine oricum la curierul din E1 (brief).
+3. **Eroarea autorului ca exemplu în E4 (S8).** Pentru „interpretarea greșită”, E4 folosește eroarea de verificare din CS-001 („Taste the Corn”, verdict după plauzibilitate), documentată public, la persoana a treia („autorul lui”). E cel mai onest exemplu disponibil, dar aduce autorul în text ca sursă de eroare. Alternativa e AmbigDocs ca singur exemplu pentru această verigă, cu link la CS-001. **Recomandare:** păstrare.
+
+**Deciziile lui Alex, 2026-12-12 (seara), pentru E2–E5. APLICATE în aceeași seară:**
+- **Formula deschiderilor: documentară.** E2 păstrează deschiderea cu registrul UlReg07 (decizie închisă). **Aplicat în E3 v0.9.1:** paragraful reconstruit a ieșit, iar textul pornește de la procesul-verbal din 30 aug. 1794 („Carnot a urcat la tribună”, reverificat). Descrierea aparatului s-a mutat în S1. **Aplicat în E4 v0.9.0:** deschidere cu Acosta (1590), cu citatul în interiorul primului paragraf, ca să difere de E2 (citatul ca prim rând) și de E3 (data ca prim cuvânt). E5 urmează (vezi decizia 2 de mai sus). E1 rămâne cum e.
+- **Frauda Blanc:** **aplicat în E3 v0.9.1:** redusă de la ~280 la ~95 de cuvinte. Formularea e mai exactă: semnul „nu aparținea depeșei”, pentru că purta o informație reală. Materialul scos e în MATRICE §G2, rezervat pentru E5 (vezi decizia 1 de mai sus).
+- **Nivelurile lui Weaver:** **aplicat în E4, explicit, dar delimitat.** Cadrul e sănătos pentru nivelul semantic (khipu: canal intact, sens pierdut), pentru „zgomotul semantic” (sursa greșită) și pentru puntea spre efect. **Nu se forțează** pentru partea centrală a E4: modelul lui Weaver începe cu o sursă care *alege* dintr-un set de mesaje posibile și nu întreabă cine face setul, iar exact acolo se produce deformarea din 1890. E4 îi numește limita în text (S4), în loc să se lase structurat de el. Weaver apare în patru locuri, cu funcții diferite. E1–E2 neatinse. **Pentru E5:** nivelul efectului poate fi numit ca cadru, dar autorizarea, controlul și răspunderea nu sunt probleme de comunicare, așa că E5 trebuie să spună unde se oprește cadrul (MATRICE §J). Detalii în `episod-04-reprezentarea/plan.md` §4.
 
 
-**E3 v0.9.0 (2026-12-12), trei decizii:**
+**E3 v0.9.0 (2026-12-12), trei decizii (închise prin deciziile lui Alex din seara de 2026-12-12, aplicate în v0.9.1 și E4):**
 1. **Formula deschiderii.** E3 deschide hibrid: un paragraf de scenă reconstruită (operatorul Chappe, fără nume, vreme sau replici, marcat explicit), urmat imediat de procesul-verbal al Convenției din 30 aug. 1794 (Carnot, Condé, scrisoarea lui Chappe de la 18:30). Varianta e compatibilă cu oricare decizie pentru E2 (scenă din brief sau document). Dacă alegi deschiderea strict documentară pentru serie, paragraful reconstruit se poate scoate fără să se piardă nimic factual. Dacă alegi scena din brief, E3 e deja conform.
 2. **Frauda fraților Blanc** (~200 de cuvinte în S6) e cel mai puternic contraexemplu al episodului: un semnal fals trece prin turnuri tocmai pentru că operatorii nu înțeleg ce transmit. Atinge însă tema E5 (semnal injectat). Acum e păstrată integral, cu o singură frază de anunț spre E5. Alternativa e să fie redusă la două fraze și dezvoltată în E5 ca precedent pentru prompt injection.
 3. **Cele trei niveluri ale lui Weaver** (tehnic, semantic, al efectului) se suprapun peste E3 → E4 → E5. Deocamdată sunt folosite doar ca diagnostic în finalul E3. Alternativa e să devină cadrul explicit al seriei, numit în E4 și E5 (și, eventual, în finalul E5). Schimbă unghiul, nu teza.
@@ -117,7 +129,9 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 
 ## 4. Următorul pas recomandat
 
-**După E3 (2026-12-12):** sesiunea principală poate cere auditul editorial extern al `episod-03-comunicatia/draft.md` v0.9.0 (și al E2). Alex decide cele trei puncte E3 din §3 și punctul E2 deschis (formula deschiderii, legat de E3/1). Commitul dosarului E3 se face doar la cererea lui; fișierele de carte doar cu `git add -f`, la cerere separată. E4 (`mod EPISODE 4`) doar la cerere explicită; verificările pregătitoare sunt în matrice, secțiunea H.
+**După E3 v0.9.1 și E4 v0.9.0 (2026-12-12, seara):** sesiunea principală poate cere auditul editorial extern al `episod-04-reprezentarea/draft.md` v0.9.0 și al E3 v0.9.1 (și al E2, încă neauditat extern). Alex decide cele trei puncte noi din §3. Commitul dosarului E4 și al reviziei E3 se face doar la cererea lui; fișierele de carte, doar cu `git add -f`, la cerere separată. E5 (`mod EPISODE 5`) doar la cerere explicită; pregătirea e în MATRICE §G2 și §J.
+
+**Anterior, după E3 v0.9.0 (2026-12-12):** sesiunea principală poate cere auditul editorial extern al `episod-03-comunicatia/draft.md` v0.9.0 (și al E2). Alex decide cele trei puncte E3 din §3 și punctul E2 deschis (formula deschiderii, legat de E3/1). Commitul dosarului E3 se face doar la cererea lui; fișierele de carte doar cu `git add -f`, la cerere separată. E4 (`mod EPISODE 4`) doar la cerere explicită; verificările pregătitoare sunt în matrice, secțiunea H.
 
 Înregistrat în `docs/BACKLOG.md` ca **BL-016** (E1). Pentru E2: sesiunea principală poate cere auditul editorial extern al `episod-02-economia/draft.md` v0.9.0; Alex decide punctele E2 din §3; commitul dosarului E2 doar la cererea lui (fișierele de carte doar cu `git add -f`, la cerere separată). E3 (`mod EPISODE 3`) doar la cerere explicită.
 
@@ -127,6 +141,42 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 ---
 
 ## Jurnal de activitate
+
+### 2026-12-12 (seara) · agentul `infrastructurile-puterii` · EPISODE 4 (E4 v0.9.0)
+
+- **Mod:** EPISODE 4, la cererea explicită a lui Alex. Bază anti-repetiție: E1 v0.9.2, E2 v0.9.0, E3 v0.9.1, matricea (§H), LAB-10, LAB-22, CS-001. **Nimic modificat în E1, E2 și în E3 dincolo de sarcina A.**
+- **Cercetare:** 17 surse noi (S-073…S-089): Acosta 1590 (spaniolă) și Grimston 1604; Dumbarton Oaks 2019 (șapte pagini); Urton 2005; *Harvard Gazette* 2017; preprintul Contreras 2026; Census Bureau (patru pagini); CHM; Smithsonian (două instantanee Wayback); instrucțiunile din 1890 (IPUMS); Willcox 1904; Kent 1978/1998; AmbigDocs. Recitite cu pasaje noi: Garcilaso, cartea VI cap. VIII–IX; Weaver, pp. 11 și 13.
+- **Descoperiri:**
+  - Acosta descrie sforile folosite ca probă împotriva unui funcționar (*residencia*);
+  - cronicarii se contrazic asupra conținutului khipu-urilor;
+  - Smithsonian: în 1890, sensul găurilor nu mai era scris pe cartelă, iar muzeul descrie o cartelă din 1887 cu „s-ar putea referi”;
+  - categoriile de rasă din 1890 și Willcox („unobtainable”);
+  - incendiul din 1921: tabelele supraviețuiesc, persoanele nu;
+  - Kent (1978) anticipează web-ul ca loc în care discrepanțele ies la iveală;
+  - preprintul OKR: grupările urmăresc catalogatorul, nu obiectul;
+  - limita lui Weaver (setul de mesaje).
+- **Produse:**
+  - `plan.md`; `claims.csv` (66 de rânduri); `draft.md` v0.9.0 (2.888 de cuvinte, 18 note, 45 de trimiteri, 3 linkuri interne);
+  - cele trei verificări (F1–F19, R1–R7, auditul logic și dimensional); `qa.md` (`READY_FOR_EDITORIAL_REVIEW` intern); `imagini.md`; `change-log.md`;
+  - registrul surselor (secțiunea J și încercările eșuate), MASTER (§3, §4d, §5, §6, §7, §9), MATRICE (H aplicat, I, J), acest fișier;
+  - RC-E4-01…06 și IN-E4-01…07 în fișierele de carte (ignorate de Git).
+- **Verificări:** linkuri testate (toate 200; slugul 404 și absent din registru); YAML valid; citările numerotate în ordinea primei apariții. Auditul extern în context separat nu a fost efectuat.
+- **Incomplet:** audit editorial extern; imagini neverificate pentru drepturi; Medrano și Urton 2018 și Dunn 1946 inaccesibile.
+- **Git:** fără add, commit sau push. Nicio publicare, nicio imagine generată.
+
+### 2026-12-12 (seara) · agentul `infrastructurile-puterii` · RESUME E3 (v0.9.0 → v0.9.1)
+
+- **Mod:** RESUME pe E3, la cererea lui Alex, cu deciziile din §3 („Deciziile lui Alex, 2026-12-12 (seara)”).
+- **Realizat:**
+  - deschiderea strict documentară: paragraful reconstruit și fraza de marcare au ieșit, iar descrierea aparatului s-a mutat în S1;
+  - „Carnot monte à la tribune” reverificat în *Archives parlementaires*, t. XCVI, p. 111;
+  - frauda Blanc redusă de la ~280 la ~95 de cuvinte, cu formulare mai exactă („semnul nu aparținea depeșei”);
+  - `claims.csv` (10 rânduri actualizate: 001–006, 010, 060–064), `qa.md` §15, `change-log.md` v0.9.1, metodologia din draft;
+  - MATRICE §G actualizată și §G2 nouă (material rezervat pentru E5, cu limita analogiei);
+  - IN-E3-13, nota la RC-E3-06.
+- **Lungime:** 2.871 de cuvinte de proză (v0.9.0: 3.047 cu același script). Note: 21. Trimiteri: 75. Du Camp: 16%.
+- **Descoperire:** operatorul de la Tours era complice, nu păcălit, deci analogia cu prompt injection e parțială (decizia 1 din §3).
+- **Git:** fără add, commit sau push.
 
 ### 2026-12-12 · agentul `infrastructurile-puterii` · EPISODE 3 (E3 v0.9.0)
 

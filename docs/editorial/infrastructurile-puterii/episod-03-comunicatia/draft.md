@@ -3,7 +3,7 @@ title: "Mesajul fără mesager: momentul în care informația a început să că
 subtitle: "Infrastructurile puterii, episodul 3 din 5"
 description: "Cum au despărțit telegraful optic, cablul transatlantic și rețelele digitale mesajul de mesager și de ce un mesaj care ajunge nu e și înțeles."
 document_type: "article"
-version: "0.9.0"
+version: "0.9.1"
 status: "Draft"
 author: "Alex Matescu"
 author_url: "https://delamatescu.ro/despre"
@@ -44,6 +44,10 @@ related_articles:
   - title: "Public nu mai înseamnă accesibil: de ce fiecare sistem AI vede un internet diferit"
     url: "https://delamatescu.ro/lab/articole/public-nu-inseamna-accesibil-de-ce-fiecare-ai-vede-un-internet-diferit"
 version_history:
+  - version: "0.9.1"
+    date: "2026-12-12"
+    status: "Draft"
+    change: "Deschidere strict documentară (procesul-verbal din 30 august 1794); frauda fraților Blanc redusă la mecanismul necesar argumentului."
   - version: "0.9.0"
     date: "2026-12-12"
     status: "Draft"
@@ -52,19 +56,19 @@ version_history:
 
 *Documentare încheiată la 12 decembrie 2026. Analiză editorială bazată pe surse istorice, dezbateri parlamentare, documentație tehnică publică și un raport de incident; nu este un experiment al AI Visibility Lab.*
 
-Să ne imaginăm un turn pe o înălțime din nordul Franței, la sfârșitul verii lui 1794. Deasupra lui, o bârnă lungă, cu câte un braț mai scurt la fiecare capăt, se poate roti în trepte. [4] Înăuntru, un om stă cu ochiul la o lunetă prinsă în zid și îndreptată spre turnul vecin, aflat la zece-cincisprezece kilometri. [4][6] Când bârna din depărtare se oprește, el învârte o manivelă și dă turnului său aceeași poziție. Semnalul nu valorează nimic cât timp bârna cea mare stă oblic; devine semnal abia când e adusă la verticală sau la orizontală. [5] Apoi omul trece la a doua lunetă, îndreptată în sens opus, ca să vadă dacă turnul următor a repetat ce a primit. [4]
-
-Nu știe ce transmite. Potrivit unei descrieri publicate în 1867, oamenii de la posturile intermediare nu cunoșteau deloc valoarea semnelor pe care le reproduceau; doar directorul de la Paris și inspectorii din provincie le știau. [4] Omul copiază o formă. Sensul ei stă în altă parte.
-
-Scena e reconstruită după descrierile mecanismului; nu e povestea unui operator anume. Ce a produs un asemenea lanț de turnuri e însă consemnat. Pe 30 august 1794, în ședința Convenției Naționale, Lazare Carnot a urcat la tribună: „Iată raportul telegrafului, care ne sosește chiar acum. Condé este redat Republicii.” Predarea orașului avusese loc „azi-dimineață, la ora șase”. [1] Deputații au hotărât pe loc ca orașul să se numească Nord-Libre și ca decretul să fie trimis înapoi „pe calea telegrafului”. La șase și jumătate seara, inginerul Claude Chappe îi scria președintelui Convenției că decretul fusese transmis la Lille și că primise de acolo „semnalul de recepție”. Omul lui de la Lille avea să-l trimită mai departe, la Nord-Libre, „printr-un curier extraordinar”. [2]
+Pe 30 august 1794, în ședința Convenției Naționale, Lazare Carnot a urcat la tribună: „Iată raportul telegrafului, care ne sosește chiar acum. Condé este redat Republicii.” Predarea orașului avusese loc „azi-dimineață, la ora șase”. [1] Deputații au hotărât pe loc ca orașul să se numească Nord-Libre și ca decretul să fie trimis înapoi „pe calea telegrafului”. La șase și jumătate seara, inginerul Claude Chappe îi scria președintelui Convenției că decretul fusese transmis la Lille și că primise de acolo „semnalul de recepție”. Omul lui de la Lille avea să-l trimită mai departe, la Nord-Libre, „printr-un curier extraordinar”. [2]
 
 Vestea a străbătut peste două sute de kilometri fără ca vreun om să-i străbată. La capetele liniei, cineva tot trebuia să încalece.
+
+Între capete, oamenii care o mutaseră din turn în turn nu aveau nevoie să știe ce mută. Potrivit unei descrieri publicate în 1867, cei de la posturile intermediare nu cunoșteau deloc valoarea semnelor pe care le reproduceau; doar directorul de la Paris și inspectorii din provincie le știau. [4] Omul copiază o formă. Sensul ei stă în altă parte.
 
 ## Un mesaj traversează Franța fără să-și părăsească turnul
 
 Frații Chappe nu au inventat ideea de semnal la distanță, dar au transformat-o într-o instituție. După o demonstrație urmărită de comisari ai Convenției, guvernul a ordonat construirea unei linii între Paris și Lille. [5] Linia era gata în vara lui 1794, iar prima telegramă, trimisă pe 15 august, anunța recucerirea orașului Le Quesnoy. [6] Potrivit Muzeului Poștei din Paris, vestea a ajuns în jur de o jumătate de oră, față de o zi pentru un călăreț. [7]
 
-Mecanismul cerea un dicționar. La început, frații au folosit un vocabular de 9.999 de cuvinte, fiecare reprezentat de un număr, ceea ce putea cere patru semnale pentru un singur cuvânt. Din 1796 au trecut la 92 de semne și la vocabulare de câte 92 de pagini, cu câte 92 de cuvinte pe pagină: primul semnal indica pagina, al doilea rândul. [5][6] O depeșă de patruzeci de cuvinte trimisă de la Paris la Bayonne traversa 111 stații și cerea, în total, 44.400 de mișcări ale brațelor. [4]
+Pe acoperișul fiecărui turn, o bârnă lungă, cu câte un braț mai scurt la fiecare capăt, se rotea în trepte. [4] Înăuntru, operatorul urmărea turnul vecin, aflat la zece-cincisprezece kilometri, printr-o lunetă prinsă în zid, [4][6] îi copia poziția învârtind o manivelă și verifica, la a doua lunetă, îndreptată în sens opus, că turnul următor o repetase. [4] Poziția conta abia când bârna cea mare ajungea la verticală sau la orizontală; cât timp stătea oblic, nu însemna nimic. [5]
+
+Mecanismul cerea și un dicționar. La început, frații au folosit un vocabular de 9.999 de cuvinte, fiecare reprezentat de un număr, ceea ce putea cere patru semnale pentru un singur cuvânt. Din 1796 au trecut la 92 de semne și la vocabulare de câte 92 de pagini, cu câte 92 de cuvinte pe pagină: primul semnal indica pagina, al doilea rândul. [5][6] O depeșă de patruzeci de cuvinte trimisă de la Paris la Bayonne traversa 111 stații și cerea, în total, 44.400 de mișcări ale brațelor. [4]
 
 În fiecare post intermediar erau doi oameni, care se schimbau zilnic la prânz. Trebuiau să stea cu ochiul la lunete, să reproducă semnalele, să verifice că fuseseră repetate mai departe și să le noteze într-un registru, ca erorile să poată fi căutate ulterior. Formarea unui operator priceput dura, după un calcul al vremii, cam opt luni. [4]
 
@@ -133,11 +137,9 @@ Administrația și armata au fost primele beneficiare. Decretul despre Nord-Libr
 
 Peste ocean, cablul din 1858 a apucat să facă o economie concretă. Pe 31 august, Comandamentul britanic a trimis două mesaje scurte în Canada: regimentele 62 și 39 nu mai trebuiau să se întoarcă în Anglia, pentru că revolta din India se încheiase. Autoritățile au estimat economia la 50.000–60.000 de lire, cheltuieli de transport evitate. [15]
 
-Comerțul a înțeles repede ce înseamnă să știi înaintea altora. Înainte de telegraful electric, cursul Bursei din Paris se afla la Bordeaux abia odată cu sosirea diligenței poștale. [4] Între august 1834 și august 1836, doi frați gemeni din Bordeaux, François și Joseph Blanc, speculanți la bursă, au găsit o scurtătură. Un agent al lor din Paris trimitea prin poștă unui operator al stației de la Tours mănuși sau ciorapi cenușii când renta de 3% scăzuse și mănuși albe sau un fular când crescuse. Operatorul introducea un semnal fals în prima depeșă pe care o avea de transmis spre Bordeaux, apoi semnala „eroare”. Corectura nu oprea nimic: semnalul fals era repetat din turn în turn până la capătul liniei, unde directorul îl elimina din depeșă. Dar operatorul turnului Saint-Michel din Bordeaux îl văzuse deja și îl comunica unui funcționar al fraților Blanc. [4] La proces s-a stabilit că semnalul trecuse de 121 de ori. [4]
+Comerțul a înțeles repede ce înseamnă să știi înaintea altora. Înainte de telegraful electric, cursul Bursei din Paris se afla la Bordeaux abia odată cu sosirea diligenței poștale. [4] Între 1834 și 1836, doi speculanți din Bordeaux, frații François și Joseph Blanc, au cumpărat un operator de la Tours, care strecura în depeșele oficiale un semn convenit despre mersul rentei. [4][7] Semnul nu aparținea depeșei, dar a trecut din turn în turn până la Bordeaux: operatorii intermediari nu-l puteau deosebi de cele adevărate, pentru că nu înțelegeau niciunul. [4] Eroarea putea fi văzută doar acolo unde semnalul era tradus, iar până atunci fusese deja văzută de cine nu trebuia.
 
-Mecanismul fraudei e exact separarea descrisă mai sus. Operatorii intermediari nu puteau recunoaște semnalul fals, pentru că nu recunoșteau niciunul. Eroarea putea fi văzută doar acolo unde semnalul era tradus, iar până atunci fusese deja văzută de cine nu trebuia.
-
-Juriul de la Tours i-a absolvit în martie 1837: faptele erau dovedite, dar nu încălcau nicio lege. [4] În același an, statul și-a transformat monopolul de fapt într-un monopol legal: transmiterea neautorizată de semnale „dintr-un loc în altul” a devenit infracțiune. [4][7] Ce se întâmplă când un semnal introdus din afară nu mai ajunge doar la un om care citește, ci la un sistem care acționează este o întrebare pentru ultimul episod al seriei.
+Ce se întâmplă când un semnal introdus din afară nu mai ajunge doar la un om care citește, ci la un sistem care acționează este o întrebare pentru ultimul episod al seriei.
 
 ## Rețelele digitale și agenții AI
 
@@ -165,7 +167,7 @@ Odată ce informația ajunge repede, întrebarea se mută înapoi, la sursă: ce
 
 ## Surse și metodologie
 
-Articolul este o analiză editorială, nu o cercetare istorică originală și nici un experiment al AI Visibility Lab. Pentru partea istorică au fost preferate sursele primare (dezbaterile Convenției Naționale în ediția *Archives parlementaires*, *Histoire de la télégraphie* a familiei Chappe, cronicile lui Cieza de León și Garcilaso de la Vega, Polibiu, jurnalele cablului din 1858) și sinteze instituționale (UNESCO, Serviciul Poștal american, IEEE, Muzeul Poștei din Paris). Cronicile și relatările interesate sunt tratate ca mărturii, nu ca statistici: introducerea lui Abraham Chappe la ediția din 1840 e scrisă după destituirea fraților și critică administrația care le-a urmat; Garcilaso a scris la decenii după cucerire, din Spania. Descrierea lui Maxime Du Camp din 1867 e un text jurnalistic documentat, apropiat de epocă, nu o lucrare academică; afirmațiile despre frauda fraților Blanc sunt confirmate în linii mari de Muzeul Poștei. Pentru partea tehnică au fost folosite lucrările lui Shannon și Weaver, o specificație de protocol, raportul unui furnizor despre propriul incident și un studiu academic. Scena de deschidere e o reconstrucție bazată pe descrierile mecanismului, fără personaje, replici sau vreme inventate; replicile din Convenție provin din procesul-verbal. Citatele din franceză și engleză sunt traduse de autor. Sursele au fost consultate la 12 decembrie 2026.
+Articolul este o analiză editorială, nu o cercetare istorică originală și nici un experiment al AI Visibility Lab. Pentru partea istorică au fost preferate sursele primare (dezbaterile Convenției Naționale în ediția *Archives parlementaires*, *Histoire de la télégraphie* a familiei Chappe, cronicile lui Cieza de León și Garcilaso de la Vega, Polibiu, jurnalele cablului din 1858) și sinteze instituționale (UNESCO, Serviciul Poștal american, IEEE, Muzeul Poștei din Paris). Cronicile și relatările interesate sunt tratate ca mărturii, nu ca statistici: introducerea lui Abraham Chappe la ediția din 1840 e scrisă după destituirea fraților și critică administrația care le-a urmat; Garcilaso a scris la decenii după cucerire, din Spania. Descrierea lui Maxime Du Camp din 1867 e un text jurnalistic documentat, apropiat de epocă, nu o lucrare academică; afirmațiile despre frauda fraților Blanc sunt confirmate în linii mari de Muzeul Poștei. Pentru partea tehnică au fost folosite lucrările lui Shannon și Weaver, o specificație de protocol, raportul unui furnizor despre propriul incident și un studiu academic. Deschiderea pornește de la procesul-verbal al ședinței; replicile citate provin din acesta, iar descrierea aparatului, din sursele mecanismului. Citatele din franceză și engleză sunt traduse de autor. Sursele au fost consultate la 12 decembrie 2026.
 
 1. ***Archives parlementaires de 1787 à 1860***, prima serie, tomul XCVI, CNRS éditions, 1990, p. 111, ședința din 13 fructidor anul II (30 august 1794): anunțarea raportului telegrafului despre Condé (Carnot, Bourdon de l'Oise), [Persée](https://www.persee.fr/doc/arcpa_0000-0000_1990_num_96_1_15188_t1_0111_0000_8).
 2. ***Archives parlementaires***, tomul XCVI, p. 119, aceeași ședință: decretele despre Condé și scrisoarea lui Claude Chappe din 13 fructidor, ora 18:30, [Persée](https://www.persee.fr/doc/arcpa_0000-0000_1990_num_96_1_15193_t1_0119_0000_9).

@@ -2,6 +2,29 @@
 
 Cea mai recentă versiune sus.
 
+## v0.9.1 · 2026-12-12 (seara) · deciziile lui Alex (mod RESUME)
+
+Aplică două decizii din `STATUS.md` §3 („Deciziile lui Alex, 2026-12-12 (seara)”). Fără cercetare nouă. O singură reverificare la sursă: „Carnot monte à la tribune”, *Archives parlementaires* t. XCVI p. 111 (Persée), confirmat.
+
+- **D1. Deschidere strict documentară.**
+  - Am scos paragraful reconstruit (operatorul la lunetă) și fraza de marcare („Scena e reconstruită…”). Articolul începe direct cu procesul-verbal din 30 august 1794.
+  - Descrierea aparatului (bârna și brațele, lunetele, manivela, valabilitatea la verticală/orizontală) s-a mutat în S1, ca descriere atribuită surselor [4][5][6], fără personaj. Matricea dădea mecanismul în proprietatea E3, așa că trebuia păstrat.
+  - Afirmația-axă a episodului (operatorii care nu cunoșteau valoarea semnelor, Du Camp) a rămas în deschidere, ca al treilea paragraf, după document. Metafora dominantă („Omul copiază o formă. Sensul ei stă în altă parte.”) e păstrată.
+  - Metodologia: fraza despre scena reconstruită e înlocuită cu una despre procesul-verbal.
+- **D2. Frauda fraților Blanc redusă la argument** (de la ~280 la ~95 de cuvinte, cu tot cu fraza despre bursă).
+  - Rămân: motivul (cursul Bursei ajungea la Bordeaux cu diligența), cine, când, operatorul cumpărat de la Tours, semnul strecurat în depeșe și mecanismul (operatorii nu-l puteau deosebi, pentru că nu înțelegeau niciunul), plus puntea spre E5.
+  - Scoase și rezervate pentru E5 (MATRICE §G2): codul obiectelor trimise prin poștă (mănuși, ciorapi, fular), semnalul „eroare” și corectura care nu oprea nimic, operatorul turnului Saint-Michel, cele 121 de treceri, absolvirea din martie 1837 și legea monopolului din 1837.
+  - Precizie nouă: v0.9.0 spunea „semnal fals”. Semnul purta însă o informație reală despre rentă; fals era doar ca parte a depeșei. Formularea e acum „Semnul nu aparținea depeșei”.
+- **`claims.csv`:**
+  - C-E3-001…004 mutate în S1, cu formulări noi;
+  - C-E3-005 și C-E3-006 cu formulări noi;
+  - C-E3-010 (scena) eliminat;
+  - C-E3-060 nuanțat (redus);
+  - C-E3-061, 062, 063 eliminate din E3 și rezervate pentru E5.
+  - Rămân 78 de rânduri, 19 coloane.
+- **Lungime:** 2.871 de cuvinte de proză (v0.9.0: 3.047 cu același script; 3.055 raportat anterior, cu o metodă care dădea +8). Acum e în intervalul 2.300–3.000.
+- **Note:** tot 21, toate folosite. Trimiteri: 75 (de la 77). Nota [4] (Du Camp): 12 (de la 14), 16%.
+
 ## v0.9.0 · 2026-12-12 · prima versiune completă (mod EPISODE 3)
 
 Draft integral, cu deschidere, 8 secțiuni, puntea spre E4 și 21 de note. Are 3.055 de cuvinte de proză.

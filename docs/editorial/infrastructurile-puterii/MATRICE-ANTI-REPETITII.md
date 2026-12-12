@@ -2,7 +2,7 @@
 
 Cine „deține” fiecare subiect și ce au voie să facă celelalte episoade. Se citește la începutul fiecărui episod, împreună cu drafturile anterioare. Se actualizează după fiecare episod, la secțiunea C.
 
-Ultima actualizare: 2026-12-12 (după E3 v0.9.0: F marcată ca aplicată, noile G, H). Anterior: 2026-12-12 (după E2 v0.9.0: secțiunile B, D și noile E, F). Anterior: 2026-12-11 (după E1 v0.9.1).
+Ultima actualizare: 2026-12-12 seara (E3 v0.9.1: G actualizat, G2 nou; E4 v0.9.0: H aplicat, I, J). Anterior: 2026-12-12 (după E3 v0.9.0: F marcată ca aplicată, noile G, H). Anterior: 2026-12-12 (după E2 v0.9.0: secțiunile B, D și noile E, F). Anterior: 2026-12-11 (după E1 v0.9.1).
 
 ---
 
@@ -111,7 +111,7 @@ Ultima actualizare: 2026-12-12 (după E3 v0.9.0: F marcată ca aplicată, noile 
 |---|---|---|
 | Aparatul Chappe (regulator, indicatori, lunete, manivelă); valabilitatea semnalului doar la verticală/orizontală | Scena și mecanismul | Doar link |
 | Operatorii care nu cunoșteau valoarea semnelor (Du Camp); semnalele de serviciu (Chappe 1840) | Axa episodului: transmitere fără înțelegere | E4 și E5 pot trimite la ea într-o frază, fără a o reexplica |
-| Convenția, 30 aug. 1794 (Condé, Nord-Libre, semnalul de recepție, curierul extraordinar); Le Quesnoy, 15 aug. 1794 | Deschiderea; S1 | Doar link |
+| Convenția, 30 aug. 1794 (Carnot la tribună, Condé, Nord-Libre, semnalul de recepție, curierul extraordinar); Le Quesnoy, 15 aug. 1794 | Deschiderea **strict documentară** (din v0.9.1); S1 | Doar link |
 | Vocabularele Chappe (9.999 de cuvinte; 92×92 din 1796); René Chappe ascunde vocabularul (1830); traducătorii care suprimă cuvinte | Sensul stă în dicționar, la capete | **E4** poate relua *ideea* vocabularului ca alegere a ce primește un număr (puntea E3 → E4 o anunță), cu altă întrebare (ce se reprezintă), fără a reexplica mecanismul |
 | Chasqui (Cieza, Garcilaso), Qhapaq Ñan (UNESCO), fum și foc pentru răscoală | Mesajul care avea nevoie de un corp | **E4**: khipu e doar menționat în E3 (ca obiect transportat de chasqui), fără decodare; culorile după Garcilaso sunt neconsumate. Sistemul de alergători nu se reexplică. |
 | Polibiu 10.43–47 (codul convenit; alfabetul cu torțe) | Limita semnalului convenit | Doar link |
@@ -120,14 +120,29 @@ Ultima actualizare: 2026-12-12 (după E3 v0.9.0: F marcată ca aplicată, noile 
 | Cele șase mărimi (latență, debit, disponibilitate, fiabilitate, reziliență, securitate) și tabelul calitativ | Viteza ≠ performanța completă | E5 poate folosi „securitatea” sau „fiabilitatea” cu trimitere, fără a redefini |
 | Nijmegen (oct. 1794): rețeaua e cât de rapidă e accesul la ea | Ultimul segment uman | Doar link |
 | Regimentele din 1858 (50.000–60.000 £) | Avantajul informațional | Doar link |
-| Frauda fraților Blanc (1834–1836), absolvirea, legea monopolului din 1837 | Contraexemplul: injectarea unui semnal fals într-un canal care nu înțelege | **E5** poate trimite la caz într-o frază, ca precedent pentru prompt injection. Legea din 1837 poate fi folosită ca *autorizare* (cine are dreptul să transmită semnale), fără a reconta frauda. |
+| Frauda fraților Blanc, **redusă în v0.9.1**: cine, când, operatorul cumpărat de la Tours, semnul străin depeșei care trece prin turnuri pentru că operatorii nu înțeleg niciun semn | Contraexemplul: un semn străin într-un canal care nu înțelege | **E5 dezvoltă cazul** (vezi §G2): mecanismul complet, ca precedent pentru prompt injection, absolvirea și legea din 1837. E5 nu repetă însă fraza-argument a E3 despre operatorii care nu înțeleg; trimite la ea. |
 | MCP *Transports* (2026-07-28): transportul „nu definește ce înseamnă mesajele” | Paralela cu operatorii Chappe | E5 folosește alte pagini MCP (autorizare, consimțământ), nu pe aceasta |
 | AWS 19–20 oct. 2025 (DNS, DynamoDB) | Dependența de stratul de transmisie | Doar link |
 | Shannon 1948; Weaver 1949 (trei niveluri) | Diagnostic: nivelul tehnic e rezolvat, celelalte nu | **E4** e nivelul semantic, **E5** nivelul efectului. Ambele pot trimite la Weaver *fără a-l redefini*. Decizia autorului: dacă cadrul se numește explicit ca structură a seriei (STATUS §3). |
 | Cemri, fig. 3 (formatul numelui de utilizator) | Mesaj livrat, sens pierdut | E5 nu reia exemplul; poate folosi alte moduri de eșec din taxonomie |
 | Formula „Omul copiază o formă. Sensul ei stă în altă parte.”; „La capetele liniei, cineva tot trebuia să încalece.” | Metafora dominantă și cea secundară | Nu se reiau ca formulă |
 
-## H. Verificări pentru E4 (înainte de redactare)
+## G2. Rezervat pentru E5 din E3 (scos în E3 v0.9.1, decizia lui Alex din 2026-12-12 seara)
+
+Material verificat în E3 (rândurile `claims.csv` E3 indicate), scos din articol și păstrat pentru E5. E5 îl dezvoltă ca **precedent istoric pentru prompt injection**: o instrucțiune străină, strecurată într-un canal care execută fără să înțeleagă. Analogia are o limită: operatorii Chappe *transmiteau*, nu *acționau*. Acțiunea (cumpărarea și vânzarea rentei) o făceau oamenii fraților Blanc, la capăt.
+
+| Element | Sursă / claim E3 | Notă pentru E5 |
+|---|---|---|
+| Codul fizic: un agent din Paris trimitea prin poștă operatorului de la Tours mănuși sau ciorapi cenușii (renta de 3% în scădere), mănuși albe sau un fular (în creștere) | Du Camp 1867 [S-057]; C-E3-060 | Canalul de comandă e paralel cu canalul oficial: instrucțiunea vine pe altă cale decât depeșa |
+| Operatorul introducea semnul în prima depeșă spre Bordeaux, apoi semnala „eroare”; semnul era totuși repetat până la capăt, unde directorul îl elimina | Du Camp; C-E3-060 | **Corectura nu oprește propagarea**, ci curăță doar ieșirea finală. Pentru E5: eliminarea la capăt nu ajunge dacă un participant intermediar acționează pe baza semnalului |
+| Operatorul turnului Saint-Michel din Bordeaux îl citea și îl comunica funcționarului fraților Blanc | Du Camp; C-E3-060 | Scurgerea are loc *înainte* de punctul de control |
+| 121 de semnale între 22 aug. 1834 și 25 aug. 1836 | Du Camp (sursă unică); C-E3-061 | Doi ani nedetectat. De atribuit |
+| Proces la Tours (11 martie 1837): juriul recunoaște faptele, dar le absolvă, pentru că nu încălcau nicio lege | Du Camp; C-E3-062 | **Lacuna de reglementare**, nu lipsa faptei. Leagă E5 de „lanțul răspunderii” |
+| Legea din 1837: transmiterea neautorizată de semnale „dintr-un loc în altul” devine infracțiune (monopol legal) | Du Camp + Muzeul Poștei [S-060]; C-E3-063 | Autorizarea ca regulă venită *după* abuz. Amenda diferă între surse (100 vs. 1.000 de franci); nu se folosește |
+
+**Limite de respectat în E5:** detaliile vin dintr-o singură sursă detaliată (Du Camp, jurnalist, 1867), coroborată doar general de Muzeul Poștei. Presa judiciară din 1837 (*Gazette des Tribunaux*) a fost inaccesibilă. De reîncercat la E5, eventual cu Field 1994 sau cu o sursă academică franceză. E5 nu trebuie să numească frauda „prima injecție de prompt” și nici să echivaleze operatorul mituit cu un model AI: operatorul a fost complice, nu păcălit. Din acest motiv, analogia mai exactă e cu un participant compromis sau cu un canal de comandă paralel, nu cu un model indus în eroare. E5 trebuie să spună explicit diferența.
+
+## H. Verificări pentru E4 (înainte de redactare) — aplicate la E4 v0.9.0
 
 - Puntea E3 → E4 a fixat întrebarea: „ce anume alegem să punem în semnal și cât din realitate supraviețuiește acestei alegeri?”. Deschiderea E4 (khipu) trebuie să o preia fără a repeta vocabularul Chappe.
 - Khipu: E3 l-a menționat o dată, ca obiect purtat de chasqui (Garcilaso). E4 îl explică integral; nu reia sistemul de alergători.
@@ -136,3 +151,36 @@ Ultima actualizare: 2026-12-12 (după E3 v0.9.0: F marcată ca aplicată, noile 
 - E4 nu reia MCP *Transports*, AWS, Cemri fig. 3. Pentru entity resolution, sursele sunt LAB-10, CS-001, LAB-22 (doar link și limitări).
 - UlReg07 (E2) poate servi E4 ca exemplu de reprezentare (vezi E).
 - Diversitatea surselor: E3 s-a sprijinit pe Du Camp pentru frauda Blanc (sursă unică detaliată); E4 nu are nevoie de el.
+- **Aplicare (E4 v0.9.0):** deschiderea e documentară (Acosta, 1590), nu un obiect descris fizic. Decizia lui Alex a schimbat opțiunea propusă aici, iar descrierea fizică a trecut în S1. Vocabularul Chappe nu e reluat. Weaver e invocat cu trimitere la E3, doar prin nivelurile semantic și al efectului, câte o propoziție, plus pasaje noi (setul de mesaje, zgomotul semantic). MCP *Transports*, AWS și Cemri fig. 3 nu sunt folosite. UlReg07 apare într-o frază. Du Camp nu e folosit.
+
+## I. Consumat în E4 (nu se reia, ci se trimite la E4)
+
+| Element | Cum a fost folosit în E4 | Ce pot face episoadele următoare |
+|---|---|---|
+| Acosta 1590, lib. VI cap. VIII: *residencia* (șase ouă, o găină, iarbă), sforile „drept martori și scriere sigură”; mărturisirea pe sfori | Deschiderea; puntea finală (reprezentarea devine probă cu urmări) | **E5** poate trimite la *residencia* ca formă de **control a posteriori** al unui funcționar (cine verifică, cine contestă), într-o frază, fără să reia scena |
+| Structura khipu, sistemul zecimal, PC.WBC.2016.072, khipukamayuq, dublurile (Garcilaso, Urton) | Mecanismul reprezentării | Doar link. E5 poate folosi **dublurile ca verificare reciprocă** (patru contabili) într-o frază, pentru audit, fără a reexplica |
+| Disputa Acosta / Garcilaso; narativ neidentificat; valea Santa 1670; Conciliul de la Lima (1583) | Convenția pierdută | Doar link. Conciliul (o autoritate care distruge și autorizează înregistrări) poate servi E5 ca exemplu de autoritate asupra infrastructurii, cu trimitere |
+| Hollerith: concursul din 1888, pantograful, cititorul cu mercur, 40 de cadrane, 60 mil. de cartele, 63 mil. de oameni, 18 luni | Mecanismul prelucrării | Doar link |
+| Sensul găurilor nescris pe cartela din 1890 (Smithsonian); cartela Baltimore („s-ar putea referi”) | Convenția în afara purtătorului | Doar link |
+| Rasa în 1890 (opt cuvinte, fracțiile), Willcox 1904, întrebarea scoasă în 1900 | Categoria fixată dinainte; exactitatea mecanică a unei judecăți nemăsurabile | E5 nu reia. Poate trimite la E4 dacă discută decizii automate despre oameni pe baza categoriilor |
+| Incendiul din 1921 | Agregatul care supraviețuiește persoanelor | Doar link |
+| Kent, *Data and Reality* (mesajul pentru cartografi, „altă hartă”, acordul depinde de scop, tehnologia expune discrepanțele) | Vocea S5 | Doar link |
+| OKR și preprintul Contreras (grupurile urmăresc înregistrarea) | Reprezentarea unei reprezentări | Doar link |
+| Entity resolution (definiția de lucru); AmbigDocs | Cum stabilește un sistem despre cine e vorba | E5 nu redefinește. Poate spune „un sistem care a asociat greșit o entitate (vezi episodul 4)” |
+| Tabula Rasa F3 (contopirea cu avocatul; asistentul care nu caută); CS-001 (afacerea din 2021, fotografiile, eroarea „Taste the Corn” a verificatorului) | Cele patru verigi | **E5 nu reia aceste exemple.** Pentru erorile de acțiune folosește alte cazuri (documentație de securitate, LAB-14, LAB-18) |
+| Cele patru verigi: sursă, recuperare, asociere, interpretare | Diagnosticul erorii de reprezentare | **E5 pornește de aici:** o acțiune greșită poate moșteni o eroare din oricare verigă, la care se adaugă verigile proprii E5 (autorizare, execuție, control). Trimitere, fără redefinire |
+| Weaver: nivelul semantic; limita (setul de mesaje); zgomotul semantic; nivelul efectului ca punte | Cadrul delimitat (decizia lui Alex, aplicată cu condiție) | **E5** poate numi nivelul efectului ca cadru, cu trimitere la E3/E4, **fără să redefinească nivelurile** și fără să reducă autorizarea și răspunderea la o problemă de comunicare |
+| Formula „Preotul vedea sforile, dar nu le putea citi. Femeia le citea.”; „Cel care transcrie lasă urme în transcriere.”; „Nimeni nu poate spune, doar citind un rând greșit, unde s-a rupt firul.” | Metafora dominantă și formulele-cheie | Nu se reiau ca formulă |
+
+## J. Verificări pentru E5 (înainte de redactare)
+
+- **Puntea E4 → E5** a fixat întrebarea: „cine i-a dat voie să acționeze pe baza a ceea ce a înțeles, și cine răspunde dacă a înțeles greșit”, cu exemplele de acțiune *mesaj, rezervare, plată, decizie despre cineva*. E5 o preia fără să repete enumerarea.
+- **Deschiderea E5:** documentară (decizia lui Alex: „mai aproape de istorie”). Trebuie să difere de E2 (citatul ca prim rând), E3 (data ca prim cuvânt, proces-verbal) și E4 (descrierea unei proceduri dintr-o cronică, cu citatul în interiorul paragrafului). Opțiuni documentate în matrice: un decret despre paiza sau despre accesul la stații (Möngke 1251, neconsumat; Ghazan, neconsumat), tăblița cu gerfalcon la Polo (neconsumată), legea franceză din 1837 (§G2). **E5 trebuie să revină la final la curierul din E1** (brief).
+- **Frauda Blanc (§G2):** materialul complet e rezervat pentru E5. Limita analogiei trebuie spusă: operatorul a fost complice, nu păcălit, deci analogia mai exactă e cu un participant compromis sau cu un canal de comandă paralel. Sursa detaliată e una singură (Du Camp); de reîncercat presa judiciară din 1837 sau Field 1994.
+- **Weaver în E5:** nivelul efectului poate fi numit ca cadru, cu trimitere la E3 și E4. Nu se redefinesc nivelurile și nu se reia exemplul „Acum mă înțelegi?”. Autorizarea, controlul și răspunderea nu sunt probleme de comunicare în sensul lui Weaver: E5 trebuie să spună unde se oprește cadrul (cum E4 a spus-o pentru setul de mesaje).
+- **Ce nu reia E5 din E4:** cazurile Tabula Rasa, AmbigDocs, Kent, khipu (în afara unei trimiteri la *residencia* sau la dubluri), Hollerith, 1890.
+- **Ce nu reia E5 din E3:** MCP *Transports*, AWS, Cemri fig. 3, cele șase mărimi (poate cita „securitatea” cu trimitere).
+- **Ce poate folosi E5 (neconsumat):** paiza și tipurile ei (Dang prin Vér); abuzurile de acces; Möngke 1251; grefierul și inspecțiile (Polo/Ramusio); tăblițele lui Ghazan; Suetonius (mesagerul care poate fi întrebat, cu altă întrebare); cotele pe rang și *diploma* romană (Kolb); scutirile ca privilegiu de acces; „purtătorul de risc” (E2), cu trimitere; MCP: alte pagini decât *Transports* și decât pagina de consimțământ citată în E1, sau aceeași pagină cu alt aspect (autorizarea); LAB-14 și LAB-18 prin link.
+- **Răspunderea:** se separă capacitatea, autorizarea, execuția, controlul, responsabilitatea organizațională și răspunderea juridică. Fără concluzii juridice universale; recomandările OWASP nu sunt lege.
+- **Diversitatea surselor mongole:** E1 și E2 depind de Vér. E5 trebuie să încerce Allsen, Morgan, Atwood sau Encyclopaedia Iranica, iar pentru *Pax Mongolica*, Kim și Favereau (inaccesibile la E1).
+- **Lungime:** 2.600–3.200 de cuvinte. E5 e sinteza seriei, deci riscul e să reia episoadele. Fiecare trimitere trebuie să rămână o frază.

@@ -2,7 +2,7 @@
 
 Documentul de referință al seriei: teza, arhitectura, funcțiile episoadelor, ce s-a consumat, riscurile și legăturile cu materialele existente. **Statusul operațional curent (pe episod, jurnal, următorul pas) stă numai în [`STATUS.md`](STATUS.md).**
 
-Ultima actualizare: 2026-12-11 (RESUME, după E1 v0.9.1).
+Ultima actualizare: 2026-12-12 seara (E3 v0.9.1 și E4 v0.9.0). Anterior: 2026-12-11 (RESUME, după E1 v0.9.1).
 
 ---
 
@@ -34,8 +34,8 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 |---|---|---|---|
 | E1 | `episod-01-yam-infrastructura/` | 0.9.2 | QA intern `READY_FOR_EDITORIAL_REVIEW`; audit extern pe v0.9.1 `NEEDS_REVISION` (intervenții locale, tratate în v0.9.2); v0.9.2 neevaluată; neaprobat |
 | E2 | `episod-02-economia/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1 |
-| E3 | `episod-03-comunicatia/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1 și E2 |
-| E4 | `episod-04-reprezentarea/` (de creat) | — | — |
+| E3 | `episod-03-comunicatia/` | 0.9.1 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); v0.9.1 aplică deciziile lui Alex (deschidere documentară, frauda Blanc redusă); audit extern neefectuat; neaprobat |
+| E4 | `episod-04-reprezentarea/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12, seara); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1–E3 |
 | E5 | `episod-05-autorizarea/` (de creat) | — | — |
 
 ## 4. Ce a stabilit E1 (nu se reia)
@@ -67,17 +67,40 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
   - procesul-verbal din 30 aug. 1794 (Condé, semnalul de recepție, curierul extraordinar);
   - latența vs. debitul din surse primare (Abraham Chappe; Clark 1866);
   - Nijmegen și poștașii lui Morse (ultimul segment uman);
-  - frauda fraților Blanc ca injectare într-un canal care nu înțelege, absolvirea și legea din 1837;
+  - frauda fraților Blanc, **redusă în v0.9.1** la mecanism (semnul străin depeșei trece pentru că operatorii nu înțeleg niciun semn); codul obiectelor, Saint-Michel, cele 121 de treceri, absolvirea și legea din 1837 sunt rezervate pentru E5 (MATRICE §G2);
   - Polibiu și limita codului convenit;
   - MCP *Transports*: transportul „nu definește ce înseamnă mesajele”;
   - AWS 2025 ca dependență de stratul de adresare;
   - Shannon și Weaver (trei niveluri: tehnic, semantic, al efectului);
   - Cemri fig. 3 (mesaj livrat, sens pierdut).
 - **Descoperire de arhitectură:** cele trei niveluri ale lui Weaver se suprapun peste arcul E3 (tehnic) → E4 (semantic) → E5 (efect). E3 le folosește doar ca diagnostic. Dacă devin cadru explicit al seriei e o decizie a autorului (STATUS §3).
-- **Formule de deschidere și închidere folosite:** deschidere hibridă (scenă reconstruită scurtă, marcată, urmată de procesul-verbal citat); închidere cu întrebarea E4 („ce anume alegem să punem în semnal…?”) și anunțul *Când realitatea devine date* „(în pregătire)”. Episoadele următoare nu reiau „Omul copiază o formă. Sensul ei stă în altă parte.” și nici „La capetele liniei, cineva tot trebuia să încalece.”
+- **Formule de deschidere și închidere folosite:** din v0.9.1, deschidere **strict documentară** (procesul-verbal din 30 aug. 1794, „Carnot a urcat la tribună”; descrierea aparatului mutată în S1). În v0.9.0 fusese hibridă; închidere cu întrebarea E4 („ce anume alegem să punem în semnal…?”) și anunțul *Când realitatea devine date* „(în pregătire)”. Episoadele următoare nu reiau „Omul copiază o formă. Sensul ei stă în altă parte.” și nici „La capetele liniei, cineva tot trebuia să încalece.”
 - **Metafore:** dominantă, operatorul care copiază o formă fără sens; secundare, capetele liniei și vocabularul ca loc al sensului.
 - **Fără** fraze îngroșate la H2; termenii îngroșați din S3 și S5 sunt definiții.
 - **Exemple consumate:** `MATRICE-ANTI-REPETITII.md`, secțiunea G.
+
+## 4d. Ce a stabilit E4 (nu se reia)
+
+- **Teza locală, ajustată după cercetare:** o înregistrare funcționează doar împreună cu o convenție ținută de oameni. Când convenția dispare, înregistrarea rămâne mută (khipu). Când categoriile sunt fixate dinainte, prelucrarea poate fi perfect exactă și totuși să numere ceva ce nu a putut fi măsurat (rasa în 1890). Prima deformare se produce înaintea oricărei transmiteri, la alegerea a ceea ce poate fi spus. Un răspuns AI despre o entitate e o reprezentare a unor reprezentări. Erorile pot apărea la sursă, la recuperare, la asociere sau la interpretare, iar din răspuns nu se vede unde.
+- **Slug propus:** `cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai` (liber).
+- **Contribuții distincte:**
+  - Acosta (1590): *residencia* cu socoteli pe sfori și mărturisirea pe sfori;
+  - disputa Acosta / Garcilaso despre ce pot spune nodurile;
+  - Dumbarton Oaks 2019 (narativ neidentificat; valea Santa ca singur caz cu text paralel; Conciliul de la Lima, 1583);
+  - Urton 2005 (dublurile; sensul culorilor necunoscut);
+  - Hollerith după Census Bureau (concursul din 1888, mecanismul, 18 luni);
+  - Smithsonian: sensul găurilor nescris pe cartela din 1890;
+  - rasa în 1890 (instrucțiunile, Willcox 1904);
+  - incendiul din 1921;
+  - Kent 1978 (mesajul pentru cartografi; acordul depinde de scop);
+  - preprintul OKR (grupurile urmăresc înregistrarea);
+  - AmbigDocs;
+  - Tabula Rasa F3 și CS-001 ca exemple pentru cele patru verigi, inclusiv eroarea verificatorului.
+- **Descoperire de arhitectură (Weaver):** cadrul e folosit explicit, dar delimitat. Modelul lui Weaver începe cu o sursă care *alege* dintr-un set de mesaje posibile și nu întreabă cine face setul. Partea cea mai importantă a E4 (selecția, categoria) stă înaintea diagramei. E4 îi numește limita în text (S4). E5 poate folosi nivelul efectului ca cadru, cu aceeași prudență (STATUS §3).
+- **Formule de deschidere și închidere folosite:** deschidere documentară (procedura descrisă de Acosta, cu citatul în interiorul primului paragraf); închidere cu nivelul efectului și întrebarea E5 (cine i-a dat voie să acționeze, cine răspunde), anunțată ca *Cine îi dă voie agentului să acționeze?* „(în pregătire)”. Episoadele următoare nu reiau formulele din MATRICE §I.
+- **Metafore:** dominantă, sfoara care rămâne fără cititor; secundare, autostrăzile nevopsite cu roșu (Kent) și gaura care nu-și spune sensul.
+- **Fraze îngroșate:** doar cele patru etichete de diagnostic din S8.
+- **Exemple consumate:** `MATRICE-ANTI-REPETITII.md`, secțiunea I.
 
 ## 5. Legături viitoare deja pregătite
 
@@ -87,6 +110,8 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - E2 → E5: „purtătorul de risc” (rolul) poate fi folosit în lanțul răspunderii, cu trimitere; scutirile religioase și cotele pe rang pot reveni ca privilegiu de acces.
 - E3 → E4: finalul E3 pune întrebarea E4 și anunță *Când realitatea devine date* „(în pregătire)”. Khipu e doar menționat (Garcilaso); vocabularul Chappe pregătește ideea că cineva alege ce primește un număr; Weaver a definit nivelul semantic.
 - E3 → E5: frauda Blanc anunță, într-o frază, problema semnalului introdus din afară care ajunge la un sistem care acționează; legea din 1837 (cine are voie să transmită semnale) e disponibilă ca autorizare.
+- E3 → E5 (actualizat la v0.9.1): frauda Blanc e redusă în E3 la mecanism. Cazul complet (codul paralel, corectura care nu oprește propagarea, absolvirea, legea din 1837) e rezervat pentru E5 (MATRICE §G2). Limita de spus: operatorul a fost complice, nu păcălit.
+- E4 → E5: finalul E4 pune întrebarea E5 („cine i-a dat voie să acționeze pe baza a ceea ce a înțeles, și cine răspunde dacă a înțeles greșit”) și anunță *Cine îi dă voie agentului să acționeze?* „(în pregătire)”. Cele patru verigi (sursă, recuperare, asociere, interpretare) sunt punctul de plecare al lanțului de erori din E5. *Residencia* (control a posteriori) și dublurile khipukamayuq (verificare reciprocă) sunt disponibile ca trimiteri de o frază. Nivelul efectului al lui Weaver e numit, nu dezvoltat.
 - E1 → E3 (realizat): E3 trimite la operația de „transport” vs. „interpretare” din E1 („În termenii primului episod al seriei”). Înainte de E3: niciuna explicită. Operația de „transport” (vs. interpretare) e punctul de plecare natural. Alergătorii pe jos ai lui Polo au fost consumați în E1. Incidentul AWS 2025 a fost scos din E1 și e disponibil.
 
 ## 6. Afirmații controversate și premise de risc (pentru toată seria)
@@ -101,6 +126,9 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - **Compensarea prin impozit (E2):** lectura formulei *kupčir* e a lui Matsui, adoptată de Vér; Clark o citise altfel. E2 o atribuie și restrânge generalizarea la actele citate.
 - **Cifrele cablului (E2):** tarifele PBS în dolari nu se potrivesc exact cu lirele (Glover, *Scientific American*); E2 folosește lirele.
 - **Telegraful (E3):** sfârșitul cablului din 1858 e disputat (Bright: 20 oct.; IEEE: până la 18 sept.); E3 le redă pe amândouă. Cifrele lui Abraham Chappe sunt ale unei surse polemice; cele ale lui Du Camp (frauda Blanc, 44.400 de mișcări) provin dintr-o sursă jurnalistică unică, atribuite. Amenda din 1837 diferă între surse (nefolosită).
+- **Khipu (E4):** descifrarea e parțială. Valea Santa (1670) e cunoscută prin Dumbarton Oaks și *Harvard Gazette*, nu prin articolul din *Ethnohistory*. Numărul total de khipu-uri variază între surse; E4 spune „sute”. Pagina Dumbarton Oaks despre perioada post-incașă are o neconcordanță internă (nefolosită).
+- **Recensământul din 1890 (E4):** instrucțiunile sunt citate prin transcrierea IPUMS. CHM (60 mil. de cartele) și Census Bureau (63 mil. de oameni) nu sunt puse în raport.
+- **Sisteme AI (E4):** doar rezultate observate (Lab, AmbigDocs), fără mecanisme interne. Numele platformelor nu apar în text.
 - **Răspundere (E5):** delegarea execuției nu transferă răspunderea. Se separă capacitate, autorizare, execuție, control, responsabilitate organizațională și răspundere juridică.
 - **Dependență de o singură sinteză:** în E2 v0.9.0, Vér susține 9 din 42 de trimiteri (21%; 35% pe partea istorică, ușor peste prag). În E1 v0.9.1, Vér 2016 susține 11 din 46 de trimiteri (24%; 33% pe partea istorică), după adăugarea surselor primare directe (Xenofon, Carpini) și a rezumatului ORF despre Minetti. Seria ar trebui să-și diversifice sursele istorice mongole (Allsen, Morgan, Atwood) în E5.
 - **Vitezele:** Carpini și Rubrouck *foloseau* rețeaua; nu sunt exemple de deplasare fără infrastructură. Vér îl redă pe Morgan cu 200–300 de mile pentru Polo; textul lui Polo spune 200–250.
@@ -114,8 +142,8 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 | LAB-17 „Site-ul nu dispare…” | /lab/articole/site-ul-nu-dispare-isi-schimba-clientul | E5 (MCP, WebMCP) | E1 nu a legat |
 | LAB-18 Agentic Visibility | /lab/articole/de-la-mentionare-la-tranzactie-ce-inseamna-agentic-visibility | E5 | — |
 | LAB-24 Costurile AI | /lab/articole/costurile-ai-variatii-finantari-plata-la-cine | E2 (link în S5, singurul `related_articles`) | Trimitere; E2 nu reia energia per prompt, antrenarea, finanțarea, prețurile API |
-| LAB-10 Entitate / porumb | /lab/articole/ce-este-entitate-ai-studiu-de-caz | E4 | — |
-| CS-001 Tabula Rasa; LAB-22 | /lab/studii-de-caz/tabula-rasa-entity-resolution-studiu-de-caz | E4 | — |
+| LAB-10 Entitate / porumb | /lab/articole/ce-este-entitate-ai-studiu-de-caz | E4 (link în S6, `related_articles`) | Un paragraf de trimitere; E4 nu reia taxonomia și recomandările |
+| CS-001 Tabula Rasa; LAB-22 | /lab/studii-de-caz/tabula-rasa-entity-resolution-studiu-de-caz; /lab/articole/tabula-rasa-f3-cand-internetul-incearca-sa-afle-cine-esti | E4 (link în S7–S8, ambele în `related_articles`) | Doar rezultatele care ilustrează cele patru verigi; fără tabele și fără numele platformelor |
 | LAB-14 Anthropic oglindă | /lab/articole/ai-oglinda-amplificator-intentie-context-anthropic | E5 | — |
 | LAB-16 Public ≠ accesibil | /lab/articole/public-nu-inseamna-accesibil-de-ce-fiecare-ai-vede-un-internet-diferit | E3 (link în S7, singurul `related_articles`), E4 | Trimitere într-o frază; E3 nu reia analiza accesului diferit |
 | LAB-01 Istoria căutării | /lab/articole/istoria-cautarii-internet-evolutia-seo | E4 | — |
@@ -130,3 +158,4 @@ Decizii aprobate de autor la 2026-12-11 (detaliile în `STATUS.md` §3): materia
 - Starea: completate pentru E1 v0.9.0 (9 intrări RC, 16 idei). Niciun element nu e `USED_IN_BOOK`. **Neactualizate pentru v0.9.1** (nu s-au atins în sesiunea RESUME): trimiterile la claim_id-uri eliminate (de ex. C-E1-038, 052, 053) pot fi învechite; materialul scos din articol (Sagalassos, „nu-l costă nimic”, AWS) e disponibil pentru carte.
 - **E2 (2026-12-12):** RC-E2-01…06 și IN-E2-01…08 adăugate; IN-E1-03, IN-E1-11 și IN-E1-14 marcate ca folosite în E2. Starea materialului E1 rămâne cea de mai sus (neactualizat pentru v0.9.1/v0.9.2).
 - **E3 (2026-12-12):** RC-E3-01…06 și IN-E3-01…12 adăugate. Niciun element `USED_IN_BOOK`.
+- **E4 (2026-12-12, seara):** RC-E4-01…06 și IN-E4-01…07 adăugate; IN-E3-09 (culorile khipu după Garcilaso) marcat ca folosit în E4. Niciun element `USED_IN_BOOK`.
