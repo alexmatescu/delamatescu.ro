@@ -2,7 +2,7 @@
 
 Documentul de referință al seriei: teza, arhitectura, funcțiile episoadelor, ce s-a consumat, riscurile și legăturile cu materialele existente. **Statusul operațional curent (pe episod, jurnal, următorul pas) stă numai în [`STATUS.md`](STATUS.md).**
 
-Ultima actualizare: 2026-12-12 seara (E3 v0.9.1 și E4 v0.9.0). Anterior: 2026-12-11 (RESUME, după E1 v0.9.1).
+Ultima actualizare: 2026-12-13 (E5 v0.9.1). Anterior: 2026-12-12 seara (E3 v0.9.1 și E4 v0.9.0). Anterior: 2026-12-11 (RESUME, după E1 v0.9.1).
 
 ---
 
@@ -36,7 +36,7 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 | E2 | `episod-02-economia/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1 |
 | E3 | `episod-03-comunicatia/` | 0.9.1 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); v0.9.1 aplică deciziile lui Alex (deschidere documentară, frauda Blanc redusă); audit extern neefectuat; neaprobat |
 | E4 | `episod-04-reprezentarea/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12, seara); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1–E3 |
-| E5 | `episod-05-autorizarea/` (de creat) | — | — |
+| E5 | `episod-05-autorizarea/` | 0.9.1 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-13); lungimea de 4.045 de cuvinte acceptată de Alex ca ultim episod (2026-12-13); audit extern neefectuat; textul neaprobat; deschiderea cu paiza și unghiul Blanc aprobate de Alex (2026-12-13) |
 
 ## 4. Ce a stabilit E1 (nu se reia)
 
@@ -102,6 +102,17 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - **Fraze îngroșate:** doar cele patru etichete de diagnostic din S8.
 - **Exemple consumate:** `MATRICE-ANTI-REPETITII.md`, secțiunea I.
 
+## 4e. Ce a stabilit E5 (sinteza seriei)
+
+- **Teza locală, ajustată după cercetare:** autorizarea e un sistem, nu un obiect: un semn, un document care îi fixează limita, cineva care îl verifică și o ordine politică care îl face recunoscut. Abuzurile istorice vin din cheile nerevocate, din cererile peste permis și din participanții compromiși. Regulile au venit de obicei după abuz și au trebuit refăcute. Pentru agenți, principiile există deja (privilegiu minim, domenii de acces, confirmare, jurnal, revocare). Delegarea execuției mută operația, nu răspunderea.
+- **Slug propus:** `cine-ii-da-voie-agentului-sa-actioneze` (liber).
+- **Contribuții distincte:** placa Met 1993.256 (inscripția nu numește purtătorul); tipologia Dang; decretul cu sigiliu roșu; tăbliță + autorizație scrisă (Cleaves); Phakpa doar în Yuan; Theodulus la Niceea; cheile nerevocate și Möngke 1251; Maroneia 132; grefierul (Ramusio); tokenul la purtător (RFC 6750) și domeniile de acces (MCP); limita lui Weaver (autoritatea nu e comunicare); frauda Blanc ca participant compromis, corectura de la capăt, absolvirea și legea din 1837; *excessive agency* indiferentă la cauză; *Moffatt*; administrativ vs politic în fragmentare.
+- **Formule de deschidere și închidere folosite:** deschidere documentară cu un obiect muzeal descris după fișă (inscripția în paragraf); închidere cu curierul din E1 („Puterea lui era mare și îngustă”), întrebarea seriei și fraza „Cine are voie să folosească această putere… rămâne, de fiecare dată, o decizie a oamenilor.” Fără anunț de episod următor (ultimul).
+- **Metafore:** dominantă, cheia care deschide numai anumite uși; secundare, corectura de la capăt și drumul care trăiește mai mult decât regulile.
+- **Fără** fraze îngroșate.
+- **Exemple consumate:** `MATRICE-ANTI-REPETITII.md`, secțiunea K.
+- **Lungimea:** 4.045 de cuvinte, peste țintă. Tăieturi propuse în `episod-05-autorizarea/qa.md` §8 (decizia autorului).
+
 ## 5. Legături viitoare deja pregătite
 
 - E1 → E2: „cine ține caii pregătiți / cine plătește viteza” (finalul E1, cu E2 anunțat ca *Prețul vitezei* „(în pregătire)”).
@@ -112,6 +123,7 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - E3 → E5: frauda Blanc anunță, într-o frază, problema semnalului introdus din afară care ajunge la un sistem care acționează; legea din 1837 (cine are voie să transmită semnale) e disponibilă ca autorizare.
 - E3 → E5 (actualizat la v0.9.1): frauda Blanc e redusă în E3 la mecanism. Cazul complet (codul paralel, corectura care nu oprește propagarea, absolvirea, legea din 1837) e rezervat pentru E5 (MATRICE §G2). Limita de spus: operatorul a fost complice, nu păcălit.
 - E4 → E5: finalul E4 pune întrebarea E5 („cine i-a dat voie să acționeze pe baza a ceea ce a înțeles, și cine răspunde dacă a înțeles greșit”) și anunță *Cine îi dă voie agentului să acționeze?* „(în pregătire)”. Cele patru verigi (sursă, recuperare, asociere, interpretare) sunt punctul de plecare al lanțului de erori din E5. *Residencia* (control a posteriori) și dublurile khipukamayuq (verificare reciprocă) sunt disponibile ca trimiteri de o frază. Nivelul efectului al lui Weaver e numit, nu dezvoltat.
+- E5 → E1, E3, E4 (realizat în v0.9.1): E5 trimite la E1 (paiza „nu întotdeauna necesară”, curierul, fragmentarea, Suetonius), la E3 (frauda Blanc, Weaver) și la E4 (cele patru verigi, Weaver), fără linkuri (episoadele nu sunt publicate). La publicare, trimiterile textuale pot primi link.
 - E1 → E3 (realizat): E3 trimite la operația de „transport” vs. „interpretare” din E1 („În termenii primului episod al seriei”). Înainte de E3: niciuna explicită. Operația de „transport” (vs. interpretare) e punctul de plecare natural. Alergătorii pe jos ai lui Polo au fost consumați în E1. Incidentul AWS 2025 a fost scos din E1 și e disponibil.
 
 ## 6. Afirmații controversate și premise de risc (pentru toată seria)
@@ -129,8 +141,10 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 - **Khipu (E4):** descifrarea e parțială. Valea Santa (1670) e cunoscută prin Dumbarton Oaks și *Harvard Gazette*, nu prin articolul din *Ethnohistory*. Numărul total de khipu-uri variază între surse; E4 spune „sute”. Pagina Dumbarton Oaks despre perioada post-incașă are o neconcordanță internă (nefolosită).
 - **Recensământul din 1890 (E4):** instrucțiunile sunt citate prin transcrierea IPUMS. CHM (60 mil. de cartele) și Census Bureau (63 mil. de oameni) nu sunt puse în raport.
 - **Sisteme AI (E4):** doar rezultate observate (Lab, AmbigDocs), fără mecanisme interne. Numele platformelor nu apar în text.
-- **Răspundere (E5):** delegarea execuției nu transferă răspunderea. Se separă capacitate, autorizare, execuție, control, responsabilitate organizațională și răspundere juridică.
-- **Dependență de o singură sinteză:** în E2 v0.9.0, Vér susține 9 din 42 de trimiteri (21%; 35% pe partea istorică, ușor peste prag). În E1 v0.9.1, Vér 2016 susține 11 din 46 de trimiteri (24%; 33% pe partea istorică), după adăugarea surselor primare directe (Xenofon, Carpini) și a rezumatului ORF despre Minetti. Seria ar trebui să-și diversifice sursele istorice mongole (Allsen, Morgan, Atwood) în E5.
+- **Răspundere (E5):** delegarea execuției nu transferă răspunderea. Se separă capacitate, autorizare, execuție, control, responsabilitate organizațională și răspundere juridică. Aplicat în E5 v0.9.1 (S8); *Moffatt* e citat ca exemplu dintr-o singură jurisdicție.
+- **Paiza (E5):** Atwood (1261, treapta cu gerfalcon) și Dang prin Vér (tăblița cu șoim până în 1270) nu se potrivesc între ei și nici cu Polo; E5 dă doar 1261, atribuit. Pagina Rubin spune „bronz” în introducere, „fier” în legendă; Met: fier. Împărțirea în patru regimuri după 1260 provine din glosarul paginii Rubin, nu din eseul lui Atwood.
+- **Frauda Blanc (E5):** detaliile vin din Du Camp (sursă unică), coroborat general de Muzeul Poștei; data legii (2 mai 1837) din Conseil d'État 1891. Presa judiciară și Field 1994 rămân inaccesibile.
+- **Dependență de o singură sinteză:** în E2 v0.9.0, Vér susține 9 din 42 de trimiteri (21%; 35% pe partea istorică, ușor peste prag). În E1 v0.9.1, Vér 2016 susține 11 din 46 de trimiteri (24%; 33% pe partea istorică), după adăugarea surselor primare directe (Xenofon, Carpini) și a rezumatului ORF despre Minetti. Seria ar trebui să-și diversifice sursele istorice mongole (Allsen, Morgan, Atwood) în E5. **E5 v0.9.1:** Atwood 11 din 38 de trimiteri istorice (29%), Vér 9 din 61 în total (15%); s-au adăugat Atwood, fișa Met și Rubrouck direct, dar Allsen, Morgan, Silverstein și Dang rămân cunoscuți prin Vér.
 - **Vitezele:** Carpini și Rubrouck *foloseau* rețeaua; nu sunt exemple de deplasare fără infrastructură. Vér îl redă pe Morgan cu 200–300 de mile pentru Polo; textul lui Polo spune 200–250.
 
 ## 7. Materiale existente și relația cu seria
@@ -140,11 +154,11 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 | Blog „Anatomia declinului” Ep. 3 | /blog/anatomia-declinului-ep-3-mongolii-si | E1 (link, unghiul leadership/succesiune), E5 | **Revizuit de autor la 2026-12-11** (commit 520a118; local = publicat, verificat). E1 nu îl mai corectează. Rămâne de decis de autor: titlul („…sfâșiat după Kublai Han”) și subtitlul nu s-au schimbat. Vezi C-E1-067. |
 | LAB-15 Machine accessibility | /lab/articole/de-la-web-visibility-la-machine-accessibility | E1 (link), E4 | — |
 | LAB-17 „Site-ul nu dispare…” | /lab/articole/site-ul-nu-dispare-isi-schimba-clientul | E5 (MCP, WebMCP) | E1 nu a legat |
-| LAB-18 Agentic Visibility | /lab/articole/de-la-mentionare-la-tranzactie-ce-inseamna-agentic-visibility | E5 | — |
+| LAB-18 Agentic Visibility | /lab/articole/de-la-mentionare-la-tranzactie-ce-inseamna-agentic-visibility | E5 (link în S4, `related_articles`) | Trimitere pentru lanțul recomandare → tranzacție; E5 nu reia protocoalele |
 | LAB-24 Costurile AI | /lab/articole/costurile-ai-variatii-finantari-plata-la-cine | E2 (link în S5, singurul `related_articles`) | Trimitere; E2 nu reia energia per prompt, antrenarea, finanțarea, prețurile API |
 | LAB-10 Entitate / porumb | /lab/articole/ce-este-entitate-ai-studiu-de-caz | E4 (link în S6, `related_articles`) | Un paragraf de trimitere; E4 nu reia taxonomia și recomandările |
 | CS-001 Tabula Rasa; LAB-22 | /lab/studii-de-caz/tabula-rasa-entity-resolution-studiu-de-caz; /lab/articole/tabula-rasa-f3-cand-internetul-incearca-sa-afle-cine-esti | E4 (link în S7–S8, ambele în `related_articles`) | Doar rezultatele care ilustrează cele patru verigi; fără tabele și fără numele platformelor |
-| LAB-14 Anthropic oglindă | /lab/articole/ai-oglinda-amplificator-intentie-context-anthropic | E5 | — |
+| LAB-14 Anthropic oglindă | /lab/articole/ai-oglinda-amplificator-intentie-context-anthropic | E5 (link în S7, `related_articles`) | Două fraze din raport, cu sursa directă (nota 17); E5 nu reia cazurile |
 | LAB-16 Public ≠ accesibil | /lab/articole/public-nu-inseamna-accesibil-de-ce-fiecare-ai-vede-un-internet-diferit | E3 (link în S7, singurul `related_articles`), E4 | Trimitere într-o frază; E3 nu reia analiza accesului diferit |
 | LAB-01 Istoria căutării | /lab/articole/istoria-cautarii-internet-evolutia-seo | E4 | — |
 
@@ -159,3 +173,4 @@ Decizii aprobate de autor la 2026-12-11 (detaliile în `STATUS.md` §3): materia
 - **E2 (2026-12-12):** RC-E2-01…06 și IN-E2-01…08 adăugate; IN-E1-03, IN-E1-11 și IN-E1-14 marcate ca folosite în E2. Starea materialului E1 rămâne cea de mai sus (neactualizat pentru v0.9.1/v0.9.2).
 - **E3 (2026-12-12):** RC-E3-01…06 și IN-E3-01…12 adăugate. Niciun element `USED_IN_BOOK`.
 - **E4 (2026-12-12, seara):** RC-E4-01…06 și IN-E4-01…07 adăugate; IN-E3-09 (culorile khipu după Garcilaso) marcat ca folosit în E4. Niciun element `USED_IN_BOOK`.
+- **E5 (2026-12-13):** RC-E5-01…06 și IN-E5-01…06 adăugate; IN-E1-01, IN-E1-02, IN-E2-04, IN-E3-04 și IN-E3-13 marcate ca folosite în E5. Niciun element `USED_IN_BOOK`.

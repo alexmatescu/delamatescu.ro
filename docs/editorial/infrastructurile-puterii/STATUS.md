@@ -2,13 +2,19 @@
 
 Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agentului `infrastructurile-puterii`. Se actualizează la finalul fiecărei sesiuni (în orice mod) și la orice schimbare de status, decizie sau configurație. Stadiul de mai jos se rescrie ca să reflecte realitatea. Jurnalul doar crește, cu cea mai recentă intrare sus.
 
-**Ultima actualizare:** 2026-12-12 (seara) · agentul `infrastructurile-puterii` · RESUME E3 (v0.9.0 → v0.9.1) + EPISODE 4 (E4 v0.9.0 complet, predat; necomis)
+**Ultima actualizare:** 2026-12-13 · sesiunea principală · deciziile lui Alex pentru E5 (deschiderea, Blanc, lungimea) documentate; E5 v0.9.1 comis la cererea lui Alex
 
 ---
 
 ## 1. Stadiul curent
 
-Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.0** (comis în aa0b6f8, neaprobat). Episodul 3 e la **v0.9.1** (v0.9.0 comisă în be05ede; v0.9.1 necomisă), cu deciziile lui Alex din seara de 2026-12-12 aplicate. Episodul 4 e la **v0.9.0** (necomis), scris la cererea explicită a lui Alex, înainte de aprobarea E1–E3. Episodul 5 nu a început.
+Seria e inițializată și toate cele cinci episoade au draft integral. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.0** (comis în aa0b6f8, neaprobat). Episodul 3 e la **v0.9.1** și episodul 4 la **v0.9.0**, ambele comise în 1ad7aa0 (neaprobate). Episodul 5 e la **v0.9.1** (comis la cererea lui Alex, 2026-12-13), scris la cererea explicită a lui Alex, înainte de aprobarea E1–E4.
+
+**E5, stări separate:**
+- **Draftul:** v0.9.1, `Draft`, `date_published: null`, nepublicat. v0.9.0 a fost scris pe 2026-12-12 într-o sesiune întreruptă, fără fișierele de lucru; v0.9.1 (2026-12-13) e aceeași structură, cu 23 de corecturi locale după verificarea la sursă. Are **4.045 de cuvinte de proză** (ținta 2.600–3.200; toleranța 3.520), 19 note și 61 de trimiteri.
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-05-autorizarea/qa.md`). Lungimea e închisă prin decizia lui Alex (2026-12-13): 4.045 de cuvinte rămân, ca ultim episod al seriei; tăieturile T1–T9 nu se aplică.
+- **Audit editorial extern:** nu a avut loc.
+- **Aprobarea autorului:** textul nu e aprobat. Deschiderea cu paiza și unghiul Blanc sunt **aprobate de Alex** (2026-12-13). **Dependențe:** trimiterile la E1 (curierul, paiza „nu întotdeauna necesară”), E3 (Blanc, Weaver) și E4 (cele patru verigi) se reverifică dacă acestea se schimbă la aprobare.
 
 **E4, stări separate:**
 - **Draftul:** v0.9.0, `Draft`, `date_published: null`, nepublicat. Are 2.888 de cuvinte de proză (ținta e 2.600–3.200), 18 note și 45 de trimiteri.
@@ -41,7 +47,7 @@ Seria e inițializată. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la 
 | E2 Economia | DONE (16 surse noi, S-038…S-053) | DONE (53 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 8 IN) | 2026-12-12 | audit extern (sesiunea principală) și deciziile din §3 |
 | E3 Comunicația | DONE (19 surse noi, S-054…S-072) | DONE (78 de rânduri; 10 actualizate la v0.9.1) | DONE · v0.9.1 | DONE (v0.9.1: o reverificare) | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 13 IN) | 2026-12-12 | audit extern (sesiunea principală); aprobarea |
 | E4 Reprezentarea | DONE (17 surse noi, S-073…S-089) | DONE (66 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 7 IN) | 2026-12-12 | audit extern (sesiunea principală); deciziile din §3 |
-| E5 Autoritatea și acțiunea | — | — | — | — | — | — | — | — | la cerere explicită (`mod EPISODE 5`); pregătirea în MATRICE §G2 și §J |
+| E5 Autoritatea și acțiunea | DONE (13 surse noi, S-090…S-102; 7 refolosite) | DONE (76 de rânduri) | DONE · v0.9.1 | DONE (toate cele 18 note + nota nouă, la pasaj) | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 6 IN) | 2026-12-13 | deciziile lui Alex (§3, E5), apoi audit extern |
 
 Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · `BLOCKED`. Statusul final al draftului folosește valorile din `qa.md` (`DRAFT`, `NEEDS_REVISION`, `READY_FOR_EDITORIAL_REVIEW`).
 
@@ -57,11 +63,12 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 | Fișier | Stare |
 |---|---|
 | `STATUS.md` | Acest fișier |
-| `MASTER-SERIE.md` | Actualizat pentru E3 v0.9.0 (§3, §4c, §5, §6, §7, §9) |
-| `MATRICE-ANTI-REPETITII.md` | B, C, D (E1 v0.9.1) + E, F (E2) + G (consumat în E3) + G2 (rezervat pentru E5 din E3 v0.9.1) + H (aplicat la E4) + I (consumat în E4) + J (verificări pentru E5) |
-| `surse/registru-surse.md` | S-001…S-089 + încercările eșuate (inclusiv E3, E4) |
-| `episod-04-reprezentarea/` | `plan.md`, `claims.csv` (66 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; **necomis** |
-| `episod-03-comunicatia/` | v0.9.0 comisă în be05ede; v0.9.1 (`draft.md`, `claims.csv`, `qa.md` §15, `change-log.md`) **necomisă** |
+| `MASTER-SERIE.md` | Actualizat pentru E5 v0.9.1 (§3, §4e, §5, §6, §7, §9) |
+| `MATRICE-ANTI-REPETITII.md` | B, C, D (E1 v0.9.1) + E, F (E2) + G (consumat în E3) + G2 (rezervat pentru E5, consumat) + H (aplicat la E4) + I (consumat în E4) + J (aplicat la E5) + K (consumat în E5) |
+| `surse/registru-surse.md` | S-001…S-102 (secțiunea K pentru E5) + încercările eșuate (inclusiv E3, E4, E5) |
+| `episod-05-autorizarea/` | `plan.md` (reconstituit), `claims.csv` (76 de rânduri, 19 coloane), `draft.md` v0.9.1, `qa.md`, `imagini.md`, `change-log.md`; **necomis** |
+| `episod-04-reprezentarea/` | `plan.md`, `claims.csv` (66 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; comis în 1ad7aa0 |
+| `episod-03-comunicatia/` | v0.9.0 comisă în be05ede; v0.9.1 comisă în 1ad7aa0 |
 | `episod-02-economia/` | `plan.md`, `claims.csv` (53 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; comis în aa0b6f8 |
 | `episod-01-yam-infrastructura/plan.md` | v0.9.1 |
 | `episod-01-yam-infrastructura/claims.csv` | 72 de rânduri, 19 coloane (C-E1-068…077 noi; rândurile eliminate păstrate cu decizia) |
@@ -70,7 +77,7 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 | `episod-01-yam-infrastructura/imagini.md` | Specificații actualizate; nicio imagine |
 | `episod-01-yam-infrastructura/change-log.md` | v0.9.1 (P1–P16) peste v0.9.0 |
 | `episod-01-yam-infrastructura/audit-editorial.md` | Auditul pe v0.9.0, **neschimbat** |
-| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; completate pentru E2 (RC-E2-01…06, IN-E2-01…08), E3 (RC-E3-01…06, IN-E3-01…13) și E4 (RC-E4-01…06, IN-E4-01…07); intrările E1 neactualizate pentru v0.9.1/v0.9.2 |
+| `REUTILIZARE-CARTE.md`, `IDEI-NEUTILIZATE.md` | Ignorate de Git; completate pentru E2 (RC-E2-01…06, IN-E2-01…08), E3 (RC-E3-01…06, IN-E3-01…13), E4 (RC-E4-01…06, IN-E4-01…07) și E5 (RC-E5-01…06, IN-E5-01…06); intrările E1 neactualizate pentru v0.9.1/v0.9.2 |
 
 ## 2. Configurare
 
@@ -84,7 +91,16 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 
 ## 3. Decizii care așteaptă autorul
 
-**Decizii noi (E3 v0.9.1 și E4 v0.9.0, 2026-12-12 seara), trei, pentru Alex:**
+**Decizii E5 v0.9.1 (2026-12-13), două. DECISE de Alex pe 2026-12-13:**
+- **Decizia 1: păstrare, ambele.** Deschiderea cu paiza Met 1993.256 și unghiul Blanc (participant compromis, analogia cu prompt injection declarată parțială în text) rămân. Închide și punctele 1 și 2 din blocul E3/E4 de mai jos.
+- **Decizia 2: lungimea actuală rămâne** (4.045 de cuvinte de proză), ca ultim episod și sinteză a seriei. Tăieturile T1–T9 din `qa.md` §8 nu se aplică; rămân documentate ca opțiune pentru auditul extern sau pentru publicare.
+
+Textul inițial al deciziilor, pentru context:
+1. **Deschiderea cu paiza și unghiul Blanc** (propunerile 1 și 2 de mai jos, din E3/E4, aplicate în E5 fără aprobare). E5 deschide cu placa Met 1993.256, descrisă după fișa muzeului (imagine în domeniul public, deci și imaginea documentară e rezolvată), și tratează frauda Blanc ca **participant compromis**, cu analogia la prompt injection declarată parțială în text („Guibout nu a fost păcălit. A fost cumpărat.”) și apropiată de „agentul compromis” din OWASP. **Recomandare: păstrare, ambele.** Deschiderea leagă autorizarea de un obiect real fără a relua Yam, iar unghiul Blanc e cel susținut de sursă. Alternativa pentru Blanc e varianta „precedent pentru prompt injection, cu limita într-o frază” (mai simplă, dar mai puțin exactă).
+2. **Lungimea: 4.045 de cuvinte** (ținta 2.600–3.200, toleranța 3.520). E5 e sinteza seriei, dar depășirea e de ~15% peste toleranță. Tăieturile T1–T9 din `episod-05-autorizarea/qa.md` §8 duc textul la ~3.440, fără să atingă argumentul: cea mai mare (T5, −150) reduce reluarea mecanismului Blanc, singura suprapunere parțială rămasă cu E3. **Recomandare: aplicarea tuturor (T1–T9).** Alternativa e să rămână ca acum, cum s-a decis pentru E2 (dar acolo depășirea era sub 10%).
+
+
+**Decizii (E3 v0.9.1 și E4 v0.9.0, 2026-12-12 seara), trei, pentru Alex.** Punctele 1 și 2 sunt **închise** prin decizia E5/1 a lui Alex (2026-12-13: păstrare); punctul 3 rămâne deschis:
 1. **Unghiul fraudei Blanc în E5.** Cercetarea arată că operatorul de la Tours era **complice** (mituit), nu păcălit. Ca „precedent pentru prompt injection”, analogia e deci inexactă: în prompt injection, sistemul e indus în eroare de un conținut străin, nu cumpărat. Mai exact ar fi un **participant compromis** sau un **canal de comandă paralel** (instrucțiunea venea prin poștă, pe altă cale decât depeșa). Rămâne valabil că semnul străin a trecut prin turnurile intermediare pentru că nu-l înțelegea nimeni. **Propunerea mea:** E5 folosește cazul pentru două mecanisme reale, (a) corectura de la capăt care nu oprește propagarea și (b) legea care vine după abuz, și spune explicit că analogia cu prompt injection e parțială. Alternativa e să rămână „precedent pentru prompt injection”, cu limita într-o frază.
 2. **Documentul de deschidere al E5.** Variante „aproape de istorie”, neconsumate: (a) **inscripția de pe o paiza** păstrată într-un muzeu (autoritatea scrisă pe obiectul însuși; de verificat textul și fișa muzeului); (b) pasajul lui Polo despre tăblița cu gerfalcon și dreptul de a lua calul oricui; (c) legea franceză din 1837 despre semnale (textul din *Bulletin des lois*, de găsit). **Recomandare: (a)**, pentru că pune autorizarea pe obiect și leagă E5 de E1 fără a relua Yam. Finalul E5 revine oricum la curierul din E1 (brief).
 3. **Eroarea autorului ca exemplu în E4 (S8).** Pentru „interpretarea greșită”, E4 folosește eroarea de verificare din CS-001 („Taste the Corn”, verdict după plauzibilitate), documentată public, la persoana a treia („autorul lui”). E cel mai onest exemplu disponibil, dar aduce autorul în text ca sursă de eroare. Alternativa e AmbigDocs ca singur exemplu pentru această verigă, cu link la CS-001. **Recomandare:** păstrare.
@@ -129,6 +145,9 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 
 ## 4. Următorul pas recomandat
 
+**După E5 v0.9.1 (2026-12-13, deciziile lui Alex aplicate, comis):** cele două puncte E5 sunt decise (păstrare; lungimea rămâne). Rămâne punctul 3 din E4. Apoi sesiunea principală poate cere auditul editorial extern al E5 (și al E2–E4, încă neauditate extern), urmat de `mod SERIES_REVIEW` pentru `SERIE-REVIEW.md` (continuitate, introduceri și finaluri, progresul întrebării centrale, starea `REUTILIZARE-CARTE.md`). Fișierele de carte se comit doar cu `git add -f`, la cerere separată.
+
+
 **După E3 v0.9.1 și E4 v0.9.0 (2026-12-12, seara):** sesiunea principală poate cere auditul editorial extern al `episod-04-reprezentarea/draft.md` v0.9.0 și al E3 v0.9.1 (și al E2, încă neauditat extern). Alex decide cele trei puncte noi din §3. Commitul dosarului E4 și al reviziei E3 se face doar la cererea lui; fișierele de carte, doar cu `git add -f`, la cerere separată. E5 (`mod EPISODE 5`) doar la cerere explicită; pregătirea e în MATRICE §G2 și §J.
 
 **Anterior, după E3 v0.9.0 (2026-12-12):** sesiunea principală poate cere auditul editorial extern al `episod-03-comunicatia/draft.md` v0.9.0 (și al E2). Alex decide cele trei puncte E3 din §3 și punctul E2 deschis (formula deschiderii, legat de E3/1). Commitul dosarului E3 se face doar la cererea lui; fișierele de carte doar cu `git add -f`, la cerere separată. E4 (`mod EPISODE 4`) doar la cerere explicită; verificările pregătitoare sunt în matrice, secțiunea H.
@@ -141,6 +160,25 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 ---
 
 ## Jurnal de activitate
+
+### 2026-12-13 · sesiunea principală · deciziile lui Alex pentru E5 + commit
+
+- **Decizii (Alex):** (1) deschiderea cu paiza și unghiul Blanc se păstrează, ambele; (2) lungimea actuală (4.045 de cuvinte) rămâne, ca ultim episod al seriei; T1–T9 nu se aplică.
+- **Documentate în:** acest fișier (§1, §3, §4), `episod-05-autorizarea/qa.md` (§0, §8), `episod-05-autorizarea/change-log.md`. Draftul nu s-a schimbat (rămâne v0.9.1).
+- **Git:** dosarul E5 și fișierele seriei actualizate, comise și împinse la cererea lui Alex; `REUTILIZARE-CARTE.md` și `IDEI-NEUTILIZATE.md` rămân necomise (ignorate).
+
+### 2026-12-13 · agentul `infrastructurile-puterii` · RESUME pentru EPISODE 5 (E5 v0.9.0 → v0.9.1)
+
+- **Mod:** RESUME pentru E5, la cererea lui Alex („continuă cu episodul 5”). Situația găsită: sesiunea din 2026-12-12 se întrerupsese după `draft.md` v0.9.0 (3.954 de cuvinte, 18 note), fără `plan.md`, `claims.csv`, `qa.md`, `imagini.md`, `change-log.md` și fără sursele E5 în registru. Draftul nu a fost rescris.
+- **Git verificat:** E3 v0.9.1 și E4 v0.9.0 sunt comise în 1ad7aa0 (STATUS spunea „necomis”; corectat). Dosarul E5 e netracked.
+- **Verificare la sursă:** toate cele 18 note redeschise la pasajul citat (fișa Met prin Wayback și API, Atwood, Vér pp. 46–49 și 280–281, Polo VII și XXVI, Rubrouck pp. 178–181, Kolb pp. 274–276, RFC 6750, MCP Authorization, NIST, Anthropic *computer use*, Weaver, Du Camp, Muzeul Poștei, OWASP LLM01/LLM06, Greshake, *Moffatt*, Suetonius); plus raportul Anthropic din septembrie 2026 (nota 17, nouă) și Conseil d'État 1891 (data legii din 1837, coroborare).
+- **Corecturi în draft (F1–F23, R1–R4):** descrierea plăcii; etimologia paiza/gerege (fără „textele europene”); „exemplarele mai vechi”; „valabilă” → „trebuia folosită”; tăblița cu gerfalcon (Atwood vs Dang); sursa autorizației scrise (*Yongle dadian*) și nuanța „nu întotdeauna necesară”; „nu întotdeauna respectate”; grefierul la posturile alergătorilor; RFC 6750 (cheia criptografică); MCP (SHOULD/MUST, autorizare opțională); o cauzalitate nesusținută; „furnizorii înșiși”; descoperirea fraudei („aproape doi ani”, atribuit); „scenariu” → „cauză” (OWASP); traducerea *excessive agency*; raportul Anthropic citat direct; „votată de deputați în martie” → „adoptată în același an”; atribuirea fragmentării (glosarul paginii, nu Atwood); „acțiunile cu efect” → „cu efecte importante”; prima frază a finalului (E1 nu începe cu curierul); Hadrian și ministerul; formulele E3/E4 reluate („comportamentul dorit”, „unde s-a rupt firul”).
+- **Produse:** `plan.md` (reconstituit, cu perspectiva umană), `claims.csv` (76 de rânduri), `draft.md` v0.9.1 (4.045 de cuvinte, 19 note, 61 de trimiteri), `qa.md`, `imagini.md`, `change-log.md`; registrul surselor (secțiunea K, S-090…S-102, încercările eșuate E5); MATRICE (J aplicat, K); MASTER (§3, §4e, §5, §6, §7, §9); RC-E5-01…06 și IN-E5-01…06 în fișierele de carte (ignorate de Git), plus marcajele IN-E1-01, IN-E1-02, IN-E2-04, IN-E3-04, IN-E3-13.
+- **Verificări:** linkuri testate (interne 200; slugul 404 și absent din registru; Met live 429, instantaneu 200); YAML valid; citările în ordinea primei apariții; Atwood 29% pe partea istorică.
+- **Contradicții cu E1–E4:** niciuna factuală directă. Observație: E3 spune deja că semnalul Blanc „fusese deja văzut de cine nu trebuia”; E5 dezvoltă ideea ca problemă a corecturii (suprapunere parțială, tăietura T5).
+- **Incomplet:** audit editorial extern; lungimea (decizia 2); imaginile nu sunt produse; Dang, Cleaves, Allsen, Silverstein, presa judiciară din 1837, Field 1994, Kim și Favereau inaccesibile.
+- **Instrucțiuni pentru agenți întâlnite:** pagina MCP („Fetch the complete documentation index at: /llms.txt”), neexecutată.
+- **Git:** fără add, commit sau push. Nicio publicare, nicio imagine generată.
 
 ### 2026-12-12 (seara) · agentul `infrastructurile-puterii` · EPISODE 4 (E4 v0.9.0)
 

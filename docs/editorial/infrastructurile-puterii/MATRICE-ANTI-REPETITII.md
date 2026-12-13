@@ -2,7 +2,7 @@
 
 Cine „deține” fiecare subiect și ce au voie să facă celelalte episoade. Se citește la începutul fiecărui episod, împreună cu drafturile anterioare. Se actualizează după fiecare episod, la secțiunea C.
 
-Ultima actualizare: 2026-12-12 seara (E3 v0.9.1: G actualizat, G2 nou; E4 v0.9.0: H aplicat, I, J). Anterior: 2026-12-12 (după E3 v0.9.0: F marcată ca aplicată, noile G, H). Anterior: 2026-12-12 (după E2 v0.9.0: secțiunile B, D și noile E, F). Anterior: 2026-12-11 (după E1 v0.9.1).
+Ultima actualizare: 2026-12-13 (E5 v0.9.1: J aplicat, K nou). Anterior: 2026-12-12 seara (E3 v0.9.1: G actualizat, G2 nou; E4 v0.9.0: H aplicat, I, J). Anterior: 2026-12-12 (după E3 v0.9.0: F marcată ca aplicată, noile G, H). Anterior: 2026-12-12 (după E2 v0.9.0: secțiunile B, D și noile E, F). Anterior: 2026-12-11 (după E1 v0.9.1).
 
 ---
 
@@ -184,3 +184,26 @@ Material verificat în E3 (rândurile `claims.csv` E3 indicate), scos din artico
 - **Răspunderea:** se separă capacitatea, autorizarea, execuția, controlul, responsabilitatea organizațională și răspunderea juridică. Fără concluzii juridice universale; recomandările OWASP nu sunt lege.
 - **Diversitatea surselor mongole:** E1 și E2 depind de Vér. E5 trebuie să încerce Allsen, Morgan, Atwood sau Encyclopaedia Iranica, iar pentru *Pax Mongolica*, Kim și Favereau (inaccesibile la E1).
 - **Lungime:** 2.600–3.200 de cuvinte. E5 e sinteza seriei, deci riscul e să reia episoadele. Fiecare trimitere trebuie să rămână o frază.
+- **Aplicare (E5 v0.9.1, 2026-12-13):** deschiderea e documentară, cu placa Met 1993.256 (inscripția în traducerea muzeului, în interiorul paragrafului), diferită de E2, E3 și E4; propunerea nu e încă aprobată de Alex. Frauda Blanc e dezvoltată (S5, S8) cu limita spusă explicit („Guibout nu a fost păcălit. A fost cumpărat.”) și apropiată de „agentul compromis” din OWASP LLM06. Weaver e numit o dată, cu definiția reformulată (fără „comportamentul dorit”) și cu limita (autoritatea nu e o problemă de comunicare). Din E4 se trimite doar la cele patru verigi, cu formula „unde s-a rupt firul” reformulată. Nu sunt reluate: Tabula Rasa, AmbigDocs, Kent, khipu, Hollerith, MCP *Transports*, AWS, Cemri. Surse mongole diversificate (Atwood, Met, Rubrouck direct); Allsen, Morgan, Silverstein, Dang tot prin Vér. *Pax Mongolica*: neabordat (Kim, Favereau tot inaccesibile). Lungimea: 4.045, peste țintă (STATUS §3).
+
+## K. Consumat în E5 (sinteza seriei; nu se reia în revizii ale E1–E4 fără trimitere)
+
+| Element | Cum a fost folosit în E5 | Observații pentru revizii |
+|---|---|---|
+| Placa Met 1993.256 și inscripția; Atwood (paiza/gerege, tipuri, decretul cu sigiliu roșu, retragerea, 1261, „va muri”, Phakpa) | Deschiderea și S1 | E1 poate păstra fraza despre paiza „nu întotdeauna necesară”, la care E5 trimite |
+| Dang (prin Vér): trei feluri de tăblițe; tăblița cu șoim, fără exemplare; Phakpa doar în Yuan | S1 | Contradicția Dang/Polo despre gerfalcon: IN-E5-03 |
+| Cleaves (prin Vér): tăbliță + autorizație scrisă; actele pe niveluri | S1 | — |
+| Rubrouck pp. 178–181: Theodulus, „bula” lui Möngke, Vatatzes; ordinul de recunoaștere | S1, S7 | Restituirea plăcii: IN-E5-02 |
+| Polo VII (rangurile, gerfalconii) și XXVI (curierii cu gerfalcon; grefierul, paranteza Ramusio) | S1, S2, S10, S11 | Neconsumate din E1/E2, acum folosite |
+| Silverstein (prin Vér), Möngke 1251, Kublai, Ghazan, concluzia lui Vér (p. 281) | S2, S9, S11 | — |
+| Kolb: abuzurile călătorilor, diploma, Hadrian la Maroneia (132) | S2 | E2 a folosit Mykale (prețul); IN-E2-04 consumat |
+| Decretele de scutire ca privilegiu (Atwood) | S2 | E2 le-a folosit ca povară |
+| RFC 6750, MCP *Authorization*, NIST least privilege | S3, S10 | MCP: pagina de autorizare (E1: consimțământ; E3: transporturi) |
+| Anthropic *computer use* (confirmare; comenzi din conținut) | S4, S5, S10 | — |
+| Frauda Blanc integral (codul, corectura, Saint-Michel, 121, plata, procesul, Gasparin, legea) | S5, S8 | MATRICE §G2 consumat |
+| OWASP LLM01 și LLM06; Greshake 2023 | S5, S6, S10 | — |
+| Raportul Anthropic din sept. 2026 (două fraze) | S7 | LAB-14 rămâne analiza completă |
+| *Moffatt v. Air Canada* | S8 | — |
+| Suetonius 49.3, cu întrebarea răspunderii | S10 | E1 l-a folosit pentru „mesagerul care poate fi întrebat” |
+| Formulele „Guibout nu a fost păcălit. A fost cumpărat.”; „Puterea lui era mare și îngustă.”; „Delegarea execuției mută operația. Nu mută de la sine răspunderea.” | Formulele E5 | Nu se reiau în alte episoade |
+
