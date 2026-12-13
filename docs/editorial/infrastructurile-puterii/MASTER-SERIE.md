@@ -35,7 +35,7 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 | E1 | `episod-01-yam-infrastructura/` | 0.9.2 | QA intern `READY_FOR_EDITORIAL_REVIEW`; audit extern pe v0.9.1 `NEEDS_REVISION` (intervenții locale, tratate în v0.9.2); v0.9.2 neevaluată; neaprobat |
 | E2 | `episod-02-economia/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1 |
 | E3 | `episod-03-comunicatia/` | 0.9.1 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); v0.9.1 aplică deciziile lui Alex (deschidere documentară, frauda Blanc redusă); audit extern neefectuat; neaprobat |
-| E4 | `episod-04-reprezentarea/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12, seara); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1–E3 |
+| E4 | `episod-04-reprezentarea/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12, seara); audit extern neefectuat; textul neaprobat; exemplul erorii din CS-001 (S8) aprobat de Alex (2026-12-13); scris la cererea explicită a autorului înainte de aprobarea E1–E3 |
 | E5 | `episod-05-autorizarea/` | 0.9.1 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-13); lungimea de 4.045 de cuvinte acceptată de Alex ca ultim episod (2026-12-13); audit extern neefectuat; textul neaprobat; deschiderea cu paiza și unghiul Blanc aprobate de Alex (2026-12-13) |
 
 ## 4. Ce a stabilit E1 (nu se reia)

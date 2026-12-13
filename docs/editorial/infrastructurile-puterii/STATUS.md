@@ -2,7 +2,7 @@
 
 Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agentului `infrastructurile-puterii`. Se actualizează la finalul fiecărei sesiuni (în orice mod) și la orice schimbare de status, decizie sau configurație. Stadiul de mai jos se rescrie ca să reflecte realitatea. Jurnalul doar crește, cu cea mai recentă intrare sus.
 
-**Ultima actualizare:** 2026-12-13 · sesiunea principală · deciziile lui Alex pentru E5 (deschiderea, Blanc, lungimea) documentate; E5 v0.9.1 comis la cererea lui Alex
+**Ultima actualizare:** 2026-12-13 · sesiunea principală · decizia lui Alex pentru E4 (exemplul erorii de verificare din CS-001 rămâne) documentată; anterior, deciziile E5 și commitul E5 v0.9.1
 
 ---
 
@@ -100,10 +100,10 @@ Textul inițial al deciziilor, pentru context:
 2. **Lungimea: 4.045 de cuvinte** (ținta 2.600–3.200, toleranța 3.520). E5 e sinteza seriei, dar depășirea e de ~15% peste toleranță. Tăieturile T1–T9 din `episod-05-autorizarea/qa.md` §8 duc textul la ~3.440, fără să atingă argumentul: cea mai mare (T5, −150) reduce reluarea mecanismului Blanc, singura suprapunere parțială rămasă cu E3. **Recomandare: aplicarea tuturor (T1–T9).** Alternativa e să rămână ca acum, cum s-a decis pentru E2 (dar acolo depășirea era sub 10%).
 
 
-**Decizii (E3 v0.9.1 și E4 v0.9.0, 2026-12-12 seara), trei, pentru Alex.** Punctele 1 și 2 sunt **închise** prin decizia E5/1 a lui Alex (2026-12-13: păstrare); punctul 3 rămâne deschis:
+**Decizii (E3 v0.9.1 și E4 v0.9.0, 2026-12-12 seara), trei, pentru Alex.** Toate trei sunt **închise**: punctele 1 și 2 prin decizia E5/1 a lui Alex (2026-12-13: păstrare), punctul 3 prin decizia lui Alex din 2026-12-13 (păstrare):
 1. **Unghiul fraudei Blanc în E5.** Cercetarea arată că operatorul de la Tours era **complice** (mituit), nu păcălit. Ca „precedent pentru prompt injection”, analogia e deci inexactă: în prompt injection, sistemul e indus în eroare de un conținut străin, nu cumpărat. Mai exact ar fi un **participant compromis** sau un **canal de comandă paralel** (instrucțiunea venea prin poștă, pe altă cale decât depeșa). Rămâne valabil că semnul străin a trecut prin turnurile intermediare pentru că nu-l înțelegea nimeni. **Propunerea mea:** E5 folosește cazul pentru două mecanisme reale, (a) corectura de la capăt care nu oprește propagarea și (b) legea care vine după abuz, și spune explicit că analogia cu prompt injection e parțială. Alternativa e să rămână „precedent pentru prompt injection”, cu limita într-o frază.
 2. **Documentul de deschidere al E5.** Variante „aproape de istorie”, neconsumate: (a) **inscripția de pe o paiza** păstrată într-un muzeu (autoritatea scrisă pe obiectul însuși; de verificat textul și fișa muzeului); (b) pasajul lui Polo despre tăblița cu gerfalcon și dreptul de a lua calul oricui; (c) legea franceză din 1837 despre semnale (textul din *Bulletin des lois*, de găsit). **Recomandare: (a)**, pentru că pune autorizarea pe obiect și leagă E5 de E1 fără a relua Yam. Finalul E5 revine oricum la curierul din E1 (brief).
-3. **Eroarea autorului ca exemplu în E4 (S8).** Pentru „interpretarea greșită”, E4 folosește eroarea de verificare din CS-001 („Taste the Corn”, verdict după plauzibilitate), documentată public, la persoana a treia („autorul lui”). E cel mai onest exemplu disponibil, dar aduce autorul în text ca sursă de eroare. Alternativa e AmbigDocs ca singur exemplu pentru această verigă, cu link la CS-001. **Recomandare:** păstrare.
+3. **Eroarea autorului ca exemplu în E4 (S8).** Pentru „interpretarea greșită”, E4 folosește eroarea de verificare din CS-001 („Taste the Corn”, verdict după plauzibilitate), documentată public, la persoana a treia („autorul lui”). E cel mai onest exemplu disponibil, dar aduce autorul în text ca sursă de eroare. Alternativa e AmbigDocs ca singur exemplu pentru această verigă, cu link la CS-001. **Recomandare:** păstrare. **Decis de Alex (2026-12-13): păstrare.** Exemplul rămâne în S8, la persoana a treia; E4 nu se modifică.
 
 **Deciziile lui Alex, 2026-12-12 (seara), pentru E2–E5. APLICATE în aceeași seară:**
 - **Formula deschiderilor: documentară.** E2 păstrează deschiderea cu registrul UlReg07 (decizie închisă). **Aplicat în E3 v0.9.1:** paragraful reconstruit a ieșit, iar textul pornește de la procesul-verbal din 30 aug. 1794 („Carnot a urcat la tribună”, reverificat). Descrierea aparatului s-a mutat în S1. **Aplicat în E4 v0.9.0:** deschidere cu Acosta (1590), cu citatul în interiorul primului paragraf, ca să difere de E2 (citatul ca prim rând) și de E3 (data ca prim cuvânt). E5 urmează (vezi decizia 2 de mai sus). E1 rămâne cum e.
@@ -145,7 +145,7 @@ Textul inițial al deciziilor, pentru context:
 
 ## 4. Următorul pas recomandat
 
-**După E5 v0.9.1 (2026-12-13, deciziile lui Alex aplicate, comis):** cele două puncte E5 sunt decise (păstrare; lungimea rămâne). Rămâne punctul 3 din E4. Apoi sesiunea principală poate cere auditul editorial extern al E5 (și al E2–E4, încă neauditate extern), urmat de `mod SERIES_REVIEW` pentru `SERIE-REVIEW.md` (continuitate, introduceri și finaluri, progresul întrebării centrale, starea `REUTILIZARE-CARTE.md`). Fișierele de carte se comit doar cu `git add -f`, la cerere separată.
+**După E5 v0.9.1 (2026-12-13, deciziile lui Alex aplicate, comis):** cele două puncte E5 sunt decise (păstrare; lungimea rămâne), iar punctul 3 din E4 e decis (exemplul CS-001 rămâne). Nu mai există decizii de conținut deschise pentru E2–E5. Apoi sesiunea principală poate cere auditul editorial extern al E5 (și al E2–E4, încă neauditate extern), urmat de `mod SERIES_REVIEW` pentru `SERIE-REVIEW.md` (continuitate, introduceri și finaluri, progresul întrebării centrale, starea `REUTILIZARE-CARTE.md`). Fișierele de carte se comit doar cu `git add -f`, la cerere separată.
 
 
 **După E3 v0.9.1 și E4 v0.9.0 (2026-12-12, seara):** sesiunea principală poate cere auditul editorial extern al `episod-04-reprezentarea/draft.md` v0.9.0 și al E3 v0.9.1 (și al E2, încă neauditat extern). Alex decide cele trei puncte noi din §3. Commitul dosarului E4 și al reviziei E3 se face doar la cererea lui; fișierele de carte, doar cu `git add -f`, la cerere separată. E5 (`mod EPISODE 5`) doar la cerere explicită; pregătirea e în MATRICE §G2 și §J.
@@ -160,6 +160,11 @@ Textul inițial al deciziilor, pentru context:
 ---
 
 ## Jurnal de activitate
+
+### 2026-12-13 · sesiunea principală · decizia lui Alex pentru E4
+
+- **Decizie (Alex):** în E4 (S8) rămâne exemplul erorii de verificare a autorului din CS-001 („Taste the Corn”), la persoana a treia. Alternativa AmbigDocs nu se aplică.
+- **Documentată în:** acest fișier (§3, §4), `MASTER-SERIE.md`, `episod-04-reprezentarea/qa.md` și `change-log.md`. Draftul E4 nu s-a schimbat (rămâne v0.9.0).
 
 ### 2026-12-13 · sesiunea principală · deciziile lui Alex pentru E5 + commit
 

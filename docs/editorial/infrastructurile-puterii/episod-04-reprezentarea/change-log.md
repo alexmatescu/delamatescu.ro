@@ -2,6 +2,10 @@
 
 Cea mai recentă versiune sus.
 
+## v0.9.0 · 2026-12-13 · decizia autorului (fără modificări de text)
+
+- Exemplul erorii de verificare a autorului din CS-001 („Taste the Corn”, S8): aprobat de Alex, păstrat. Versiunea rămâne v0.9.0.
+
 ## v0.9.0 · 2026-12-12 (seara) · prima versiune completă (mod EPISODE 4)
 
 Draft integral, cu deschidere documentară, 9 secțiuni, puntea spre E5 și 18 note. Are 2.888 de cuvinte de proză.

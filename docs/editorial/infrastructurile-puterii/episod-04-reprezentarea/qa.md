@@ -14,7 +14,7 @@
 | **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: cele trei verificări sunt făcute, corecturile aplicate (`change-log.md` A–C) și validările locale trecute (§13) | agentul |
 | **Audit editorial extern** | Nu a avut loc. QA-ul intern nu e un audit independent. | sesiunea principală / auditorul extern |
 | **Dependențe** | E1 (v0.9.2), E2 (v0.9.0) și E3 (v0.9.1) nu sunt aprobate. E4 trimite la E2 (registrul UlReg07, o frază) și la E3 (Weaver). Dacă acestea se schimbă la aprobare, trimiterile se reverifică (§9). | Alex |
-| **Aprobarea autorului** | Nu există. `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
+| **Aprobarea autorului** | Textul nu e aprobat. Exemplul erorii de verificare din CS-001 (S8) e **aprobat de Alex** (2026-12-13). `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
 
 ## 1. Rezumatul verificărilor
 
@@ -136,7 +136,7 @@ Lista completă e în `change-log.md` (A: F1–F19; B: R1–R7; C: material scos
 - **Ritm:** S4 e cea mai lungă secțiune (14%), pentru că poartă argumentul central (categoria fixată dinainte). S9 e scurtă intenționat.
 - **Perspective:** comunitățile andine care contestă un funcționar; femeia anonimă; khipukamayuq; funcționarii recensământului; cei recenzați; persoana confundată cu un omonim; verificatorul care greșește. Nu există biografii inventate.
 - **Diversitatea surselor:** 18 note din 14 instituții sau autori diferiți, în spaniolă, engleză (și traduceri din spaniolă).
-- **Exemplul autorului:** S8 folosește eroarea de verificare a autorului din CS-001, documentată public. Nu e o experiență autobiografică inventată, iar textul nu folosește persoana întâi.
+- **Exemplul autorului:** S8 folosește eroarea de verificare a autorului din CS-001, documentată public. Nu e o experiență autobiografică inventată, iar textul nu folosește persoana întâi. **Decis de Alex (2026-12-13): exemplul rămâne.**
 
 ## 9. Comparație cu articolele existente
 
