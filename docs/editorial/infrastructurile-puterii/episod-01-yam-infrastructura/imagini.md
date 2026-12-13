@@ -65,3 +65,34 @@ Două benzi paralele.
 Legendă obligatorie: „Analogie de funcție, nu de mecanism și nici descendență tehnică. Curierul predă mesajul; agentul îl poate transforma și poate executa operații.”
 
 **Format:** SVG sau PNG la 1600 px lățime, convertit în WebP la publicare. Text în română, cu diacritice. Contrast AA.
+
+---
+
+## Imagini livrate de autor (2026-12-13)
+
+Fișierele sunt în `imagini/`. Copertele sunt generate cu AI (nu sunt fotografii documentare). Pentru fiecare copertă există originalul PNG (1672 × 941, păstrat local, ignorat de Git) și o variantă WebP q80 (1600 px lățime), pregătită pentru `public/images/lab/{slug}.webp` la publicare. SVG-urile au fost verificate: XML valid, fără scripturi și fără resurse externe; randarea a fost inspectată vizual. Imaginile nu sunt încă aprobate pentru publicare: verificarea finală se face în componenta reală a site-ului, prin `publica-articol-lab`.
+
+### Copertă: `e1-coperta-schimb-de-cai.webp`
+
+- **Scena:** un curier pe un cal obosit ajunge la o stație din stepă. Un om îi aduce un cal odihnit, înșeuat. În fundal, un îngrijitor duce fân la un adăpost de lemn.
+- **Alt text propus:** „Ilustrație conceptuală: la o stație din stepa mongolă, un curier abia sosit pe un cal obosit primește un cal odihnit, înșeuat, în timp ce un îngrijitor duce fân.”
+- **Legendă:** „Ilustrație conceptuală, generată cu AI; nu este o reconstituire istorică.”
+- **Față de spec. §1:** respectă eticheta obligatorie. Arhitectura stației și echipamentul sunt conceptuale; scările de șa și tipul de adăpost nu sunt verificate iconografic pentru sec. XIII.
+
+### Diagrama 3a: `stafeta-yam-mesajul-continua.svg` (viewBox 720 × 1110, refăcută îngust)
+
+- **Refăcută la 720 de lățime (sesiunea principală, 2026-12-13), la cererea lui Alex:** același conținut și aceleași texte, rearanjate pe verticală pentru telefon (verificată la 390 px). Originalul de 1200 e păstrat local, ignorat de Git (`*-original-1200.svg`).
+
+- **Titlu:** „Mesajul merge mai departe”. Trei stații, Calul 1 și Calul 2, predarea care cere timp, calul care se oprește și cel odihnit care preia etapa. Nota „Și curierul poate fi schimbat, în funcție de organizarea ștafetei” e susținută de S6 din draft, unde omul de la stație preia scrisoarea.
+- **Alt text propus:** „Schemă: un mesaj trece prin stațiile A, B și C. La stația B, calul obosit se oprește, iar un cal odihnit preia etapa următoare. Predarea cere timp.”
+- **Legendă (din spec.):** „Schemă simplificată după *Istoria secretă a mongolilor* §279–280 și Marco Polo, cartea a II-a, cap. 26. Distanțele și numărul cailor variau; schema nu e la scară.”
+- **Față de spec. §3a:** cele două rânduri cu formule (durata totală, viteza medie) lipsesc. Diagrama e mai simplă, dar corectă. Sursele lipsesc din imagine și vin în legendă.
+
+### Diagrama 3b: `curier-agent-ai-natura-sarcinii.svg` (viewBox 720 × 1490, refăcută îngust)
+
+- **Refăcută la 720 de lățime (sesiunea principală, 2026-12-13), la cererea lui Alex:** același conținut și aceleași texte, rearanjate pe verticală pentru telefon (verificată la 390 px). Originalul de 1200 e păstrat local, ignorat de Git (`*-original-1200.svg`).
+
+- **Titlu:** „Ce se întâmplă cu informația pe drum?”. Sus, ștafeta: ordin → transport → predare → destinatar, „Același document pe traseu”. Jos, exemplul unui sistem AI: sarcină → interpretare → utilizarea unui instrument → rezultat, „Sarcina conduce la un rezultat nou”.
+- **Alt text propus:** „Comparație: în ștafetă, același document e redactat, purtat, preluat și citit. Într-un exemplu de sistem AI, o sarcină de documentare e interpretată, duce la o căutare și produce o sinteză nouă.”
+- **Legendă:** „Analogie de funcție, nu de mecanism și nici descendență tehnică. Curierul predă mesajul; agentul îl poate transforma și poate executa operații.”
+- **Față de spec. §3b:** versiune simplificată, fără orchestrator, subagenți și caseta de permisiuni. Cele trei limite cerute de text (organizări diferite, transformare fără acțiune externă, analogie fără descendență) sunt scrise pe diagramă. Permisiunile rămân tema E5.

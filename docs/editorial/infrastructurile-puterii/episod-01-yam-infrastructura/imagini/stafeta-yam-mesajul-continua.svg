@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1110" viewBox="0 0 720 1110" role="img" aria-labelledby="title desc" lang="ro">
+<title id="title">Ștafeta Yam — mesajul merge mai departe</title>
+<desc id="desc">Trei stații legate de traseul auriu al aceluiași mesaj. Calul 1 parcurge prima etapă și se retrage la stația B. Calul 2, odihnit, preia etapa spre C. Predarea necesită timp. Și curierul poate fi schimbat, fără ca aceasta să fie o regulă la fiecare stație.</desc>
+<defs>
+ <marker id="goldArrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 18 9 0 18Z" fill="#9a661b"/></marker>
+ <marker id="grayArrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 12 6 0 12Z" fill="#767166"/></marker>
+ <g id="message"><rect x="-28" y="-21" width="56" height="42" rx="8" fill="#fff8e9" stroke="#9a661b" stroke-width="3"/><path d="m-22-14 22 17 22-17" fill="none" stroke="#9a661b" stroke-width="3" stroke-linejoin="round"/></g>
+ <g id="horse" fill="currentColor">
+  <path d="M18 45C27 31 63 29 86 37L97 18 98 3 107 12 115 6 116 23 132 34 130 45 117 47 108 41 102 61 96 76 101 112 90 112 80 74 53 73 43 112 32 112 36 70 27 66 23 109 13 109 17 61C6 66 6 78 1 87L0 61Q3 45 18 45Z"/>
+  <path d="M45 35Q62 29 78 37L75 51 46 51Z" fill="#f7f3e9" opacity=".7"/>
+  <circle cx="119" cy="30" r="2" fill="#f7f3e9"/>
+ </g>
+ <g id="station" fill="none" stroke="#264c45" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M-48 18-48-21 0-48 48-21 48 18Z" fill="#e6ece4"/><path d="M-48-21H48M-10 18V-8H10V18M-60 18H60"/></g>
+ <style>text{font-family:Arial,Helvetica,sans-serif;fill:#253b35}.title{font-size:40px;font-weight:700}.heading{font-size:28px;font-weight:700}.label{font-size:27px;font-weight:700}.body{font-size:25px}.note{font-size:23px;fill:#596359}.muted{fill:#596359}</style></defs>
+<rect width="720" height="1110" rx="24" fill="#f7f3e9"/>
+<text x="40" y="50" font-size="18" letter-spacing="2">INFRASTRUCTURILE PUTERII · EPISODUL 1</text>
+<text x="40" y="104" class="title">Mesajul merge</text>
+<text x="40" y="152" class="title">mai departe</text>
+<path d="M40 178H680" stroke="#d7dace" stroke-width="2"/>
+<text x="360" y="232" text-anchor="middle" class="label" style="fill:#8c5a15">Mesajul continuă</text>
+<path d="M90 292H630" stroke="#9a661b" stroke-width="6" fill="none"/>
+<path d="M200 292H236M470 292H506" stroke="#9a661b" stroke-width="4" marker-end="url(#goldArrow)"/>
+<use href="#message" x="90" y="292"/>
+<path d="M90 315V352" stroke="#c6bda8" stroke-width="2"/>
+<use href="#station" x="90" y="410"/>
+<use href="#message" x="360" y="292"/>
+<path d="M360 315V352" stroke="#c6bda8" stroke-width="2"/>
+<use href="#station" x="360" y="410"/>
+<use href="#message" x="630" y="292"/>
+<path d="M630 315V352" stroke="#c6bda8" stroke-width="2"/>
+<use href="#station" x="630" y="410"/>
+<text x="90" y="470" text-anchor="middle" class="label">Stația A</text>
+<text x="360" y="470" text-anchor="middle" class="label">Stația B</text>
+<text x="630" y="470" text-anchor="middle" class="label">Stația C</text>
+<use href="#horse" transform="translate(185 352) scale(.6)" style="color:#806048"/>
+<text x="225" y="510" text-anchor="middle" class="body muted">Calul 1</text>
+<use href="#horse" transform="translate(455 352) scale(.6)" style="color:#315d52"/>
+<text x="495" y="510" text-anchor="middle" class="body muted">Calul 2</text>
+<rect x="40" y="545" width="640" height="370" rx="20" fill="#ecece1"/>
+<text x="68" y="592" class="heading">La stația B</text>
+<use href="#horse" transform="translate(70 638) scale(.55)" style="color:#806048"/>
+<text x="175" y="680" class="label">Calul se oprește</text>
+<path d="M110 712V740" stroke="#767166" stroke-width="3" marker-end="url(#grayArrow)"/>
+<g transform="translate(110 762)" fill="none" stroke="#8c5a15" stroke-width="3.5"><circle r="24"/><path d="M0-14V0L11 8"/></g>
+<text x="175" y="772" class="label">Predarea cere timp</text>
+<path d="M110 804V832" stroke="#767166" stroke-width="3" marker-end="url(#grayArrow)"/>
+<use href="#horse" transform="translate(70 822) scale(.55)" style="color:#315d52"/>
+<text x="175" y="864" class="label">Calul odihnit preia etapa</text>
+<text x="40" y="962" class="body">Și curierul poate fi schimbat,</text>
+<text x="40" y="996" class="body">în funcție de organizarea ștafetei.</text>
+<text x="40" y="1044" class="note">Schemă simplificată · Fără scară</text>
+<text x="40" y="1078" class="note">Distanțele și numărul cailor variau.</text>
+</svg>

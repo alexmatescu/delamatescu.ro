@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1580" viewBox="0 0 720 1580" role="img" aria-labelledby="title desc" lang="ro">
+<title id="title">Semnalul trece. Sensul se descifrează la capete.</title>
+<desc id="desc">Schemă simplificată a telegrafului optic Chappe. La plecare, un mesaj este codificat cu ajutorul vocabularului. Două stații intermediare observă și reproduc succesiv pozițiile aparatului. La sosire, semnalele sunt decodificate folosind vocabularul. Reproducerea semnalului nu cere cunoașterea conținutului depeșei și nu garantează confidențialitatea.</desc>
+<defs>
+<marker id="arrow" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 14 7 0 14Z" fill="#94621b"/></marker>
+<g id="doc" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-24-34H10L25-19V34H-24Z"/><path d="M10-34V-19H25M-12-5H12M-12 7H12M-12 19H5"/></g>
+<g id="book" fill="#fffaf0" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M0-22Q-24-36-48-25V24Q-24 13 0 27Q24 13 48 24V-25Q24-36 0-22Z"/><path d="M0-22V27M-36-12Q-23-15-12-7M-36 1Q-23-2-12 6M12-7Q23-15 36-12M12 6Q23-2 36 1" fill="none"/></g>
+<g id="tower" fill="none" stroke="#315d52" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M-31 99V34L0 19 31 34V99Z" fill="#f5f8f2"/><path d="M-39 99H39M-31 34H31M-9 99V74H9V99M-10 48H10V60H-10Z"/><path d="M0 19V-68"/><path d="M-39-55H39M-39-55-58-83M39-55 58-27" stroke="#94621b" stroke-width="7"/><circle cx="0" cy="-55" r="5" fill="#f7f3e9"/></g>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#253b35}.title{font-size:40px;font-weight:700}.heading{font-size:28px;font-weight:700}.label{font-size:27px;font-weight:700}.body{font-size:25px}.note{font-size:23px;fill:#596359}.muted{fill:#596359}</style></defs>
+<rect width="720" height="1580" rx="24" fill="#f7f3e9"/>
+<text x="40" y="50" font-size="18" letter-spacing="2">INFRASTRUCTURILE PUTERII · EPISODUL 3</text>
+<text x="40" y="104" class="title">Semnalul trece.</text>
+<text x="40" y="152" class="title">Sensul se descifrează</text>
+<text x="40" y="200" class="title">la capete.</text>
+<path d="M40 226H680" stroke="#d7dace" stroke-width="2"/>
+<text x="40" y="266" class="note">Telegraful optic Chappe · Schemă simplificată</text>
+<rect x="32" y="292" width="656" height="236" rx="20" fill="#f0e9da"/>
+<text x="60" y="338" class="heading">Plecare</text>
+<use href="#doc" x="110" y="400" style="color:#94621b"/>
+<text x="168" y="410" class="label">Codifică mesajul</text>
+<use href="#book" transform="translate(110 478) scale(.8)" style="color:#315d52"/>
+<text x="168" y="474" class="body">Vocabular</text>
+<text x="168" y="506" class="note">Cuvinte → semnale</text>
+<path d="M360 534V574" fill="none" stroke="#94621b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="32" y="584" width="656" height="400" rx="20" fill="#e6ece4"/>
+<text x="60" y="630" class="heading">Stații intermediare</text>
+<use href="#tower" x="240" y="774"/><use href="#tower" x="480" y="774"/>
+<path d="M305 734H405" fill="none" stroke="#94621b" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="360" y="920" text-anchor="middle" class="label">Reproduce semnalul</text>
+<text x="360" y="958" text-anchor="middle" class="body">Observă → manevrează → verifică</text>
+<path d="M360 990V1030" fill="none" stroke="#94621b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="32" y="1040" width="656" height="236" rx="20" fill="#f0e9da"/>
+<text x="60" y="1086" class="heading">Sosire</text>
+<use href="#doc" x="110" y="1148" style="color:#94621b"/>
+<text x="168" y="1158" class="label">Decodifică mesajul</text>
+<use href="#book" transform="translate(110 1226) scale(.8)" style="color:#315d52"/>
+<text x="168" y="1222" class="body">Vocabular</text>
+<text x="168" y="1254" class="note">Semnale → cuvinte</text>
+<text x="40" y="1322" class="body">Reproducerea semnalului nu cere</text>
+<text x="40" y="1356" class="body">cunoașterea conținutului depeșei.</text>
+<text x="40" y="1390" class="note">Pozițiile sunt reproduse succesiv. Săgețile</text>
+<text x="40" y="1424" class="note">indică sensul transmiterii. Aparatele sunt</text>
+<text x="40" y="1458" class="note">stilizate; poziția ilustrată nu codifică aici</text>
+<text x="40" y="1492" class="note">un cuvânt anume. Accesul separat la vocabular</text>
+<text x="40" y="1526" class="note">nu garantează, singur, confidențialitatea.</text>
+</svg>

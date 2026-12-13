@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" role="img" aria-labelledby="title desc" lang="ro">
+<title id="title">Primul semnal a ajuns. Mesajul încă sosește.</title>
+<desc id="desc">Două linii temporale folosesc aceeași scară și arată sosirea acelorași șase simboluri în aceeași ordine. Transmisiile încep simultan, iar primul simbol ajunge în același moment. În primul caz simbolurile următoare sosesc mai rar. În al doilea sosesc de două ori mai des, astfel încât mesajul se completează mai devreme. Exemplu schematic fără valori istorice.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 12 6 0 12Z" fill="#66766a"/></marker><style>text{font-family:Arial,Helvetica,sans-serif;fill:#253b35}.title{font-size:40px;font-weight:700}.heading{font-size:28px;font-weight:700}.label{font-size:27px;font-weight:700}.body{font-size:25px}.note{font-size:23px;fill:#596359}.muted{fill:#596359}</style></defs>
+<rect width="720" height="1080" rx="24" fill="#f7f3e9"/>
+<text x="40" y="50" font-size="18" letter-spacing="2">INFRASTRUCTURILE PUTERII · EPISODUL 3</text>
+<text x="40" y="104" class="title">Primul semnal a ajuns.</text>
+<text x="40" y="152" class="title">Mesajul încă sosește.</text>
+<path d="M40 178H680" stroke="#d7dace" stroke-width="2"/>
+<text x="40" y="218" class="note">Același mesaj · 6 simboluri · Aceeași scară</text>
+<text x="60" y="290" text-anchor="middle" class="note">Început</text>
+<text x="158" y="290" class="note">Primul simbol</text>
+<rect x="32" y="318" width="656" height="150" rx="18" fill="#f0e9da"/>
+<rect x="32" y="488" width="656" height="150" rx="18" fill="#e6ece4"/>
+<path d="M60 302V650" stroke="#a0aa9e" stroke-width="2"/>
+<path d="M170 302V650" stroke="#66766a" stroke-width="2" stroke-dasharray="5 7"/>
+<text x="200" y="358" class="label">Sosire rară</text>
+<text x="350" y="358" class="note">· debit mai mic</text>
+<path d="M60 400H668" fill="none" stroke="#66766a" stroke-width="2.5" marker-end="url(#arrow)"/><circle cx="60" cy="400" r="5" fill="#66766a"/>
+<rect x="153" y="379" width="34" height="42" rx="6" fill="#fffaf0" stroke="#94621b" stroke-width="2.5"/>
+<text x="170" y="409" text-anchor="middle" font-size="24" font-weight="700" style="fill:#94621b">1</text>
+<rect x="238" y="379" width="34" height="42" rx="6" fill="#fffaf0" stroke="#94621b" stroke-width="2.5"/>
+<text x="255" y="409" text-anchor="middle" font-size="24" font-weight="700" style="fill:#94621b">2</text>
+<rect x="323" y="379" width="34" height="42" rx="6" fill="#fffaf0" stroke="#94621b" stroke-width="2.5"/>
+<text x="340" y="409" text-anchor="middle" font-size="24" font-weight="700" style="fill:#94621b">3</text>
+<rect x="408" y="379" width="34" height="42" rx="6" fill="#fffaf0" stroke="#94621b" stroke-width="2.5"/>
+<text x="425" y="409" text-anchor="middle" font-size="24" font-weight="700" style="fill:#94621b">4</text>
+<rect x="493" y="379" width="34" height="42" rx="6" fill="#fffaf0" stroke="#94621b" stroke-width="2.5"/>
+<text x="510" y="409" text-anchor="middle" font-size="24" font-weight="700" style="fill:#94621b">5</text>
+<rect x="578" y="379" width="34" height="42" rx="6" fill="#fffaf0" stroke="#94621b" stroke-width="2.5"/>
+<text x="595" y="409" text-anchor="middle" font-size="24" font-weight="700" style="fill:#94621b">6</text>
+<path d="M595 423V434" stroke="#94621b" stroke-width="2"/>
+<text x="595" y="460" text-anchor="middle" class="note" style="fill:#94621b">Mesaj complet</text>
+<text x="200" y="528" class="label">Sosire deasă</text>
+<text x="382" y="528" class="note">· debit mai mare</text>
+<path d="M60 570H668" fill="none" stroke="#66766a" stroke-width="2.5" marker-end="url(#arrow)"/><circle cx="60" cy="570" r="5" fill="#66766a"/>
+<rect x="153.0" y="549" width="34" height="42" rx="6" fill="#f5f8f2" stroke="#315d52" stroke-width="2.5"/>
+<text x="170.0" y="579" text-anchor="middle" font-size="24" font-weight="700" style="fill:#315d52">1</text>
+<rect x="195.5" y="549" width="34" height="42" rx="6" fill="#f5f8f2" stroke="#315d52" stroke-width="2.5"/>
+<text x="212.5" y="579" text-anchor="middle" font-size="24" font-weight="700" style="fill:#315d52">2</text>
+<rect x="238.0" y="549" width="34" height="42" rx="6" fill="#f5f8f2" stroke="#315d52" stroke-width="2.5"/>
+<text x="255.0" y="579" text-anchor="middle" font-size="24" font-weight="700" style="fill:#315d52">3</text>
+<rect x="280.5" y="549" width="34" height="42" rx="6" fill="#f5f8f2" stroke="#315d52" stroke-width="2.5"/>
+<text x="297.5" y="579" text-anchor="middle" font-size="24" font-weight="700" style="fill:#315d52">4</text>
+<rect x="323.0" y="549" width="34" height="42" rx="6" fill="#f5f8f2" stroke="#315d52" stroke-width="2.5"/>
+<text x="340.0" y="579" text-anchor="middle" font-size="24" font-weight="700" style="fill:#315d52">5</text>
+<rect x="365.5" y="549" width="34" height="42" rx="6" fill="#f5f8f2" stroke="#315d52" stroke-width="2.5"/>
+<text x="382.5" y="579" text-anchor="middle" font-size="24" font-weight="700" style="fill:#315d52">6</text>
+<path d="M382.5 593V604" stroke="#315d52" stroke-width="2"/>
+<text x="382.5" y="630" text-anchor="middle" class="note" style="fill:#315d52">Mesaj complet</text>
+<path d="M60 662V676M170 662V676M60 669H170" fill="none" stroke="#66766a" stroke-width="2.5"/>
+<text x="40" y="712" class="label">Aceeași latență</text>
+<text x="680" y="690" text-anchor="end" class="note">Timp →</text>
+<path d="M40 742H680" stroke="#d7dace" stroke-width="2"/>
+<text x="40" y="784" class="label">Latență</text>
+<text x="40" y="818" class="note">Timpul până la primul simbol, în exemplul ilustrat.</text>
+<text x="40" y="868" class="label">Debit</text>
+<text x="40" y="902" class="note">Câte simboluri sosesc în același interval de timp.</text>
+<text x="40" y="958" class="note">Exemplu schematic, fără valori istorice. Sunt</text>
+<text x="40" y="992" class="note">ilustrate sosirile la destinație, în condiții</text>
+<text x="40" y="1026" class="note">simplificate și fără erori de transmisie.</text>
+</svg>

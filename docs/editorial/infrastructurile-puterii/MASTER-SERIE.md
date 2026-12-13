@@ -2,7 +2,7 @@
 
 Documentul de referință al seriei: teza, arhitectura, funcțiile episoadelor, ce s-a consumat, riscurile și legăturile cu materialele existente. **Statusul operațional curent (pe episod, jurnal, următorul pas) stă numai în [`STATUS.md`](STATUS.md).**
 
-Ultima actualizare: 2026-12-13 (E5 v0.9.1). Anterior: 2026-12-12 seara (E3 v0.9.1 și E4 v0.9.0). Anterior: 2026-12-11 (RESUME, după E1 v0.9.1).
+Ultima actualizare: 2026-12-13 (E5 v0.9.2: revizie locală după auditul extern A1–A8. Subiectele consumate, legăturile și premisele de risc rămân aceleași. În plus, E5 separă explicit cheia (tokenul), drepturile pentru operație și limitele mandatului; detalii în `episod-05-autorizarea/change-log.md`. Statusul e în `STATUS.md`). Anterior: 2026-12-13 (E5 v0.9.1). Anterior: 2026-12-12 seara (E3 v0.9.1 și E4 v0.9.0). Anterior: 2026-12-11 (RESUME, după E1 v0.9.1).
 
 ---
 
@@ -33,10 +33,10 @@ Nicio schimbare de titlu, ordine sau teză nu a fost propusă sau aprobată.
 | Ep. | Dosar | Versiune | Statut QA |
 |---|---|---|---|
 | E1 | `episod-01-yam-infrastructura/` | 0.9.2 | QA intern `READY_FOR_EDITORIAL_REVIEW`; audit extern pe v0.9.1 `NEEDS_REVISION` (intervenții locale, tratate în v0.9.2); v0.9.2 neevaluată; neaprobat |
-| E2 | `episod-02-economia/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); audit extern neefectuat; neaprobat; scris la cererea explicită a autorului înainte de aprobarea E1 |
-| E3 | `episod-03-comunicatia/` | 0.9.1 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12); v0.9.1 aplică deciziile lui Alex (deschidere documentară, frauda Blanc redusă); audit extern neefectuat; neaprobat |
-| E4 | `episod-04-reprezentarea/` | 0.9.0 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-12, seara); audit extern neefectuat; textul neaprobat; exemplul erorii din CS-001 (S8) aprobat de Alex (2026-12-13); scris la cererea explicită a autorului înainte de aprobarea E1–E3 |
-| E5 | `episod-05-autorizarea/` | 0.9.1 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-13); lungimea de 4.045 de cuvinte acceptată de Alex ca ultim episod (2026-12-13); audit extern neefectuat; textul neaprobat; deschiderea cu paiza și unghiul Blanc aprobate de Alex (2026-12-13) |
+| E2 | `episod-02-economia/` | 0.9.1 | Verificare țintită 2026-12-13 (fără audit extern; nu există unul): tipurile de cost separate de costul marginal, prețurile cablului delimitate de cost, juxtapunerea IEA fără cauzalitate; tabelul ipotetic înlocuit de diagramă (aceleași cifre, păstrate în text); QA intern `READY_FOR_EDITORIAL_REVIEW`; neaprobat; lungimea a crescut (vezi `qa.md` §16) |
+| E3 | `episod-03-comunicatia/` | 0.9.2 | Verificare țintită 2026-12-13 (fără audit extern; nu există unul): latență / debit / durata transmiterii, operatorii recunosc pozițiile, interpretările Shannon–Weaver–Polibiu marcate; două diagrame integrate; QA intern `READY_FOR_EDITORIAL_REVIEW`; neaprobat |
+| E4 | `episod-04-reprezentarea/` | 0.9.1 | Revizie după auditul extern pe v0.9.0 (A1–A9, `audit-extern-v0.9.0.md`), 2026-12-13; QA intern `READY_FOR_EDITORIAL_REVIEW`; v0.9.1 neevaluată extern; textul neaprobat; exemplul CS-001 păstrat (decizia lui Alex), calibrat după A2/A3 |
+| E5 | `episod-05-autorizarea/` | 0.9.2 | QA intern `READY_FOR_EDITORIAL_REVIEW` (2026-12-13); lungimea de 4.045 de cuvinte acceptată de Alex ca ultim episod (2026-12-13); audit extern pe v0.9.1 `NEEDS_REVISION`, tratat în v0.9.2 (vezi `STATUS.md`); textul neaprobat; deschiderea cu paiza și unghiul Blanc aprobate de Alex (2026-12-13) |
 
 ## 4. Ce a stabilit E1 (nu se reia)
 

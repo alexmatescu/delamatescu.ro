@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1542" viewBox="0 0 720 1542" role="img" aria-labelledby="title desc" lang="ro">
+<title id="title">Ce trebuie să fie pregătit înainte să vină cererea?</title><desc id="desc">Comparație funcțională în două benzi. La o stație de poștă: adăpost, țarc și harnașament; cai odihniți și oameni pregătiți; furaje, apă, îngrijire și reparații. Toate converg spre stație, din care pleacă un mesaj. La un centru de date: clădire, servere și echipamente; capacitate de calcul și alimentare disponibilă; electricitate, răcire, personal și mentenanță. Toate converg spre centru, din care pleacă un rezultat. Spațiul și capacitatea se pregătesc înainte de cerere; întreținerea continuă, iar o parte din resurse se consumă la fiecare folosire. Analogia privește funcțiile; finanțarea diferă între contexte.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#53625E"/></marker></defs>
+<rect width="720" height="1542" fill="#F6F3EB"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="40" y="47" font-size="18" fill="#53625E" font-weight="600">INFRASTRUCTURILE PUTERII · E2</text>
+<text x="40" y="103" font-size="40" fill="#243D38" font-weight="700">Ce trebuie să fie pregătit</text>
+<text x="40" y="151" font-size="40" fill="#243D38" font-weight="700">înainte să vină cererea?</text>
+<text x="40" y="193" font-size="24" fill="#53625E" font-weight="400">Aceleași funcții, în două infrastructuri</text>
+<rect x="40" y="228" width="640" height="520" rx="18" fill="#EFE7D6"/>
+<text x="64" y="274" font-size="28" fill="#243D38" font-weight="700">Stație de poștă</text>
+<rect x="64" y="298" width="592" height="90" rx="12" fill="#FFFDF7" stroke="#8B623C" stroke-width="2"/>
+<text x="86" y="330" font-size="19" fill="#53625E" font-weight="700" letter-spacing="1">SPAȚIU ȘI ECHIPAMENTE</text>
+<text x="86" y="368" font-size="25" fill="#243D38">Adăpost, țarc, harnașament</text>
+<rect x="64" y="402" width="592" height="90" rx="12" fill="#FFFDF7" stroke="#8B623C" stroke-width="2"/>
+<text x="86" y="434" font-size="19" fill="#53625E" font-weight="700" letter-spacing="1">CAPACITATE DISPONIBILĂ</text>
+<text x="86" y="472" font-size="25" fill="#243D38">Cai odihniți, oameni pregătiți</text>
+<rect x="64" y="506" width="592" height="90" rx="12" fill="#FFFDF7" stroke="#8B623C" stroke-width="2"/>
+<text x="86" y="538" font-size="19" fill="#53625E" font-weight="700" letter-spacing="1">ÎNTREȚINERE ȘI FUNCȚIONARE</text>
+<text x="86" y="576" font-size="25" fill="#243D38">Furaje, apă, îngrijire, reparații</text>
+<path d="M200 596 C200 640 360 620 360 650" fill="none" stroke="#8B623C" stroke-width="3"/>
+<path d="M360 596 C360 640 360 620 360 650" fill="none" stroke="#8B623C" stroke-width="3"/>
+<path d="M520 596 C520 640 360 620 360 650" fill="none" stroke="#8B623C" stroke-width="3"/>
+<rect x="120" y="650" width="300" height="72" rx="14" fill="#8B623C"/>
+<text x="270" y="696" text-anchor="middle" font-size="27" font-weight="700" fill="#FFFFFF">Stația de poștă</text>
+<path d="M420 686H486" stroke="#53625E" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="494" y="662" width="146" height="48" rx="24" fill="#FFFDF7" stroke="#8B623C" stroke-width="2"/>
+<text x="567" y="694" text-anchor="middle" font-size="24" font-weight="700" fill="#8B623C">Mesaj</text>
+<rect x="40" y="772" width="640" height="548" rx="18" fill="#E4EBE3"/>
+<text x="64" y="818" font-size="28" fill="#243D38" font-weight="700">Centru de date</text>
+<rect x="64" y="842" width="592" height="90" rx="12" fill="#FAFCF8" stroke="#315d52" stroke-width="2"/>
+<text x="86" y="874" font-size="19" fill="#53625E" font-weight="700" letter-spacing="1">SPAȚIU ȘI ECHIPAMENTE</text>
+<text x="86" y="912" font-size="25" fill="#243D38">Clădire, servere, echipamente</text>
+<rect x="64" y="946" width="592" height="118" rx="12" fill="#FAFCF8" stroke="#315d52" stroke-width="2"/>
+<text x="86" y="978" font-size="19" fill="#53625E" font-weight="700" letter-spacing="1">CAPACITATE DISPONIBILĂ</text>
+<text x="86" y="1014" font-size="25" fill="#243D38">Capacitate de calcul,</text><text x="86" y="1047" font-size="25" fill="#243D38">alimentare disponibilă</text>
+<rect x="64" y="1078" width="592" height="90" rx="12" fill="#FAFCF8" stroke="#315d52" stroke-width="2"/>
+<text x="86" y="1110" font-size="19" fill="#53625E" font-weight="700" letter-spacing="1">ÎNTREȚINERE ȘI FUNCȚIONARE</text>
+<text x="86" y="1148" font-size="25" fill="#243D38">Electricitate, răcire, personal, mentenanță</text>
+<path d="M200 1168 C200 1212 360 1192 360 1222" fill="none" stroke="#315d52" stroke-width="3"/>
+<path d="M360 1168 C360 1212 360 1192 360 1222" fill="none" stroke="#315d52" stroke-width="3"/>
+<path d="M520 1168 C520 1212 360 1192 360 1222" fill="none" stroke="#315d52" stroke-width="3"/>
+<rect x="120" y="1222" width="300" height="72" rx="14" fill="#315d52"/>
+<text x="270" y="1268" text-anchor="middle" font-size="27" font-weight="700" fill="#FFFFFF">Centrul de date</text>
+<path d="M420 1258H486" stroke="#53625E" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="494" y="1234" width="146" height="48" rx="24" fill="#FAFCF8" stroke="#315d52" stroke-width="2"/>
+<text x="567" y="1266" text-anchor="middle" font-size="24" font-weight="700" fill="#315d52">Rezultat</text>
+<text x="40" y="1358" font-size="24" fill="#243D38" font-weight="600">Spațiul și capacitatea se pregătesc înainte de cerere.</text>
+<text x="40" y="1394" font-size="23" fill="#53625E" font-weight="400">Întreținerea continuă, iar o parte din resurse</text>
+<text x="40" y="1430" font-size="23" fill="#53625E" font-weight="400">se consumă la fiecare folosire.</text>
+<text x="40" y="1466" font-size="23" fill="#53625E" font-weight="400">Analogie de funcții, nu de mecanism.</text>
+<text x="40" y="1502" font-size="23" fill="#53625E" font-weight="400">Finanțarea și costurile diferă între contexte.</text>
+</g></svg>

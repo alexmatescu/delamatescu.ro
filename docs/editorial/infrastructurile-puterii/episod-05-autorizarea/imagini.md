@@ -62,3 +62,16 @@ Nu s-a generat și nu s-a descărcat nicio imagine finală. La publicare, imagin
 ## 4. Imagine opțională (utilizare duală)
 
 Nu e recomandată pentru publicare în această versiune: o reprezentare a utilizării militare riscă să devină propagandistică. Dacă autorul o dorește, varianta sobră e o hartă schematică a drumului lui Theodulus (Karakorum → Niceea), cu legenda „misiune diplomatică și de recunoaștere sub același semn”, construită pe baza textului lui Rubrouck, fără figuri umane. Traseul exact nu e documentat și trebuie marcat ca aproximativ.
+
+---
+
+## Imagini livrate de autor (2026-12-13)
+
+Fișierele sunt în `imagini/`. Copertele sunt generate cu AI (nu sunt fotografii documentare). Pentru fiecare copertă există originalul PNG (1672 × 941, păstrat local, ignorat de Git) și o variantă WebP q80 (1600 px lățime), pregătită pentru `public/images/lab/{slug}.webp` la publicare. SVG-urile au fost verificate: XML valid, fără scripturi și fără resurse externe; randarea a fost inspectată vizual. Imaginile nu sunt încă aprobate pentru publicare: verificarea finală se face în componenta reală a site-ului, prin `publica-articol-lab`.
+
+Metadatele complete sunt în `imagini/metadate-livrate.md`, livrat de autor odată cu diagramele.
+
+- `e5-cheia-drepturile-si-mandatul.svg` (exemplul ipotetic al rezervării: token, drepturi pentru operație, limitele cererii) și `e5-instructiunea-si-controlul-actiunii.svg` (scenariul OWASP LLM06 cu e-mailul: trei controale posibile). Ambele au fost validate și randate. Textul articolului trebuie să spună același lucru (auditul extern A1, A2, A5; revizia v0.9.2).
+- **Coperta:** `e5-coperta-paiza-accesul-se-decide.webp`, livrată de autor (2026-12-13, „Mongol Relay Station Across Open Steppe-2”). E varianta finală: dealuri fără turnuri, paiza simplificată. Un mesager întinde însemnul spre omul de la intrarea popasului; în fundal, un îngrijitor ține calul. Alt textul și legenda sunt în metadate.
+- **Prima variantă** („Authority at the Relay Gate-1”, cu turnuri pe dealuri) e înlocuită editorial, după metadate. Se păstrează local ca `e5-coperta-varianta-1-inlocuita.png` (ignorată de Git, fără WebP) și nu se folosește.
+- **Imaginea documentară:** fotografia Met 1993.256, marcată Public Domain pe fișă; de descărcat și reconfirmat la publicare.

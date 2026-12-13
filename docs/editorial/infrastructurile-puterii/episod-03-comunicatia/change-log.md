@@ -2,6 +2,24 @@
 
 Cea mai recentă versiune sus.
 
+## v0.9.2 · 2026-12-13 · verificare țintită (mod RESUME, `suplimentare.md` §4)
+
+Nu există audit extern pentru E3. Verificarea țintită a urmat criteriile din `suplimentare.md` §4.
+
+| # | Pasaj | Problema | Corectura |
+|---|---|---|---|
+| E3-R1 | S5, definiții | Latența și debitul erau definite, dar durata transmiterii nu; cititorul putea confunda timpul primului semnal cu al depeșei. | Termen nou: **durata transmiterii** (latență + debit + lungimea mesajului). |
+| E3-R2 | S5, Abraham Chappe | Diferența primul semnal / depeșa completă era lăsată implicită. | Calculul explicit, marcat ca al autorului: la un semnal pe minut, ultimul din 200 sosește la peste trei ore după primul; rolul operațiilor din fiecare turn. |
+| E3-R3 | S6, frauda Blanc | „nu-l puteau deosebi… pentru că nu înțelegeau niciunul” sugera că operatorii nu recunoșteau semnele. | Operatorii recunoșteau și reproduceau poziția, dar nu știau că nu face parte din depeșă. În S3: „Recunoșteau, așadar, fiecare poziție… Nu știau ce cuvânt stătea în spatele ei.” |
+| E3-R4 | S3, avantajele separării | „nu poate divulga” fără condiție. | „…cât timp vocabularul nu iese de acolo.” (coerent cu diagrama și cu Blanc) |
+| E3-R5 | S8, Shannon–Polibiu | Paralela era formulată ca fapt („E răspunsul tehnic…”). | „Putem citi aici, retrospectiv, un răspuns tehnic…” |
+| E3-R6 | S8, Cemri | „fără pierderi” absolut; „S-a pierdut sensul”, deși în caz informația nu fusese comunicată. | „de regulă, fără pierderi pe canal”; „Informația care conta nu fusese spusă, iar lipsa ei nu a observat-o nimeni.” |
+| E3-R7 | S8, Weaver | „Telegraful a rezolvat… primul nivel” contrazicea ceața și erorile din S5. | „În termenii lui Weaver, telegraful a lucrat la scara unei țări pe primul nivel, cel tehnic…” |
+| E3-R8 | Note | Notele nu erau numerotate în ordinea primei apariții (3 apărea după 16; 19–20 înaintea 17–18). | Renumerotare mecanică: 4→3, 5→4 … 16→15, 3→16, 19→17, 20→18, 17→19, 18→20; 1, 2, 21 neschimbate. Textul notelor nu s-a schimbat. Trimiterile `[n]` din `claims.csv` și `qa.md` anterioare folosesc numerotarea v0.9.1. |
+| E3-R9 | S3, S5 | Diagramele livrate de autor. | „Semnalul trece…” după paragraful despre semnalele de serviciu; „Primul semnal a ajuns…” după paragraful Latimer Clark, înaintea tabelului. |
+
+Frontmatter: `version` 0.9.2, date 2026-12-13, `version_history`. `claims.csv`: C-E3-052, 060, 071, 073, 074 actualizate; C-E3-079, 080 noi (80 de rânduri).
+
 ## v0.9.1 · 2026-12-12 (seara) · deciziile lui Alex (mod RESUME)
 
 Aplică două decizii din `STATUS.md` §3 („Deciziile lui Alex, 2026-12-12 (seara)”). Fără cercetare nouă. O singură reverificare la sursă: „Carnot monte à la tribune”, *Archives parlementaires* t. XCVI p. 111 (Persée), confirmat.

@@ -2,6 +2,27 @@
 
 Cea mai recentă intrare sus.
 
+## v0.9.1 · 2026-12-13 · decizia autorului (fără modificări de text)
+
+- Lungimea v0.9.1 (3.243 de cuvinte) acceptată de Alex; tăieturile din `qa.md` nu se aplică.
+- Diagramele E2 refăcute la 720 de lățime, cu nota din diagrama 1 corectată (sesiunea principală).
+
+## v0.9.1 · 2026-12-13 · verificare țintită (mod RESUME, `suplimentare.md` §3)
+
+Nu există audit extern pentru E2 (nici în repo, nici în dosar). `suplimentare.md` pomenește „suprapunerea categoriilor semnalată în audit”; documentul acelui audit nu există în repo. Observația a fost verificată pe text și acceptată pe fond.
+
+| # | Pasaj | Problema | Corectura |
+|---|---|---|---|
+| E2-R1 | S2, schema de cost | Costul marginal era a patra „categorie de plată”, alături de construcție, disponibilitate și funcționare. Nu e o categorie de cheltuială, ci o măsură (cât adaugă o trecere). | Trei tipuri: investiția inițială, disponibilitatea (cost fix), costul fiecărei treceri (cost variabil); ultimele două = exploatare. Costul marginal, explicat separat. Blocul de cod (greu de citit pe telefon) a devenit listă. |
+| E2-R2 | S2, exemplul 100 de unități | „Costul pe mesaj scade de zece ori” se referea doar la partea de disponibilitate. | „Partea de disponibilitate din costul unui mesaj…”, plus condiția: volumul scade costul mediu numai cât timp capacitatea existentă îl poate duce. |
+| E2-R3 | S5, tarifele cablului | Prețurile de vânzare puteau fi citite drept cost. Motivul companiei („ca să umple capacitatea”) nu e în sursă. | „Toate acestea sunt prețuri plătite de clienți, nu costul de funcționare al cablului”; motivul eliminat, păstrat doar faptul (5% din capacitate, tarif înjumătățit). |
+| E2-R4 | S6, IEA | Juxtapunerea „energie per sarcină în scădere / consum total în creștere” putea sugera cauzalitate. | „IEA nu atribuie dublarea unui efect de recul, iar cele două cifre nu dovedesc singure un efect de recul.” |
+| E2-R5 | S6, Anthropic | „Multiplicator propriu” sugera energie; sursa vorbește de tokeni. | „Agenții pot multiplica volumul de lucru pe sarcină”; „Tokenii nu sunt energie, dar arată cât de mult calcul cere o sarcină.” |
+| E2-R6 | S6, tabelul ipotetic | Specificația lui Alex: diagrama înlocuiește tabelul. | Tabelul scos. Aceleași cifre (100 × 10 = 1.000; 3.000 × 1 = 3.000; 500 × 1 = 500) stau în proză, cu formula, apoi diagrama și legenda. Adăugat: „o creștere a cererii nu e garantată”. |
+| E2-R7 | S5 | Diagrama „Ce trebuie să fie pregătit înainte să vină cererea?” | Integrată la finalul secțiunii, cu alt text și legendă („Analogie de funcții, nu de mecanism…”). |
+
+Frontmatter: `version` 0.9.1, `date_modified`/`last_reviewed` 2026-12-13, intrare nouă în `version_history`. Footer și nota de documentare: 13 decembrie 2026. `claims.csv`: C-E2-011, 031, 037, 038, 039 actualizate. Lungimea: +243 de cuvinte față de v0.9.0 (aceeași metodă), vezi `qa.md` §15.
+
 ## Decizii ale autorului · 2026-12-12 (fără schimbare de text)
 
 - AEP Ohio rămâne ca exemplu contemporan; observațiile (sursă oficială vs. presă, limita de transfer, a analogiei, volatilitatea) sunt documentate în `qa.md` §3.

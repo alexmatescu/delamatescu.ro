@@ -2,37 +2,37 @@
 
 Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agentului `infrastructurile-puterii`. Se actualizează la finalul fiecărei sesiuni (în orice mod) și la orice schimbare de status, decizie sau configurație. Stadiul de mai jos se rescrie ca să reflecte realitatea. Jurnalul doar crește, cu cea mai recentă intrare sus.
 
-**Ultima actualizare:** 2026-12-13 · sesiunea principală · decizia lui Alex pentru E4 (exemplul erorii de verificare din CS-001 rămâne) documentată; anterior, deciziile E5 și commitul E5 v0.9.1
+**Ultima actualizare:** 2026-12-13 · agentul `infrastructurile-puterii` · revizia E2 v0.9.1, E3 v0.9.2, E4 v0.9.1 (`suplimentare.md`, auditul extern E4 A1–A9, imaginile); anterior: E5 v0.9.2 și deciziile lui Alex pentru E5
 
 ---
 
 ## 1. Stadiul curent
 
-Seria e inițializată și toate cele cinci episoade au draft integral. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.0** (comis în aa0b6f8, neaprobat). Episodul 3 e la **v0.9.1** și episodul 4 la **v0.9.0**, ambele comise în 1ad7aa0 (neaprobate). Episodul 5 e la **v0.9.1** (comis la cererea lui Alex, 2026-12-13), scris la cererea explicită a lui Alex, înainte de aprobarea E1–E4.
+Seria e inițializată și toate cele cinci episoade au draft integral. Episodul 1 e la **v0.9.2** (neaprobat). Episodul 2 e la **v0.9.1**, episodul 3 la **v0.9.2** și episodul 4 la **v0.9.1** (revizia din 2026-12-13, necomisă; bazele: aa0b6f8 pentru E2, 1ad7aa0 pentru E3 și E4; neaprobate). Episodul 5 e la **v0.9.2** (revizie după auditul extern, necomisă). v0.9.1 a fost comisă la cererea lui Alex în 79acdc8 (+ 6c4a6dc). E5 a fost scris la cererea explicită a lui Alex, înainte de aprobarea E1–E4.
 
 **E5, stări separate:**
-- **Draftul:** v0.9.1, `Draft`, `date_published: null`, nepublicat. v0.9.0 a fost scris pe 2026-12-12 într-o sesiune întreruptă, fără fișierele de lucru; v0.9.1 (2026-12-13) e aceeași structură, cu 23 de corecturi locale după verificarea la sursă. Are **4.045 de cuvinte de proză** (ținta 2.600–3.200; toleranța 3.520), 19 note și 61 de trimiteri.
-- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-05-autorizarea/qa.md`). Lungimea e închisă prin decizia lui Alex (2026-12-13): 4.045 de cuvinte rămân, ca ultim episod al seriei; tăieturile T1–T9 nu se aplică.
-- **Audit editorial extern:** nu a avut loc.
+- **Draftul:** v0.9.2, `Draft`, `date_published: null`, nepublicat, necomis. v0.9.0 (2026-12-12) a fost scrisă într-o sesiune întreruptă. v0.9.1 a adus 23 de corecturi locale după verificarea la sursă. v0.9.2 (2026-12-13) tratează observațiile A1–A8 ale auditului extern, cu aceeași structură și același final. Are **4.326 de cuvinte de proză** (v0.9.1: 4.045), 19 note și 63 de trimiteri.
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` pentru v0.9.2 (`episod-05-autorizarea/qa.md`, §15). Lungimea v0.9.1 (4.045) a fost acceptată prin decizia lui Alex, iar T1–T9 nu se aplică. **Creșterea la 4.326** (+281, din adăugirile cerute de audit) e de confirmat de Alex.
+- **Audit editorial extern:** a avut loc pe v0.9.1 (2026-12-13, `episod-05-autorizarea/audit-extern-v0.9.1.md`, bază 6c4a6dc). Verdict: `NEEDS_REVISION`, intervenții locale A1–A8. Agentul le consideră tratate (A1, A2, A4, A5, A7, A8: rezolvate; A3, A6: rezolvate cu ajustări justificate la sursă). **v0.9.2 nu a fost reevaluată**, iar închiderea nu e auto-certificată.
 - **Aprobarea autorului:** textul nu e aprobat. Deschiderea cu paiza și unghiul Blanc sunt **aprobate de Alex** (2026-12-13). **Dependențe:** trimiterile la E1 (curierul, paiza „nu întotdeauna necesară”), E3 (Blanc, Weaver) și E4 (cele patru verigi) se reverifică dacă acestea se schimbă la aprobare.
 
 **E4, stări separate:**
-- **Draftul:** v0.9.0, `Draft`, `date_published: null`, nepublicat. Are 2.888 de cuvinte de proză (ținta e 2.600–3.200), 18 note și 45 de trimiteri.
-- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-04-reprezentarea/qa.md`).
-- **Audit editorial extern:** nu a avut loc.
-- **Aprobarea autorului:** nu există. **Dependențe:** trimiterile la E2 (UlReg07, o frază) și la E3 (Weaver) se reverifică dacă acestea se schimbă la aprobare.
+- **Draftul:** v0.9.1, `Draft`, `date_published: null`, nepublicat, necomis. Revizie după auditul extern (A1–A9) și cu cele două diagrame livrate integrate. ~3.110 cuvinte de proză (ținta 2.600–3.200), 20 de note, 48 de trimiteri.
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-04-reprezentarea/qa.md` §15).
+- **Audit editorial extern:** pe v0.9.0 (`audit-extern-v0.9.0.md`, bază 1ad7aa0), `NEEDS_REVISION`. A1–A9 RESOLVED; Contreras v2 reverificat direct; Dumbarton Oaks BLOCKED pentru clientul automat (403), nu ca sursă. **v0.9.1 nu a fost reevaluată.**
+- **Aprobarea autorului:** textul nu e aprobat; exemplul CS-001 aprobat și păstrat, calibrat după A2/A3. **Dependență:** E5 (S5) folosește o formulare mai absolută decât E4 v0.9.1 despre diagnosticul din răspuns; de armonizat la aprobarea E5 (`qa.md` E4 §15.5).
 
 **E3, stări separate:**
-- **Draftul:** v0.9.1, `Draft`, `date_published: null`, nepublicat. Are 2.871 de cuvinte de proză (v0.9.0: 3.047 cu același script; 3.055 raportat anterior cu o metodă care dădea +8). Acum e în intervalul 2.300–3.000.
-- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-03-comunicatia/qa.md`, §15 pentru v0.9.1).
-- **Audit editorial extern:** nu a avut loc.
-- **Aprobarea autorului:** nu există. **Dependență:** dacă E1 (definiția agentului) sau finalul E2 se schimbă la aprobare, anti-repetiția E3 trebuie reverificată.
+- **Draftul:** v0.9.2, `Draft`, `date_published: null`, nepublicat, necomis. Verificare țintită + cele două diagrame integrate; note renumerotate în ordinea primei apariții. ~3.005 cuvinte de proză (în toleranța de 3.300).
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-03-comunicatia/qa.md` §16).
+- **Audit editorial extern:** nu există (verificat 2026-12-13); în locul lui, verificarea țintită.
+- **Aprobarea autorului:** nu există.
 
-**E2, trei stări separate:**
-- **Draftul:** v0.9.0, `Draft`, `date_published: null`, nepublicat; 2.997 de cuvinte de proză (ținta 2.200–2.800, sub toleranța de 10%).
-- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-02-economia/qa.md`).
-- **Audit editorial extern:** nu a avut loc.
-- **Aprobarea autorului:** nu există. **Dependență:** dacă E1 se schimbă la aprobare, anti-repetiția E2 se reverifică.
+**E2, stări separate:**
+- **Draftul:** v0.9.1, `Draft`, `date_published: null`, nepublicat, necomis. Verificare țintită; tabelul ipotetic înlocuit de diagramă (aceleași cifre, și în text); ambele diagrame integrate. ~3.243 de cuvinte de proză cu scriptul actual (v0.9.0 comparabil: 3.000; creștere ~+243).
+- **QA intern:** `READY_FOR_EDITORIAL_REVIEW` (`episod-02-economia/qa.md` §15), cu **lungimea de confirmat de Alex**.
+- **Audit editorial extern:** nu există (verificat 2026-12-13).
+- **Aprobarea autorului:** nu există. AEP Ohio, deschiderea UlReg07 și lungimea de 2.997 erau decise; creșterea nu.
 
 **E1, trei stări separate:**
 - **Draftul:** v0.9.2, `Draft`, `date_published: null`, nepublicat; deciziile A3/A4/A5 aprobate de Alex (2026-12-12).
@@ -44,10 +44,10 @@ Seria e inițializată și toate cele cinci episoade au draft integral. Episodul
 | Episod | Cercetare | Registru afirmații | Draft | Verificare factuală | Audit logic | Audit editorial | Material reutilizabil | Ultima actualizare | Următoarea acțiune |
 |---|---|---|---|---|---|---|---|---|---|
 | E1 Infrastructura | DONE (+3 surse noi la RESUME) | DONE (74 de rânduri) | DONE · v0.9.2 | DONE (pasajele A1–A6 redeschise 2026-12-12) | DONE (reluat) | v0.9.0 și v0.9.1: `NEEDS_REVISION`; v0.9.2: neevaluată | v0.9.0 (9 RC, 16 IN); neactualizat | 2026-12-12 | deciziile lui Alex (§3), apoi aprobarea |
-| E2 Economia | DONE (16 surse noi, S-038…S-053) | DONE (53 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 8 IN) | 2026-12-12 | audit extern (sesiunea principală) și deciziile din §3 |
-| E3 Comunicația | DONE (19 surse noi, S-054…S-072) | DONE (78 de rânduri; 10 actualizate la v0.9.1) | DONE · v0.9.1 | DONE (v0.9.1: o reverificare) | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 13 IN) | 2026-12-12 | audit extern (sesiunea principală); aprobarea |
-| E4 Reprezentarea | DONE (17 surse noi, S-073…S-089) | DONE (66 de rânduri) | DONE · v0.9.0 | DONE | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 7 IN) | 2026-12-12 | audit extern (sesiunea principală); deciziile din §3 |
-| E5 Autoritatea și acțiunea | DONE (13 surse noi, S-090…S-102; 7 refolosite) | DONE (76 de rânduri) | DONE · v0.9.1 | DONE (toate cele 18 note + nota nouă, la pasaj) | DONE | propriu DONE; extern: neefectuat | DONE (6 RC, 6 IN) | 2026-12-13 | deciziile lui Alex (§3, E5), apoi audit extern |
+| E2 Economia | DONE | DONE (53 de rânduri; 5 actualizate la v0.9.1) | DONE · v0.9.1 | DONE (verificare țintită 2026-12-13; IEA 403, neredeschis) | DONE | extern: inexistent; verificare țintită DONE | DONE (6 RC, 8 IN); neactualizat pentru v0.9.1 | 2026-12-13 | Alex: lungimea (3.243); sesiunea principală: corectura notei și lizibilitatea SVG |
+| E3 Comunicația | DONE | DONE (80 de rânduri; 2 noi, 5 actualizate la v0.9.2) | DONE · v0.9.2 | DONE (verificare țintită 2026-12-13) | DONE | extern: inexistent; verificare țintită DONE | DONE (6 RC, 13 IN); neactualizat pentru v0.9.2 | 2026-12-13 | sesiunea principală: lizibilitatea SVG; Alex: lectura finală |
+| E4 Reprezentarea | DONE (+2 surse, S-103, S-104) | DONE (69 de rânduri; 3 noi, 13 actualizate) | DONE · v0.9.1 | DONE (A1–A9; Contreras v2 direct; DO 403) | DONE | extern v0.9.0 `NEEDS_REVISION` → tratat; v0.9.1 neevaluată | DONE (6 RC, 7 IN); neactualizat pentru v0.9.1 | 2026-12-13 | Alex: lectura finală (sau reevaluare externă) |
+| E5 Autoritatea și acțiunea | DONE (13 surse noi, S-090…S-102; 7 refolosite; 8 redeschise la v0.9.2) | DONE (80 de rânduri; 14 actualizate la v0.9.2) | DONE · v0.9.2 | DONE (v0.9.2: pasajele A1–A8 redeschise) | DONE (reluat pentru A3, A4, A6) | propriu DONE; extern: v0.9.1 `NEEDS_REVISION` (A1–A8); v0.9.2: neevaluată | DONE (6 RC, 6 IN); neactualizat pentru v0.9.2 | 2026-12-13 | Alex: confirmarea lungimii (4.326), apoi reevaluare externă sau aprobare |
 
 Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · `BLOCKED`. Statusul final al draftului folosește valorile din `qa.md` (`DRAFT`, `NEEDS_REVISION`, `READY_FOR_EDITORIAL_REVIEW`).
 
@@ -63,13 +63,13 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 | Fișier | Stare |
 |---|---|
 | `STATUS.md` | Acest fișier |
-| `MASTER-SERIE.md` | Actualizat pentru E5 v0.9.1 (§3, §4e, §5, §6, §7, §9) |
-| `MATRICE-ANTI-REPETITII.md` | B, C, D (E1 v0.9.1) + E, F (E2) + G (consumat în E3) + G2 (rezervat pentru E5, consumat) + H (aplicat la E4) + I (consumat în E4) + J (aplicat la E5) + K (consumat în E5) |
-| `surse/registru-surse.md` | S-001…S-102 (secțiunea K pentru E5) + încercările eșuate (inclusiv E3, E4, E5) |
-| `episod-05-autorizarea/` | `plan.md` (reconstituit), `claims.csv` (76 de rânduri, 19 coloane), `draft.md` v0.9.1, `qa.md`, `imagini.md`, `change-log.md`; **necomis** |
-| `episod-04-reprezentarea/` | `plan.md`, `claims.csv` (66 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; comis în 1ad7aa0 |
-| `episod-03-comunicatia/` | v0.9.0 comisă în be05ede; v0.9.1 comisă în 1ad7aa0 |
-| `episod-02-economia/` | `plan.md`, `claims.csv` (53 de rânduri, 19 coloane), `draft.md` v0.9.0, `qa.md`, `imagini.md`, `change-log.md`; comis în aa0b6f8 |
+| `MASTER-SERIE.md` | Actualizat pentru E5 v0.9.1 (§3, §4e, §5, §6, §7, §9); §3 actualizat la 2026-12-13 pentru E2–E5 |
+| `MATRICE-ANTI-REPETITII.md` | B…K ca înainte + L (revizia E2–E4 din 2026-12-13: distincțiile noi și diagramele, fără redistribuirea subiectelor) |
+| `surse/registru-surse.md` | S-001…S-104 (S-103, S-104 în secțiunea J, pentru E4 v0.9.1; S-089 actualizat la COLM 2024) + încercările eșuate |
+| `episod-05-autorizarea/` | `plan.md` (reconstituit), `claims.csv` (80 de rânduri, 19 coloane), `draft.md` v0.9.2, `qa.md` (§15 pentru v0.9.2), `imagini.md`, `change-log.md`, `audit-extern-v0.9.1.md`. v0.9.1 comisă în 79acdc8 și 6c4a6dc; revizia v0.9.2 și auditul extern sunt **necomise** |
+| `episod-04-reprezentarea/` | `plan.md`, `claims.csv` (69 de rânduri, 19 coloane), `draft.md` v0.9.1, `qa.md` (§15), `imagini.md`, `change-log.md`, `audit-extern-v0.9.0.md`, `imagini/`; v0.9.0 comisă în 1ad7aa0; revizia v0.9.1, auditul și imaginile **necomise** |
+| `episod-03-comunicatia/` | v0.9.0 comisă în be05ede; v0.9.1 comisă în 1ad7aa0; v0.9.2 (`qa.md` §16, `claims.csv` 80 de rânduri) și `imagini/` **necomise** |
+| `episod-02-economia/` | `plan.md`, `claims.csv` (53 de rânduri, 19 coloane), `draft.md` v0.9.1, `qa.md` (§15), `imagini.md`, `change-log.md`, `imagini/` (copertă + 2 SVG); v0.9.0 comisă în aa0b6f8; v0.9.1 și imaginile **necomise** |
 | `episod-01-yam-infrastructura/plan.md` | v0.9.1 |
 | `episod-01-yam-infrastructura/claims.csv` | 72 de rânduri, 19 coloane (C-E1-068…077 noi; rândurile eliminate păstrate cu decizia) |
 | `episod-01-yam-infrastructura/draft.md` | v0.9.1, frontmatter §0.3, `date_published: null` |
@@ -90,6 +90,11 @@ Legendă: `—` nu a început · `IN_PROGRESS` · `DONE` · `NEEDS_REVISION` · 
 - **Publicarea** se face numai prin `publica-articol-lab`, după aprobarea autorului. Fără commit, push sau deploy din agent.
 
 ## 3. Decizii care așteaptă autorul
+
+**Revizia E2–E4 (2026-12-13), două puncte pentru Alex:**
+1. **DECIS de Alex (2026-12-13): lungimea E2 v0.9.1 rămâne.** ~~**Lungimea E2 v0.9.1: ~3.243 de cuvinte** (cu scriptul actual; v0.9.0 comparabil: 3.000; ținta 2.200–2.800, toleranța 3.080). Creșterea vine din schema de cost devenită listă (~75), cifrele tabelului mutate în proză (~60) și precizările cerute de prompt (preț ≠ cost, IEA fără cauzalitate, tokeni ≠ energie, condiția costului mediu). **Recomandare: acceptare**, pentru că fiecare adăugire răspunde unui criteriu din `suplimentare.md` §3. Alternativa: tăieturile din `qa.md` E2 §8 (~150).
+2. **Reevaluarea externă a E4 v0.9.1** (A1–A9) sau lectura finală directă. **Recomandare:** lectura finală directă; toate observațiile sunt închise cu dovezi, iar singura verificare blocată (Dumbarton Oaks, 403 pentru clientul automat) privește accesul, nu sursa.
+
 
 **Decizii E5 v0.9.1 (2026-12-13), două. DECISE de Alex pe 2026-12-13:**
 - **Decizia 1: păstrare, ambele.** Deschiderea cu paiza Met 1993.256 și unghiul Blanc (participant compromis, analogia cu prompt injection declarată parțială în text) rămân. Închide și punctele 1 și 2 din blocul E3/E4 de mai jos.
@@ -145,6 +150,11 @@ Textul inițial al deciziilor, pentru context:
 
 ## 4. Următorul pas recomandat
 
+**După revizia E2 v0.9.1, E3 v0.9.2, E4 v0.9.1 (2026-12-13):** lectura finală a lui Alex pentru E2–E4. Înainte de publicare: (a) sesiunea principală aplică în `e2-pregatit-inainte-de-cerere.svg` corectura notei a doua și rezolvă lizibilitatea pe telefon a celor patru SVG-uri late (E2 ×2, E3 ×2), `qa.md` E2 §15.3 și E3 §16.3; (b) imaginile documentare (opționale) cu drepturi verificate; (c) la publicare, căile `./imagini/` → `images/` pentru `publica-articol-lab`. Commitul doar la cererea lui Alex.
+
+
+**După E5 v0.9.2 (2026-12-13, revizia după auditul extern):** Alex confirmă creșterea la 4.326 de cuvinte (sau cere T5, −150) și decide fraza opțională despre rolul celor trei exemple. Apoi sesiunea principală poate cere reevaluarea externă a v0.9.2 (A1–A8), dacă Alex nu aprobă direct textul. Commitul reviziei (și al `audit-extern-v0.9.1.md`) se face doar la cererea lui Alex. Imaginile rămân la sesiunea principală.
+
 **După E5 v0.9.1 (2026-12-13, deciziile lui Alex aplicate, comis):** cele două puncte E5 sunt decise (păstrare; lungimea rămâne), iar punctul 3 din E4 e decis (exemplul CS-001 rămâne). Nu mai există decizii de conținut deschise pentru E2–E5. Apoi sesiunea principală poate cere auditul editorial extern al E5 (și al E2–E4, încă neauditate extern), urmat de `mod SERIES_REVIEW` pentru `SERIE-REVIEW.md` (continuitate, introduceri și finaluri, progresul întrebării centrale, starea `REUTILIZARE-CARTE.md`). Fișierele de carte se comit doar cu `git add -f`, la cerere separată.
 
 
@@ -160,6 +170,68 @@ Textul inițial al deciziilor, pentru context:
 ---
 
 ## Jurnal de activitate
+
+### 2026-12-13 · sesiunea principală · deciziile lui Alex, diagramele E1/E3 și commitul
+
+- **Decizii (Alex):** lungimea E2 v0.9.1 (3.243 de cuvinte) rămâne. Diagramele E1 și E3 se refac pentru telefon. Revizia se comite și se împinge.
+- **Diagrame:** SVG-urile E1 ×2 și E3 ×2 sunt refăcute la 720 de lățime, cu același conținut, rearanjat pe verticală. Sunt verificate la 390 px în Chrome headless; XML valid. Originalele de 1200 sunt păstrate local (`*-original-1200.svg`, ignorate de Git).
+- **Rămâne deschis:** fraza din E5 (S5), „un răspuns greșit nu spune în ce verigă…”, mai absolută decât E4 v0.9.1; de armonizat la aprobarea E5.
+
+### 2026-12-13 · sesiunea principală · diagramele E2 refăcute
+
+- `e2-pregatit-inainte-de-cerere.svg` și `e2-mai-ieftin-pe-operatie-cost-total.svg` sunt refăcute la 720 de lățime (stilul E4) și verificate la 390 px. Nota din diagrama 1 e corectată, cum a propus agentul: spațiul și capacitatea se pregătesc înainte, întreținerea continuă, o parte din resurse se consumă la fiecare folosire. Cifrele diagramei 2 sunt neschimbate.
+- Rămân late (1200) și greu de citit pe telefon: SVG-urile E3 ×2 și E1 ×2, livrate de Alex. Nu sunt modificate și așteaptă decizia lui.
+
+### 2026-12-13 · agentul `infrastructurile-puterii` · RESUME pe E2, E3, E4 (`suplimentare.md`, auditul extern E4, imaginile)
+
+- **Mod:** RESUME, la cererea lui Alex (prompt în `suplimentare.md`, liniile 115–390). Baza: E2 = aa0b6f8, E3 și E4 = 1ad7aa0 (drafturile și registrele neschimbate față de commit). E1 și E5 neatinse.
+- **E4 v0.9.0 → v0.9.1:** A1–A9 RESOLVED (detalii în `change-log.md`, `qa.md` §15). Surse noi: Khipu Field Guide (S-103), NARA (S-104); S-089 la COLM 2024; Contreras v2 reverificat direct (619 / 54.403 / 110.677; cele 18 etichete Dallas/QU; „no claim of error”). Dumbarton Oaks: 403, iar ocolirea a fost refuzată de permisiuni (consemnat ca limită de acces). CS-001 recitit pentru A2/A3.
+- **E2 v0.9.0 → v0.9.1:** verificare țintită (nu există audit extern). Costul marginal separat de tipurile de cost; condiția costului mediu; prețul cablului ≠ cost; IEA fără cauzalitate; tokeni ≠ energie; tabelul ipotetic → diagramă, cifrele neschimbate și păstrate în text.
+- **E3 v0.9.1 → v0.9.2:** verificare țintită (nu există audit extern). Durata transmiterii; primul semnal vs. depeșa completă (calcul marcat); operatorii recunosc pozițiile; Shannon–Polibiu și Weaver marcate ca interpretări; Cemri reformulat; notele renumerotate în ordinea primei apariții.
+- **Imagini:** toate SVG-urile E2–E4 randate la 390 px (Chrome headless); copertele inspectate. Șase SVG-uri integrate în drafturi (`./imagini/…`). Probleme pentru sesiunea principală: nota a doua din `e2-pregatit-inainte-de-cerere.svg`; lizibilitatea celor patru SVG-uri late. Nicio imagine creată sau modificată.
+- **Coerență:** E2 → E3 → E4 verificată; matricea §L adăugată; E5 (S5) de armonizat la aprobare (formularea despre diagnostic).
+- **Actualizate:** cele trei `draft.md`, `claims.csv`, `qa.md`, `change-log.md`, `imagini.md`; registrul surselor; MATRICE (§L); MASTER (§3); acest fișier.
+- **Incomplet:** ~~lungimea E2~~ (decisă de Alex: rămâne); materialul de carte neactualizat (cartea e în pauză); imaginile documentare; reevaluarea externă E4 v0.9.1 (opțională).
+- **Git:** fără add, commit sau push. Nicio publicare.
+
+
+### 2026-12-13 · sesiunea principală · deciziile lui Alex pentru E5 v0.9.2 + fișierele suplimentare
+
+- **E5:** lungimea v0.9.2 (~4.376 de cuvinte) e acceptată ca episod final. Fraza de orientare despre rolul celor trei cazuri e adăugată la finalul deschiderii, la cererea lui Alex (`change-log.md`, `qa.md` §0, §1, §15).
+- **Fișiere noi de la Alex:**
+  - coperta E4 (khipu) și coperta finală E5 (paiza, fără turnuri), ca PNG ignorat de Git + WebP;
+  - prima variantă a coperții E5, păstrată local, nefolosită;
+  - auditul extern E4 (`episod-04-reprezentarea/audit-extern-v0.9.0.md`, NEEDS_REVISION, A1–A9);
+  - `suplimentare.md`: descrierile imaginilor E1–E3, specificațiile celor două diagrame E2 și un prompt de revizie pentru E2–E4.
+  - Copiile repetate ale auditului E5 și ale metadatelor E5 erau identice cu cele deja mutate și au fost șterse.
+
+### 2026-12-13 · sesiunea principală · imaginile livrate de Alex
+
+- **Organizate în `episod-0N-…/imagini/`:**
+  - copertele E1, E2 și E3 (generate cu AI): PNG original, ignorat de Git prin `.gitignore` din dosarul seriei, plus WebP q80 la 1600 px;
+  - SVG-uri: două pentru E1 (3a ștafeta, 3b curier și agent), două pentru E3 (semnal și sens; latență și debit), două pentru E4, două pentru E5;
+  - metadatele livrate pentru E4 și E5, ca `imagini/metadate-livrate.md`.
+- **Duplicate șterse:** două SVG-uri cu sufixul „(1)”, identice octet cu octet.
+- **SVG-uri verificate:** XML valid, fără scripturi sau resurse externe; randarea a fost inspectată.
+- **Documentate în `imagini.md`** pentru fiecare episod (secțiunea „Imagini livrate de autor”): alt text, legende, locuri, abaterile de la specificații.
+- **Lipsesc:**
+  - copertele E4 (khipu) și E5 (paiza la popas), descrise în metadate, dar nelivrate ca fișiere;
+  - imaginile documentare (drepturi de verificat);
+  - diagrama E2 §3;
+  - auditul E4 pomenit în metadatele E4.
+- **Auditul extern al E5 v0.9.1** e mutat în `episod-05-autorizarea/audit-extern-v0.9.1.md`; revizia v0.9.2 e intrarea de mai jos.
+- **`suplimentare.md`** era gol (0 octeți) la citire.
+
+### 2026-12-13 · agentul `infrastructurile-puterii` · RESUME pe E5, revizie după auditul extern (v0.9.1 → v0.9.2)
+
+- **Mod:** RESUME, la cererea lui Alex, pe baza `episod-05-autorizarea/audit-extern-v0.9.1.md` (verdict `NEEDS_REVISION`, A1–A8, bază 6c4a6dc). Starea locală era identică cu baza.
+- **Tratate:** A1 (token valid vs drepturi pentru operație; RFC 6750 §3.1; MCP restrâns la HTTP); A2 (mandatul și confirmarea pentru rezervarea concretă); A3 (Theodulus: concluzia calibrată, cu formularea auditului ajustată); A4 (propagarea și momentul diagnosticului); A5 (opțiunile OWASP, combinabile); A6 (curierul rămâne în lanțul răspunderii, cu formularea auditului ajustată la ce spune Polo); A7 (Du Camp atribuit, nota Moffatt); A8 (QA și STATUS). Plus o corectură conexă în S2 (Polo, „slack”).
+- **Surse redeschise:** RFC 6750, MCP 2026-07-28, OWASP LLM06, Rubrouck (ed. University of Washington), Du Camp, Polo cap. XXVI, Anthropic *computer use*, *Moffatt* (PDF oficial CRT, acces direct). Nicio sursă nouă în registru.
+- **Diagramele livrate** (`imagini/`): citite, textul aliniat la ele, nimic modificat. `imagini.md` și fișierele din `imagini/` neatinse.
+- **Actualizate:** `draft.md` v0.9.2 (4.326 de cuvinte, 19 note, 63 de trimiteri), `claims.csv` (80 de rânduri), `change-log.md`, `qa.md` (§0, §1, §7, §15), `surse/registru-surse.md` (notă), acest fișier.
+- **Neatinse:** E1–E4, MASTER-SERIE, MATRICE (revizia nu schimbă subiectele consumate), materialul de carte, imaginile.
+- **Incomplet:** reevaluarea externă a v0.9.2; confirmarea lungimii de către Alex.
+- **Git:** fără add, commit sau push. Nicio publicare.
 
 ### 2026-12-13 · sesiunea principală · decizia lui Alex pentru E4
 

@@ -1,6 +1,6 @@
 # Episodul 3 — Raport QA
 
-**Draft verificat:** `draft.md` v0.9.1 (revizie punctuală peste v0.9.0; restul raportului e al v0.9.0, cu modificările din §15)
+**Draft verificat:** `draft.md` v0.9.2 (verificare țintită peste v0.9.1; restul raportului e al v0.9.0, cu modificările din §15 și §16)
 **Data verificării:** 2026-12-12 (v0.9.0); 2026-12-12 seara (v0.9.1)
 **Verificator:** agentul `infrastructurile-puterii` (mod EPISODE 3), fără subagenți. Auditul editorial în context separat **nu a avut loc**: agentul nu poate lansa alt agent, iar auditul îl cere sesiunea principală, după predare.
 
@@ -10,9 +10,9 @@
 
 | Ce | Starea | Cine o stabilește |
 |---|---|---|
-| **Draftul** | `Draft` v0.9.1, `date_published: null`, nepublicat | agentul |
+| **Draftul** | `Draft` v0.9.2, `date_published: null`, nepublicat | agentul |
 | **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: cele trei verificări sunt făcute, corecturile aplicate (`change-log.md` A–C) și validările locale trecute (§13) | agentul |
-| **Audit editorial extern** | Nu a avut loc. QA-ul intern nu e un audit independent. | sesiunea principală / auditorul extern |
+| **Audit editorial extern** | Nu a avut loc (verificat 2026-12-13: niciun document de audit E3 în repo). În locul lui, verificarea țintită din §16. QA-ul intern nu e un audit independent. | sesiunea principală / auditorul extern |
 | **Dependențe** | E1 (v0.9.2) și E2 (v0.9.0) nu sunt aprobate. Dacă finalul E2 sau definiția agentului din E1 se schimbă, anti-repetiția E3 trebuie reverificată (§9). | Alex |
 | **Aprobarea autorului** | Nu există. `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
 
@@ -243,3 +243,50 @@ Aplică deciziile lui Alex din `STATUS.md` §3 (detaliile în `change-log.md` v0
 | S8 | 355 |
 
 Metoda de numărare e aceeași ca la E4: scriptul exclude frontmatter-ul, tabelele, nota în italic și secțiunea „Surse și metodologie”. Pe v0.9.0 dă 3.047, față de 3.055 raportat anterior.
+
+## 16. Revizia v0.9.2 (2026-12-13, verificare țintită, mod RESUME)
+
+**Baza:** v0.9.1 din 1ad7aa0; `draft.md` și `claims.csv` neschimbate față de commit. **Audit extern:** inexistent.
+
+### 16.1 Observații și status
+
+| Criteriu (`suplimentare.md` §4) | Status | Ce s-a găsit / făcut |
+|---|---|---|
+| Deplasarea semnalului vs. a persoanei | ALREADY_RESOLVED | Deschiderea („fără ca vreun om să-i străbată”), curierul extraordinar la capete, Morse și poștașii. |
+| Primul semnal vs. mesajul complet | RESOLVED | Exista Clark (1866), dar la Chappe diferența rămânea implicită. Acum calculul explicit, marcat ca al autorului (C-E3-079), plus diagrama „Primul semnal a ajuns…”. |
+| Latență, durată, debit, nu sinonime | RESOLVED | Termen nou „durata transmiterii” (E3-R1). Celelalte apariții ale lui „rapid” rămân la nivelul surselor („vestea a ajuns în jur de o jumătate de oră”, față de o zi pentru un călăreț: comparația aparține Muzeului Poștei și rămâne atribuită; sursa nu precizează dacă jumătatea de oră privește primul semnal sau mesajul întreg, de aceea textul nu o folosește în argumentul despre latență). |
+| Lungimea mesajului și operarea stațiilor intermediare | RESOLVED | Fraza despre observare/reproducere/verificare în fiecare turn (inferență din Du Camp, marcată „depindea de”); cele 44.400 de mișcări pentru 40 de cuvinte erau deja în S1. |
+| Condiții de vizibilitate și operare | ALREADY_RESOLVED | Noaptea, ceața, ploile (S1, S5, tabelul); schimbul zilnic al operatorilor. |
+| Recunoaștere/retransmitere vs. descifrare | RESOLVED | S3: „Recunoșteau… fiecare poziție… Nu știau ce cuvânt…”; S6: Blanc reformulat (E3-R3). |
+| Limitele analogiei cu rețelele digitale și AI | PASS | Paragraful „Comparația are o limită clară” exista; Cemri reformulat (E3-R6). |
+| Cifre istorice: ce măsoară sursa | PASS | 10–12 min = primul semnal (Abraham Chappe); 1 semnal/min = ritmul depeșei; 1 s = dus-întors al unui semnal (Clark), contrastat explicit cu câteva cuvinte pe minut; 8–17 cuvinte/min = debit (Bright). Nicio comparație semnal ↔ mesaj complet fără explicație. |
+| Shannon și Weaver: citat, parafrază, interpretare | RESOLVED | Shannon: un citat exact („aceste aspecte semantice…”), restul parafrază atribuită; paralela cu Polibiu marcată ca lectură retrospectivă (E3-R5). Weaver: cele trei niveluri parafrazate; „Acum mă înțelegi?” e exemplul lui; aplicarea la telegraf marcată „În termenii lui Weaver” și nuanțată (E3-R7). |
+
+**Reverificări la sursă:** nu au fost redeschise sursele (afirmațiile modificate sunt reformulări mai prudente ale acelorași pasaje sau inferențe marcate). C-E3-053 (Abraham Chappe) e baza calculului; pasajul fusese citit la 12 dec.
+
+### 16.2 Lungime
+
+**3.005 cuvinte de proză** cu scriptul folosit acum (v0.9.1: 2.880 cu același script; 2.871 raportat cu scriptul anterior). Creștere ~+125, din precizările cerute. Ținta 2.300–3.000, toleranța 3.300: în toleranță, ~0,2% peste plafon.
+
+### 16.3 Imagini
+
+| Fișier | Stare | Observații |
+|---|---|---|
+| `imagini/e3-coperta-operatorul-si-semnalul.webp` (+ PNG ignorat) | În repo, livrată de Alex; neaprobată pentru publicare | Verificată față de `suplimentare.md` §4.A: landscape, privire oblică din exteriorul turnului; operator vizibil, privind printr-o lunetă spre depărtare; aparat cu bârnă (regulator) și două brațe articulate; al doilea turn, mic, pe o culme din dreapta; drum șerpuit; fără cabluri, linii luminoase sau elemente digitale. **Abateri minore:** lumina e caldă, aurie, mai puțin desaturată decât cere specificația; luneta stă pe un suport la fereastra deschisă, nu „prinsă în zid” ca în Du Camp (S1); în încăpere se văd scripeți și frânghii, dar nu manipulatorul (machetă care repetă pozițiile aparatului). Relația lunetă–mecanism–încăpere e plauzibilă pentru o ilustrație conceptuală, nu exactă. Legenda „Ilustrație conceptuală…, nu o reconstituire istorică” rămâne obligatorie. |
+| `imagini/semnalul-trece-sensul-la-capete.svg` (viewBox 720 × 1580 după refacere) | În repo; integrată în S3 | Rolurile corespund sistemului descris (codificare cu vocabularul la plecare, „Observă → manevrează → verifică” la stațiile intermediare, decodificare la sosire). Subtitlul „Telegraful optic Chappe · Schemă funcțională simplificată” limitează schema la acest sistem. Nu sugerează că operatorii nu recunosc semnele. Nota „Accesul separat la vocabular nu garantează, singur, confidențialitatea” e coerentă cu textul (E3-R4) și cu Blanc. Fără lacăt. Fără probleme de conținut. |
+| `imagini/primul-semnal-mesajul-inca-soseste.svg` (viewBox 720 × 1080 după refacere) | În repo; integrată în S5, înaintea tabelului | Aceeași scară temporală, același început, același moment pentru primul simbol („Aceeași latență”), sosiri rare vs. dese, „Mesaj complet” la momente diferite. „Exemplu schematic, fără valori istorice” vizibil. Latența e definită „până la primul simbol, în exemplul ilustrat”, compatibil cu definiția din text. Fără probleme de conținut. |
+
+**Lizibilitate la 360–390 px: REZOLVATĂ** (sesiunea principală, 2026-12-13: ambele SVG-uri refăcute la 720 de lățime, verificate la 390 px). Observația inițială: aceeași problemă ca la E2 (viewBox de 1200 de lățime; etichetele secundare și notele de subsol ajung la ~6–7 px). Corectura propusă: variantă îngustă (~720) sau text secundar ≥ ~36–40 de unități. La „Primul semnal…”, varianta îngustă poate păstra cele două linii una sub alta, cu 6 simboluri fiecare.
+
+**Căi:** `./imagini/…svg` (la publicare, `images/`, vezi E2 §15.3). Imaginea documentară opțională (planșa Chappe 1840) nu e livrată; nu s-a descărcat nimic.
+
+### 16.4 Validări locale (v0.9.2)
+
+- YAML parsat cu `js-yaml`: `version` 0.9.2, `date_published: null`, trei intrări în `version_history`, `description` 142 de caractere.
+- Citări: 21 de note, toate folosite. **Renumerotate în ordinea primei apariții** (E3-R8; mapare în `change-log.md`). Diff-ul fără numere de note confirmă că nu s-a schimbat alt text decât cel din E3-R1…R7 și R9. Ponderea Du Camp (acum nota 3) nu s-a schimbat.
+- `claims.csv`: 80 de rânduri, 19 coloane, LF; C-E3-079 și 080 noi, 5 rânduri actualizate. Trimiterile `[n]` din rândurile neactualizate urmează numerotarea v0.9.1.
+- Căile imaginilor din draft: ambele fișiere există. Linkuri: niciun link nou.
+
+### 16.5 Status
+
+`READY_FOR_EDITORIAL_REVIEW` (QA intern) pentru textul v0.9.2. Rămân: **imaginile** neaprobate (lizibilitatea pe telefon a celor două SVG-uri, verificarea iconografică a coperții față de planșele Chappe); **imaginea documentară** și drepturile ei; **aprobarea de publicare**. Audit extern: inexistent.

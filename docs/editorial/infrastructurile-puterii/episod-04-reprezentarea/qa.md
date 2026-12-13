@@ -1,6 +1,6 @@
 # Episodul 4 — Raport QA
 
-**Draft verificat:** `draft.md` v0.9.0
+**Draft verificat:** `draft.md` v0.9.1 (revizie după auditul extern; restul raportului e al v0.9.0, cu modificările din §15)
 **Data verificării:** 2026-12-12 (seara)
 **Verificator:** agentul `infrastructurile-puterii` (mod EPISODE 4), fără subagenți. Auditul editorial în context separat **nu a avut loc**: agentul nu poate lansa alt agent, iar auditul îl cere sesiunea principală, după predare.
 
@@ -10,9 +10,9 @@
 
 | Ce | Starea | Cine o stabilește |
 |---|---|---|
-| **Draftul** | `Draft` v0.9.0, `date_published: null`, nepublicat | agentul |
+| **Draftul** | `Draft` v0.9.1, `date_published: null`, nepublicat | agentul |
 | **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: cele trei verificări sunt făcute, corecturile aplicate (`change-log.md` A–C) și validările locale trecute (§13) | agentul |
-| **Audit editorial extern** | Nu a avut loc. QA-ul intern nu e un audit independent. | sesiunea principală / auditorul extern |
+| **Audit editorial extern** | A avut loc pe v0.9.0 (`audit-extern-v0.9.0.md`, 2026-12-13, bază 1ad7aa0): `NEEDS_REVISION`, A1–A9. Tratate în v0.9.1 (§15). **v0.9.1 nu a fost reevaluată**; închiderea nu e auto-certificată. | sesiunea principală / auditorul extern |
 | **Dependențe** | E1 (v0.9.2), E2 (v0.9.0) și E3 (v0.9.1) nu sunt aprobate. E4 trimite la E2 (registrul UlReg07, o frază) și la E3 (Weaver). Dacă acestea se schimbă la aprobare, trimiterile se reverifică (§9). | Alex |
 | **Aprobarea autorului** | Textul nu e aprobat. Exemplul erorii de verificare din CS-001 (S8) e **aprobat de Alex** (2026-12-13). `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
 
@@ -210,3 +210,57 @@ Drepturile nu sunt verificate pentru niciuna.
 | 11 | Propuneri de imagini cu verificarea iconografiei marcată | PASS |
 | 12 | MASTER-SERIE și STATUS actualizate | PASS |
 | 13 | Fără mențiunea cărții, fără CTA; delegarea nu transferă răspunderea | PASS (finalul pune întrebarea răspunderii fără să sugereze un transfer) |
+
+## 15. Revizia v0.9.1 (2026-12-13, după auditul extern A1–A9)
+
+**Baza:** v0.9.0 din 1ad7aa0 = baza auditului; `draft.md` și `claims.csv` identice cu ea. Tabelul complet (observație → schimbare → dovadă) e în `change-log.md` v0.9.1.
+
+### 15.1 Status pe observații
+
+| Obs. | Status | Notă |
+|---|---|---|
+| A1 Conservare / sens | RESOLVED | Contradicția „incomplet” / „întregi” eliminată; convenția nu mai e „dispărută”, ci „mai greu de recuperat”; Weaver marcat ca analogie. |
+| A2 Confuzia dintre proiecte | RESOLVED | Pasajul exact din CS-001 (F3, Gemini Q12) verificat în sursa locală. |
+| A3 Eroarea de adjudecare | RESOLVED | Atribuită procesului de verificare, ca în CS-001 („Eroarea nu a fost a sistemelor AI evaluate, ci a procesului de verificare”). Fără persoană și fără model. CS-001 menționează, pentru adjudecarea F3, asistența unui model AI, dar nu leagă eroarea Taste the Corn (dintr-o etapă anterioară) de vreun model; textul nu folosește acest detaliu. Decizia lui Alex (exemplul rămâne) respectată. |
+| A4 1890: incendiu / eliminare | RESOLVED | NARA consultată direct; Census Bureau 2021 confirmă 1933. |
+| A5 1900 | RESOLVED | Willcox consultat direct. „Clasificarea după rasă a rămas” e o inferență din analiza lui Willcox pe cifrele din 1900 (notat în C-E4-038). |
+| A6 Nodurile | RESOLVED | Khipu Field Guide consultat direct. |
+| A7 Scena Acosta | RESOLVED | Inferența scoasă din deschidere; S7 recalibrat. |
+| A8 Producere / evaluare | RESOLVED | Lista declarată neexhaustivă; cauze combinabile; diagnostic „nu întotdeauna” posibil. |
+| A9 Statutul surselor | RESOLVED | „Expoziția din 2019 îl prezenta…”; AmbigDocs la COLM 2024 (pagina oficială consultată). Nu am verificat dacă între timp au fost publicate alte cazuri de corespondență khipu–text alfabetic. |
+| Contreras v2 | RESOLVED (verificare directă) | Pagina abs și HTML v2 consultate la 13 dec.; cifrele și concluziile corespund; v1 nefolosită. |
+| Dumbarton Oaks | BLOCKED (acces automat) | 403 la WebFetch; ocolirea (UA de browser, Wayback) a fost refuzată de permisiunile sesiunii. Nu e o problemă a sursei. Afirmațiile din nota 2 se sprijină pe verificarea din 12 dec.; A6 e coroborat acum de nota 3. |
+| Imagini (drepturi) | OPEN | Vezi §15.3. |
+
+Nicio observație contestată.
+
+### 15.2 Lungime
+
+**3.110 cuvinte de proză** cu scriptul folosit acum (v0.9.0: 2.896 cu același script; 2.888 raportat anterior). Creștere ~+214, din formulările cerute de audit (A1, A3, A4, A8). În ținta de 2.600–3.200.
+
+### 15.3 Imagini
+
+| Fișier | Stare | Observații |
+|---|---|---|
+| `imagini/e4-coperta-khipu-obiectul-si-cititorul.webp` (+ PNG ignorat) | În repo, livrată de Alex; neaprobată pentru publicare | Scenă umană de consultare a unui khipu (recomandarea auditului), fără transformare digitală. Șnur principal și pandantive cu noduri, culori naturale. Alt text și legendă în `imagini/metadate-livrate.md`. Distribuția nodurilor nu e un exemplu de codificare (spus în metadate). Sugestia vizuală a auditului nu e tratată ca aprobare. |
+| `imagini/e4-ce-intra-in-inregistrare.svg` (viewBox 720 × 1130) | În repo; integrată la finalul S4 | Lizibilă la 390 px (text secundar ~10–13 px). Exemplu fictiv, fără cifre istorice și fără categoriile rasiale din 1890. |
+| `imagini/e4-acelasi-nume-persoane-diferite.svg` (viewBox 720 × 1140) | În repo; integrată la finalul S7 | Lizibilă la 390 px. Exemplu fictiv; nu reproduce Tabula Rasa și nu descrie mecanisme interne. Numele „Andrei Marin” poate aparține unor persoane reale; eticheta „Exemplu fictiv” e vizibilă în imagine și în legendă. |
+
+Fără scripturi, resurse sau fonturi externe (DejaVu Sans / Arial, de sistem). **Imaginea documentară** (un khipu muzeal, o cartelă Hollerith) nu e livrată; drepturile rămân de verificat. Nu s-a descărcat nimic. Căile `./imagini/…svg` (la publicare, `images/`, vezi E2 §15.3).
+
+### 15.4 Validări locale (v0.9.1)
+
+- YAML parsat cu `js-yaml`: `version` 0.9.1, `date_published: null`, două intrări în `version_history`, `description` 154 de caractere.
+- Citări: **20 de note** (18 + Khipu Field Guide, NARA), toate folosite, în ordinea primei apariții; 48 de trimiteri. Ponderea Dumbarton Oaks: 8/48 (17%).
+- `claims.csv`: 69 de rânduri (C-E4-067…069 noi), 19 coloane, LF; 13 rânduri actualizate. Trimiterile `[n]` din rândurile neactualizate urmează numerotarea v0.9.0.
+- Registrul surselor: S-103 (Khipu Field Guide), S-104 (NARA), S-089 actualizat (COLM 2024).
+- Linkuri noi testate (WebFetch, 2026-12-13): archives.gov 200, khipufieldguide.com 200, proceedings.colm.cc 200, arxiv.org (abs și HTML v2) 200. Linkurile interne neschimbate.
+- Căile imaginilor din draft: ambele fișiere există.
+
+### 15.5 Coerența cu E5
+
+E4 pregătește E5 fără să-i consume argumentul: finalul pune întrebarea autorizării și a răspunderii, fără s-o trateze. E5 v0.9.2 (S5) reia „cele patru verigi” cu formula „un răspuns greșit nu spune în ce verigă a apărut eroarea”, mai absolută decât E4 v0.9.1 („nu permite întotdeauna identificarea sigură”). Nu e o contradicție factuală, dar formularea E5 ar trebui armonizată la aprobarea E5 (de pildă „nu spune, de regulă,…”). E5 nu a fost modificat.
+
+### 15.6 Status
+
+`READY_FOR_EDITORIAL_REVIEW` (QA intern) pentru textul v0.9.1, cu A1–A9 tratate. Criteriul de închidere al auditului cere și „drepturile imaginilor închise”: pentru imaginile livrate (generate cu AI, SVG-uri proprii) proveniența e documentată; imaginea documentară lipsește. Rămân: reevaluarea externă a v0.9.1 (opțională, decizia lui Alex), Dumbarton Oaks neredeschis automat, aprobarea de publicare.

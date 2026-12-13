@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1094" viewBox="0 0 720 1094" role="img" aria-labelledby="title desc" lang="ro">
+<title id="title">Mai ieftin pe operație. Cât costă în total?</title><desc id="desc">Exemplu ipotetic, în unități de cost, cu trei bare pe aceeași scară. Inițial, 100 de operații a câte 10 unități costă în total 1.000. Dacă operația devine de 10 ori mai ieftină și volumul crește de 30 de ori, 3.000 de operații a câte o unitate costă 3.000. Dacă volumul crește doar de 5 ori, 500 de operații costă 500. Aceeași reducere a costului pe operație duce la totaluri diferite. Exemplul ilustrează calculul și nu demonstrează efectul de recul în economia reală.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#53625E"/></marker></defs>
+<rect width="720" height="1094" fill="#F6F3EB"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="40" y="47" font-size="18" fill="#53625E" font-weight="600">INFRASTRUCTURILE PUTERII · E2</text>
+<text x="40" y="103" font-size="40" fill="#243D38" font-weight="700">Mai ieftin pe operație.</text>
+<text x="40" y="151" font-size="40" fill="#243D38" font-weight="700">Cât costă în total?</text>
+<text x="40" y="193" font-size="24" fill="#8B623C" font-weight="700">Exemplu ipotetic, în unități de cost</text>
+<text x="40" y="236" font-size="22" fill="#53625E">Cost total, pe aceeași scară</text>
+<path d="M40 650.0H680" stroke="#DDDACC" stroke-width="1.5" stroke-dasharray="4 8"/>
+<path d="M40 500.0H680" stroke="#DDDACC" stroke-width="1.5" stroke-dasharray="4 8"/>
+<path d="M40 350.0H680" stroke="#DDDACC" stroke-width="1.5" stroke-dasharray="4 8"/>
+<rect x="70" y="650.0" width="150" height="150.0" rx="6" fill="#A0AA9E"/>
+<text x="145.0" y="636.0" text-anchor="middle" font-size="32" font-weight="700" fill="#243D38">1.000</text>
+<text x="145.0" y="840" text-anchor="middle" font-size="25" font-weight="700" fill="#243D38">Inițial</text>
+<text x="145.0" y="876" text-anchor="middle" font-size="23" fill="#53625E">10 × 100</text>
+<rect x="285" y="350.0" width="150" height="450.0" rx="6" fill="#8B623C"/>
+<text x="360.0" y="336.0" text-anchor="middle" font-size="32" font-weight="700" fill="#243D38">3.000</text>
+<text x="360.0" y="840" text-anchor="middle" font-size="25" font-weight="700" fill="#243D38">Volumul</text>
+<text x="360.0" y="872" text-anchor="middle" font-size="25" font-weight="700" fill="#243D38">× 30</text>
+<text x="360.0" y="908" text-anchor="middle" font-size="23" fill="#53625E">1 × 3.000</text>
+<rect x="500" y="725.0" width="150" height="75.0" rx="6" fill="#315d52"/>
+<text x="575.0" y="711.0" text-anchor="middle" font-size="32" font-weight="700" fill="#243D38">500</text>
+<text x="575.0" y="840" text-anchor="middle" font-size="25" font-weight="700" fill="#243D38">Volumul</text>
+<text x="575.0" y="872" text-anchor="middle" font-size="25" font-weight="700" fill="#243D38">× 5</text>
+<text x="575.0" y="908" text-anchor="middle" font-size="23" fill="#53625E">1 × 500</text>
+<path d="M40 800H680" stroke="#53625E" stroke-width="2.5"/>
+<path d="M295 304V290H640V304" fill="none" stroke="#243D38" stroke-width="2.5"/>
+<text x="467.5" y="274" text-anchor="middle" font-size="23" font-weight="700" fill="#243D38">Operație de 10 ori mai ieftină</text>
+<path d="M40 950H680" stroke="#D2D7CE" stroke-width="2"/>
+<text x="40" y="988" font-size="23" fill="#53625E" font-weight="400">Sub bare: cost pe operație × număr de operații = cost total.</text>
+<text x="40" y="1026" font-size="23" fill="#53625E" font-weight="400">Ilustrează calculul; nu demonstrează</text>
+<text x="40" y="1064" font-size="23" fill="#53625E" font-weight="400">efectul de recul în economia reală.</text>
+</g></svg>

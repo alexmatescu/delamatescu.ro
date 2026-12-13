@@ -3,7 +3,7 @@ title: "Prețul vitezei: de la caii imperiilor la energia centrelor de date"
 subtitle: "Infrastructurile puterii, episodul 2 din 5"
 description: "Cine a plătit viteza poștei mongole și romane, de ce scăderea costului pe operație nu scade costul total și cine poartă azi costul centrelor de date."
 document_type: "article"
-version: "0.9.0"
+version: "0.9.1"
 status: "Draft"
 author: "Alex Matescu"
 author_url: "https://delamatescu.ro/despre"
@@ -12,8 +12,8 @@ organization_url: "https://delamatescu.ro/lab"
 
 date_created: "2026-12-12"
 date_published: null
-date_modified: "2026-12-12"
-last_reviewed: "2026-12-12"
+date_modified: "2026-12-13"
+last_reviewed: "2026-12-13"
 
 language: "ro-RO"
 canonical: "https://delamatescu.ro/lab/articole/pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date"
@@ -44,13 +44,17 @@ related_articles:
   - title: "Cât costă, de fapt, inteligența artificială și cine plătește pentru ea?"
     url: "https://delamatescu.ro/lab/articole/costurile-ai-variatii-finantari-plata-la-cine"
 version_history:
+  - version: "0.9.1"
+    date: "2026-12-13"
+    status: "Draft"
+    change: "Verificare țintită (fără audit extern): tipurile de cost separate de costul marginal, condiția în care volumul scade costul mediu, prețurile cablului delimitate de cost, juxtapunerea IEA fără cauzalitate, tokenii distinși de energie; tabelul ipotetic înlocuit de diagramă, cu cifrele păstrate în text; cele două diagrame integrate."
   - version: "0.9.0"
     date: "2026-12-12"
     status: "Draft"
     change: "Prima versiune completă, cu registru de afirmații și verificare factuală internă."
 ---
 
-*Documentare încheiată la 12 decembrie 2026. Analiză editorială bazată pe surse istorice, rapoarte instituționale și documentație publică; nu este un experiment al AI Visibility Lab.*
+*Documentare încheiată la 12 decembrie 2026, revizuită la 13 decembrie 2026. Analiză editorială bazată pe surse istorice, rapoarte instituționale și documentație publică; nu este un experiment al AI Visibility Lab.*
 
 Șase cai pentru solul Kıdatı, care merge la Kočo. Intu a dat unul. Kulutı, unul. Kıtay, unul. Kasay, unul. Amrak Kay-a, unul. Iš Tämir, un cal.
 
@@ -78,17 +82,15 @@ Porunca nu numără curse. Numără ce trebuie să existe în stație, indiferen
 
 Polo adaugă un detaliu, păstrat într-o singură tradiție a textului său, versiunea lui Ramusio. Orașele nu țineau în stație toți cei 400 de cai: lună de lună, 200 stăteau la stație și 200 la păscut, schimbându-se pe rând. Acolo unde drumul trecea un râu sau un lac, orașele vecine erau obligate să țină mereu gata trei-patru bărci. [2]
 
-Bărcile acelea spun aproape tot despre economia vitezei. Majoritatea zilelor nu trecea nimeni. Ele trebuiau totuși să fie acolo, pentru ziua în care trecea cineva. O rețea rapidă se plătește în patru feluri diferite:
+Bărcile acelea spun aproape tot despre economia vitezei. Majoritatea zilelor nu trecea nimeni. Ele trebuiau totuși să fie acolo, pentru ziua în care trecea cineva. O rețea rapidă se plătește în trei feluri:
 
-```text
-Costul de construcție      → stația, drumul, grajdul: plătit o dată
-Costul de disponibilitate  → caii, oamenii și bărcile ținute gata, fie că trece cineva, fie că nu
-Costul de funcționare      → rația, furajul și refacerea calului după fiecare trecere
-Costul marginal            → ce adaugă încă o trecere: mic cât timp există cai odihniți,
-                             mare când rezerva se termină și e nevoie de încă o stație
-```
+- **investiția inițială**: stația, drumul, grajdul, plătite o dată;
+- **costul disponibilității**: caii, oamenii și bărcile ținute gata, fie că trece cineva, fie că nu. Nu depinde de numărul trecerilor, deci e un cost fix cât timp stația funcționează;
+- **costul fiecărei treceri**: rația, furajul, refacerea calului. Crește odată cu numărul trecerilor, deci e un cost variabil.
 
-Cu cifre inventate doar pentru claritate: dacă o stație cheltuie 100 de unități pe an ca să țină caii gata și pe la ea trec 50 de mesaje, fiecare mesaj „poartă” 2 unități de disponibilitate. Dacă trec 500, fiecare poartă 0,2. Costul pe mesaj scade de zece ori, dar costul stației rămâne aproape același, până în ziua în care caii nu mai ajung.
+Ultimele două formează împreună costul de exploatare. Altceva e **costul marginal**, adică întrebarea cât adaugă încă o trecere. E mic cât timp există cai odihniți și devine mare când rezerva se termină și e nevoie de cai sau de o stație în plus.
+
+Cu cifre inventate doar pentru claritate: dacă o stație cheltuie 100 de unități pe an ca să țină caii gata și pe la ea trec 50 de mesaje, fiecare mesaj „poartă” 2 unități de disponibilitate. Dacă trec 500, fiecare poartă 0,2. Partea de disponibilitate din costul unui mesaj scade de zece ori, dar costul stației rămâne aproape același, până în ziua în care caii nu mai ajung. Un volum mai mare scade costul mediu numai cât timp capacitatea existentă îl poate duce.
 
 ## Cine plătea?
 
@@ -118,13 +120,17 @@ Acesta e sacrificiul pe care tehnologiile de transmisie l-au redus cel mai vizib
 
 ## Din drumuri în cabluri și centre de date
 
-Când cablul transatlantic din 1866 a fost deschis pentru public, un mesaj de până la douăzeci de cuvinte între Londra și New York costa minimum 20 de lire sterline, plus o liră pentru fiecare cuvânt în plus. [8][9] *Scientific American* s-a plâns în august 1866 că i se ceruseră 24 de lire, 120 de dolari în aur, pentru exact douăzeci de cuvinte. [8] În trei ani, tariful a coborât la 3 lire, 7 șilingi și 6 pence pentru zece cuvinte, iar până în 1884 la un șiling și 8 pence pe cuvânt. Acolo unde exista concurență, prețurile erau mici; fără ea, rămâneau mari. [9] Potrivit materialelor documentarului *The Great Transatlantic Cable* al PBS, în 1867 cablul era folosit doar la aproximativ 5% din capacitate, iar compania a înjumătățit tariful. [10]
+Când cablul transatlantic din 1866 a fost deschis pentru public, un mesaj de până la douăzeci de cuvinte între Londra și New York costa minimum 20 de lire sterline, plus o liră pentru fiecare cuvânt în plus. [8][9] *Scientific American* s-a plâns în august 1866 că i se ceruseră 24 de lire, 120 de dolari în aur, pentru exact douăzeci de cuvinte. [8] În trei ani, tariful a coborât la 3 lire, 7 șilingi și 6 pence pentru zece cuvinte, iar până în 1884 la un șiling și 8 pence pe cuvânt. Acolo unde exista concurență, prețurile erau mici; fără ea, rămâneau mari. [9] Potrivit materialelor documentarului *The Great Transatlantic Cable* al PBS, în 1867 cablul era folosit doar la aproximativ 5% din capacitate, iar compania a înjumătățit tariful. [10] Toate acestea sunt prețuri plătite de clienți, nu costul de funcționare al cablului.
 
-O infrastructură scumpă, construită pentru o capacitate mare, a fost vândută la început unui număr mic de clienți dispuși să plătească mult, apoi prețul a coborât ca să umple capacitatea nefolosită. Cum funcționa cablul și ce a schimbat în felul în care circulă vestea rămâne pentru episodul următor. Aici contează doar nota de plată.
+Tiparul se poate citi totuși: o infrastructură scumpă, construită pentru o capacitate mare, a fost vândută la început unui număr mic de clienți dispuși să plătească mult, apoi prețul a coborât, într-un moment în care cea mai mare parte a capacității stătea nefolosită. Cum funcționa cablul și ce a schimbat în felul în care circulă vestea rămâne pentru episodul următor. Aici contează doar nota de plată.
 
 Centrele de date de astăzi repetă forma, la altă scară. Agenția Internațională a Energiei (IEA) estimează că toate centrele de date din lume au consumat aproximativ 485 TWh de electricitate în 2025 și proiectează circa 950 TWh în 2030, în jur de 3% din cererea mondială. Cifrele includ și servicii care nu sunt AI. [11] Consumul unei cereri individuale, costul antrenării modelelor și finanțarea companiilor au fost analizate separat în [Cât costă, de fapt, inteligența artificială și cine plătește pentru ea?](/lab/articole/costurile-ai-variatii-finantari-plata-la-cine). Aici ne interesează altceva: costul disponibilității.
 
 IEA observă că centrele de date se umplu treptat cu servere și că, adesea, își supradimensionează inițial conexiunea la rețeaua electrică. Pentru cele care își produc curentul pe loc, din gaz, asigurarea unei alimentări fiabile cere o capacitate de producție cu 30–70% mai mare decât cererea. [11] Caii lui Polo de la păscut au aici un corespondent funcțional: capacitate construită ca să existe în momentul în care e nevoie de ea. Diferența e la fel de importantă. Caii erau ceruți comunităților prin poruncă; capacitatea electrică se contractează, se reglementează și se plătește în bani.
+
+![Schemă în două benzi. La o stație de poștă, spațiul și echipamentele (adăpost, țarc, harnașament), capacitatea disponibilă (cai odihniți, oameni pregătiți) și întreținerea (furaje, apă, îngrijire, reparații) converg spre stație, din care pleacă un singur mesaj. La un centru de date, clădirea, serverele și echipamentele, capacitatea de calcul și alimentarea disponibilă, electricitatea, răcirea, personalul și mentenanța converg spre centru, din care pleacă un singur rezultat.](./imagini/e2-pregatit-inainte-de-cerere.svg)
+
+*Analogie de funcții, nu de mecanism: finanțarea și costurile diferă între contexte. Schemă generică, nu reconstituirea unei stații anume.*
 
 ## Mai ieftin pe operație, mai scump în total
 
@@ -132,17 +138,15 @@ IEA observă că centrele de date se umplu treptat cu servere și că, adesea, �
 
 Economiștii numesc astăzi fenomenul efect de recul (*rebound*). Când economia de resurse e anulată complet sau depășită, vorbesc despre „paradoxul lui Jevons”. O analiză a dovezilor publicată în 2009 de economistul Steve Sorrell conchide că paradoxul e foarte greu de testat empiric și că dovezile în favoarea lui sunt neconcludente, dar și că efectele de recul la nivelul întregii economii par mai mari decât se presupune de obicei. [13]
 
-IEA descrie un tablou care seamănă cu întrebarea lui Jevons. Energia folosită pentru o sarcină AI a scăzut în ultimii ani cu cel puțin un ordin de mărime pe an, adică de cel puțin zece ori. În același timp, consumul total al centrelor de date e proiectat să se dubleze până în 2030. [11] Agenții adaugă un multiplicator propriu. Anthropic a raportat în 2025 că, în datele sale, agenții folosesc de obicei de circa patru ori mai mulți tokeni (unitățile de text procesate de model) decât o conversație obișnuită, iar sistemele cu mai mulți agenți de circa cincisprezece ori mai mulți. Compania precizează că un asemenea sistem e viabil economic doar pentru sarcini a căror valoare acoperă performanța în plus. [14]
+IEA descrie un tablou care seamănă cu întrebarea lui Jevons. Energia folosită pentru o sarcină AI a scăzut în ultimii ani cu cel puțin un ordin de mărime pe an, adică de cel puțin zece ori. În același timp, consumul total al centrelor de date e proiectat să se dubleze până în 2030. [11] IEA nu atribuie dublarea unui efect de recul, iar cele două cifre nu dovedesc singure un efect de recul. Agenții pot însă multiplica volumul de lucru pe sarcină. Anthropic a raportat în 2025 că, în datele sale, agenții folosesc de obicei de circa patru ori mai mulți tokeni (unitățile de text procesate de model) decât o conversație obișnuită, iar sistemele cu mai mulți agenți de circa cincisprezece ori mai mulți. Tokenii nu sunt energie, dar arată cât de mult calcul cere o sarcină. Compania precizează că un asemenea sistem e viabil economic doar pentru sarcini a căror valoare acoperă performanța în plus. [14]
 
-Un exemplu ipotetic arată de ce costul pe operație nu spune singur nimic despre costul total:
+Un exemplu ipotetic arată de ce costul pe operație nu spune singur nimic despre costul total. Costul total e costul pe operație înmulțit cu numărul operațiilor. La început, 100 de operații a câte 10 unități costă 1.000. Operația devine de zece ori mai ieftină. Dacă volumul crește de 30 de ori, 3.000 de operații a câte o unitate costă 3.000. Dacă volumul crește doar de 5 ori, 500 de operații costă 500.
 
-| | Situația inițială | Operația devine de 10 ori mai ieftină, volumul crește de 30 de ori | Operația devine de 10 ori mai ieftină, volumul crește de 5 ori |
-|---|---|---|---|
-| Cost pe operație | 10 | 1 | 1 |
-| Număr de operații | 100 | 3.000 | 500 |
-| Cost total | 1.000 | 3.000 | 500 |
+![Grafic cu trei bare pe aceeași scară, exemplu ipotetic în unități de cost. Inițial: 100 de operații a câte 10 unități, cost total 1.000. Operația devine de 10 ori mai ieftină și volumul crește de 30 de ori: 3.000 de operații a câte o unitate, cost total 3.000. Volumul crește de 5 ori: 500 de operații, cost total 500.](./imagini/e2-mai-ieftin-pe-operatie-cost-total.svg)
 
-Cifrele sunt alese pentru exemplu, nu măsurate. Arată doar că rezultatul depinde de cât de mult crește volumul atunci când operația se ieftinește. Uneori costul total scade, alteori crește. Ce nu se poate face este să deduci costul total din costul unei singure operații.
+*Exemplu ipotetic, în unități de cost. Ilustrează calculul; nu demonstrează efectul de recul în economia reală.*
+
+Cifrele sunt alese pentru exemplu, nu măsurate. Arată doar că rezultatul depinde de cât de mult crește volumul atunci când operația se ieftinește. Uneori costul total scade, alteori crește, iar o creștere a cererii nu e garantată. Ce nu se poate face este să deduci costul total din costul unei singure operații.
 
 ## Sacrificiul mutat, nu eliminat
 
@@ -195,4 +199,4 @@ Articolul este o analiză editorială, nu o cercetare istorică originală și n
 
 Partea istorică se bazează pe interpretări istoriografice stabile, dar citirea formulelor din documentele uigure, cifrele lui Marco Polo și tarifele din secolul al XIX-lea depind de edițiile și de sursele indicate. Partea contemporană descrie estimări și decizii care se schimbă: proiecțiile IEA, statisticile irlandeze, raportările furnizorilor despre agenți și tarifele din Ohio au fost verificate la 12 decembrie 2026.
 
-*Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 12 decembrie 2026.*
+*Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 13 decembrie 2026.*

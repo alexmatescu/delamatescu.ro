@@ -1,8 +1,8 @@
 # Episodul 5 — Raport QA
 
-**Draft verificat:** `draft.md` v0.9.1
+**Draft verificat:** `draft.md` v0.9.2 (revizie după auditul extern; §15). Secțiunile 1–14 descriu verificarea v0.9.1 și sunt actualizate doar unde v0.9.2 le schimbă.
 **Data verificării:** 2026-12-13
-**Verificator:** agentul `infrastructurile-puterii` (RESUME pentru EPISODE 5, după o sesiune întreruptă), fără subagenți. Auditul editorial în context separat **nu a avut loc**: agentul nu poate lansa alt agent, iar auditul îl cere sesiunea principală, după predare.
+**Verificator:** agentul `infrastructurile-puterii` (RESUME pentru E5), fără subagenți. **Auditul extern a avut loc** pe v0.9.1 (`audit-extern-v0.9.1.md`, bază 6c4a6dc, verdict `NEEDS_REVISION`, A1–A8). v0.9.2 tratează A1–A8, dar **nu a fost reevaluată** extern.
 
 ---
 
@@ -10,9 +10,9 @@
 
 | Ce | Starea | Cine o stabilește |
 |---|---|---|
-| **Draftul** | `Draft` v0.9.1, `date_published: null`, nepublicat. v0.9.0 fusese scris pe 2026-12-12, fără fișierele de lucru. | agentul |
-| **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: cele trei verificări sunt făcute, corecturile aplicate (`change-log.md` A–C), validările locale trecute (§13). **Lungimea** (4.045 de cuvinte față de 2.600–3.200) e **acceptată de Alex** (2026-12-13), ca ultim episod al seriei (§8). | agentul |
-| **Audit editorial extern** | Nu a avut loc. QA-ul intern nu e un audit independent. | sesiunea principală / auditorul extern |
+| **Draftul** | `Draft` v0.9.2, `date_published: null`, nepublicat. v0.9.0 fusese scris pe 2026-12-12, fără fișierele de lucru; v0.9.1 a fost verificată la sursă; v0.9.2 e revizia după auditul extern. | agentul |
+| **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW` pentru v0.9.2: A1–A8 tratate și verificate la sursă (§15), validările locale reluate (§13). Starea aceasta nu închide auditul extern. **Lungimea:** 4.045 de cuvinte (v0.9.1), **acceptată prin decizia autorului** (2026-12-13). v0.9.2 are **4.326** (+281, din adăugirile cerute de A1, A2, A3 și A5), plus **~50** din fraza de orientare adăugată la cererea lui Alex (≈4.376). **Lungimea v0.9.2 e acceptată de Alex** (2026-12-13: „rămâne mai mare, ca episod final de serie”). | agentul |
+| **Audit editorial extern** | **A avut loc** pe v0.9.1 (2026-12-13, `audit-extern-v0.9.1.md`): `NEEDS_REVISION`, intervenții locale A1–A8. v0.9.2 nu a fost reevaluată. Închiderea observațiilor o confirmă auditorul sau Alex, nu agentul. | sesiunea principală / auditorul extern |
 | **Dependențe** | E1 (v0.9.2), E2 (v0.9.0), E3 (v0.9.1) și E4 (v0.9.0) nu sunt aprobate. E5 trimite la E1 (scena curierului, paiza „nu întotdeauna necesară”, fragmentarea), la E3 (frauda Blanc, Weaver) și la E4 (cele patru verigi, Weaver). Dacă acestea se schimbă la aprobare, trimiterile se reverifică (§9). | Alex |
 | **Aprobarea autorului** | Textul nu e aprobat. Deschiderea cu paiza și unghiul Blanc **au fost aprobate de Alex** (2026-12-13; STATUS §3, decizia 1). `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
 
@@ -30,7 +30,7 @@
 | Drepturi imagini | BLOCKED (pentru publicare) | Imaginea documentară recomandată e în domeniul public (Met), de reconfirmat la descărcare. Coperta și diagrama nu sunt produse. Nu blochează revizia editorială. |
 | Metadata | PASS | Frontmatter §0.3 valid (YAML parsat). `description` are 149 de caractere. `seoTitle` propus în §12. |
 | Build | N/A | Draftul stă în `docs/editorial/`, care nu trece prin build. |
-| Lungime | NEEDS_REVISION (decizie a autorului) | 4.045 de cuvinte de proză; +26% peste limita superioară, +15% peste toleranța de 10%. Tăieturi propuse în §8, neaplicate. |
+| Lungime | Acceptată prin decizia autorului (v0.9.1 și v0.9.2) | v0.9.1: 4.045 de cuvinte, acceptate de Alex (2026-12-13), cu T1–T9 neaplicate (§8). v0.9.2: 4.326 (+281 din revizia A1–A8) + fraza de orientare (~50), acceptate de Alex ca episod final (2026-12-13). |
 
 ## 2. Surse efectiv deschise în această sesiune (2026-12-13)
 
@@ -104,7 +104,8 @@ Lista completă e în `change-log.md` (A: F1–F23; B: R1–R4). Niciun rând di
 - Grefierul ↔ jurnalul de execuție; retragerea tăblițelor ↔ revocarea (S10).
 - Frauda Blanc ↔ injecția de instrucțiuni: parțială, spusă explicit; mai apropiată de agentul compromis (C-E5-049).
 - Limita cadrului lui Weaver: lectură proprie (C-E5-042).
-- „Placa de aur nu folosea la nimic acolo unde Möngke nu poruncea” (C-E5-022): inferență dintr-un singur caz.
+- C-E5-022: în v0.9.1, „Placa de aur nu folosea la nimic acolo unde Möngke nu poruncea” depășea sursa (audit A3). În v0.9.2, concluzia e prudentă: semnul dat solului nu a ținut locul scrisorilor cerute lui Theodulus. Rămâne o inferență dintr-un singur caz.
+- Exemplul hotelului, cu cele trei verificări și confirmarea pentru rezervarea concretă (C-E5-078): construcție ipotetică; textul spune că mandatul nu e cerință a vreunui standard.
 - Distincția instituții administrative / politice (C-E5-070): interpretare editorială, cu precizarea că declinul nu e monocauzal.
 
 ## 8. Audit editorial propriu (nu în context separat)
@@ -203,6 +204,8 @@ Specificațiile sunt în `imagini.md`:
 
 ## 13. Validări locale
 
+*Pentru v0.9.1. Validările reluate pentru v0.9.2 sunt în §15.*
+
 - YAML frontmatter parsat (Ruby `YAML.safe_load`): OK. `version: 0.9.1`, `date_published: nil`, `subtitle` corect, 3 `related_articles`, `description` 149 de caractere.
 - `claims.csv`: 76 de rânduri, toate cu 19 coloane. Antetul e identic cu cel din E4. ID-uri unice (C-E5-001…076), terminații LF. Tipuri: 45 FACT_VERIFIED, 15 REPORTED_BY_SOURCE, 11 INFERENCE, 4 ANALOGY, 1 HYPOTHESIS; niciun UNVERIFIED.
 - Citări: 19 intrări bibliografice, numerotate în ordinea primei apariții, toate folosite; 61 de trimiteri.
@@ -226,3 +229,39 @@ Specificațiile sunt în `imagini.md`:
 | 11 | Propuneri de imagini cu verificarea iconografiei marcată | PASS |
 | 12 | MASTER-SERIE și STATUS actualizate | PASS |
 | 13 | Fără mențiunea cărții, fără CTA; delegarea nu transferă răspunderea | PASS |
+
+## 15. Revizia v0.9.2 după auditul extern (2026-12-13)
+
+**Bază:** `audit-extern-v0.9.1.md` (commit 6c4a6dc, blob 986a306). Starea locală era identică cu baza (diff gol). Fiecare reformulare propusă de audit a fost confruntată cu sursa. Cele preluate cu ajustări sunt marcate mai jos.
+
+| Obs. | Statut | Ce s-a făcut | Verificat la sursă |
+|---|---|---|---|
+| A1 Token valid ≠ operație permisă | **rezolvată** | S3: verificare în două trepte; RFC 6750 §3.1 citat; MCP restrâns la HTTP, cu autorizarea opțională și refuzul la domenii insuficiente | RFC 6750 §3.1 (`insufficient_scope`); MCP 2026-07-28: *Purpose and Scope*, *Protocol Requirements* (OPTIONAL; STDIO din mediu), *Runtime Insufficient Scope Errors* (SHOULD 403) |
+| A2 Mandatul legat de operația concretă | **rezolvată** | S4: paragraf cu cele trei verificări și confirmarea pentru rezervarea concretă, marcat ca exemplu, nu ca standard; S10: confirmarea „pentru acțiunea concretă” | OWASP LLM06 („review and hit 'send' on every mail”); Anthropic *computer use* (confirmarea deciziilor cu consecințe) |
+| A3 Theodulus | **rezolvată, cu ajustare** | Concluzia absolută scoasă. Formularea auditului („nu a înlocuit scrisorile”) ajustată: Rubrouck nu spune că placa i-a fost prezentată lui Vatatzes, deci textul spune că relatarea tace despre greutatea plăcii la Niceea. Adăugate moartea solului și restituirea plăcii | Rubrouck, trad. Rockhill, ed. University of Washington (pasajul Theodulus: „threw him into prison”, „sent back to Mangu Chan… the bull of gold”) |
+| A4 Propagare și diagnostic | **rezolvată** | S5: ce arată cazul + dependența de drepturi și controale; S6: „poate veni prea târziu ca să prevină efectul”, limitele aplicate înainte | Du Camp (mecanismul corecturii); fără date de frecvență, deci frecvența a fost scoasă |
+| A5 Opțiunile OWASP | **rezolvată** | Opțiuni combinabile, cu efectul fiecăreia; „Nu sunt etapele aceluiași drum” | OWASP LLM06, *Example Attack Scenarios*: „and/or”; a treia măsură privește „every mail drafted by the LLM extension” |
+| A6 Curierul în lanțul răspunderii | **rezolvată, cu ajustare** | Emitent și destinatar cu „alte roluri și alte responsabilități”; executanții supuși regulilor; agentul, cu puteri dependente de configurație. Formularea auditului („putea răspunde pentru îndeplinirea misiunii”) ajustată: pedepsele din Polo îi privesc pe alergători, nu explicit pe curierii călare | Polo, cap. XXVI (Yule/Cordier): „punish those runners who have been slack in their work” |
+| A7 Formulări juridice | **rezolvată** | Du Camp atribuit, art. 177 și 179 „invocate în proces”, citatul „nu fusese prevăzut de lege”; nota 18 reformulată după propunerea auditului | Du Camp 1867 (Wikisource): verdictul și „Le cas n'avait pas été prévu par la loi”. Moffatt: PDF-ul oficial al CRT s-a deschis direct (200) pe 2026-12-13, iar §27 e confirmat. Limita de acces semnalată de audit era a auditorului; sursa oficială există și e accesibilă |
+| A8 QA și STATUS | **rezolvată** | §0 și §1 sincronizate (lungimea „acceptată prin decizia autorului”, auditul extern consemnat); STATUS actualizat, cu eticheta „necomis” corectată; jurnalul vechi neatins | `git log`: dosarul E5 v0.9.1 e în 79acdc8 și 6c4a6dc |
+
+**Corectură conexă:** S2, „îi pedepsesc pe cei care întârzie” → „pe alergătorii care și-au făcut prost treaba” (Polo, „slack”). C-E5-031.
+
+**Concordanța cu diagramele livrate** (`imagini/`, citite, nemodificate):
+- `e5-cheia-drepturile-si-mandatul.svg`: ACCES → DREPTURI → MANDAT; oprire sau clarificare; confirmarea arată hotelul, datele, prețul și condițiile. Textul S4 spune același lucru, cu precizarea diagramei că ordinea e explicativă și că mandatul nu e câmp de standard. **Concordant.**
+- `e5-instructiunea-si-controlul-actiunii.svg`: trei controale posibile (funcții limitate, permisiuni limitate cu refuz din partea serviciului, aprobare pentru acțiunea concretă, cu posibilitatea respingerii), care nu sunt etape ale aceluiași flux. Textul S6 spune același lucru; S10 păstrează „decizia… în sistemele care o execută”. **Concordant.**
+- **O nuanță, fără conflict:** diagrama 2 spune „Dacă modelul propune totuși trimiterea”, iar OWASP descrie trimiterea ca efect al injecției. Textul nu contrazice diagrama. Nu am găsit nicio afirmație de diagramă pe care textul să n-o poată susține din surse.
+
+**Validări locale reluate:** YAML parsat (`version: 0.9.2`, `date_published: nil`, `description` 149 de caractere, 3 `related_articles`). 19 note în ordinea primei apariții, toate folosite; 63 de trimiteri. Atwood 11/63 (17%); pe partea istorică 11/39 (28%). `claims.csv`: 80 de rânduri (C-E5-077…080 noi), 19 coloane, LF; 14 rânduri actualizate. Fără TODO sau linkuri false.
+
+**Lungime pe secțiuni (v0.9.2):** deschidere 306 · S1 561 · S2 404 · S3 434 · S4 363 · S5 562 · S6 272 · S7 169 · S8 411 · S9 208 · S10 300 · S11 332 = **4.326**.
+
+**Surse cu instrucțiuni pentru agenți:** versiunea `.md` a paginii MCP începe cu un bloc `agent: instructions` (o recomandare de a folosi API-ul de căutare al site-ului). Am tratat-o ca dată despre site și nu am executat-o.
+
+**Rămâne pentru Alex sau pentru auditor:**
+1. ~~Confirmarea creșterii la 4.326 de cuvinte~~ **Decis de Alex (2026-12-13): lungimea rămâne, ca episod final.** Tot atunci, la cererea lui, s-a adăugat fraza de orientare despre cele trei cazuri (finalul deschiderii).
+2. ~~Opțional, fraza auditului despre rolul celor trei exemple~~ **Aplicată la cererea lui Alex (2026-12-13).**
+3. Reevaluarea externă a v0.9.2, ca să se închidă formal A1–A8, sau aprobarea directă a textului.
+4. La publicare: imaginile (organizate de sesiunea principală), fact-check-ul live (§12) și trimiterile spre versiunile finale E1–E4.
+
+**Statut QA intern v0.9.2:** `READY_FOR_EDITORIAL_REVIEW`. Nu înseamnă aprobat, nici publicat, nici auditat extern.

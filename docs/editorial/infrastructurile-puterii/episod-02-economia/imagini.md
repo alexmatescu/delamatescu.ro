@@ -55,3 +55,50 @@ Două benzi paralele, aceeași structură.
 ## 4. Imagine internă opțională: infrastructura energetică
 
 Fotografie documentară reală (nu generată) a unui post de transformare sau a liniilor de înaltă tensiune lângă un centru de date, dintr-o sursă cu licență deschisă (de ex. Wikimedia Commons, cu licența și autorul verificate). Legenda indică locul și data reale. Dacă nu se găsește o fotografie cu drepturi clare, se renunță la ea.
+
+---
+
+## Imagini livrate de autor (2026-12-13)
+
+Fișierele sunt în `imagini/`. Copertele sunt generate cu AI (nu sunt fotografii documentare). Pentru fiecare copertă există originalul PNG (1672 × 941, păstrat local, ignorat de Git) și o variantă WebP q80 (1600 px lățime), pregătită pentru `public/images/lab/{slug}.webp` la publicare. SVG-urile au fost verificate: XML valid, fără scripturi și fără resurse externe; randarea a fost inspectată vizual. Imaginile nu sunt încă aprobate pentru publicare: verificarea finală se face în componenta reală a site-ului, prin `publica-articol-lab`.
+
+### Copertă: `e2-coperta-munca-din-spatele-vitezei.webp`
+
+- **Scena:** la o stație de poștă din stepă, un om repară un harnașament lângă o șa. În fundal, un îngrijitor duce fân la caii din țarc. Departe, pe drum, se vede un călăreț care pleacă.
+- **Alt text propus:** „Ilustrație conceptuală: la o stație de poștă din stepă, un om repară un harnașament, iar un îngrijitor hrănește caii; în depărtare, curierul se îndepărtează pe drum.”
+- **Legendă:** „Ilustrație conceptuală, generată cu AI; nu este o reconstituire istorică.”
+- **Față de spec. §1:** spec. propunea o imagine împărțită în două, cu stația în stânga și un centru de date în dreapta. Coperta livrată păstrează doar jumătatea istorică. Curierul e redus la un punct în depărtare, așa că rămâne valabilă regula „curierul în galop nu e subiectul principal”. Tema E2, munca de după plecarea curierului, e transmisă fără partea contemporană; partea energetică rămâne pentru diagrama §3 sau pentru imaginea opțională §4. Arhitectura stației e conceptuală.
+
+### Nelivrate
+
+Imaginea documentară §2 (UlReg07 sau sestertiusul lui Nerva, drepturi de verificat). Diagrama §3 („unde se duce costul vitezei”) e înlocuită de cele două diagrame specificate de Alex în `suplimentare.md`, livrate pe 2026-12-13 (secțiunea următoare).
+
+## Revizia v0.9.1 (2026-12-13): diagramele, integrarea, inventarul
+
+### Diagramă: `e2-pregatit-inainte-de-cerere.svg` (viewBox 720 × 1542, refăcută îngust la 2026-12-13)
+
+- **Sursa specificației:** `suplimentare.md` (Alex), desenată de sesiunea principală. Două benzi, stația de poștă și centrul de date, cu trei categorii (spațiu și echipamente; capacitate disponibilă; întreținere și funcționare) care converg spre nod, din care pleacă o săgeată subțire: „Mesaj” / „Rezultat”.
+- **Loc:** integrată în `draft.md`, la finalul secțiunii „Din drumuri în cabluri și centre de date”, după paragraful IEA despre supradimensionare. Costul marginal rămâne explicat separat, în S2.
+- **Alt text (în draft):** „Schemă în două benzi. La o stație de poștă, spațiul și echipamentele (adăpost, țarc, harnașament), capacitatea disponibilă (cai odihniți, oameni pregătiți) și întreținerea (furaje, apă, îngrijire, reparații) converg spre stație, din care pleacă un singur mesaj. La un centru de date, clădirea, serverele și echipamentele, capacitatea de calcul și alimentarea disponibilă, electricitatea, răcirea, personalul și mentenanța converg spre centru, din care pleacă un singur rezultat.”
+- **Legendă (în draft):** „Analogie de funcții, nu de mecanism: finanțarea și costurile diferă între contexte. Schemă generică, nu reconstituirea unei stații anume.”
+- **Corectură APLICATĂ (sesiunea principală, 2026-12-13):** în SVG, nota spune acum „Spațiul și capacitatea se pregătesc înainte de cerere. Întreținerea continuă, iar o parte din resurse se consumă la fiecare folosire.” Formularea inițială: nota a doua („Resursele sunt pregătite înainte de cerere; rezultatul care pleacă e mic față de ce îl susține.”) pune și furajele și electricitatea „înainte de cerere”. Textul distinge acum disponibilitatea (pregătită) de costul fiecărei treceri (consumat la folosire). Variantă propusă: „Spațiul și capacitatea se pregătesc înainte de cerere; întreținerea continuă, iar o parte din resurse se consumă la fiecare folosire.”
+- **Lizibilitate:** vezi `qa.md` §15.3 (text secundar ~6–7 px la 390 px; propunere: variantă îngustă ~720 sau text ≥ ~36–40 de unități).
+
+### Diagramă: `e2-mai-ieftin-pe-operatie-cost-total.svg` (viewBox 720 × 1094, refăcută îngust la 2026-12-13)
+
+- **Sursa specificației:** `suplimentare.md` (Alex), desenată de sesiunea principală. Trei bare pe aceeași scară: 1.000 (10 × 100), 3.000 (1 × 3.000), 500 (1 × 500); acolada „Operație de 10 ori mai ieftină”; „Exemplu ipotetic, în unități de cost”.
+- **Loc:** integrată în S6 („Mai ieftin pe operație, mai scump în total”), **în locul tabelului**. Cifrele și formula rămân în proză, înaintea imaginii, ca textul să fie complet și fără ea. Cifrele din SVG sunt identice cu cele din text; nu e nevoie de nicio corectură de cifre.
+- **Alt text (în draft):** „Grafic cu trei bare pe aceeași scară, exemplu ipotetic în unități de cost. Inițial: 100 de operații a câte 10 unități, cost total 1.000. Operația devine de 10 ori mai ieftină și volumul crește de 30 de ori: 3.000 de operații a câte o unitate, cost total 3.000. Volumul crește de 5 ori: 500 de operații, cost total 500.”
+- **Legendă (în draft):** „Exemplu ipotetic, în unități de cost. Ilustrează calculul; nu demonstrează efectul de recul în economia reală.”
+- **Lizibilitate: REZOLVATĂ (2026-12-13).** Diagrama e refăcută la 720 de lățime, cu text de cel puțin 18–23 de unități, și verificată la 390 px în Chrome headless. Etichetele barelor sunt acum „Volumul × 30” / „× 5”, iar sub bare scrie „10 × 100”, „1 × 3.000”, „1 × 500”, cu explicația în notă („cost pe operație × număr de operații = cost total”). Cifrele au rămas aceleași.
+
+### Inventar (2026-12-13)
+
+| Categorie | Elemente |
+|---|---|
+| În repo | Coperta (WebP + PNG ignorat), cele două SVG-uri de mai sus |
+| Doar descrise în specificații | Imaginea documentară §2 (UlReg07 / sestertiusul lui Nerva); imaginea opțională §4; registrul de la Turfan ca al patrulea vizual opțional (`suplimentare.md`) |
+| Generate anterior, indisponibile local | Niciuna găsită |
+| Drepturi sau proveniență neclarificate | Imaginea documentară (nedescărcată). Coperta: generată cu AI, proveniență declarată de autor; instrumentul de generare nu e consemnat în dosar |
+
+**Căi:** draftul folosește `./imagini/…`; skill-ul de publicare așteaptă `images/` (§0.5): de ajustat la publicare.

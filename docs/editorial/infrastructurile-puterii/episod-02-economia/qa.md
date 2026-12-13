@@ -1,6 +1,6 @@
 # Episodul 2 — Raport QA
 
-**Draft verificat:** `draft.md` v0.9.0
+**Draft verificat:** `draft.md` v0.9.1 (verificare țintită peste v0.9.0; restul raportului e al v0.9.0, cu modificările din §15)
 **Data verificării:** 2026-12-12
 **Verificator:** agentul `infrastructurile-puterii` (mod EPISODE 2), fără subagenți. Auditul editorial în context separat **nu a avut loc** (agentul nu poate lansa alt agent; îl cere sesiunea principală, după predare).
 
@@ -10,9 +10,9 @@
 
 | Ce | Starea | Cine o stabilește |
 |---|---|---|
-| **Draftul** | `Draft` v0.9.0, `date_published: null`, nepublicat | agentul |
+| **Draftul** | `Draft` v0.9.1, `date_published: null`, nepublicat | agentul |
 | **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW`: cele trei verificări făcute, corecturile aplicate (`change-log.md` A–C), validările locale trecute (§13) | agentul |
-| **Audit editorial extern** | Nu a avut loc. QA-ul intern nu e un audit independent. | sesiunea principală / auditorul extern |
+| **Audit editorial extern** | Nu a avut loc (verificat 2026-12-13: niciun document de audit E2 în repo). În locul lui, verificarea țintită din §15. QA-ul intern nu e un audit independent. | sesiunea principală / auditorul extern |
 | **Dependență** | E1 nu e aprobat (v0.9.2). Dacă E1 se schimbă la aprobare (deschidere, final, cifre), anti-repetiția E2 trebuie reverificată. | Alex |
 | **Aprobarea autorului** | Nu există. `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
 
@@ -200,3 +200,56 @@ Lista completă, cu motivul, e în `change-log.md` (A: F1–F18; B: R1–R2; C: 
 | 11 | Propuneri de imagini cu verificarea iconografiei marcată | PASS |
 | 12 | MASTER și STATUS actualizate | PASS (în aceeași sesiune) |
 | 13 | Fără carte, fără CTA, fără „transferul răspunderii” | PASS |
+
+## 15. Revizia v0.9.1 (2026-12-13, verificare țintită, mod RESUME)
+
+**Baza:** v0.9.0 din aa0b6f8; `draft.md` și `claims.csv` erau neschimbate față de commit. **Audit extern:** inexistent. `suplimentare.md` pomenește o observație de audit despre „suprapunerea categoriilor”; documentul nu există în repo, dar observația a fost verificată pe text și e întemeiată (E2-R1).
+
+### 15.1 Observații și status
+
+| Criteriu (`suplimentare.md` §3) | Status | Ce s-a găsit / făcut |
+|---|---|---|
+| Costul unei operații vs. costul total | RESOLVED | Formula spusă în text („costul pe operație înmulțit cu numărul operațiilor”), plus diagrama. |
+| Investiție / cost fix / variabil / exploatare | RESOLVED | v0.9.0 avea patru „feluri de plată”, cu costul marginal printre ele (suprapunere de categorii). Acum: trei tipuri de cost + costul marginal ca măsură separată (E2-R1). |
+| Când volumul scade costul mediu | RESOLVED | Condiția spusă explicit: numai cât timp capacitatea existentă îl poate duce (E2-R2). |
+| Cost unitar mai mic ≠ cheltuieli totale mai mici | ALREADY_RESOLVED | Era deja în v0.9.0 („Uneori costul total scade, alteori crește”). |
+| Creșterea cererii, nu inevitabilă | RESOLVED | „o creștere a cererii nu e garantată”; IEA fără cauzalitate (E2-R4). Sorrell (rebound greu de testat) era deja în text. |
+| Resurse pregătite înainte vs. consumate la executare | RESOLVED în text și în diagramă (nota corectată de sesiunea principală, 2026-12-13) | În text: disponibilitate vs. costul fiecărei treceri. Diagrama 1 pune însă „Întreținere și funcționare” (furaje, electricitate) sub titlul „Ce trebuie să fie pregătit înainte…”, iar nota de subsol spune „Resursele sunt pregătite înainte de cerere”. Corectura propusă (§15.3). |
+| Comparabilitatea cifrelor | PASS | Tarifele cablului în lire și pe cuvinte, fără conversii; IEA cu anul de referință și „toate centrele de date”; CSO cu 2025 și „electricitate contorizată”; LBNL cu 2014/2023 și „consum direct”; tokeni ≠ energie (E2-R5). |
+| Analogie istorică vs. mecanisme AI | PASS | Paragraful „Diferența e la fel de importantă” (poruncă vs. contract) și legenda diagramei. |
+| Exemple numerice: sursă și calcul | PASS | 100 × 10 = 1.000; 3.000 × 1 = 3.000; 500 × 1 = 500; 100/50 = 2; 100/500 = 0,2. Ambele exemple marcate ca ipotetice. |
+| Preț de vânzare ≠ cost de producție | RESOLVED | Cablul (E2-R3). Pony Express era deja corect („Tot nu și-a acoperit cheltuielile de funcționare”). |
+| Estimări ≠ valori certe | PASS | IEA „estimează”, „proiectează”; LBNL „circa”. |
+
+**Reverificări la sursă în această sesiune:** pagina IEA *Key Questions on Energy and AI* a răspuns 403 (2026-12-13); verificarea din 12 dec. a C-E2-033 și C-E2-037 rămâne, nereînnoită. Restul afirmațiilor nu s-au schimbat și nu au fost redeschise. Nicio sursă nouă.
+
+### 15.2 Lungime
+
+**Decizia lui Alex (2026-12-13): lungimea v0.9.1 (3.243 de cuvinte) rămâne.** Tăieturile propuse nu se aplică.
+
+**3.243 de cuvinte de proză** cu scriptul folosit acum (exclude frontmatter-ul, tabelele, liniile de imagine, legendele în italic, titlurile și „Surse și metodologie”). Același script dă 3.000 pe v0.9.0 fără blocul de cod (valoarea comparabilă cu cele 2.997 raportate), deci creșterea e de **~+243**: ~75 din schema de cost devenită listă (blocul de cod nu era numărat), ~60 din cifrele tabelului mutate în proză, restul din precizările E2-R2…R5. Ținta e 2.200–2.800 (toleranța 3.080); Alex a acceptat 2.997. **Creșterea cere confirmarea lui Alex.** Tăieturi posibile dacă o refuză: propozițiile din §8 (*šigüsü* ~55, *Scientific American* ~25, materialele din S7 ~70).
+
+### 15.3 Imagini
+
+| Fișier | Stare | Observații |
+|---|---|---|
+| `imagini/e2-coperta-munca-din-spatele-vitezei.webp` (+ PNG ignorat) | În repo, livrată de Alex; neaprobată pentru publicare | Inspectată: stație de stepă, om care repară un harnașament, îngrijitor cu fân, cai în țarc, curierul ca punct pe drum. Fără anacronisme evidente, fără text. Ilustrație conceptuală generată cu AI; nu se pune în corp (devine imaginea principală la publicare). |
+| `imagini/e2-pregatit-inainte-de-cerere.svg` (viewBox 720 × 1542 după refacere) | În repo (sesiunea principală, 2026-12-13); integrată în S5 | XML valid, `role="img"`, `title`/`desc`, fără resurse externe. Conținutul corespunde specificației lui Alex. **Problemă de conținut:** a treia categorie („Întreținere și funcționare”: furaje, apă, electricitate, răcire) conține și resurse consumate la fiecare folosire, nu doar pregătite înainte; nota „Resursele sunt pregătite înainte de cerere; …” le pune pe toate înainte. **Corectura propusă:** nota a doua → „Spațiul și capacitatea se pregătesc înainte de cerere; întreținerea continuă, iar o parte din resurse se consumă la fiecare folosire.” (sau: „Primele două rânduri se pregătesc înainte de cerere; al treilea continuă și la fiecare folosire.”). Opțional: „apă” la stație nu e documentat în sursele E2 (registrele dau furaje, provizii, lemne, ulei); e plauzibil ca schemă generică, de aceea legenda din draft spune „Schemă generică, nu reconstituirea unei stații anume”. |
+| `imagini/e2-mai-ieftin-pe-operatie-cost-total.svg` (viewBox 720 × 1094 după refacere) | În repo (sesiunea principală); integrată în S6, înlocuiește tabelul | Cifrele sunt exact cele din text (1.000; 3.000; 500; 10 × 100; 1 × 3.000; 1 × 500). Bare pe aceeași scară (verificat vizual: 3.000 = 3 × 1.000, 500 = 0,5 × 1.000). „Exemplu ipotetic, în unități de cost” vizibil. Acolada „Operație de 10 ori mai ieftină” peste ultimele două bare. Fără probleme de conținut. |
+
+**Actualizare 2026-12-13 (sesiunea principală):** cele două SVG-uri E2 sunt refăcute la 720 de lățime și verificate la 390 px; problema de mai jos e rezolvată și pentru E3 ×2 și E1 ×2 (refăcute la 720, 2026-12-13). **Lizibilitate la 360–390 px (problemă comună celor patru SVG-uri late, E2 ×2 și E3 ×2):** viewBox-ul are 1200 de unități lățime, deci la 390 px textul se scalează cu ~0,33 (la 360 px, cu 0,30). Etichetele de 19–23 de unități ajung la ~6–7 px, iar cele de 27–28 la ~9 px. Titlurile (43) și cifrele barelor (34) rămân lizibile. Randare verificată cu Chrome headless la 390 px (fișiere temporare, nepăstrate). Corectura propusă, de aplicat de sesiunea principală: fie o variantă îngustă (viewBox ~720 de lățime, ca diagramele E4, cu benzile/barele dispuse vertical), fie mărirea textului secundar la cel puțin ~36–40 de unități (≈11–12 px la 360 px), cu rearanjarea rândurilor care nu mai încap. Nimic nu e tăiat sau suprapus la 1200 px; nu există resurse externe, scripturi sau fonturi externe (Arial/Helvetica, de sistem).
+
+**Căi:** draftul folosește `./imagini/…svg`, relativ la `draft.md`. Skill-ul `publica-articol-lab` (§0.5, §6.3) așteaptă un subfolder `images/`: la publicare, fie se redenumește subfolderul, fie se ajustează căile. Imaginea documentară opțională (registrul de la Turfan) nu e livrată; nu s-a descărcat nimic.
+
+### 15.4 Validări locale (v0.9.1)
+
+- YAML parsat cu `js-yaml`: `version` 0.9.1, `date_published: null`, două intrări în `version_history`, `description` 149 de caractere.
+- Citări: 20 de note, toate folosite, în ordinea primei apariții; nicio notă nouă.
+- `claims.csv`: 53 de rânduri, 19 coloane, terminații LF; 5 rânduri actualizate.
+- Căile imaginilor din draft: ambele fișiere există.
+- Linkuri: neschimbate față de v0.9.0 (§10); niciun link nou.
+- Diferențele finale (`git diff`) citite: numai pasajele din `change-log.md` v0.9.1, frontmatter-ul și datele.
+
+### 15.5 Status
+
+`READY_FOR_EDITORIAL_REVIEW` (QA intern) pentru textul v0.9.1, cu: **lungimea** de 3.243 de cuvinte **acceptată de Alex** (2026-12-13); **imaginile** neaprobate (corectura notei din diagrama 1 și lizibilitatea pe telefon, la sesiunea principală); **drepturile** imaginii documentare deschise; **aprobarea de publicare** neacordată. Audit extern: inexistent.

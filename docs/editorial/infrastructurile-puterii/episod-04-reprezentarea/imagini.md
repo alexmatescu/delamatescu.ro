@@ -51,3 +51,31 @@ Deasupra casetelor 3–6, o acoladă discretă etichetată „Weaver (1949): tra
 **Legenda diagramei (obligatorie):** „Schemă explicativă, nu model tehnic al unui sistem anume. Exemplele istorice (khipu, recensământul din 1890) ilustrează etapele, nu sunt etape ale aceluiași proces. Furnizorii de sisteme AI nu publică în detaliu felul în care fac asocierea între surse și entități; schema descrie unde se pot produce erori, nu cum funcționează intern vreun produs.”
 
 **Evită:** cifre, logo-uri de platforme, o succesiune cronologică khipu → cartelă → AI prezentată ca evoluție.
+
+---
+
+## Imagini livrate de autor (2026-12-13)
+
+Fișierele sunt în `imagini/`. Copertele sunt generate cu AI (nu sunt fotografii documentare). Pentru fiecare copertă există originalul PNG (1672 × 941, păstrat local, ignorat de Git) și o variantă WebP q80 (1600 px lățime), pregătită pentru `public/images/lab/{slug}.webp` la publicare. SVG-urile au fost verificate: XML valid, fără scripturi și fără resurse externe; randarea a fost inspectată vizual. Imaginile nu sunt încă aprobate pentru publicare: verificarea finală se face în componenta reală a site-ului, prin `publica-articol-lab`.
+
+Metadatele complete (alt text, legende, locuri, proveniență, limite) sunt în `imagini/metadate-livrate.md`, livrat de autor odată cu diagramele.
+
+- `e4-ce-intra-in-inregistrare.svg` (exemplu fictiv cu scaunele) și `e4-acelasi-nume-persoane-diferite.svg` (exemplu fictiv „Andrei Marin”). Ambele au fost validate și randate.
+- **Coperta:** `e4-coperta-khipu-obiectul-si-cititorul.webp`, livrată de autor (2026-12-13, „Khipu, awaiting its reader”). O persoană privește un khipu întins pe o masă cu pânză, lângă o fereastră, într-o încăpere de studiu. Corespunde descrierii din metadate; alt textul și legenda sunt acolo. Limita rămâne: distribuția nodurilor nu e un exemplu de codificare.
+- `metadate-livrate.md` pomenește corecturi dintr-un audit E4 anterior („nu sunt încă reflectate în draftul consultat”). Auditul a fost livrat ulterior: `audit-extern-v0.9.0.md` în dosarul E4.
+
+## Revizia v0.9.1 (2026-12-13): integrare
+
+- **`e4-ce-intra-in-inregistrare.svg`:** integrată la finalul secțiunii „O gaură pentru fiecare categorie”, înaintea „Harta și teritoriul, în baza de date” (locul din metadate). Alt textul și legenda din `imagini/metadate-livrate.md`, preluate exact.
+- **`e4-acelasi-nume-persoane-diferite.svg`:** integrată la finalul secțiunii „Despre cine vorbește răspunsul?”, înaintea „Patru locuri…” (locul din metadate). Alt textul și legenda din metadate, preluate exact.
+- Ambele: lizibile la 390 px (viewBox 720), verificate în Chrome headless; XML valid; fără resurse externe. Nu contrazic textul revizuit (A1–A9): nu reproduc afirmații despre pierderea totală a convenției sau despre autorul erorii de adjudecare.
+- **Coperta:** scenă umană de consultare a unui khipu, conformă metadatelor; sugestia vizuală a auditului nu e tratată ca aprobare. Rămâne neaprobată pentru publicare.
+
+### Inventar (2026-12-13)
+
+| Categorie | Elemente |
+|---|---|
+| În repo | Coperta (WebP + PNG ignorat), cele două SVG-uri, `metadate-livrate.md` |
+| Doar descrise în specificații | Imaginea documentară (khipu muzeal, cartelă Hollerith, cu drepturi verificate) și schema realitate → reprezentare → recuperare → interpretare din specificația inițială (înlocuită, în practică, de cele două SVG-uri) |
+| Generate anterior, indisponibile local | Niciuna găsită |
+| Drepturi sau proveniență neclarificate | Imaginea documentară (nedescărcată) |

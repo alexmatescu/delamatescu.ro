@@ -207,3 +207,15 @@ Material verificat în E3 (rândurile `claims.csv` E3 indicate), scos din artico
 | Suetonius 49.3, cu întrebarea răspunderii | S10 | E1 l-a folosit pentru „mesagerul care poate fi întrebat” |
 | Formulele „Guibout nu a fost păcălit. A fost cumpărat.”; „Puterea lui era mare și îngustă.”; „Delegarea execuției mută operația. Nu mută de la sine răspunderea.” | Formulele E5 | Nu se reiau în alte episoade |
 
+
+## L. Revizia E2 v0.9.1, E3 v0.9.2, E4 v0.9.1 (2026-12-13)
+
+Distribuția subiectelor nu se schimbă. Se precizează doar proprietatea a trei distincții noi și a diagramelor:
+
+| Subiect | Unde | Restul seriei |
+|---|---|---|
+| Investiție inițială / cost fix (disponibilitate) / cost variabil (fiecare trecere) / exploatare, separate de costul marginal; diagramele „Ce trebuie să fie pregătit înainte să vină cererea?” și „Mai ieftin pe operație. Cât costă în total?” | E2 (S2, S5, S6) | Nu se reiau; E5 nu are nevoie de ele |
+| Latență / debit / **durata transmiterii**; primul semnal vs. depeșa completă; diagramele „Semnalul trece…” și „Primul semnal a ajuns…” | E3 (S3, S5) | E4 nu le folosește; E5 doar trimite la E3 pentru Blanc |
+| Operatorii Chappe recunosc pozițiile, nu sensul | E3 (S3, S6) | E5 (Blanc) trebuie să rămână compatibil: semnul era recunoscut ca formă, nu ca intrus |
+| Producerea răspunsului (sursă, recuperare, asociere) vs. evaluarea lui (verificarea ulterioară); lista neexhaustivă, cauze combinabile; diagnostic „nu întotdeauna” posibil din răspuns | E4 (S8) | E5 (S5) le folosește ca „cele patru verigi”; formularea E5 „un răspuns greșit nu spune în ce verigă…” e mai absolută decât E4 v0.9.1 (de armonizat la aprobarea E5, fără a modifica acum E5) |
+| Diagramele E4 (fișa cu scaune, „Andrei Marin”) | E4 (S4/S5, S7/S8) | Nu se reiau |

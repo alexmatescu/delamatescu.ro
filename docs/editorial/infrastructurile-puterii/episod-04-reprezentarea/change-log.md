@@ -2,6 +2,28 @@
 
 Cea mai recentă versiune sus.
 
+## v0.9.1 · 2026-12-13 · revizie după auditul extern (A1–A9, `audit-extern-v0.9.0.md`)
+
+Baza auditului: 1ad7aa0. `draft.md` și `claims.csv` erau identice cu baza (diferențele după 1ad7aa0 erau doar în `qa.md`, `change-log.md` și `imagini.md`, pentru decizia autorului și imaginile livrate). Nicio corecție nu era deja aplicată.
+
+| Obs. | Status | Ce s-a schimbat | Dovada |
+|---|---|---|---|
+| A1 | RESOLVED | „Ce s-a pierdut nu sunt sforile… Sforile au ajuns întregi” → sforile păstrate, unele incomplete (exemplarul cu 438 de șnururi); convenția „mai greu de recuperat”, nepierdută cu totul (citire numerică, descifrări parțiale); pierdut în mare parte contextul. Weaver: distincția aplicată explicit ca analogie la păstrarea și citirea unui obiect, cu formularea auditului adaptată. | Textul propriu (S1, S2); Weaver p. 11 |
+| A2 | RESOLVED | „…a confundat o afacere de familie din 2021 cu Taste the Corn, standul de porumb din Sibiu al aceleiași persoane, deși sunt două proiecte distincte.” | CS-001, explicațiile matricei F3: „Gemini prezintă afacerea de familie din 2021 drept «Taste the Corn»; sunt proiecte diferite” |
+| A3 | RESOLVED | Eroarea atribuită procesului de verificare din adjudecare, nu autorului și nici unui model; verdict după plauzibilitate, înainte de dovezi; corectat înainte de publicare. Exemplul rămâne (decizia lui Alex), la persoana a treia. | CS-001, „O eroare de verificare, corectată înainte de publicare”: „Eroarea nu a fost a sistemelor AI evaluate, ci a procesului de verificare…” |
+| A4 | RESOLVED | Incendiul și apa „au distrus sau deteriorat”; eliminarea autorizată de Congres în 1933 (distrugere 1934/1935, „în anii următori”); concluzia restrânsă la formularele individuale ale acelui recensământ. Notă nouă: NARA. | NARA, *1890 Census, Delaware: Background* (25% arse, 50% deteriorate de apă; 21 feb. 1933); Census Bureau 2021 confirmă data din 1933 |
+| A5 | RESOLVED | „a renunțat în 1900 la această diferențiere după presupusa fracțiune de ascendență. Clasificarea după rasă a rămas.” | Willcox 1904 («omitted the question entirely», despre mulatri/quadroons/octoroons; analiza cifrelor din 1900 pentru populația neagră) |
+| A6 | RESOLVED | Regula nodului în opt și a nodurilor lungi restrânsă la unități; noduri simple la zeci, sute și mai sus. Notă nouă: Khipu Field Guide. | Khipu Field Guide, legenda schemei („single overhand knots (10s, 100s, etc.)”). Dumbarton Oaks nu a putut fi redeschis (403; ocolirea protecției a fost refuzată de permisiunile sesiunii) |
+| A7 | RESOLVED | Deschidere: „Femeia se folosea de fire ca să-și susțină mărturisirea. Acosta a avut nevoie să întrebe ce însemnau unele dintre ele.” S7: femeia își știa firele, khipukamayuq-ii erau instruiți în convenții (fără cod comun integral); „le reunește pe toate” → „poate reuni informații din surse diferite”. | Acosta, cartea VI, cap. VIII |
+| A8 | RESOLVED | Primele trei verigi = producerea răspunsului; a patra privește și evaluarea; lista neexhaustivă, cauze combinabile; „Nimeni nu poate spune” → „nu permite întotdeauna identificarea sigură… trebuie văzute și sursele, condițiile de recuperare și dovezile verificării”. | LAB-10, „3. Contaminarea” |
+| A9 | RESOLVED | „Expoziția din 2019 îl prezenta drept singurul caz cunoscut”; AmbigDocs = COLM 2024 (nota, metodologia, registrul S-089). | Pagina COLM 2024 (proceedings.colm.cc, „pre-proceedings”) |
+| Contreras (verificare rămasă 1) | RESOLVED | Reverificat direct pe v2 (HTML + pagina abs: v1 30 iun., v2 24 nov. 2026). §3.1: 619 / 54.403 / 110.677; §5.3: cele 18 etichete Late Horizon, Dallas Museum of Art, prefixul QU; §3.1: «we make no claim of error by any contributor»; §6: reanaliza Santa nu e independentă. Nicio cifră v1. Numărul de șnururi și noduri mutat în notă (sugestia opțională a auditului). | arxiv.org/abs/2607.00185v2, arxiv.org/html/2607.00185v2 |
+| Dumbarton Oaks (verificare rămasă 2) | BLOCKED (acces), nu sursă lipsă | Paginile răspund 403 clienților automați; extrasele din 12 dec. rămân în `claims.csv`/registru. Metodologia spune că protecția nu înseamnă link defect. | — |
+| Imagini (verificare rămasă 3) | OPEN | Coperta livrată e o scenă umană (cum recomandă auditul); cele două diagrame livrate sunt integrate. Imaginea documentară și drepturile ei rămân deschise. | `imagini.md` |
+| Opționale | Parțial aplicate | „Internetul extinde problema descrisă de Kent”; „un identificator local”; cifrele OKR în notă. Duratele tabulatoarelor păstrate (susțin scena din 1888). | — |
+
+Note: inserate nota 3 (Khipu Field Guide) și nota 18 (NARA); renumerotare 3→4 … 16→17, 17→19, 18→20. Trimiterile `[n]` din rândurile `claims.csv` neactualizate folosesc numerotarea v0.9.0. Frontmatter: `version` 0.9.1, date 2026-12-13, `version_history`. Cele două diagrame livrate de autor integrate cu alt textul și legendele din `imagini/metadate-livrate.md`.
+
 ## v0.9.0 · 2026-12-13 · decizia autorului (fără modificări de text)
 
 - Exemplul erorii de verificare a autorului din CS-001 („Taste the Corn”, S8): aprobat de Alex, păstrat. Versiunea rămâne v0.9.0.

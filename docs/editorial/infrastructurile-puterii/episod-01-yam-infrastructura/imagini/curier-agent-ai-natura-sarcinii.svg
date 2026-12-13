@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1490" viewBox="0 0 720 1490" role="img" aria-labelledby="title desc" lang="ro">
+<title id="title">Ce se întâmplă cu informația pe drum?</title>
+<desc id="desc">Comparație funcțională simplificată. Sus, un ordin trece prin transport și predare până la destinatar, cu același conținut. Jos, într-un exemplu de sistem AI, o sarcină este interpretată, conduce la utilizarea unui instrument și apoi la un rezultat. În exemplul ales, cererea de documentare conduce la căutare și la o sinteză. Nu toate sistemele AI au aceeași organizare, iar un pas nu presupune automat o acțiune externă.</desc>
+<defs>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 12 6 0 12Z" fill="#67776b"/></marker>
+ <g id="doc" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-24-34H10L25-19V34H-24Z"/><path d="M10-34V-19H25M-12-5H12M-12 7H12M-12 19H5"/></g>
+ <g id="task" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-34" y="-29" width="68" height="50" rx="9"/><path d="M-16 21-24 34V21M-20-13H20M-20-1H13M-20 11H3"/></g>
+ <g id="plan" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-11-22H29M-11 0H19M-11 22H29"/><circle cx="-26" cy="-22" r="5"/><circle cx="-26" cy="0" r="5"/><circle cx="-26" cy="22" r="5"/></g>
+ <g id="search" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="-6" cy="-6" r="24"/><path d="m12 12 24 24"/></g>
+ <g id="result" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-27-34H27V34H-27Z M-15-20H15M-15-9H15M-15 2H4"/><path d="m-10 19 8 7 15-17"/></g>
+ <style>text{font-family:Arial,Helvetica,sans-serif;fill:#253b35}.title{font-size:40px;font-weight:700}.heading{font-size:28px;font-weight:700}.label{font-size:27px;font-weight:700}.body{font-size:25px}.note{font-size:23px;fill:#596359}.muted{fill:#596359}</style></defs>
+<rect width="720" height="1490" rx="24" fill="#f7f3e9"/>
+<text x="40" y="50" font-size="18" letter-spacing="2">INFRASTRUCTURILE PUTERII · EPISODUL 1</text>
+<text x="40" y="104" class="title">Ce se întâmplă cu</text>
+<text x="40" y="152" class="title">informația pe drum?</text>
+<path d="M40 178H680" stroke="#d7dace" stroke-width="2"/>
+<rect x="32" y="202" width="656" height="498" rx="20" fill="#f0e9da"/>
+<text x="60" y="248" class="heading">Ștafeta</text>
+<text x="60" y="284" class="body" style="fill:#805315">Același document pe traseu</text>
+<rect x="60" y="306" width="600" height="76" rx="12" fill="#fffaf0" stroke="#cabb9d" stroke-width="1.5"/>
+<use href="#doc" transform="translate(112 344) scale(.62)" style="color:#94621b"/>
+<text x="168" y="341" class="label">Ordin</text>
+<text x="168" y="370" class="note">este redactat</text>
+<path d="M112 384V402" stroke="#67776b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="60" y="404" width="600" height="76" rx="12" fill="#fffaf0" stroke="#cabb9d" stroke-width="1.5"/>
+<use href="#doc" transform="translate(112 442) scale(.62)" style="color:#94621b"/>
+<text x="168" y="439" class="label">Transport</text>
+<text x="168" y="468" class="note">este purtat</text>
+<path d="M112 482V500" stroke="#67776b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="60" y="502" width="600" height="76" rx="12" fill="#fffaf0" stroke="#cabb9d" stroke-width="1.5"/>
+<use href="#doc" transform="translate(112 540) scale(.62)" style="color:#94621b"/>
+<text x="168" y="537" class="label">Predare</text>
+<text x="168" y="566" class="note">este preluat</text>
+<path d="M112 580V598" stroke="#67776b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="60" y="600" width="600" height="76" rx="12" fill="#fffaf0" stroke="#cabb9d" stroke-width="1.5"/>
+<use href="#doc" transform="translate(112 638) scale(.62)" style="color:#94621b"/>
+<text x="168" y="635" class="label">Destinatar</text>
+<text x="168" y="664" class="note">este citit</text>
+<rect x="32" y="724" width="656" height="498" rx="20" fill="#e6ece4"/>
+<text x="60" y="770" class="heading">Exemplu de sistem AI</text>
+<text x="60" y="806" class="body" style="fill:#315d52">Sarcina conduce la un rezultat nou</text>
+<rect x="60" y="828" width="600" height="76" rx="12" fill="#f5f8f2" stroke="#bacbbb" stroke-width="1.5"/>
+<use href="#task" transform="translate(112 866) scale(.62)" style="color:#315d52"/>
+<text x="168" y="863" class="label">Sarcină</text>
+<text x="168" y="892" class="note">documentare</text>
+<path d="M112 906V924" stroke="#67776b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="60" y="926" width="600" height="76" rx="12" fill="#f5f8f2" stroke="#bacbbb" stroke-width="1.5"/>
+<use href="#plan" transform="translate(112 964) scale(.62)" style="color:#315d52"/>
+<text x="168" y="961" class="label">Interpretare</text>
+<text x="168" y="990" class="note">ce trebuie aflat</text>
+<path d="M112 1004V1022" stroke="#67776b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="60" y="1024" width="600" height="76" rx="12" fill="#f5f8f2" stroke="#bacbbb" stroke-width="1.5"/>
+<use href="#search" transform="translate(112 1062) scale(.62)" style="color:#315d52"/>
+<text x="168" y="1059" class="label">Utilizarea unui instrument</text>
+<text x="168" y="1088" class="note">căutare</text>
+<path d="M112 1102V1120" stroke="#67776b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="60" y="1122" width="600" height="76" rx="12" fill="#f5f8f2" stroke="#bacbbb" stroke-width="1.5"/>
+<use href="#result" transform="translate(112 1160) scale(.62)" style="color:#315d52"/>
+<text x="168" y="1157" class="label">Rezultat</text>
+<text x="168" y="1186" class="note">sinteză</text>
+<text x="40" y="1270" class="body">Comparație funcțională simplificată.</text>
+<text x="40" y="1304" class="body">Sistemele AI pot avea organizări diferite.</text>
+<text x="40" y="1338" class="note">Un pas poate transforma informația fără să</text>
+<text x="40" y="1372" class="note">execute o acțiune externă. Legătura dintre</text>
+<text x="40" y="1406" class="note">trasee este o analogie, fără a presupune</text>
+<text x="40" y="1440" class="note">o descendență tehnică.</text>
+</svg>
