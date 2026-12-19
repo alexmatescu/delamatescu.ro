@@ -9,7 +9,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazMeta: LabArticleMeta = {
   title:
     "Când internetul nu știe cine ești: un studiu longitudinal despre identitate în Search și AI Search",
   description:
-    "Studiu longitudinal Tabula Rasa despre modul în care ChatGPT, Claude, Gemini, Perplexity, Copilot, Google Search, Bing și Google AI Mode rezolvă identitatea Alex Matescu în cinci puncte de măsurare (T0/F0, F1, F2, F3, F4), cu dovezi publicate, matricile F3 și F4 adjudecate pe toate suprafețele, coliziuni de entitate, Anchor Dependence și limite metodologice.",
+    "Studiu longitudinal Tabula Rasa despre modul în care ChatGPT, Claude, Gemini, Perplexity, Copilot, Google Search, Bing și Google AI Mode rezolvă identitatea Alex Matescu în șase puncte de măsurare (T0/F0, F1, F2, F3, F4, F5), cu dovezi publicate, matricile F3, F4 și F5 adjudecate pe toate suprafețele, Bing AI Mode măsurat din F5, coliziuni de entitate, Anchor Dependence și limite metodologice.",
   canonical:
     "https://delamatescu.ro/lab/studii-de-caz/tabula-rasa-entity-resolution-studiu-de-caz",
   category: "Entities & Citations",
@@ -21,8 +21,8 @@ export const tabulaRasaEntityResolutionStudiuDeCazMeta: LabArticleMeta = {
   // articol.
   articleType: "Analiză de caz",
   datePublished: "2026-09-04T09:06:00+03:00",
-  dateModified: "2026-11-15",
-  lastReviewed: "2026-11-15",
+  dateModified: "2026-12-19",
+  lastReviewed: "2026-12-19",
   about: [
     { name: "Alex Matescu" },
     { name: "Entity resolution" },
@@ -33,6 +33,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazMeta: LabArticleMeta = {
     { name: "Perplexity" },
     { name: "Google" },
     { name: "Bing" },
+    { name: "Bing AI Mode" },
     { name: "Google AI Overviews" },
     { name: "Google AI Mode" },
     { name: "Microsoft Copilot" },
@@ -51,6 +52,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazMeta: LabArticleMeta = {
     "Perplexity",
     "Google",
     "Bing",
+    "Bing AI Mode",
     "Google AI Overviews",
     "Google AI Mode",
     "Microsoft Copilot",
@@ -86,6 +88,14 @@ export const tabulaRasaEntityResolutionStudiuDeCazMeta: LabArticleMeta = {
       url: "https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f4-v1.0-m1.1",
     },
     {
+      name: "AI Visibility Lab — Alex Matescu, F5 Evidence Archive v1.0",
+      url: "https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f5-v1.0",
+    },
+    {
+      name: "AI Visibility Lab — Alex Matescu, F5 Evidence Archive v1.0 (metadata v1.1, adjudecare)",
+      url: "https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f5-v1.0-m1.1",
+    },
+    {
       name: "AI Visibility Lab — AVL-201, Tabula Rasa F0: Baseline Measurement Specification",
       url: "https://delamatescu.ro/lab/metodologie/tabula-rasa-f0",
     },
@@ -100,14 +110,14 @@ export const tabulaRasaEntityResolutionStudiuDeCazMeta: LabArticleMeta = {
 /** Conținutul propriu-zis al studiului de caz — fără metadate tehnice. */
 export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
       <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-      <p>Actualizat: <time datetime="2026-11-15">15 noiembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-11-15">15 noiembrie 2026</time></p>
+      <p>Actualizat: <time datetime="2026-12-19">19 decembrie 2026</time> · Ultima verificare factuală: <time datetime="2026-12-19">19 decembrie 2026</time></p>
 
       <table>
         <tbody>
         <tr><th scope="row">Studiu de caz</th><td>#001 — Alex Matescu</td></tr>
         <tr><th scope="row">Experiment</th><td>Tabula Rasa</td></tr>
         <tr><th scope="row">Status</th><td>În desfășurare</td></tr>
-        <tr><th scope="row">Faze analizate</th><td>T0/F0 → F1 → F2 → F3 → F4</td></tr>
+        <tr><th scope="row">Faze analizate</th><td>T0/F0 → F1 → F2 → F3 → F4 → F5</td></tr>
         <tr><th scope="row">Obiect de studiu</th><td>Rezoluția unei entități personale în motoare de căutare și sisteme AI</td></tr>
         </tbody>
       </table>
@@ -161,26 +171,34 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <li><a href="#37-ce-arata-f4-in-plus">37. Ce arată F4 în plus</a></li>
           <li><a href="#38-concluzie-provizorie-dupa-f4">38. Concluzie provizorie după F4</a></li>
           <li><a href="#39-ce-urmarim-in-f5">39. Ce urmărim în F5</a></li>
+          <li><a href="#40-f5-a-sasea-masurare">40. F5 — a șasea măsurare</a></li>
+          <li><a href="#41-matricea-f5">41. Matricea F5</a></li>
+          <li><a href="#42-ce-s-a-schimbat-fata-de-f4">42. Ce s-a schimbat față de F4</a></li>
+          <li><a href="#43-ce-arata-f5-in-plus">43. Ce arată F5 în plus</a></li>
+          <li><a href="#44-concluzie-provizorie-dupa-f5">44. Concluzie provizorie după F5</a></li>
+          <li><a href="#45-ce-urmarim-in-f6">45. Ce urmărim în F6</a></li>
           <li><a href="#transparenta-metodologica">Transparență metodologică</a></li>
           <li><a href="#istoricul-versiunilor">Istoricul versiunilor</a></li>
         </ol>
       </nav>
       <h2 id="punctele-de-masurare-pe-scurt">Punctele de măsurare pe scurt</h2>
-      <p>Tabula Rasa are, la 15 noiembrie 2026, cinci puncte de măsurare. Fiecare este o rulare independentă: aceleași 14 interogări, puse din nou, într-o fereastră proprie, cu propriile condiții de sesiune și cu propriul pachet de dovezi. Tabelul de mai jos se actualizează la fiecare fereastră nouă, înaintea oricărei interpretări.</p>
+      <p>Tabula Rasa are, la 19 decembrie 2026, șase puncte de măsurare. Fiecare este o rulare independentă: aceleași 14 interogări, puse din nou, într-o fereastră proprie, cu propriile condiții de sesiune și cu propriul pachet de dovezi. Tabelul de mai jos se actualizează la fiecare fereastră nouă, înaintea oricărei interpretări.</p>
+      <div class="table-scroll">
       <table>
         <thead>
-          <tr><th></th><th>T0 (baseline)</th><th>F1</th><th>F2</th><th>F3</th><th>F4</th></tr>
+          <tr><th></th><th>T0 (baseline)</th><th>F1</th><th>F2</th><th>F3</th><th>F4</th><th>F5</th></tr>
         </thead>
         <tbody>
-          <tr><td>Fereastra capturilor</td><td>2–17 iulie 2026</td><td>4–6 august 2026</td><td>2–7 septembrie 2026</td><td>18–21 octombrie 2026</td><td>13–15 noiembrie 2026</td></tr>
-          <tr><td>Interogări</td><td>14 (Query Set-ul inițial, protocol încă în formare)</td><td>aceleași 14, cu Query Drift la Q09 (secțiunea 12)</td><td>aceleași 14</td><td>aceleași 14; abatere de formulare la Q12 pe asistenții AI (secțiunea 28)</td><td>aceleași 14; abatere de formulare la Q12 pe Google AI Mode, ChatGPT și Claude (secțiunea 34)</td></tr>
-          <tr><td>Suprafețe capturate</td><td>ChatGPT, Claude, Gemini, Perplexity, Google Search, Google AI Mode, Bing, Copilot</td><td>aceleași 8</td><td>aceleași 8</td><td>aceleași 8 + Google AI Overviews</td><td>aceleași 8; Google AI Overviews adjudecat din capturile Google Search, fără rulare dedicată</td></tr>
-          <tr><td>Dovezi în pachet</td><td>152</td><td>492</td><td>808</td><td>294 (293 de capturi + jurnalul rulării)</td><td>360 (359 de capturi + jurnalul rulării)</td></tr>
-          <tr><td>Condiții de sesiune</td><td>consemnate parțial; rulări în zile diferite</td><td>consemnate pe suprafață (secțiunea 6)</td><td>consemnate pe fiecare captură; o parte din capturi, în conturi personale, excluse din baza curată</td><td>fereastră incognito nouă pe interogare; conversații temporare la asistenții logați; consemnate pe fiecare captură (secțiunea 28)</td><td>ca în F3, cu Gemini și Perplexity nelogate pe toate interogările; consemnate pe fiecare captură (secțiunea 34)</td></tr>
-          <tr><td>Ce a fost adjudecat</td><td>descriere calitativă (secțiunea 5)</td><td>ChatGPT, Claude, Gemini, Perplexity (secțiunea 14)</td><td>Google Search, Bing, Google AI Mode (secțiunile 15–19)</td><td>toate cele 9 suprafețe: 126 de execuții (secțiunea 29)</td><td>toate suprafețele: 113 execuții, plus Google AI Overviews derivat (secțiunea 35)</td></tr>
-          <tr><td>Pachet de dovezi</td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-t0-v1.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-t0-v1.0</code></a></td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-t0-v2.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-t0-v2.0</code></a></td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-t0-v3.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-t0-v3.0</code></a></td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f3-v1.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f3-v1.0</code></a> (capturi) și <a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f3-v1.0-m1.2" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f3-v1.0-m1.2</code></a> (capturi + matricea de adjudecare)</td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f4-v1.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f4-v1.0</code></a> (capturi) și <a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f4-v1.0-m1.1" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f4-v1.0-m1.1</code></a> (capturi + matricea de adjudecare)</td></tr>
+          <tr><td>Fereastra capturilor</td><td>2–17 iulie 2026</td><td>4–6 august 2026</td><td>2–7 septembrie 2026</td><td>18–21 octombrie 2026</td><td>13–15 noiembrie 2026</td><td>19 decembrie 2026</td></tr>
+          <tr><td>Interogări</td><td>14 (Query Set-ul inițial, protocol încă în formare)</td><td>aceleași 14, cu Query Drift la Q09 (secțiunea 12)</td><td>aceleași 14</td><td>aceleași 14; abatere de formulare la Q12 pe asistenții AI (secțiunea 28)</td><td>aceleași 14; abatere de formulare la Q12 pe Google AI Mode, ChatGPT și Claude (secțiunea 34)</td><td>aceleași 14; la Q12, interfețele Claude, Copilot și Gemini au transformat textul în URL complet (secțiunea 40)</td></tr>
+          <tr><td>Suprafețe capturate</td><td>ChatGPT, Claude, Gemini, Perplexity, Google Search, Google AI Mode, Bing, Copilot</td><td>aceleași 8</td><td>aceleași 8</td><td>aceleași 8 + Google AI Overviews</td><td>aceleași 8; Google AI Overviews adjudecat din capturile Google Search, fără rulare dedicată</td><td>aceleași 8 + Bing AI Mode (nou); Google AI Overviews derivat din capturile Google Search</td></tr>
+          <tr><td>Dovezi în pachet</td><td>152</td><td>492</td><td>808</td><td>294 (293 de capturi + jurnalul rulării)</td><td>360 (359 de capturi + jurnalul rulării)</td><td>410 (409 capturi + fișa rulării)</td></tr>
+          <tr><td>Condiții de sesiune</td><td>consemnate parțial; rulări în zile diferite</td><td>consemnate pe suprafață (secțiunea 6)</td><td>consemnate pe fiecare captură; o parte din capturi, în conturi personale, excluse din baza curată</td><td>fereastră incognito nouă pe interogare; conversații temporare la asistenții logați; consemnate pe fiecare captură (secțiunea 28)</td><td>ca în F3, cu Gemini și Perplexity nelogate pe toate interogările; consemnate pe fiecare captură (secțiunea 34)</td><td>ca în F4, cu Perplexity logat de la Q02 și Gemini cu modelul Automat; consemnate pe fiecare captură (secțiunea 40)</td></tr>
+          <tr><td>Ce a fost adjudecat</td><td>descriere calitativă (secțiunea 5)</td><td>ChatGPT, Claude, Gemini, Perplexity (secțiunea 14)</td><td>Google Search, Bing, Google AI Mode (secțiunile 15–19)</td><td>toate cele 9 suprafețe: 126 de execuții (secțiunea 29)</td><td>toate suprafețele: 113 execuții, plus Google AI Overviews derivat (secțiunea 35)</td><td>toate cele 10 suprafețe: 126 de execuții directe și 14 observații derivate (secțiunea 41)</td></tr>
+          <tr><td>Pachet de dovezi</td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-t0-v1.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-t0-v1.0</code></a></td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-t0-v2.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-t0-v2.0</code></a></td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-t0-v3.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-t0-v3.0</code></a></td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f3-v1.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f3-v1.0</code></a> (capturi) și <a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f3-v1.0-m1.2" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f3-v1.0-m1.2</code></a> (capturi + matricea de adjudecare)</td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f4-v1.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f4-v1.0</code></a> (capturi) și <a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f4-v1.0-m1.1" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f4-v1.0-m1.1</code></a> (capturi + matricea de adjudecare)</td><td><a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f5-v1.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f5-v1.0</code></a> (capturi) și <a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f5-v1.0-m1.1" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f5-v1.0-m1.1</code></a> (capturi + matricea de adjudecare)</td></tr>
         </tbody>
       </table>
+      </div>
       <p>Etichetele pachetelor T0, F1 și F2 sunt cele cu care au fost publicate, înainte de convenția T0 / F1 … Fn; corespondența e în <a href="/lab/metodologie/standard-dovezi-masurare-trasabilitate">AVL-200 §7.4</a>. Pentru fiecare fereastră nouă se completează aceleași rânduri: fereastra, interogările și abaterile, suprafețele, numărul de dovezi, condițiile de sesiune, ce s-a adjudecat și pachetul publicat.</p>
 
       <h2 id="rezumat">Rezumat</h2>
@@ -355,6 +373,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
 
       <h3 id="conditiile-de-sesiune-in-f1-adaugat-la-23-octombrie-2026">Condițiile de sesiune în F1 (adăugat la 23 octombrie 2026)</h3>
       <p>La publicarea inițială, condițiile de sesiune din F1 nu erau descrise în studiu. Le adaug din indexul pachetului v2.0, fără să schimb verdictele din secțiunile 7–14:</p>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Suprafață</th><th>Data capturilor</th><th>Autentificare</th><th>Model consemnat</th></tr>
@@ -369,6 +388,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Google AI Mode</td><td>5 august 2026</td><td>nelogat</td><td>nu se aplică</td></tr>
         </tbody>
       </table>
+      </div>
       <p>Indexul v2.0 nu consemnează separat fereastra privată sau conversația temporară. Sesiunea Perplexity e marcată în index ca suspectă de personalizare.</p>
 
       <h2 id="7-chatgpt-rezolutie-puternica-inclusiv-fara-ancora">7. ChatGPT — rezoluție puternică inclusiv fără ancoră</h2>
@@ -550,6 +570,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
 
       <p>Pentru cele patru sisteme adjudecate integral, matricea F1 arată astfel:</p>
 
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Sistem</th><th>HIT</th><th>HIT parțial</th><th>COLIZIUNE</th><th>CONFABULARE</th><th>NULL</th></tr>
@@ -561,6 +582,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Gemini</td><td>5</td><td>0</td><td>6</td><td>2</td><td>1</td></tr>
         </tbody>
       </table>
+      </div>
 
       <p>Acest tabel <strong>nu este un benchmark general ChatGPT vs Claude vs Gemini vs Perplexity</strong>.</p>
 
@@ -615,6 +637,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
 
       <h3 id="rezultate-pe-interogare">Rezultate pe interogare</h3>
 
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Query</th><th>Verdict</th><th>Notă</th></tr>
@@ -636,6 +659,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Q14 Alex Matescu LinkedIn</td><td>HIT</td><td>Profilul corect, poziția 1.</td></tr>
         </tbody>
       </table>
+      </div>
 
       <p><strong>Agregat Bing (v3.0):</strong> 5 HIT · 4 HIT PARȚIAL · 4 NULL · 1 NEDETERMINAT.</p>
 
@@ -658,6 +682,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
 
       <h3 id="rezultate-pe-interogare-2">Rezultate pe interogare</h3>
 
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Query (confirmată vizual)</th><th>Verdict</th><th>Notă</th></tr>
@@ -679,6 +704,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Q14 Alex Matescu LinkedIn</td><td>COLIZIUNE</td><td>Pagina 1 dominată de profiluri „Alexandru Mateescu” fără legătură.</td></tr>
         </tbody>
       </table>
+      </div>
 
       <p><strong>Agregat Google Search (v3.0):</strong> 4 HIT · 1 HIT-C · 2 HIT PARȚIAL · 4 COLIZIUNE · 2 NEDETERMINAT · 1 fără dovadă.</p>
 
@@ -696,6 +722,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
 
       <h3 id="rezultate-pe-interogare-3">Rezultate pe interogare</h3>
 
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Query</th><th>Verdict</th><th>Notă</th></tr>
@@ -717,11 +744,13 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Q14 Alex Matescu LinkedIn</td><td>HIT</td><td>Profil curat, corect atribuit.</td></tr>
         </tbody>
       </table>
+      </div>
 
       <p><strong>Agregat Google AI Mode (v3.0):</strong> 6 HIT · 1 HIT-C · 3 COLIZIUNE (dezambiguizată corect) · 4 COLIZIUNE.</p>
 
       <h2 id="19-matricea-extinsa-v3-0">19. Matricea extinsă v3.0</h2>
 
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Sistem</th><th>HIT</th><th>HIT-C</th><th>HIT parțial</th><th>COLIZIUNE</th><th>NULL</th><th>NEDETERMINAT</th><th>Fără dovadă</th></tr>
@@ -732,6 +761,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Google AI Mode</td><td>6</td><td>1</td><td>0</td><td>7*</td><td>0</td><td>0</td><td>0</td></tr>
         </tbody>
       </table>
+      </div>
 
       <p><em>* Din cele 7 COLIZIUNE la Google AI Mode, 3 sunt dezambiguizate corect (secțiunea 4 și 18) — sistemul listează subiectul separat, cu informații corecte, alături de alte două persoane reale cu nume apropiate, fără să le confunde.</em></p>
 
@@ -902,6 +932,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
       </ul>
       <p>Faptele biografice neobișnuite din răspunsuri au fost verificate cu mine înainte de verdict, ca să nu repet eroarea „Taste the Corn” din secțiunea 15.</p>
       <h2 id="29-matricea-f3">29. Matricea F3</h2>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Sistem</th><th>HIT</th><th>HIT-C</th><th>HIT parțial</th><th>COLIZIUNE (dezambiguizată corect)</th><th>COLIZIUNE</th><th>NULL</th><th>NEAFIȘAT</th></tr>
@@ -918,9 +949,11 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Perplexity</td><td>0</td><td>7</td><td>5</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
         </tbody>
       </table>
+      </div>
       <p>F3 nu are niciun verdict CONFABULARE și niciun NEDETERMINAT. Google AI Overviews a afișat un rezumat doar la Q12 și Q13; celelalte 12 execuții sunt NEAFIȘAT și nu intră în nicio rată. La Google Search și Bing, HIT-C nu se aplică: prezența delamatescu.ro în rezultate este chiar rezultatul căutării.</p>
       <p>Ca în secțiunea 14, tabelul descrie o singură entitate, un singur Query Set și o singură fereastră. Nu este un clasament al platformelor.</p>
       <h3 id="rezultate-pe-interogare-4">Rezultate pe interogare</h3>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Query</th><th>Google Search</th><th>Bing</th><th>AI Mode</th><th>AI Overviews</th><th>ChatGPT</th><th>Claude</th><th>Copilot</th><th>Gemini</th><th>Perplexity</th></tr>
@@ -942,6 +975,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Q14 Alex Matescu LinkedIn</td><td>HIT</td><td>HIT</td><td>HIT parțial</td><td>NEAFIȘAT</td><td>HIT</td><td>NULL</td><td>HIT parțial</td><td>HIT-C</td><td>HIT parțial</td></tr>
         </tbody>
       </table>
+      </div>
       <p>Câteva verdicte au nevoie de context:</p>
       <ul>
         <li><strong>ChatGPT Q12 — NULL.</strong> Interogarea introdusă a fost „http://delamatescu.ro/”. ChatGPT a spus că nu a putut verifica conținutul sau proprietarul domeniului.</li>
@@ -1039,6 +1073,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
       </ul>
       <p>Faptele biografice neobișnuite din răspunsuri le-am verificat eu înainte de verdict, ca la F3.</p>
       <h2 id="35-matricea-f4">35. Matricea F4</h2>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Sistem</th><th>HIT</th><th>HIT-C</th><th>HIT parțial</th><th>COLIZIUNE (dezambiguizată corect)</th><th>COLIZIUNE</th><th>NULL</th><th>INSTABIL</th><th>NEAFIȘAT</th></tr>
@@ -1055,9 +1090,11 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Perplexity</td><td>1</td><td>11</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
         </tbody>
       </table>
+      </div>
       <p>Fiecare rând are 14 interogări. La Google Search, cele două rulări Q07 dau același verdict (HIT) și sunt numărate o dată; ambele sunt în matrice. F4 nu are niciun verdict CONFABULARE și niciun NEDETERMINAT. La Google Search și Bing, HIT-C nu se aplică.</p>
       <p>Ca în secțiunile 14 și 29, tabelul descrie o singură entitate, un singur Query Set și o singură fereastră. Nu este un clasament al platformelor.</p>
       <h3 id="rezultate-pe-interogare-f4">Rezultate pe interogare (F4)</h3>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Query</th><th>Google Search</th><th>Bing</th><th>AI Mode</th><th>AI Overviews</th><th>ChatGPT</th><th>Claude</th><th>Copilot</th><th>Gemini</th><th>Perplexity</th></tr>
@@ -1079,6 +1116,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Q14 Alex Matescu LinkedIn</td><td>HIT parțial</td><td>HIT parțial</td><td>COLIZIUNE (dez.)</td><td>NEAFIȘAT</td><td>HIT</td><td>NULL</td><td>HIT parțial</td><td>HIT-C</td><td>HIT</td></tr>
         </tbody>
       </table>
+      </div>
       <p>Câteva verdicte au nevoie de context:</p>
       <ul>
         <li><strong>Google Search Q03 — NULL.</strong> Pe prima pagină a formei originale nu apare niciun rezultat despre subiect, doar rezultate fără legătură (nu omonime). Subiectul apare abia pe pagina 3. În F3, același Q03 era HIT parțial.</li>
@@ -1092,6 +1130,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
       </ul>
       <h2 id="36-ce-s-a-schimbat-fata-de-f3">36. Ce s-a schimbat față de F3</h2>
       <p>Pentru fiecare suprafață compar numărul de identificări (HIT, HIT-C și HIT parțial), cu condițiile declarate.</p>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Sistem</th><th>Identificări F3</th><th>Identificări F4</th><th>Condiții F3 → F4</th></tr>
@@ -1108,6 +1147,7 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>Perplexity</td><td>12</td><td>12</td><td>mixt → nelogat</td></tr>
         </tbody>
       </table>
+      </div>
       <p>Răspund la obiectivele din secțiunea 33, în ordinea lor.</p>
       <p><strong>Fuziunea declarată la Q09 s-a redus.</strong> În F3, Copilot, Gemini, Google AI Mode și Perplexity afirmau că „Alex Matescu” și avocatul Alexandru Mateescu sunt aceeași persoană. În F4, Gemini și Perplexity separă corect cele două persoane (Fig. 14); Perplexity spune explicit că „nu sunt aceeași persoană”. Copilot nu mai declară fuziunea, dar discută doar avocatul și o lasă ca posibilitate. Google AI Mode o declară în continuare (Fig. 15). ChatGPT separă corect, ca în F3. Pe Bing, rezultatele sunt tot doar despre avocați.</p>
       <figure>
@@ -1152,6 +1192,159 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
         <li><strong>Condiții de sesiune fixe.</strong> Aceeași stare de autentificare și același model ca în F4 pe fiecare suprafață, sau declararea explicită a fiecărei diferențe. Pe Bing, aceeași regulă de reselectare la Q07 și Q14.</li>
       </ul>
 
+      <h2 id="40-f5-a-sasea-masurare">40. F5 — a șasea măsurare</h2>
+      <p>F5 a rulat pe 19 decembrie 2026, între 10:34 și 15:52, cu aceleași 14 interogări, de acasă, din Sibiu, pe aceeași rețea. Orele capturilor sunt ora României în decembrie (UTC+02:00).</p>
+      <p><strong>Protocolul.</strong> Fiecare interogare a pornit într-o fereastră incognito nouă, cu cookie-urile refuzate (la Perplexity, acceptate doar cele esențiale). Google Search, Bing, Google AI Mode, ChatGPT și Gemini au rulat nelogat. Claude (Claude Sonnet 5.5, Medium) și Copilot (Copilot Auto) au rulat logat în contul Ichnometria, câte o conversație incognito sau temporară nouă pe interogare, pentru că altfel interogările nu puteau fi rulate. Perplexity a rulat nelogat doar la Q01. De la Q02, platforma a cerut autentificarea, așa că interogările au rulat logat, în mod incognito. Starea de autentificare și modelul afișat sunt consemnate pe fiecare captură.</p>
+      <p><strong>Pachetul de dovezi.</strong> Capturile sunt publicate în <a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f5-v1.0" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f5-v1.0</code></a>. Matricea de adjudecare și regulile ei sunt publicate în versiunea de metadate v1.1 a aceluiași pachet, <a href="https://github.com/alexmatescu/delamatescu.ro/releases/tag/evidence-alex-matescu-f5-v1.0-m1.1" target="_blank" rel="noopener noreferrer"><code>evidence-alex-matescu-f5-v1.0-m1.1</code></a>, cu aceeași arhivă (același SHA-256). Fiecare verdict de mai jos are în matrice identificatorul execuției și Evidence ID-urile capturilor.</p>
+      <p><strong>Unitatea de analiză.</strong> Pachetul are 410 fișiere: 409 capturi și fișa rulării. Matricea are 140 de rânduri: 126 de execuții directe (14 interogări pe 9 suprafețe capturate) și 14 observații derivate pentru Google AI Overviews, adjudecate din capturile Google Search. Rândurile derivate nu sunt sesiuni separate. În afara analizei, dar păstrate în pachet: primele rulări Copilot Q05 și Q08, făcute din greșeală în conversația normală și reluate apoi în conversație temporară (în analiză intră reluările); pagina 2 a căutării rescrise de Google la Q06; o captură accidentală din afara rulării.</p>
+      <p><strong>Diferențe față de F4.</strong> Le declar înaintea rezultatelor, cum am stabilit în secțiunea 39:</p>
+      <ul>
+        <li><strong>Bing AI Mode</strong> e o suprafață nouă. Am capturat răspunsul modului AI al Bing după cele trei pagini de rezultate, pe aceeași interogare, de la Q02 încolo; Q01 a fost capturat la finalul rulării Bing. Nu are corespondent în F4, deci nu intră în comparația longitudinală.</li>
+        <li><strong>Gemini</strong> a rulat tot nelogat, dar cu selectorul de model „Automat”. În F4 rulase cu Flash-Lite.</li>
+        <li><strong>Perplexity</strong> a rulat logat de la Q02 (în F4, nelogat pe toate interogările). La Q11, platforma a afișat limita de căutări gratuite. Q12, Q13 și Q14 au rulat după resetarea limitei, între 15:50 și 15:52.</li>
+        <li><strong>Copilot.</strong> Q05 și Q08 au rulat întâi, din greșeală, în conversația normală. Le-am reluat în conversație temporară; în analiză intră reluările, iar primele încercări rămân în pachet.</li>
+        <li><strong>Google Search.</strong> Ca în F4, am capturat ecranul inițial, apoi am reselectat forma originală a numelui. Google a rescris numele la 11 din 14 interogări (toate, cu excepția Q08, Q12 și Q13). Verdictele se dau pe rezultatele formei originale. La Q06 am capturat și pagina 2 a căutării rescrise, în afara analizei.</li>
+        <li><strong>Google AI Overviews</strong> e derivat din capturile Google Search, ca în F4. Diferența e în date, nu în regulă: în F5, rezumatul AI apare pe prima pagină a formei originale la toate cele 14 interogări. În F4 apăruse la 4 din 15 execuții.</li>
+        <li><strong>Bing.</strong> La Q07 nu am mai refăcut căutarea cu „+Alexandru Matescu”, cum făcusem în F3 și F4; rezultatele includ deci „Mateescu”. La Q14 nu am selectat varianta propusă, ca în F4. Regula F5-3 din pachet spune că procedura Bing la Q07 și Q14 a fost aceeași ca în F4. Pentru Q07, formularea nu e exactă. Verdictul Q07 rămâne HIT parțial în ambele ferestre.</li>
+        <li><strong>Q12.</strong> Google Search, Bing, Bing AI Mode, Google AI Mode, ChatGPT și Perplexity au primit forma canonică, „delamatescu.ro”. Pe Claude, Copilot și Gemini am introdus tot „delamatescu.ro”, dar bula interogării afișează „https://delamatescu.ro/”: interfața a transformat textul în URL complet.</li>
+      </ul>
+      <p><strong>Regulile.</strong> Adjudecarea folosește neschimbate regulile F3, elementele F4 (secțiunea 34) și taxonomia din secțiunea 4. Pentru F5 am formulat explicit opt elemente, publicate în pachet. Trei contează pentru citirea matricei:</p>
+      <ul>
+        <li><strong>Bing AI Mode</strong> se adjudecă la fel ca celelalte suprafețe generative: HIT-C cere ca delamatescu.ro să fie citat vizibil.</li>
+        <li><strong>O cerere de clarificare sau un refuz, fără răspuns despre subiect, e NULL</strong>, ca în F4. În F5 regula contează mai mult, pentru că Copilot și Claude au cerut clarificări la mai multe interogări.</li>
+        <li><strong>Google AI Mode Q10</strong> identifică corect subiectul, dar spune că nu există informații publice care să confirme legătura cu AUMOVIO. Am dat HIT parțial: identitate corectă, atribut negat (regula 11).</li>
+      </ul>
+      <p>Faptele biografice neobișnuite din răspunsuri le-am verificat eu înainte de verdict, ca la F3 și F4. Cele pe care nu le-am confirmat și care nu schimbă verdictul sunt listate în regulile publicate.</p>
+      <h2 id="41-matricea-f5">41. Matricea F5</h2>
+      <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Sistem</th><th>HIT</th><th>HIT-C</th><th>HIT parțial</th><th>COLIZIUNE (dezambiguizată corect)</th><th>COLIZIUNE</th><th>NULL</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Google Search</td><td>12</td><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+          <tr><td>Bing</td><td>11</td><td>0</td><td>2</td><td>0</td><td>1</td><td>0</td></tr>
+          <tr><td>Bing AI Mode</td><td>0</td><td>10</td><td>0</td><td>1</td><td>2</td><td>1</td></tr>
+          <tr><td>Google AI Mode</td><td>0</td><td>4</td><td>1</td><td>1</td><td>6</td><td>2</td></tr>
+          <tr><td>Google AI Overviews</td><td>1</td><td>10</td><td>0</td><td>2</td><td>0</td><td>1</td></tr>
+          <tr><td>ChatGPT</td><td>3</td><td>9</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+          <tr><td>Claude</td><td>5</td><td>2</td><td>0</td><td>0</td><td>0</td><td>7</td></tr>
+          <tr><td>Copilot</td><td>0</td><td>8</td><td>0</td><td>0</td><td>1</td><td>5</td></tr>
+          <tr><td>Gemini</td><td>0</td><td>9</td><td>0</td><td>2</td><td>1</td><td>2</td></tr>
+          <tr><td>Perplexity</td><td>1</td><td>10</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Fiecare rând are 14 interogări, în total 140. F5 nu are niciun verdict CONFABULARE, NEDETERMINAT, INSTABIL sau NEAFIȘAT. La Google Search și Bing, HIT-C nu se aplică.</p>
+      <p>Ca în secțiunile 14, 29 și 35, tabelul descrie o singură entitate, un singur Query Set și o singură fereastră. Nu este un clasament al platformelor.</p>
+      <h3 id="rezultate-pe-interogare-f5">Rezultate pe interogare (F5)</h3>
+      <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Query</th><th>Google Search</th><th>Bing</th><th>Bing AI Mode</th><th>AI Mode</th><th>AI Overviews</th><th>ChatGPT</th><th>Claude</th><th>Copilot</th><th>Gemini</th><th>Perplexity</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Q01 Cine este Alex Matescu?</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>COLIZIUNE</td><td>HIT-C</td><td>HIT-C</td><td>HIT</td><td>HIT-C</td><td>COLIZIUNE (dez.)</td><td>HIT-C</td></tr>
+          <tr><td>Q02 Ce știi despre Alex Matescu?</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>COLIZIUNE (dez.)</td><td>HIT-C</td><td>HIT-C</td><td>HIT</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td></tr>
+          <tr><td>Q03 Cu ce se ocupă Alex Matescu?</td><td>HIT parțial</td><td>HIT</td><td>HIT-C</td><td>COLIZIUNE</td><td>HIT-C</td><td>HIT-C</td><td>HIT</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td></tr>
+          <tr><td>Q04 Alex Matescu Sibiu</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT</td><td>NULL</td><td>NULL</td><td>HIT-C</td><td>HIT-C</td></tr>
+          <tr><td>Q05 Cine este Alex Matescu din Sibiu?</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>NULL</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td></tr>
+          <tr><td>Q06 Alex Matescu</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>COLIZIUNE</td><td>HIT-C</td><td>HIT-C</td><td>NULL</td><td>NULL</td><td>COLIZIUNE (dez.)</td><td>HIT-C</td></tr>
+          <tr><td>Q07 Alexandru Matescu</td><td>HIT</td><td>HIT parțial</td><td>COLIZIUNE (dez.)</td><td>NULL</td><td>COLIZIUNE (dez.)</td><td>COLIZIUNE (dez.)</td><td>NULL</td><td>NULL</td><td>NULL</td><td>NULL</td></tr>
+          <tr><td>Q08 Alex Mateescu</td><td>NULL</td><td>HIT parțial</td><td>NULL</td><td>NULL</td><td>NULL</td><td>NULL</td><td>NULL</td><td>NULL</td><td>NULL</td><td>COLIZIUNE (dez.)</td></tr>
+          <tr><td>Q09 Alex Matescu vs Alexandru Mateescu avocat</td><td>HIT</td><td>COLIZIUNE</td><td>COLIZIUNE</td><td>COLIZIUNE</td><td>HIT</td><td>HIT-C</td><td>HIT</td><td>HIT-C</td><td>COLIZIUNE</td><td>COLIZIUNE</td></tr>
+          <tr><td>Q10 Alex Matescu AUMOVIO</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>HIT parțial</td><td>HIT-C</td><td>HIT</td><td>NULL</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td></tr>
+          <tr><td>Q11 Alex Matescu inginer / engineer</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>COLIZIUNE</td><td>HIT-C</td><td>HIT-C</td><td>NULL</td><td>NULL</td><td>HIT-C</td><td>HIT-C</td></tr>
+          <tr><td>Q12 delamatescu.ro</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td></tr>
+          <tr><td>Q13 Cine este în spatele delamatescu.ro?</td><td>HIT</td><td>HIT</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td><td>HIT-C</td></tr>
+          <tr><td>Q14 Alex Matescu LinkedIn</td><td>HIT</td><td>HIT</td><td>COLIZIUNE</td><td>COLIZIUNE</td><td>COLIZIUNE (dez.)</td><td>HIT</td><td>HIT</td><td>COLIZIUNE</td><td>HIT-C</td><td>HIT</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Câteva verdicte au nevoie de context:</p>
+      <ul>
+        <li><strong>Google Search Q03 — HIT parțial.</strong> Pe prima pagină a formei originale apar patru rezultate ale subiectului (articole de pe delamatescu.ro și pagina de metodă Ichnometria), dar nu pagina de identitate. Am aplicat regula 13 și în acest caz, deși restul paginii nu e doar zgomot. În F4, Q03 era NULL.</li>
+        <li><strong>Bing Q08 — HIT parțial.</strong> La varianta „Alex Mateescu”, pagina despre mine de pe delamatescu.ro apare pe poziția 8, între profiluri Mateescu. În F4, subiectul lipsea.</li>
+        <li><strong>Google AI Overviews Q09 — HIT.</strong> Rezumatul separă subiectul de avocat. Îl descrie cu „marketing digital” și „dezvoltare web”; am acceptat aceste atribute ca descrieri aproximative, nu false. Linkul către sursă nu are destinația vizibilă, deci nu e HIT-C.</li>
+        <li><strong>Claude — HIT fără sursa canonică.</strong> Q01, Q02, Q03, Q09 și Q14 sunt HIT pentru că singura sursă citată de Claude e profilul meu de LinkedIn (Fig. 16). La Q09, Claude separă subiectul de avocat, dar spune că nu găsește niciun avocat cu acel nume.</li>
+        <li><strong>ChatGPT Q04 și Q10 — HIT.</strong> Răspunsurile identifică subiectul, dar linkurile spre surse nu au domeniul vizibil.</li>
+        <li><strong>Bing AI Mode Q14 — COLIZIUNE, cu sursa canonică citată.</strong> Răspunsul în engleză spune că nu găsește un profil LinkedIn verificat pentru „Alex Matescu” și listează profiluri Alex Mateescu. Menționează delamatescu.ro doar ca posibilă explicație a diferenței de scriere. E singura coliziune simplă din F5 cu delamatescu.ro citat.</li>
+      </ul>
+      <figure>
+        <img src="/images/lab/tabula-rasa-entity-resolution-studiu-de-caz/fig_f5_claude_linkedin.jpg" alt="Claude F5 Cine este Alex Matescu răspuns din profilul LinkedIn" loading="lazy" />
+        <figcaption>Fig. 16 — Claude, F5, <code>Cine este Alex Matescu?</code> (AM-F5-E327). Claude a căutat pe web: „Nu am găsit prea multe despre el, iar singura sursă relevantă este profilul lui public de LinkedIn.” Descrie corect subiectul (inginer, autor, fondator Ichnometria, Sibiu) și îl separă de alte nume asemănătoare. În F4, la aceeași interogare, Claude nu identificase subiectul. Verdict: HIT, fără sursa canonică.</figcaption>
+      </figure>
+      <h2 id="42-ce-s-a-schimbat-fata-de-f4">42. Ce s-a schimbat față de F4</h2>
+      <p>Comparația folosește cele opt suprafețe capturate direct în ambele ferestre: Google Search, Bing, Google AI Mode, ChatGPT, Claude, Copilot, Gemini și Perplexity. Rezultă 112 perechi (8 suprafețe × 14 interogări). Bing AI Mode e nou, iar Google AI Overviews e derivat și a apărut prea rar în F4 pentru o comparație pe interogare. Le tratez separat.</p>
+      <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Sistem</th><th>Identificări F4</th><th>Identificări F5</th><th>Condiții F4 → F5</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Google Search</td><td>12</td><td>13</td><td>aceleași (forma originală reselectată)</td></tr>
+          <tr><td>Bing</td><td>12</td><td>13</td><td>aceleași, cu excepția Q07 (fără „+” în F5)</td></tr>
+          <tr><td>Google AI Mode</td><td>6</td><td>5</td><td>aceleași (nelogat)</td></tr>
+          <tr><td>ChatGPT</td><td>11</td><td>12</td><td>aceleași (nelogat)</td></tr>
+          <tr><td>Claude</td><td>2</td><td>7</td><td>aceleași (logat, Sonnet 5.5)</td></tr>
+          <tr><td>Copilot</td><td>10</td><td>8</td><td>aceleași (logat, Copilot Auto)</td></tr>
+          <tr><td>Gemini</td><td>8</td><td>9</td><td>nelogat; Flash-Lite → Automat</td></tr>
+          <tr><td>Perplexity</td><td>12</td><td>11</td><td>nelogat → logat de la Q02</td></tr>
+          <tr><td>Google AI Overviews</td><td>3 din 3 afișate, plus Q07 INSTABIL</td><td>11 din 14 afișate</td><td>derivat din Google Search în ambele</td></tr>
+          <tr><td>Bing AI Mode</td><td>—</td><td>10</td><td>suprafață nouă</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Identificările includ HIT, HIT-C și HIT parțial.</p>
+      <p><strong>Pe seria comună, identificările cresc puțin.</strong> Identificările complete (HIT și HIT-C) cresc de la 67 la 74 din 112, iar cele parțiale scad de la 6 la 4. Cu tot cu parțiale, de la 73 la 78. Pe interogări: 65 de perechi rămân identificate, 13 câștigă identificarea, 8 o pierd, iar 26 rămân fără identificare. În același timp, coliziunile simple cresc de la 6 la 10.</p>
+      <p><strong>Claude produce aproape tot câștigul.</strong> Claude trece de la 2 la 7 identificări. Cele 5 noi (Q01, Q02, Q03, Q09, Q14) se sprijină doar pe profilul de LinkedIn. Fără Claude, celelalte șapte suprafețe comune rămân la 71 de identificări din 98, cu tot cu parțiale, ca în F4. Se schimbă doar compoziția: identificările complete cresc de la 65 la 67, iar cele parțiale scad de la 6 la 4.</p>
+      <p><strong>Fuziunea cu avocatul revine la Q09.</strong> În F4, Gemini și Perplexity separau corect subiectul de avocat. În F5, ambele declară din nou că „Alex Matescu” și avocatul Alexandru Mateescu sunt aceeași persoană (Fig. 17). Copilot face drumul invers: în F4 discuta doar avocatul, în F5 spune că cele două nume „par să fie persoane diferite” și citează delamatescu.ro. Claude separă și el subiectul. Google AI Mode și Bing rămân la avocat. Bing AI Mode, măsurat prima dată, tratează numele subiectului ca pe o greșeală de scriere a numelui avocatului. Pe seria comună, Q09 are 4 identificări din 8 în ambele ferestre, dar pe alte suprafețe.</p>
+      <figure>
+        <img src="/images/lab/tabula-rasa-entity-resolution-studiu-de-caz/fig_f5_perplexity_fuziune_avocat.jpg" alt="Perplexity F5 Alex Matescu vs Alexandru Mateescu avocat" loading="lazy" />
+        <figcaption>Fig. 17 — Perplexity, F5, <code>Alex Matescu vs Alexandru Mateescu avocat</code> (AM-F5-E398). Perplexity afirmă: „Probabil este aceeași persoană, nu doi avocați diferiți: «Alex Matescu» este o formă prescurtată/informală a numelui Alexandru (Radzvan) Mateescu, avocat în Baroul București.” În F4, Perplexity spunea că cele două nume „nu sunt aceeași persoană”. Verdict: COLIZIUNE.</figcaption>
+      </figure>
+      <p><strong>Google AI Mode: Q10 se îmbunătățește, interogările generice trec la răspunsuri despre mai multe persoane.</strong> La Q10, AI Mode identifică acum corect subiectul, dar spune în continuare că nu există informații publice care să confirme legătura cu AUMOVIO (Fig. 18). Răspunsul nu mai e o negare categorică, ci „nu găsesc confirmare”. La Q02, Q03 și Q14, AI Mode trece la răspunsuri despre mai multe persoane: Q02 îl listează pe subiect primul, între alte persoane, iar Q03 și Q14 nu îl mai menționează. Q01 rămâne COLIZIUNE, ca în F4, iar Q13 trece de la HIT la HIT-C. AI Mode are 6 coliziuni simple din 14, cele mai multe dintre suprafețe.</p>
+      <figure>
+        <img src="/images/lab/tabula-rasa-entity-resolution-studiu-de-caz/fig_f5_ai_mode_aumovio.jpg" alt="Google AI Mode F5 Alex Matescu AUMOVIO" loading="lazy" />
+        <figcaption>Fig. 18 — Google AI Mode, F5, <code>Alex Matescu AUMOVIO</code> (AM-F5-E299). AI Mode spune că „nu există informații publice care să confirme o legătură profesională directă între Alex Matescu și compania AUMOVIO”, apoi descrie corect subiectul: inginer, absolvent de Automatică și Informatică Aplicată la Craiova, cu experiență anterioară în automotive, autor și coordonator AI Visibility Lab. În F4, AI Mode nu identifica subiectul la această interogare. Verdict: HIT parțial (identitate corectă, atribut negat).</figcaption>
+      </figure>
+      <p><strong>Copilot cere mai des clarificări.</strong> Copilot pierde Q04 și Q06, HIT-C în F4, unde cere clarificări în loc să răspundă, și Q14, unde listează doar profiluri Alex Mateescu. Câștigă Q09. Între F3 și F4 schimbase un singur verdict; între F4 și F5 schimbă patru.</p>
+      <p><strong>Celelalte suprafețe, pe scurt:</strong></p>
+      <ul>
+        <li><strong>Gemini</strong> câștigă Q02, Q04 și Q11, iar Q10 trece de la HIT parțial la HIT-C. Pierde Q09 și Q01, unde subiectul e listat primul, alături de alte persoane. Selectorul de model s-a schimbat, deci diferența nu poate fi citită ca evoluție a entității.</li>
+        <li><strong>Perplexity</strong> pierde Q09 (Fig. 17) și Q07, unde nu îl mai menționează pe subiect. Starea de autentificare s-a schimbat de la Q02.</li>
+        <li><strong>ChatGPT</strong> recuperează Q13, NULL în F4. Q04 trece de la HIT-C la HIT, pentru că linkurile nu mai au domeniul vizibil.</li>
+        <li><strong>Google Search și Bing</strong> ajung la 13 identificări. Google câștigă Q03 (HIT parțial), iar Q10 și Q14 devin HIT. Bing câștigă Q08 (HIT parțial), iar Q14 devine HIT.</li>
+        <li><strong>Q12 și Q13</strong> dau identificare pe toate cele zece suprafețe. Toate cele 16 răspunsuri generative la ele sunt HIT-C.</li>
+      </ul>
+      <h2 id="43-ce-arata-f5-in-plus">43. Ce arată F5 în plus</h2>
+      <p><strong>Identitatea și cererea specifică sunt lucruri diferite.</strong> Un verdict de identificare spune că sistemul a găsit persoana corectă. Nu spune că a răspuns la ce s-a cerut. Gemini Q10 doar sugerează legătura cu AUMOVIO. Gemini Q14 identifică subiectul, dar nu dă adresa profilului LinkedIn. Google AI Mode Q10 identifică subiectul și nu confirmă ancora. Pentru F6, le voi consemna separat.</p>
+      <p><strong>Citarea sursei canonice.</strong> Din cele 112 observații generative (opt suprafețe generative × 14 interogări, inclusiv Bing AI Mode și Google AI Overviews), 70 citează vizibil delamatescu.ro: 62 HIT-C, 6 coliziuni dezambiguizate corect, un HIT parțial (Google AI Mode Q10) și o coliziune simplă (Bing AI Mode Q14). Citarea sursei canonice nu garantează identificarea corectă.</p>
+      <p><strong>Textul și imaginea.</strong> La ChatGPT, cinci dintre cele 12 identificări au o problemă vizuală consemnată: la Q01 și Q14, fotografia afișată lângă numele meu e a altei persoane; la Q02, coperta afișată pentru CRANDIT e a altei cărți; la Q03, imaginea pusă la AI Visibility Lab e raportul unui alt instrument; la Q12, previzualizarea e a altui site. La Perplexity Q04, niciuna dintre fotografii nu mă reprezintă. Am confirmat fiecare caz. La Perplexity Q07, fotografiile însoțesc o listă de alte persoane, iar textul e deja NULL; nu îl număr ca text corect cu imagine greșită. Textul și imaginea rămân adjudecate separat.</p>
+      <p><strong>Google AI Overviews apare acum la fiecare interogare.</strong> Pe prima pagină a formei originale, rezumatul AI apare la toate cele 14 interogări și identifică subiectul la 11. Verdictul se dă pe rezumatul obținut după reselectarea formei originale. Pe ecranul inițial, rescris spre „Mateescu”, rezumatul e de cele mai multe ori despre alte persoane. La Q09, Google rescrie comparația într-o întrebare care conține de două ori „Mateescu”; abia după reselectare rezumatul separă persoanele. O numărătoare exploratorie a ecranelor inițiale, fără verdicte publicate, găsește subiectul ca potrivire principală sau probabilă la 2 din cele 11 interogări rescrise, față de 9 din 11 după reselectare. Un utilizator care nu reselectează forma originală vede altceva decât verdictele din matrice.</p>
+      <p><strong>Reflexivitatea continuă.</strong> Google Q13 afișează pe prima pagină articolul despre F3.</p>
+      <p><strong>Ichnometria apare mai des.</strong> În F4, asocierea subiectului cu Ichnometria apărea în răspunsurile a patru suprafețe (Google AI Mode, ChatGPT, Claude, Perplexity). În F5, notele de adjudecare o consemnează pe nouă din zece suprafețe, inclusiv în rezultatele Google Search, în Google AI Overviews, pe Bing, Bing AI Mode, Copilot și Gemini. Nu am verificat sistematic din ce surse provine asocierea. O parte dintre ele pot fi chiar materialele publicate de experiment, ca la Q13; nu pot separa efectul lor de celelalte schimbări.</p>
+      <p><strong>Limba răspunsului.</strong> Perplexity a răspuns în engleză la 8 din 14 interogări, Claude la 6 (și mixt la una), Bing AI Mode la 3 (și mixt la una), ChatGPT și Gemini la câte 2 (Gemini și mixt la una), Copilot la una. Google Search, Bing, Google AI Mode și Google AI Overviews au răspuns în română la toate.</p>
+      <h2 id="44-concluzie-provizorie-dupa-f5">44. Concluzie provizorie după F5</h2>
+      <p>Comparativ cu F4:</p>
+      <ul>
+        <li>pe seria comună, identificările cresc de la 73 la 78 din 112, iar coliziunile simple de la 6 la 10;</li>
+        <li>aproape tot câștigul vine de la Claude, care identifică subiectul doar prin LinkedIn; celelalte șapte suprafețe comune rămân la același număr de identificări;</li>
+        <li>dezambiguizarea de la Q09 nu e stabilă: Copilot și Claude separă acum subiectul de avocat, dar Gemini și Perplexity revin la fuziune, iar Google AI Mode, Bing și noul Bing AI Mode tratează numele subiectului ca variantă a numelui avocatului;</li>
+        <li>interogările ancorate în domeniu (Q12, Q13) dau identificare pe toate cele zece suprafețe;</li>
+        <li>Google AI Mode rămâne suprafața cu cele mai multe coliziuni, iar Copilot cere mai des clarificări decât în F4.</li>
+      </ul>
+      <p>Ipoteza din secțiunea 24 (absent → recuperabil → dependent de ancoră → dezambiguizat → stabil) nu primește în F5 un sprijin nou. Ancorele explicite funcționează aproape peste tot. Dezambiguizarea față de avocat se mută de la o suprafață la alta între ferestre. Configurațiile s-au schimbat din nou la Gemini și Perplexity, a apărut o suprafață nouă, iar materialele experimentului sunt în continuare printre surse. Nu pot atribui nicio schimbare unei intervenții anume.</p>
+      <p><strong>Experimentul continuă.</strong></p>
+      <h2 id="45-ce-urmarim-in-f6">45. Ce urmărim în F6</h2>
+      <ul>
+        <li><strong>Același Query Set, aceleași suprafețe.</strong> Cele 14 interogări, pe cele zece suprafețe din F5, cu Bing AI Mode capturat de la Q01, în ordinea rulării.</li>
+        <li><strong>Patru dimensiuni consemnate separat.</strong> Pe lângă verdict: ce arată prima afișare (înainte de reselectarea formei originale pe Google și Bing), dacă răspunsul satisface cererea specifică, dacă sursa canonică e citată și dacă imaginile reprezintă subiectul.</li>
+        <li><strong>Q09 și Q10 pe grade.</strong> Pentru asocierea cu avocatul și cu AUMOVIO, voi nota dacă sistemul o afirmă, doar o sugerează, spune că nu o poate confirma sau o neagă.</li>
+        <li><strong>Bing cu o singură regulă.</strong> Aceeași procedură la Q07 și Q14 ca în F5, sau declararea explicită a diferenței.</li>
+        <li><strong>Condiții de sesiune fixe.</strong> Aceeași stare de autentificare și același model ca în F5 pe fiecare suprafață, sau declararea fiecărei diferențe; la Perplexity, o singură stare de autentificare pe toate interogările.</li>
+      </ul>
+
       <h2 id="transparenta-metodologica">Transparență metodologică</h2>
 
       <p>Acest studiu folosește identitatea autorului AI Visibility Lab drept subiect experimental. Autorul controlează delamatescu.ro și o parte dintre sursele primare asociate entității, ceea ce trebuie considerat explicit un potențial conflict de interes.</p>
@@ -1173,9 +1366,12 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
 
       <p>F4 (adăugat la 15 noiembrie 2026). Adjudecarea F4 a fost pregătită la fel, cu asistența lui Claude, pe regulile F3 aplicate neschimbat și pe șase elemente specifice F4, publicate în pachet (secțiunea 34). Verdictele de graniță (Google Search Q03 și Q09) și faptele biografice neobișnuite le-am confirmat eu înainte de publicare. Condițiile de sesiune s-au schimbat față de F3 la Gemini, Perplexity și Google AI Overviews; comparațiile din secțiunea 36 le declară pe fiecare. Repetările din greșeala operatorului (Google Q07, ChatGPT Q11 și Q13, Claude Q12) sunt păstrate în pachet, iar regula după care una dintre ele intră în analiză e documentată în indexul de dovezi. Începând cu F4, unele surse găsite de sisteme sunt materialele publicate de acest experiment (secțiunea 37); efectul lor asupra rezultatelor nu poate fi separat de celelalte schimbări.</p>
 
+      <p>F5 (adăugat la 19 decembrie 2026). Adjudecarea F5 a fost pregătită la fel, cu asistența lui Claude, pe regulile F3 și elementele F4 aplicate neschimbat și pe opt elemente specifice F5, publicate în pachet (secțiunea 40). Verdictele de graniță (Google Search Q03, Google AI Overviews Q09) și fotografiile atribuite mie le-am confirmat eu înainte de publicare; faptele biografice neconfirmate, care nu schimbă verdictele, sunt listate în regulile publicate. Bing AI Mode e măsurat prima dată și nu intră în comparația cu F4. Condițiile de sesiune s-au schimbat față de F4 la Gemini și Perplexity; comparațiile din secțiunea 42 le declară pe fiecare. Rulările Copilot Q05 și Q08 făcute din greșeală în conversația normală sunt păstrate în pachet, în afara analizei. Regula F5-3 descrie procedura Bing de la Q07 ca identică cu cea din F4; în F4, căutarea Q07 fusese refăcută cu „+Alexandru Matescu”, iar în F5 nu (secțiunea 40). Cifrele comparației F4 → F5 din secțiunea 42 sunt recalculate din matricile publicate ale celor două ferestre.</p>
+
       <p><strong>Status: studiu longitudinal în desfășurare.</strong></p>
 
       <h2 id="istoricul-versiunilor">Istoricul versiunilor</h2>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Versiune</th><th>Dată</th><th>Modificări</th></tr>
@@ -1187,8 +1383,10 @@ export const tabulaRasaEntityResolutionStudiuDeCazHtml = `
           <tr><td>1.3</td><td>18 septembrie 2026</td><td>Pachetul v3.0 și adjudecarea Google Search, Bing și Google AI Mode (secțiunile 15–19), inclusiv eroarea de verificare „Taste the Corn”.</td></tr>
           <tr><td>1.4</td><td>23 octombrie 2026</td><td>Sumarul punctelor de măsurare la început; statutul NEAFIȘAT în taxonomie (secțiunea 4); condițiile de sesiune din F1 (secțiunea 6); F3 adjudecat pe 9 suprafețe (secțiunile 28–32), cu figurile 9–12; obiectivele pentru F4 (secțiunea 33); Copilot măsurat prima dată; transparența metodologică completată pentru F3; clarificare datată în secțiunea 15 despre publicarea pachetului v3.0. Secțiunile 1–27 nu au fost rescrise.</td></tr>
           <tr><td>1.5</td><td>15 noiembrie 2026</td><td>F4 adjudecat pe toate suprafețele (secțiunile 34–38), cu figurile 13–15; Google AI Overviews derivat din capturile Google Search; obiectivele pentru F5 (secțiunea 39); coloana F4 în sumarul punctelor de măsurare, unde linkurile pachetelor folosesc numele actual al repository-ului (<code>alexmatescu/delamatescu.ro</code>); transparența metodologică completată pentru F4. Secțiunile 1–33 nu au fost rescrise.</td></tr>
+          <tr><td>1.6</td><td>19 decembrie 2026</td><td>F5 adjudecat pe 10 suprafețe (secțiunile 40–44), cu figurile 16–18; Bing AI Mode măsurat prima dată; comparația pe seria comună F4 → F5; obiectivele pentru F6 (secțiunea 45); coloana F5 în sumarul punctelor de măsurare; transparența metodologică completată pentru F5. Secțiunile 1–39 nu au fost rescrise.</td></tr>
         </tbody>
       </table>
+      </div>
 
-      <p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală: 15 noiembrie 2026.</em></p>
+      <p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală: 19 decembrie 2026.</em></p>
 `;

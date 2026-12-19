@@ -389,6 +389,14 @@
   .prose-editorial pre {
     @apply my-8 max-w-full overflow-x-auto;
   }
+  /* Tabelele cu multe coloane (ex. matricile studiilor de caz) derulează în
+     interiorul containerului și pe desktop, în loc să iasă din coloană. */
+  .prose-editorial .table-scroll {
+    @apply my-8 max-w-full overflow-x-auto;
+  }
+  .prose-editorial .table-scroll > table:not(.avl-meta-table) {
+    @apply my-0;
+  }
   .prose-editorial :not(pre) > code,
   .prose-editorial a {
     overflow-wrap: anywhere;
