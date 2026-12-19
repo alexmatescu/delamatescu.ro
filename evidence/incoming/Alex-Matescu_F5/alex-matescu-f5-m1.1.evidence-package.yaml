@@ -1,0 +1,43 @@
+# Evidence package config — Alex Matescu / Tabula Rasa / F5, metadata v1.1
+# Aceeasi arhiva ca v1.0 (archive.version 1.0, aceiasi bytes). Metadata v1.1
+# adauga stratul de observatie: matricea de adjudecare a celor 140 de executii
+# (2026-12-19; 10 suprafete, cu Google AI Overviews derivat din capturile Google
+# Search) si regulile de adjudecare. Release-ul v1.0 e publicat si ramane neatins;
+# v1.1 primeste tag propriu (release_tag), ca la F4 m1.1.
+# Vezi .claude/skills/evidence-release/references/config-schema.md.
+
+project: AI Visibility Lab
+study_name: Tabula Rasa
+entity_name: Alex Matescu
+entity_slug: alex-matescu
+entity_code: AM
+
+measurement_point: F5
+
+timezone: Europe/Bucharest
+
+archive:
+  path: ./evidence/incoming/Alex-Matescu_F5/alex-matescu_F5_png-archive_v1.0.zip
+  version: "1.0"
+
+metadata_version: "1.1"
+
+analysis_artifacts:
+  adjudication: ./evidence/work/alex-matescu/F5/adjudication/alex-matescu_F5_adjudication_v1.1.csv
+  adjudication-rules: ./evidence/work/alex-matescu/F5/adjudication/alex-matescu_F5_adjudication-rules_v1.1.md
+
+query_set:
+  path: ./evidence/incoming/Alex-Matescu_T0_1.0/alex-matescu-t0-query-set.csv
+  required: false
+
+extra_columns:
+  - model
+  - logged_in
+
+github:
+  repository: alexmatescu/delamatescu.ro
+  draft: true
+  release_tag: evidence-alex-matescu-f5-v1.0-m1.1
+  release_title: "Alex Matescu — F5 Evidence Archive v1.0 (metadata v1.1)"
+
+notes: "Punctul de masurare F5 pentru Tabula Rasa: aceleasi 14 query-uri (Q01-Q14) pe 8 foldere de suprafata (Google Search cu Google AI Overviews acolo unde au fost generate, Bing Search cu Bing AI Mode, Google AI Mode, ChatGPT, Claude, Copilot, Gemini, Perplexity), capturate pe 19 decembrie 2026 (Sibiu, retea Wi-Fi de acasa), cu conditiile si observatiile rularii documentate in fisierul 'F5 fisa rularii.md' din arhiva. Fata de F4, folderul Bing include si raspunsurile Bing AI Mode (de la Q02, iar pentru Q01 capturate la finalul rularii). Corespondenta cu pachetele anterioare (AVL-200 §7): evidence-alex-matescu-t0-v1.0 = T0; evidence-alex-matescu-t0-v2.0 = F1; evidence-alex-matescu-t0-v3.0 = F2; evidence-alex-matescu-f3-v1.0 = F3; evidence-alex-matescu-f4-v1.0 = F4. Evidence ID-urile F5 incep de la AM-F5-E001."
