@@ -43,21 +43,37 @@ export const ichnometriaOrganization = {
   "@type": "ProfessionalService",
   "@id": "https://ichnometria.ro/#organization",
   name: "Ichnometria",
+  legalName: "SC ICHNOMETRIA SRL",
+  taxID: "56025680",
+  identifier: {
+    "@type": "PropertyValue",
+    propertyID: "ONRC",
+    value: "J2026068503006",
+  },
   url: "https://ichnometria.ro/",
   logo: `${BASE}/images/proiecte/ichnometria-logo.webp`,
   description:
     "Furnizor de servicii GEO (Generative Engine Optimization), AEO (Answer Engine Optimization) și AI Visibility din Sibiu, România. Măsurare, cartografiere, intervenții bazate pe dovezi și monitorizare informațională.",
   founder: { "@id": alexMatescuPerson["@id"] },
+  knowsAbout: [{ "@id": labOrganization["@id"] }],
   address: {
     "@type": "PostalAddress",
+    streetAddress: "Str. Moreni, nr. 19",
     addressLocality: "Sibiu",
+    addressRegion: "Sibiu",
     addressCountry: "RO",
   },
+  email: "admin@ichnometria.ro",
+  telephone: "+40736842337",
   areaServed: [
     { "@type": "City", name: "Sibiu" },
     { "@type": "Country", name: "România" },
   ],
-  sameAs: ["https://ichnometria.ro/"],
+  sameAs: [
+    "https://www.facebook.com/profile.php?id=61596310203963",
+    "https://www.linkedin.com/company/ichnometria/",
+    "https://www.youtube.com/@Ichnometria",
+  ],
 } as const;
 
 /**

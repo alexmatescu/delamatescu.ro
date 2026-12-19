@@ -31,10 +31,11 @@ export const alexMatescuPerson = {
     "Fondator și coordonator AI Visibility Lab",
     "Fondator și coordonator Ichnometria",
   ],
-  worksFor: {
-    "@type": "Organization",
-    name: "AUMOVIO",
-  },
+  // Aceeași formă ca Person de pe ichnometria.ro (același @id).
+  worksFor: [
+    { "@id": "https://ichnometria.ro/#organization" },
+    { "@type": "Organization", name: "AUMOVIO" },
+  ],
   email: "alexmatescu.c@gmail.com",
   telephone: "+40736842337",
   description:

@@ -181,9 +181,25 @@ const ProjectDetail = () => {
                       {section.items.map((item, idx) => (
                         <li key={idx} className="flex gap-4">
                           <span className="font-serif text-muted-foreground tabular-nums">
-                            0{idx + 1}
+                            {String(idx + 1).padStart(2, "0")}
                           </span>
                           <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {section.links && (
+                    <ul className="mt-6 space-y-3 list-none p-0">
+                      {section.links.map((l) => (
+                        <li key={l.url}>
+                          <a
+                            href={l.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1"
+                          >
+                            {l.label} <ArrowUpRight className="h-4 w-4" />
+                          </a>
                         </li>
                       ))}
                     </ul>

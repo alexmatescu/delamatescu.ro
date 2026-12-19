@@ -564,8 +564,7 @@ const About = () => {
               optimizări GEO/AEO și publicarea de studii de caz;
             </li>
             <li>
-              lansarea Ichnometria, care aplică metodologia GEO, AEO și AI
-              Visibility pentru afaceri din toată România;
+              coordonarea proiectelor Ichnometria pentru afaceri din România;
             </li>
             <li>
               scrisul constant pe blogul delamatescu.ro, relansat în 2025;

@@ -12,6 +12,7 @@ export type ProjectSection = {
   content?: string;
   items?: string[];
   image?: { src: string; alt: string };
+  links?: { label: string; url: string }[];
 };
 
 export type ProjectFAQ = {
@@ -332,17 +333,21 @@ export const projects: Project[] = [
       {
         eyebrow: "Servicii și prețuri",
         content:
-          "Serviciile și prețurile publicate pe ichnometria.ro (9 noiembrie 2026). Detaliile complete, condițiile de participare și disponibilitatea locurilor sunt pe ichnometria.ro/servicii.",
+          "Serviciile și prețurile publicate pe ichnometria.ro, actualizate acolo la 18 decembrie 2026. Prețurile sunt în lei; SC ICHNOMETRIA SRL nu este plătitoare de TVA. Detaliile complete, condițiile de participare, Garanția Ichnometria și disponibilitatea locurilor sunt pe ichnometria.ro/servicii.",
         items: [
-          "Program 6 luni — Ambasador: programul complet de vizibilitate AI (audit inițial, intervenții și măsurare lunară pe aceleași întrebări), 10 locuri — 199 € / 6 luni.",
-          "Program 6 luni — Lansare Early Bid: același program, 20 de locuri — 299 € / 6 luni.",
-          "Program 6 luni — Lansare Late Bid: același program, 20 de locuri, după ocuparea Early Bid — 399 € / 6 luni.",
-          "Servicii strategice Defend, Win, Grow și Explore — protejarea, câștigarea, extinderea și testarea vizibilității în AI — 49 € fiecare.",
-          "Creare website — website de prezentare cu 5 pagini și suport pentru Profilul de afacere Google — 99 €.",
-          "Audit tehnic AI Visibility — verificare tehnică după protocoalele documentate (AVL-203, AVL-204), cu raport și recomandări; inclus în programele complete — 29 € (în pregătire).",
-          "Articol individual — 800–1200 de cuvinte pentru un website existent — 19 € / articol (în pregătire).",
-          "Studiu și monitorizare de industrie — baseline, 6 măsurători lunare și studiu final — 999 € / 6 luni (în pregătire).",
-          "Ghidare pentru înființarea formei juridice — orientare PFA / SRL, coduri CAEN, checklisturi; nu înlocuiește consultanța juridică sau fiscală — 99 € / plată unică.",
+          "AI Visibility Intelligence Pack — cartografierea teritoriului informațional: șase instrumente, într-un singur dosar — 1.009 lei.",
+          "AI Visibility Audit & Strategy — Intelligence Pack, auditul tehnic și Strategic Synthesis: imaginea de ansamblu și direcția de acțiune — 1.269 lei.",
+          "AI Visibility Monitoring — 3 luni — Intelligence Pack, baseline T0 și remăsurare lunară (T0, F1, F2), Strategic Synthesis și raport final — 1.269 lei / 3 luni.",
+          "AI Visibility Monitoring — 6 luni — Intelligence Pack, baseline T0 și remăsurare lunară (T0–F5), Strategic Synthesis și raport final; fără intervenții și fără Garanția Ichnometria — 2.029 lei / 6 luni.",
+          "Program special 6 luni — Ambasador: audit inițial, intervenții și măsurare lunară pe aceleași întrebări, cu Garanția Ichnometria, 10 locuri — 1.009 lei / 6 luni.",
+          "Program special 6 luni — Lansare Early Bid: același program, cu Garanția Ichnometria, 20 de locuri — 1.519 lei / 6 luni.",
+          "Program special 6 luni — Lansare Late Bid: același program, cu Garanția Ichnometria, 20 de locuri, după ocuparea Early Bid — 2.029 lei / 6 luni.",
+          "Strategii Defend, Win, Grow și Explore — protejarea, câștigarea, extinderea și testarea vizibilității în AI — 249 lei fiecare.",
+          "Creare website — website de prezentare cu 5 pagini și suport pentru Profilul de afacere Google — 499 lei.",
+          "Audit tehnic AI Visibility — verificare tehnică după protocolul AVL-203, interpretată după AVL-204, cu raport și recomandări; inclus în programele speciale și în AI Visibility Audit & Strategy — 149 lei (disponibil în curând; până atunci, listă de așteptare).",
+          "Articol individual — 800–1200 de cuvinte pentru un website existent — 99 lei / articol (în pregătire, listă de așteptare).",
+          "Studiu și monitorizare de industrie — baseline, 6 măsurători lunare, rapoarte lunare și studiu final — 5.089 lei / 6 luni (în pregătire, listă de așteptare).",
+          "Ghidare pentru înființarea formei juridice — orientare PFA / SRL, coduri CAEN Rev. 3 candidate, checklisturi și Founder Pack; nu înlocuiește consultanța juridică sau fiscală — 499 lei / plată unică.",
         ],
       },
       {
@@ -353,7 +358,61 @@ export const projects: Project[] = [
       {
         eyebrow: "Status",
         content:
-          "Ichnometria este activă: site-ul ichnometria.ro este online, cu metoda, serviciile și prețurile publicate, iar serviciile se adresează afacerilor din toată România, pornind din Sibiu.\n\nFormularul de contact și calendarul pentru programarea discuțiilor funcționează. Au mai rămas de finalizat plățile și comenzile online; până atunci, colaborările sunt deschise prin metode mai puțin digitale: comanda și plata se stabilesc direct, după discuția inițială. Auditul tehnic, articolul individual și studiul de industrie sunt marcate „în pregătire”. Registrul public Ichnometria Fieldwork nu conține încă proiecte aprobate pentru publicare.",
+          "Ichnometria este activă: site-ul ichnometria.ro este online, cu metoda, serviciile și prețurile publicate, iar serviciile se adresează afacerilor din toată România, pornind din Sibiu. Societatea este SC ICHNOMETRIA SRL, din Sibiu.\n\nFormularul de contact și programarea unei discuții de 30 de minute direct în calendar funcționează; răspunsul în scris vine în 24–48 de ore, în zile lucrătoare. O solicitare nu este o comandă și nu implică o plată: detaliile se confirmă, apoi urmează o ofertă scrisă. Auditul tehnic individual va rula automat după plată; până atunci are listă de așteptare. Articolul individual și studiul de industrie sunt în pregătire, tot cu listă de așteptare. Registrul public Ichnometria Fieldwork nu conține încă proiecte aprobate pentru publicare.",
+      },
+      {
+        eyebrow: "Pe ichnometria.ro",
+        content:
+          "Metoda, serviciile și contextul Ichnometria sunt descrise integral pe ichnometria.ro.",
+        links: [
+          { label: "Metoda Ichnometria", url: "https://ichnometria.ro/metoda" },
+          {
+            label: "Stiva Ichnometria",
+            url: "https://ichnometria.ro/metoda/stiva",
+          },
+          {
+            label: "Intervene: de la diagnostic la acțiune",
+            url: "https://ichnometria.ro/metoda/intervene",
+          },
+          {
+            label: "Documentația: documentele AVL și unde se aplică",
+            url: "https://ichnometria.ro/metoda/documentatie",
+          },
+          {
+            label: "De ce Ichnometria?",
+            url: "https://ichnometria.ro/de-ce-ichnometria",
+          },
+          {
+            label: "Servicii și prețuri",
+            url: "https://ichnometria.ro/servicii",
+          },
+          {
+            label: "Garanția Ichnometria",
+            url: "https://ichnometria.ro/garantie",
+          },
+          {
+            label: "Calibrează-ți afacerea: autoevaluare gratuită, fără cont",
+            url: "https://ichnometria.ro/simulator",
+          },
+          {
+            label: "Ichnometria Fieldwork",
+            url: "https://ichnometria.ro/proiecte",
+          },
+          {
+            label: "Povestea Ichnometria",
+            url: "https://ichnometria.ro/poveste",
+          },
+          { label: "Manifestul", url: "https://ichnometria.ro/manifest" },
+          { label: "Misiunea", url: "https://ichnometria.ro/misiune" },
+          {
+            label: "Profilul lui Alex Matescu pe ichnometria.ro",
+            url: "https://ichnometria.ro/echipa/alex-matescu",
+          },
+          {
+            label: "Contact și programarea unei discuții",
+            url: "https://ichnometria.ro/contact",
+          },
+        ],
       },
     ],
     faq: [
@@ -376,7 +435,7 @@ export const projects: Project[] = [
       {
         question: "Cum iau legătura cu Ichnometria?",
         answer:
-          "Prin pagina ichnometria.ro/contact: formularul de contact și calendarul pentru programarea unei discuții funcționează. Plățile și comenzile online nu sunt încă deschise, așa că, după discuție, comanda și plata se stabilesc direct.",
+          "Prin pagina ichnometria.ro/contact: formularul de contact funcționează, iar o discuție de 30 de minute se programează direct în calendar. O solicitare nu este o comandă și nu implică o plată: detaliile se confirmă, apoi urmează o ofertă scrisă.",
       },
     ],
     related: [],
