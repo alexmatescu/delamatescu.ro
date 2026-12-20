@@ -22,6 +22,7 @@ import { Route as SiteAdminMesajeRouteImport } from './routes/_site/admin/mesaje
 import { Route as SiteBlogIndexRouteImport } from './routes/_site/blog/index'
 import { Route as SiteBlogSlugRouteImport } from './routes/_site/blog/$slug'
 import { Route as SiteCarteIndexRouteImport } from './routes/_site/carte/index'
+import { Route as SiteDespreCumFolosescAiRouteImport } from './routes/_site/despre_.cum-folosesc-ai'
 import { Route as SiteLabIndexRouteImport } from './routes/_site/lab/index'
 import { Route as SiteLabSlugRouteImport } from './routes/_site/lab/$slug'
 import { Route as SiteProiecteIndexRouteImport } from './routes/_site/proiecte/index'
@@ -97,6 +98,11 @@ const SiteBlogSlugRoute = SiteBlogSlugRouteImport.update({
 const SiteCarteIndexRoute = SiteCarteIndexRouteImport.update({
   id: '/carte/',
   path: '/carte/',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteDespreCumFolosescAiRoute = SiteDespreCumFolosescAiRouteImport.update({
+  id: '/despre_/cum-folosesc-ai',
+  path: '/despre/cum-folosesc-ai',
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteLabIndexRoute = SiteLabIndexRouteImport.update({
@@ -178,6 +184,7 @@ export interface FileRoutesByFullPath {
   '/admin/crandit': typeof SiteAdminCranditRoute
   '/admin/mesaje': typeof SiteAdminMesajeRoute
   '/blog/$slug': typeof SiteBlogSlugRoute
+  '/despre/cum-folosesc-ai': typeof SiteDespreCumFolosescAiRoute
   '/lab/$slug': typeof SiteLabSlugRoute
   '/proiecte/$slug': typeof SiteProiecteSlugRoute
   '/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
@@ -204,6 +211,7 @@ export interface FileRoutesByTo {
   '/admin/crandit': typeof SiteAdminCranditRoute
   '/admin/mesaje': typeof SiteAdminMesajeRoute
   '/blog/$slug': typeof SiteBlogSlugRoute
+  '/despre/cum-folosesc-ai': typeof SiteDespreCumFolosescAiRoute
   '/lab/$slug': typeof SiteLabSlugRoute
   '/proiecte/$slug': typeof SiteProiecteSlugRoute
   '/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
@@ -232,6 +240,7 @@ export interface FileRoutesById {
   '/_site/admin/crandit': typeof SiteAdminCranditRoute
   '/_site/admin/mesaje': typeof SiteAdminMesajeRoute
   '/_site/blog/$slug': typeof SiteBlogSlugRoute
+  '/_site/despre_/cum-folosesc-ai': typeof SiteDespreCumFolosescAiRoute
   '/_site/lab/$slug': typeof SiteLabSlugRoute
   '/_site/proiecte/$slug': typeof SiteProiecteSlugRoute
   '/_site/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
@@ -260,6 +269,7 @@ export interface FileRouteTypes {
     | '/admin/crandit'
     | '/admin/mesaje'
     | '/blog/$slug'
+    | '/despre/cum-folosesc-ai'
     | '/lab/$slug'
     | '/proiecte/$slug'
     | '/proiecte/geo-ai-visibility'
@@ -286,6 +296,7 @@ export interface FileRouteTypes {
     | '/admin/crandit'
     | '/admin/mesaje'
     | '/blog/$slug'
+    | '/despre/cum-folosesc-ai'
     | '/lab/$slug'
     | '/proiecte/$slug'
     | '/proiecte/geo-ai-visibility'
@@ -313,6 +324,7 @@ export interface FileRouteTypes {
     | '/_site/admin/crandit'
     | '/_site/admin/mesaje'
     | '/_site/blog/$slug'
+    | '/_site/despre_/cum-folosesc-ai'
     | '/_site/lab/$slug'
     | '/_site/proiecte/$slug'
     | '/_site/proiecte/geo-ai-visibility'
@@ -426,6 +438,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteCarteIndexRouteImport
       parentRoute: typeof SiteRoute
     }
+    '/_site/despre_/cum-folosesc-ai': {
+      id: '/_site/despre_/cum-folosesc-ai'
+      path: '/despre/cum-folosesc-ai'
+      fullPath: '/despre/cum-folosesc-ai'
+      preLoaderRoute: typeof SiteDespreCumFolosescAiRouteImport
+      parentRoute: typeof SiteRoute
+    }
     '/_site/lab/': {
       id: '/_site/lab/'
       path: '/lab'
@@ -524,6 +543,7 @@ interface SiteRouteChildren {
   SiteAdminCranditRoute: typeof SiteAdminCranditRoute
   SiteAdminMesajeRoute: typeof SiteAdminMesajeRoute
   SiteBlogSlugRoute: typeof SiteBlogSlugRoute
+  SiteDespreCumFolosescAiRoute: typeof SiteDespreCumFolosescAiRoute
   SiteLabSlugRoute: typeof SiteLabSlugRoute
   SiteProiecteSlugRoute: typeof SiteProiecteSlugRoute
   SiteProiecteGeoAiVisibilityRoute: typeof SiteProiecteGeoAiVisibilityRoute
@@ -551,6 +571,7 @@ const SiteRouteChildren: SiteRouteChildren = {
   SiteAdminCranditRoute: SiteAdminCranditRoute,
   SiteAdminMesajeRoute: SiteAdminMesajeRoute,
   SiteBlogSlugRoute: SiteBlogSlugRoute,
+  SiteDespreCumFolosescAiRoute: SiteDespreCumFolosescAiRoute,
   SiteLabSlugRoute: SiteLabSlugRoute,
   SiteProiecteSlugRoute: SiteProiecteSlugRoute,
   SiteProiecteGeoAiVisibilityRoute: SiteProiecteGeoAiVisibilityRoute,

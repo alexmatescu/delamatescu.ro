@@ -16,6 +16,8 @@ import { indicatoareCareNuIndicaPost } from "@/data/blog-content/indicatoare-car
 import { intreBancnotaDe10LeiPost } from "@/data/blog-content/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale";
 import { ceAVrutAutorulSaSpunaPost } from "@/data/blog-content/ce-a-vrut-autorul-sa-spuna";
 import { vremOAltaLumePost } from "@/data/blog-content/vrem-o-alta-lume-ce-parte-din-ea-suntem-dispusi-sa-construim";
+import { parteaMeaDeDrumPost } from "@/data/blog-content/partea-mea-de-drum";
+import { inteligentaArtificialaFricaUmanaPost } from "@/data/blog-content/inteligenta-artificiala-frica-umana-si-iluzia-controlului";
 
 /**
  * Structura articolelor de blog — câmpurile de mai jos sunt grupate și ordonate
@@ -117,6 +119,13 @@ export type Post = {
     url: string;
   };
   featured?: boolean;
+  /**
+   * Mențiunea despre AI de la finalul articolului (@/components/AiDisclosure).
+   * Implicit: automată pentru articolele din AI_ASSISTED_SINCE încolo, cu
+   * „ilustrații generate cu AI” dacă articolul are imagini. `false` o ascunde;
+   * `{ images: false }` păstrează doar mențiunea despre text.
+   */
+  aiDisclosure?: false | { images?: boolean };
 
   // --- Conținut ---
   /** Original Blogger HTML (sanitized). When present, rendered as HTML. */
@@ -172,6 +181,8 @@ const newPosts: Post[] = (
     intreBancnotaDe10LeiPost,
     ceAVrutAutorulSaSpunaPost,
     vremOAltaLumePost,
+    parteaMeaDeDrumPost,
+    inteligentaArtificialaFricaUmanaPost,
   ] satisfies NewPost[]
 ).map(withReadingTime);
 

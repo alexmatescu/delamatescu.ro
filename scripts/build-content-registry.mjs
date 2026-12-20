@@ -812,6 +812,8 @@ const anomaliiGlobale = [];
       .replace(/\.tsx$/, "")
       .split(path.sep)
       .flatMap((seg) => seg.split("."))
+      // TanStack: `despre_` = rută ne-imbricată, servită tot la /despre/...
+      .map((seg) => seg.replace(/_$/, ""))
       .filter((seg) => seg !== "index")
       .join("/");
     cunoscute.add("/" + r);

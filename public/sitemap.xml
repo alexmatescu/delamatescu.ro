@@ -11,6 +11,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://delamatescu.ro/despre/cum-folosesc-ai</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://delamatescu.ro/calatoria</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -426,6 +431,18 @@
     <loc>https://delamatescu.ro/proiecte/blogging</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://delamatescu.ro/blog/inteligenta-artificiala-frica-umana-si-iluzia-controlului</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://delamatescu.ro/blog/partea-mea-de-drum</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://delamatescu.ro/blog/vrem-o-alta-lume-ce-parte-din-ea-suntem-dispusi-sa-construim</loc>

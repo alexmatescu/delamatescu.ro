@@ -627,6 +627,14 @@ Orice articol publicat sau actualizat prin acest skill are la început un cuprin
 
 ---
 
+## Faza 6.1 — Mențiunea despre AI
+
+Din 20 decembrie 2026 (decizia lui Alex), fiecare articol afișează la final mențiunea despre AI, cu link la `/despre/cum-folosesc-ai` (politica publică de transparență). Mențiunea e **automată**: o randează `src/components/AiDisclosure.tsx`. Nu se scrie de mână în `html` și nu se adaugă text echivalent în articol.
+
+- Lab (`LabDetail` din `src/pages/Lab.tsx`): apare pe orice pagină de articol (`isArticle`) cu conținut: „Text redactat cu asistență AI.”, plus, dacă pagina are `<img>`: „Ilustrațiile sunt generate cu AI. Capturile de ecran și datele provin din sesiuni și măsurători reale.”
+- Nu se adaugă în articol altă declarație despre AI care s-o dubleze. Metodologia unei măsurători (inclusiv prelucrarea automată a dovezilor) rămâne descrisă în secțiunea de metodologie, ca până acum.
+- Verificare locală: mențiunea apare sub conținut. Raportul final o confirmă.
+
 ## Faza 7 — Surse și metodologie
 
 Păstrează secțiunea finală de surse. Pentru articole cu research important, un tabel `Sursă | Tip | Ce validează | Limită` ajută cititorul — nu e obligatoriu pentru orice articol. Pentru informație volatilă, adaugă o „Notă de volatilitate” care spune explicit că produsul/crawlerul/politica/documentația se pot schimba, cu data reală a verificării.

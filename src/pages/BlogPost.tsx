@@ -5,6 +5,7 @@ import { posts } from "@/data/posts";
 import NewsletterForm from "@/components/NewsletterForm";
 import Seo from "@/components/Seo";
 import { blogSeoTitle } from "@/lib/blog-seo";
+import AiDisclosure, { isAiAssistedDate } from "@/components/AiDisclosure";
 import ContentLightbox, { Lightbox } from "@/components/ContentLightbox";
 import ArticleTocSidebar, {
   parseArticleToc,
@@ -157,6 +158,14 @@ const BlogPost = () => {
                 <p key={i}>{para}</p>
               ))}
             </div>
+          )}
+          {post.aiDisclosure !== false && isAiAssistedDate(post.date) && (
+            <AiDisclosure
+              images={
+                post.aiDisclosure?.images ??
+                Boolean(post.heroImage || post.html?.includes("<img"))
+              }
+            />
           )}
         </div>
 

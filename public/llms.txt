@@ -21,8 +21,9 @@ Acest fișier este întreținut de Alex Matescu și oferă un punct de referinț
 ## Pagini personale și proiecte
 
 - [Despre](https://delamatescu.ro/despre): biografie, parcurs profesional în inginerie, antreprenoriat și scris
+- [Cum folosesc inteligența artificială](https://delamatescu.ro/despre/cum-folosesc-ai): ce face AI-ul și ce face autorul la textele și ilustrațiile de pe site; răspunderea editorială
 - [Călătoria](https://delamatescu.ro/calatoria): parcursul de la Strâmba Jiu și Gorj la Craiova, Timișoara, București și Sibiu
-- [Blog](https://delamatescu.ro/blog): peste 140 de eseuri, activ din 2014 — Reflecții, Leadership, Experiențe, Jurnal de bord, Habits, Dragoste, Dreaming moments, Sfaturi utile, Tehnologie și societate
+- [Blog](https://delamatescu.ro/blog): peste 140 de eseuri, activ din 2014 — Reflecții, Leadership, Experiențe, Jurnal de bord, Habits, Dragoste, Dreaming moments, Sfaturi utile, Tehnologie și societate, Filosofie și dezvoltare personală
 - [CRANDIT — Mitul succesului peste noapte](https://delamatescu.ro/carte): carte despre succes durabil, construită din experiențe trăite, disciplină și costuri asumate (manuscris finalizat și corectat. Ediție de prepublicare (ARC) în 50 de exemplare, în pregătire la tipografie din decembrie 2026, pentru recomandări înainte de publicarea oficială)
 - [Proiecte](https://delamatescu.ro/proiecte): toate proiectele antreprenoriale, trecute și curente
 - [Ichnometria](https://delamatescu.ro/proiecte/ichnometria): servicii GEO, AEO și AI Visibility pentru afaceri, din Sibiu, la nivel național; site activ la [ichnometria.ro](https://ichnometria.ro/), cu servicii și prețuri publicate în lei, formular de contact și programare în calendar active; solicitarea nu este o comandă și e urmată de o ofertă scrisă

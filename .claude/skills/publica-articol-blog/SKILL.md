@@ -1534,6 +1534,17 @@ Blogul apare în `llms.txt` ca o singură linie, „Blog”, în secțiunea `## 
 
 ---
 
+# 27.1 MENȚIUNEA DESPRE AI
+
+Din 20 decembrie 2026 (decizia lui Alex), fiecare articol afișează la final mențiunea despre AI, cu link la `/despre/cum-folosesc-ai` (politica publică de transparență). Mențiunea e **automată**: o randează `src/components/AiDisclosure.tsx`. Nu se scrie de mână în `html` și nu se adaugă text echivalent în articol.
+
+- Blog (`BlogPost.tsx`): apare pentru orice articol cu `date` ≥ `AI_ASSISTED_SINCE` (2025-07-01): „Text redactat cu asistență AI.”, plus „Ilustrațiile sunt generate cu AI.” dacă articolul are `heroImage` sau `<img>` în `html`.
+- Excepții, numai la cererea explicită a lui Alex: `aiDisclosure: { images: false }` (de exemplu fotografii reale) sau `aiDisclosure: false` (fără mențiune).
+- Verificare locală: textul mențiunii apare la finalul paginii. Raportul final (§53) spune ce variantă a mențiunii apare.
+- Dacă se schimbă instrumentele sau felul în care e folosit AI-ul, se actualizează pagina `src/pages/CumFolosescAi.tsx`, nu mențiunea din articole.
+
+---
+
 # 28. INDEXNOW ȘI ALTE MECANISME
 
 Nu implementa:

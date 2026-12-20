@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, Navigate } from "@/lib/router-compat";
 import { ArrowLeft } from "lucide-react";
 import Seo from "@/components/Seo";
+import AiDisclosure from "@/components/AiDisclosure";
 import ContentLightbox from "@/components/ContentLightbox";
 import { readingTimeFromHtml } from "@/lib/reading-time";
 import ArticleTocSidebar, {
@@ -608,6 +609,13 @@ export const LabDetail = ({ pathname }: { pathname: string }) => {
             ) : (
               <>
                 {contentBlock}
+                {isArticle && content && (
+                  <AiDisclosure
+                    key="ai-disclosure"
+                    images={content.includes("<img")}
+                    captures={content.includes("<img")}
+                  />
+                )}
                 {childrenBlock}
               </>
             );
