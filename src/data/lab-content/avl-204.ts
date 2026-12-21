@@ -1,6 +1,11 @@
+import { avlMeta } from "@/data/avl-documents";
+
+/** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
+const doc = avlMeta("AVL-204");
+
 export const avl204GrilaInterpretareVerificareTehnicaHtml = `
       <div class="avl-doc-card">
-        <p class="avl-doc-overline">Document sursă · Draft pentru revizuire</p>
+        <p class="avl-doc-overline">Document sursă · ${doc.status}</p>
         <p class="avl-doc-title">AVL-204 — Grila de interpretare a verificării tehnice</p>
         <p class="avl-doc-lead">Technical Diagnostic Interpretation Grid</p>
 
@@ -8,14 +13,14 @@ export const avl204GrilaInterpretareVerificareTehnicaHtml = `
         <tbody>
         <tr><th scope="row">Document ID</th><td>AVL-204</td></tr>
         <tr><th scope="row">Nivel</th><td>C — Methodology</td></tr>
-        <tr><th scope="row">Versiune</th><td>0.3.3</td></tr>
-        <tr><th scope="row">Statut</th><td>Draft pentru revizuire</td></tr>
+        <tr><th scope="row">Versiune</th><td>${doc.version}</td></tr>
+        <tr><th scope="row">Statut</th><td>${doc.status}</td></tr>
         <tr><th scope="row">Autor</th><td><a href="/despre">Alex Matescu</a></td></tr>
         <tr><th scope="row">Organizație</th><td><a href="/lab">AI Visibility Lab</a></td></tr>
-        <tr><th scope="row">Data creării</th><td>22 octombrie 2026</td></tr>
-        <tr><th scope="row">Data publicării</th><td>26 octombrie 2026</td></tr>
-        <tr><th scope="row">Ultima actualizare</th><td>25 noiembrie 2026</td></tr>
-        <tr><th scope="row">Ultima verificare</th><td>26 octombrie 2026</td></tr>
+        <tr><th scope="row">Data creării</th><td>${doc.dataCrearii}</td></tr>
+        <tr><th scope="row">Data publicării</th><td>${doc.dataPublicarii}</td></tr>
+        <tr><th scope="row">Ultima actualizare</th><td>${doc.ultimaActualizare}</td></tr>
+        <tr><th scope="row">Ultima verificare</th><td>${doc.ultimaVerificare}</td></tr>
         <tr><th scope="row">Limbă</th><td>română</td></tr>
         <tr><th scope="row">URL canonic</th><td><a href="https://delamatescu.ro/lab/metodologie/grila-interpretare-verificare-tehnica">https://delamatescu.ro/lab/metodologie/grila-interpretare-verificare-tehnica</a></td></tr>
         <tr><th scope="row">Dependențe normative</th><td><a href="/lab/introducere">AVL-001 — AI Visibility Lab Foundation</a>, <a href="/lab/metodologie">AVL-202 — Cadrul metodologic AI Visibility Lab</a>, <a href="/lab/metodologie/standard-dovezi-masurare-trasabilitate">AVL-200 — Standardul de dovezi, măsurare și trasabilitate</a>, <a href="/lab/metodologie/protocol-verificare-tehnica">AVL-203 — Protocolul minim de verificare tehnică a unui site pentru AI Visibility</a>, <a href="/lab/metodologie/tabula-rasa-f0">AVL-201 — Tabula Rasa F0</a> (fișa entității, §7)</td></tr>
@@ -31,7 +36,7 @@ export const avl204GrilaInterpretareVerificareTehnicaHtml = `
 
       <p>AVL-204 este un document de nivel C — Methodology în corpusul AI Visibility Lab Documentation. Definește regulile prin care observațiile produse de <a href="/lab/metodologie/protocol-verificare-tehnica">AVL-203</a> devin diagnostic și recomandări (AVL-203 §12).</p>
 
-      <p>Versiunea curentă, <strong>0.3.3</strong>, este un <strong>draft pentru revizuire</strong> și nu este activă. Regulile de diagnostic din §6 și criteriile de prioritizare din §7 sunt propuneri de lucru, revizuite după prima implementare candidată, o rulare de test și prima rulare T0; deciziile rămase deschise înainte de activare sunt enumerate în §15.</p>
+      <p>Versiunea curentă, <strong>${doc.version}</strong>, este un <strong>draft pentru revizuire</strong> și nu este activă. Regulile de diagnostic din §6 și criteriile de prioritizare din §7 sunt propuneri de lucru, revizuite după prima implementare candidată, o rulare de test și prima rulare T0; deciziile rămase deschise înainte de activare sunt enumerate în §15.</p>
 
       <blockquote>
         <p><strong>Exemplu aplicat.</strong> Diagnosticul primei rulări <code>T0</code>, pe delamatescu.ro, cu fiecare zonă și raportul pentru client, e documentat în studiul de caz <a href="/lab/studii-de-caz/verificare-tehnica-delamatescu-ro">CS-002</a>.</p>

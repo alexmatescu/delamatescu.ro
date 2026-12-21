@@ -44,7 +44,7 @@ AVL-200 pornește de la o regulă simplă:
 
 AVL-200 este un document normativ de nivel C — Methodology în corpusul AI Visibility Lab Documentation.
 
-Versiunea curentă, **2.0.0**, este activă. AVL-200 este standardul activ al laboratorului pentru evidence, măsurare și trasabilitate, aplicabil transversal conform domeniului de aplicare din §2.
+Versiunea curentă este activă. AVL-200 este standardul activ al laboratorului pentru evidence, măsurare și trasabilitate, aplicabil transversal conform domeniului de aplicare din §2.
 
 Un set limitat de decizii pur operaționale (politica finală asupra unor artefacte ale Evidence Package, validarea end-to-end a implementării de referință pe un pachet real, auditul complet al schemei Evidence Index față de cerințele `AVL200-REQ`) rămân deschise și sunt documentate explicit, ca excepții acceptate, în §38. Ele nu afectează aplicabilitatea normativă a cerințelor din acest document.
 

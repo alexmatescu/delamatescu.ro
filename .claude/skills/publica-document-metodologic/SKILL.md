@@ -302,6 +302,15 @@ Păstrează structura observată în corpusul existent (AVL-200/AVL-202), fără
 
 Manual, nu convertor generic — stil identic cu `avl-001.ts`/`avl-201.ts`: bloc `<div class="avl-doc-card">` cu overline/title/lead + `<table class="avl-meta-table">` pentru identitatea documentului, apoi corpul cu `<h2>`/`<h3>`, `<blockquote>` pentru cerințele `{PREFIX}-REQ-NNN` și pentru citate structurale, `<table>` cu headers explicite pentru taxonomii/comparații, linkuri externe cu `target="_blank" rel="noopener noreferrer"`, linkuri interne către alte documente AVL prin ruta lor publică reală (nu presupusă).
 
+**Versiunea, statutul și datele (STANDARD.md §5, regula R-01; decizia D-08).** Sursa unică e frontmatter-ul `.md`-ului: `version`, `status`, `date_created`, `date_published`, `date_modified`, `last_reviewed`. Nu le scrie de mână nicăieri altundeva:
+
+- în `.md`, tabelul de control **nu** are rândurile „Versiune” și „Statut”; textul nu numește versiunea curentă („Versiunea curentă este un draft…”, nu „Versiunea curentă, 0.3.0, …”);
+- în `avl-{NNN}.ts`, la început: `import { avlMeta } from "@/data/avl-documents";` și `const doc = avlMeta("AVL-NNN");`; overline-ul (`Document sursă · ${doc.status}`), rândurile „Versiune”, „Statut”, „Data creării”, „Data publicării”, „Ultima actualizare”, „Ultima verificare” și orice „versiunea X” a documentului însuși folosesc `${doc.…}`;
+- versiunea și statutul curente ale **altui** document AVL: `${statutVersiune("AVL-NNN")}` (același modul); descrierea din `labNav` începe cu `${statutSiVersiune("AVL-NNN")}`;
+- o versiune **folosită** (dependență fixată, prag istoric, istoricul versiunilor, decizie datată) rămâne scrisă și se declară în `scripts/version-literals.allow.json`, cu `kind: "R-02"` și motivul.
+
+O actualizare de versiune înseamnă: frontmatter-ul, rândul din istoricul versiunilor și, dacă e cazul, excepțiile R-02 care se referă la versiunea veche. Paginile și manifestul se actualizează singure. Dacă se schimbă versiunea AVL-203 sau AVL-204, instrumentul `verificare-tehnica-avl203` refuză măsurătorile noi până e adus la zi (R-03): semnalează asta în raport.
+
 **Cuprinsul** — obligatoriu, după blocul `avl-doc-card` și tabelul `avl-meta-table`, înaintea primei secțiuni. Regulile pentru intrări, `id`-uri și markup sunt cele din `publica-articol-lab` §6.5 (clasa `article-toc`, titlul „Cuprins” ca paragraf, `<h2>` + `<h3>` imbricate, textul exact al heading-ului, inclusiv numerotarea secțiunii dacă heading-ul o are). Specific documentelor normative: `id`-urile secțiunilor sunt **permanente** între versiuni, la fel ca identificatorii `{PREFIX}-REQ-NNN`, pentru că alte documente și articole trimit la ele (ex. „AVL-201 §13”). O secțiune redenumită își păstrează `id`-ul; o secțiune nouă primește unul nou; o secțiune retrasă își lasă `id`-ul nefolosit, nu îl cedează alteia.
 
 ---
@@ -315,6 +324,7 @@ Actualizează exact (confirmă fiecare cale la Faza 0, nu presupune):
 3. **`src/data/lab.ts`** — nod copil nou în `children` al nodului `/lab/metodologie` din `labNav`: `{ to, label, lead }` — **obligatoriu tehnic** pentru routing (`findLabPage`/`findLabParent`), identic cu regula de la `publica-studiu-de-caz` §9 pas 4.
 4. **`public/sitemap.xml`** — nu se editează de mână: rulează `node scripts/sync-sitemap.mjs` după pașii 1–3. Scriptul adaugă `<url>`-ul cu formatul real al intrărilor `/lab/metodologie*` (la 22 noiembrie 2026: fără `<lastmod>`; scriptul nu îl adaugă unde suprafața nu-l folosește). Regula completă în `publica-articol-lab` §8.2. La verificarea finală, `node scripts/sync-sitemap.mjs --check` trebuie să dea exit 0.
 5. **AVL-202** (dacă aplicabil, §5) — pas separat, semnalat explicit în raport, niciodată implicit.
+7. **Manifestul AVL** — rulează `node scripts/build-avl-manifest.mjs` după orice schimbare de frontmatter. Scrie `src/data/avl-documents.json` și `public/lab/metodologie/documente.json` (manifestul public citit de Ichnometria și de instrumentul AVL-203). Nu le edita de mână; build-ul le regenerează oricum.
 6. **Nu adăuga documentul în `labArticleMeta` sau `labCaseStudyMeta`** (`src/data/lab-seo.ts`) — un document Nivel C nu e articol nici studiu de caz; arhitectura lui de JSON-LD e diferită (`@graph` generic cu `CreativeWork` via `buildLabPageHead`, confirmat la Faza 0) — dacă la momentul execuției arhitectura reală diverge de asta, urmeaz-o pe cea reală, nu presupunerea din acest document.
 
 ---
@@ -329,7 +339,10 @@ Actualizează exact (confirmă fiecare cale la Faza 0, nu presupune):
 npx tsc --noEmit
 npm run lint
 npm run build
+node scripts/check-version-literals.mjs
 ```
+
+`check-version-literals` trebuie să dea exit 0: manifestele sunt la zi și nicio versiune, niciun statut curent nu e scris de mână (Faza 7). Un avertisment „excepție nefolosită” înseamnă de obicei o excepție R-02 rămasă după o schimbare de versiune: verifică-l și, dacă linia nu mai există, scoate excepția.
 
 (verifică `package.json` înainte să presupui comenzile). Dacă mediul permite, pornește dev server și confirmă pe ruta reală: title, description, canonical, H1, tabelul de identitate, cerințele randate corect, linkurile interne către alte documente AVL funcționale, și că `/lab/metodologie` listează documentul (dacă indexul e vizibil acolo la data execuției).
 
@@ -383,6 +396,7 @@ Identic cu `publica-articol-lab` Faza 11/11.1, plus specific documentelor normat
 - [ ] Nod copil adăugat în `labNav` sub `/lab/metodologie` (obligatoriu tehnic pentru routing).
 - [ ] `sitemap.xml` sincronizat prin `node scripts/sync-sitemap.mjs` (formatul real, fără `<lastmod>` adăugat unde suprafața nu-l folosește); `--check` dă exit 0.
 - [ ] Typecheck, lint, build trec; runtime verificat dacă mediul permite.
+- [ ] Versiunea, statutul și datele există numai în frontmatter (Faza 7); `node scripts/build-avl-manifest.mjs` a rulat; `node scripts/check-version-literals.mjs` dă exit 0.
 - [ ] `public/llms.txt` actualizat la final (Pasul final 2): linia documentului adăugată sau corectată (prefixul „draft pentru revizuire — ” corect față de statut), fără alte linii atinse; `node scripts/check-llms.mjs --require {canonical}` a dat exit 0.
 - [ ] Draftul de lucru e închis (Pasul final 3): nicio copie a documentului în `docs/drafts/`, în afară de `outdated/` și de fișierele citate ca surse (excepția 4); textul existent doar în draft a fost semnalat userului.
 - [ ] Niciun `git add`/`commit`/`push`/deploy executat.

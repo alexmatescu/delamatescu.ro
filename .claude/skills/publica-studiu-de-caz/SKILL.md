@@ -490,7 +490,10 @@ npx tsc --noEmit
 npm run lint
 npm run build
 npm run test   # dacă există teste relevante (proiectul are vitest — verifică ce acoperă)
+node scripts/check-version-literals.mjs
 ```
+
+`check-version-literals` trebuie să dea exit 0 (STANDARD.md §5, regula R-01). Când textul numește un document AVL cu versiunea lui, versiunea e fie **folosită** (fapt datat: „la publicarea articolului”, „în vigoare la data măsurării”, dependență fixată), și atunci se declară în `scripts/version-literals.allow.json` cu `kind: "R-02"` și motivul, fie **curentă**, și atunci nu se scrie: se folosește `${statutVersiune("AVL-NNN")}` sau `avlDoc("AVL-NNN").version` din `@/data/avl-documents`, ori se reformulează fără număr. Într-un studiu de caz, versiunile protocoalelor după care s-a măsurat o fază sunt aproape mereu R-02: rămân cele de la data măsurării, chiar dacă documentul a avansat.
 
 (verifică `package.json` înainte să presupui comenzile). **`llms.txt`**: nu se modifică aici; linia studiului se adaugă sau se actualizează la final, după verificarea registrului („Pasul final (2)” de la Pasul 0). **IndexNow**: proiectul nu are integrare — nu construi una pentru un singur studiu. **`robots.txt`**: nu-l modifica pentru publicarea de rutină — doar confirmă că nu blochează accidental noua rută. Dacă mediul permite, pornește dev server și confirmă pe ruta reală: title, description, canonical, H1, byline, tabelul de identificare, figurile (fără 404), JSON-LD (`@graph`), și că `/lab/studii-de-caz` listează noul caz o singură dată.
 
@@ -585,6 +588,7 @@ Pentru **update minor**: rezumat de 2–3 rânduri, fișierele atinse, doar afir
 
 **Tehnic**
 - [ ] Typecheck, lint, build trec; runtime verificat dacă mediul permite.
+- [ ] `node scripts/check-version-literals.mjs` dă exit 0: nicio versiune AVL curentă scrisă de mână; versiunile folosite la măsurare sunt declarate ca R-02.
 - [ ] Studiul apare o singură dată pe `/lab/studii-de-caz`.
 - [ ] `public/llms.txt` actualizat la final (Pasul final 2): linia studiului adăugată sau corectată, fără alte linii atinse; `node scripts/check-llms.mjs --require {canonical}` a dat exit 0.
 - [ ] Draftul de lucru e închis (Pasul final 3): nicio copie a studiului în `docs/drafts/`, în afară de `outdated/`; textul existent doar în draft a fost semnalat userului.

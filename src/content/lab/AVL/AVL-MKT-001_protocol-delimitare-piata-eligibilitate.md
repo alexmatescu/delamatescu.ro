@@ -51,8 +51,6 @@ keywords:
 | Nivel | C — Methodology |
 | Familie | Market Measurement — `AVL-MKT-*` |
 | Rol | protocol normativ de familie |
-| Versiune | 1.0.0 |
-| Statut | Activ |
 | Autor | [Alex Matescu](/despre) |
 | Organizație | [AI Visibility Lab](/lab) |
 | Data publicării | 2 octombrie 2026 |
@@ -65,7 +63,7 @@ keywords:
 
 AVL-MKT-001 este primul document al familiei **Market Measurement** (`AVL-MKT-*`), o familie funcțională în interiorul Nivelului C — Methodology. Arhitectura familiei este descrisă în [AVL-202, secțiunea 14](/lab/metodologie); namespace-ul și identificatorii sunt definiți în [AVL-001](/lab/introducere).
 
-Versiunea curentă, **1.0.0**, este **activă** din 9 noiembrie 2026. Draftul a fost publicat la 2 octombrie 2026 ca pre-înregistrare: criteriile au devenit vizibile și datate înainte ca populația pieței să fie cunoscută. Versiunea 1.0.0 preia rezultatele pilotului intern și închide deciziile deschise (secțiunea „Decizii închise la activarea 1.0.0”). La data acestei versiuni:
+Versiunea curentă este **activă** din 9 noiembrie 2026. Draftul a fost publicat la 2 octombrie 2026 ca pre-înregistrare: criteriile au devenit vizibile și datate înainte ca populația pieței să fie cunoscută. Versiunea 1.0.0 preia rezultatele pilotului intern și închide deciziile deschise (secțiunea „Decizii închise la activarea 1.0.0”). La data acestei versiuni:
 
 - au fost rulate cinci piloturi de Market Discovery (`MKT-RO-AIV-2026Q4-PILOT`, `-PILOT-2`, `-PILOT-3`, `-PILOT-4` și `-PILOT-5`); `-PILOT-4` a fost declarat invalid;
 - pilotul de Market Verification (27 octombrie – 8 noiembrie 2026), acceptat ca pilot intern, a evaluat cei 278 de candidați din reuniunea piloturilor Market Discovery; registrul lui, `MKT-RO-AIV-2026Q4-PILOT-MVR`, are 260 de entități și a fost înghețat la 8 noiembrie 2026; intrările lui `ELIGIBLE` nu constituie Market Reference Set (secțiunea 13.2);

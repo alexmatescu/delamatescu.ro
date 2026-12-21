@@ -19,8 +19,6 @@ source_note: "Sursă .md regenerată la 5 noiembrie 2026 din pagina publicată (
 |---|---|
 | Document ID        | AVL-401                   |
 | Nivel              | E — Articole              |
-| Versiune           | 2.0.1                     |
-| Statut             | În derulare               |
 | Autor              | [Alex Matescu](/despre)   |
 | Organizație        | [AI Visibility Lab](/lab) |
 | Ultima actualizare | 26 august 2026            |

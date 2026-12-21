@@ -1,3 +1,19 @@
+---
+# Sursa unică a metadatelor (STANDARD.md §6). Versiunea și statutul nu se mai scriu în tabelul de control (D-08).
+document_id: "AVL-201"
+title: "Tabula Rasa F0: Baseline Measurement Specification"
+subtitle: "Specificația de măsurare a stării inițiale pentru AI Visibility"
+level: "C — Methodology"
+version: "1.6.0"
+status: "Activ"
+author: "Alex Matescu"
+organization: "AI Visibility Lab"
+language: "ro-RO"
+date_published: "2026-07"
+date_modified: "2026-11-04"
+canonical: "https://delamatescu.ro/lab/metodologie/tabula-rasa-f0"
+---
+
 **AI VISIBILITY LAB**
 
 AVL-201
@@ -11,8 +27,6 @@ Baseline Measurement Specification
 | **Document ID** | AVL-201 |
 |----|----|
 | **Nivel** | C — Methodology |
-| **Versiune** | 1.6.0 |
-| **Statut** | Activ |
 | **Autor** | [Alex Matescu](/despre) |
 | **Organizație** | [AI Visibility Lab](/lab) |
 | **Data publicării** | iulie 2026 |

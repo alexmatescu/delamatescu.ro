@@ -1,6 +1,11 @@
+import { avlMeta } from "@/data/avl-documents";
+
+/** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
+const doc = avlMeta("AVL-203");
+
 export const avl203ProtocolVerificareTehnicaHtml = `
       <div class="avl-doc-card">
-        <p class="avl-doc-overline">Document sursă · Draft pentru revizuire</p>
+        <p class="avl-doc-overline">Document sursă · ${doc.status}</p>
         <p class="avl-doc-title">AVL-203 — Protocolul minim de verificare tehnică a unui site pentru AI Visibility</p>
         <p class="avl-doc-lead">Core Technical Web Measurement Protocol</p>
 
@@ -8,14 +13,14 @@ export const avl203ProtocolVerificareTehnicaHtml = `
         <tbody>
         <tr><th scope="row">Document ID</th><td>AVL-203</td></tr>
         <tr><th scope="row">Nivel</th><td>C — Methodology</td></tr>
-        <tr><th scope="row">Versiune</th><td>0.6.3</td></tr>
-        <tr><th scope="row">Statut</th><td>Draft pentru revizuire</td></tr>
+        <tr><th scope="row">Versiune</th><td>${doc.version}</td></tr>
+        <tr><th scope="row">Statut</th><td>${doc.status}</td></tr>
         <tr><th scope="row">Autor</th><td><a href="/despre">Alex Matescu</a></td></tr>
         <tr><th scope="row">Organizație</th><td><a href="/lab">AI Visibility Lab</a></td></tr>
-        <tr><th scope="row">Data creării</th><td>1 octombrie 2026</td></tr>
-        <tr><th scope="row">Data publicării</th><td>2 octombrie 2026</td></tr>
-        <tr><th scope="row">Ultima actualizare</th><td>25 noiembrie 2026</td></tr>
-        <tr><th scope="row">Ultima verificare</th><td>1 octombrie 2026</td></tr>
+        <tr><th scope="row">Data creării</th><td>${doc.dataCrearii}</td></tr>
+        <tr><th scope="row">Data publicării</th><td>${doc.dataPublicarii}</td></tr>
+        <tr><th scope="row">Ultima actualizare</th><td>${doc.ultimaActualizare}</td></tr>
+        <tr><th scope="row">Ultima verificare</th><td>${doc.ultimaVerificare}</td></tr>
         <tr><th scope="row">Limbă</th><td>română</td></tr>
         <tr><th scope="row">URL canonic</th><td><a href="https://delamatescu.ro/lab/metodologie/protocol-verificare-tehnica">https://delamatescu.ro/lab/metodologie/protocol-verificare-tehnica</a></td></tr>
         <tr><th scope="row">Dependențe normative</th><td><a href="/lab/introducere">AVL-001 — AI Visibility Lab Foundation</a>, <a href="/lab/metodologie">AVL-202 — Cadrul metodologic AI Visibility Lab</a>, <a href="/lab/metodologie/standard-dovezi-masurare-trasabilitate">AVL-200 — Standardul de dovezi, măsurare și trasabilitate</a>, <a href="/lab/metodologie/tabula-rasa-f0">AVL-201 — Tabula Rasa F0</a> (fișa entității, §7)</td></tr>
@@ -32,7 +37,7 @@ export const avl203ProtocolVerificareTehnicaHtml = `
 
       <p>AVL-203 este un document de nivel C — Methodology în corpusul AI Visibility Lab Documentation, propus ca protocol în ramura Core Methodology descrisă de AVL-202.</p>
 
-      <p>Versiunea curentă, <strong>0.6.3</strong>, este un <strong>draft public pentru revizuire</strong> și nu este activă. Documentul este publicat pentru transparență, ca regula să fie vizibilă și datată înainte de activare. Cerințele de conformitate sunt formulate ca cerințe identificate <code>AVL203-REQ-*</code>; implementarea de referință nu este încă validată. Deciziile rămase deschise înainte de activare sunt enumerate în §19.</p>
+      <p>Versiunea curentă, <strong>${doc.version}</strong>, este un <strong>draft public pentru revizuire</strong> și nu este activă. Documentul este publicat pentru transparență, ca regula să fie vizibilă și datată înainte de activare. Cerințele de conformitate sunt formulate ca cerințe identificate <code>AVL203-REQ-*</code>; implementarea de referință nu este încă validată. Deciziile rămase deschise înainte de activare sunt enumerate în §19.</p>
 
       <p>Din versiunea 0.4.0, protocolul acoperă și trecerea de la observații la diagnostic și recomandări (§12), pentru că verificarea tehnică este folosită și în evaluări care livrează un diagnostic, de exemplu auditul AI Visibility. Regulile după care observațiile devin diagnostic sunt publicate separat, în grila AVL-204.</p>
 

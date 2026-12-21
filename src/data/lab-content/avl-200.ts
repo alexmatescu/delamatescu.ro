@@ -1,3 +1,8 @@
+import { avlMeta } from "@/data/avl-documents";
+
+/** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
+const doc = avlMeta("AVL-200");
+
 export const avl200StandardDovaziMasurareTrasabilitateHtml = `
       <div class="avl-doc-card">
         <p class="avl-doc-overline">Document sursă</p>
@@ -8,13 +13,13 @@ export const avl200StandardDovaziMasurareTrasabilitateHtml = `
         <tbody>
         <tr><th scope="row">Document ID</th><td>AVL-200</td></tr>
         <tr><th scope="row">Nivel</th><td>C — Methodology</td></tr>
-        <tr><th scope="row">Versiune</th><td>2.0.0</td></tr>
-        <tr><th scope="row">Statut</th><td>Activ</td></tr>
+        <tr><th scope="row">Versiune</th><td>${doc.version}</td></tr>
+        <tr><th scope="row">Statut</th><td>${doc.status}</td></tr>
         <tr><th scope="row">Autor</th><td><a href="/despre">Alex Matescu</a></td></tr>
         <tr><th scope="row">Organizație</th><td><a href="/lab">AI Visibility Lab</a></td></tr>
-        <tr><th scope="row">Data publicării</th><td>14 septembrie 2026</td></tr>
-        <tr><th scope="row">Ultima actualizare</th><td>16 octombrie 2026</td></tr>
-        <tr><th scope="row">Ultima verificare</th><td>16 octombrie 2026</td></tr>
+        <tr><th scope="row">Data publicării</th><td>${doc.dataPublicarii}</td></tr>
+        <tr><th scope="row">Ultima actualizare</th><td>${doc.ultimaActualizare}</td></tr>
+        <tr><th scope="row">Ultima verificare</th><td>${doc.ultimaVerificare}</td></tr>
         <tr><th scope="row">Limbă</th><td>română</td></tr>
         <tr><th scope="row">URL canonic</th><td><a href="https://delamatescu.ro/lab/metodologie/standard-dovezi-masurare-trasabilitate">https://delamatescu.ro/lab/metodologie/standard-dovezi-masurare-trasabilitate</a></td></tr>
         <tr><th scope="row">Dependențe normative</th><td><a href="/lab/introducere">AVL-001 — AI Visibility Lab Foundation</a>, <a href="/lab/cercetare/cum-se-masoara-ai-visibility">AVL-104 — Cum se măsoară AI Visibility</a></td></tr>
@@ -37,7 +42,7 @@ export const avl200StandardDovaziMasurareTrasabilitateHtml = `
 
       <p>AVL-200 este un document normativ de nivel C — Methodology în corpusul AI Visibility Lab Documentation.</p>
 
-      <p>Versiunea curentă, <strong>2.0.0</strong>, este activă. AVL-200 este standardul activ al laboratorului pentru evidence, măsurare și trasabilitate, aplicabil transversal conform domeniului de aplicare din §2.</p>
+      <p>Versiunea curentă, <strong>${doc.version}</strong>, este activă. AVL-200 este standardul activ al laboratorului pentru evidence, măsurare și trasabilitate, aplicabil transversal conform domeniului de aplicare din §2.</p>
 
       <p>Un set limitat de decizii pur operaționale (politica finală asupra unor artefacte ale Evidence Package, validarea end-to-end a implementării de referință pe un pachet real, auditul complet al schemei Evidence Index față de cerințele <code>AVL200-REQ</code>) rămân deschise și sunt documentate explicit, ca excepții acceptate, în §38. Ele nu afectează aplicabilitatea normativă a cerințelor din acest document.</p>
 

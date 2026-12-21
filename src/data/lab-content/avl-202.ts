@@ -1,3 +1,8 @@
+import { avlMeta, statutVersiune } from "@/data/avl-documents";
+
+/** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
+const doc = avlMeta("AVL-202");
+
 export const avl202CadruMetodologicHtml = `
       <div class="avl-doc-card">
         <p class="avl-doc-overline">Document sursă</p>
@@ -8,19 +13,19 @@ export const avl202CadruMetodologicHtml = `
         <tbody>
         <tr><th scope="row">Document ID</th><td>AVL-202</td></tr>
         <tr><th scope="row">Nivel</th><td>C — Methodology</td></tr>
-        <tr><th scope="row">Versiune</th><td>1.11.1</td></tr>
-        <tr><th scope="row">Statut</th><td>Activ</td></tr>
+        <tr><th scope="row">Versiune</th><td>${doc.version}</td></tr>
+        <tr><th scope="row">Statut</th><td>${doc.status}</td></tr>
         <tr><th scope="row">Autor</th><td><a href="/despre">Alex Matescu</a></td></tr>
         <tr><th scope="row">Organizație</th><td><a href="/lab">AI Visibility Lab</a></td></tr>
-        <tr><th scope="row">Data publicării</th><td>14 septembrie 2026</td></tr>
-        <tr><th scope="row">Ultima actualizare</th><td>25 noiembrie 2026</td></tr>
-        <tr><th scope="row">Ultima verificare</th><td>9 noiembrie 2026</td></tr>
+        <tr><th scope="row">Data publicării</th><td>${doc.dataPublicarii}</td></tr>
+        <tr><th scope="row">Ultima actualizare</th><td>${doc.ultimaActualizare}</td></tr>
+        <tr><th scope="row">Ultima verificare</th><td>${doc.ultimaVerificare}</td></tr>
         <tr><th scope="row">Limbă</th><td>română</td></tr>
         <tr><th scope="row">URL canonic</th><td><a href="https://delamatescu.ro/lab/metodologie">https://delamatescu.ro/lab/metodologie</a></td></tr>
         <tr><th scope="row">Dependență</th><td><a href="/lab/introducere">AVL-001 — AI Visibility Lab Foundation</a></td></tr>
         <tr><th scope="row">Documente informative</th><td><a href="/lab/cercetare/ce-este-geo-aeo">AVL-101 — Ce este GEO/AEO și AI Visibility</a>, <a href="/lab/cercetare/cum-aleg-motoarele-ai">AVL-102 — Cum aleg sistemele AI sursele și citările</a>, <a href="/lab/cercetare/seo-vs-geo">AVL-103 — SEO vs GEO</a>, <a href="/lab/cercetare/cum-se-masoara-ai-visibility">AVL-104 — Cum se măsoară AI Visibility</a>, <a href="/lab/cercetare/glosar-geo-aeo">AVL-105 — Glosar GEO/AEO și AI Visibility</a></td></tr>
         <tr><th scope="row">Documente normative asociate</th><td><a href="/lab/metodologie/standard-dovezi-masurare-trasabilitate">AVL-200 — Standard dovezi, măsurare și trasabilitate</a>; <a href="/lab/metodologie/tabula-rasa-f0">AVL-201 — Tabula Rasa F0</a>; <a href="/lab/metodologie/protocol-verificare-tehnica">AVL-203 — Protocolul minim de verificare tehnică</a> (Draft pentru revizuire); <a href="/lab/metodologie/grila-interpretare-verificare-tehnica">AVL-204 — Grila de interpretare a verificării tehnice</a> (Draft pentru revizuire); <a href="/lab/metodologie/fisa-entitatii">AVL-205 — Fișa entității</a> (Draft pentru revizuire)</td></tr>
-        <tr><th scope="row">Familii metodologice</th><td>Market Measurement — <code>AVL-MKT-*</code>: <a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a> (Activ, v1.0.0); AVL-MKT-002 — Market Query Panel (planificat)</td></tr>
+        <tr><th scope="row">Familii metodologice</th><td>Market Measurement — <code>AVL-MKT-*</code>: <a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a> (${statutVersiune("AVL-MKT-001")}); AVL-MKT-002 — Market Query Panel (planificat)</td></tr>
         </tbody>
         </table>
       </div>
@@ -121,13 +126,13 @@ Cadrul metodologic AI Visibility Lab
    ├── Metodologia de bază (Core Methodology)
    │     ├── AVL-200  Standard dovezi, măsurare și trasabilitate
    │     ├── AVL-201  Tabula Rasa F0 — Baseline
-   │     ├── AVL-203  Protocolul minim de verificare tehnică   (Draft pentru revizuire, v0.6.3)
-   │     ├── AVL-204  Grila de interpretare a verificării tehnice   (Draft pentru revizuire, v0.3.3)
-   │     ├── AVL-205  Fișa entității   (Draft pentru revizuire, v0.3.0)
+   │     ├── AVL-203  Protocolul minim de verificare tehnică   (${statutVersiune("AVL-203")})
+   │     ├── AVL-204  Grila de interpretare a verificării tehnice   (${statutVersiune("AVL-204")})
+   │     ├── AVL-205  Fișa entității   (${statutVersiune("AVL-205")})
    │     └── viitoare documente metodologice / protocoale
    │
    └── Market Measurement — familia AVL-MKT-*
-         ├── AVL-MKT-001  Market Scope &amp; Eligibility Protocol   (Activ, v1.0.0)
+         ├── AVL-MKT-001  Market Scope &amp; Eligibility Protocol   (${statutVersiune("AVL-MKT-001")})
          ├── AVL-MKT-002  Market Query Panel                    (planificat)
          └── viitoare protocoale ale familiei (AVL-MKT-003 …)</code></pre>
 
@@ -608,7 +613,7 @@ Market Scope &amp; Eligibility Protocol
 STRAT DE INSTANȚĂ / DOVADĂ
 Market Reference Set</code></pre>
 
-      <p><strong><a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a></strong> (Activ, v1.0.0) definește regulile după care o piață este delimitată și verificată înainte de orice măsurare. Criteriile, dovezile acceptate, statusurile și procedura completă se află numai în AVL-MKT-001.</p>
+      <p><strong><a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a></strong> (${statutVersiune("AVL-MKT-001")}) definește regulile după care o piață este delimitată și verificată înainte de orice măsurare. Criteriile, dovezile acceptate, statusurile și procedura completă se află numai în AVL-MKT-001.</p>
 
       <p><strong>Market Reference Set</strong> este rezultatul aplicării protocolului asupra unei piețe concrete, la un moment determinat. Market Reference Set nu este document normativ și nu primește identificator <code>AVL-MKT-*</code>. El aparține unei instanțe de măsurare.</p>
 
@@ -904,7 +909,7 @@ Market Query Panel + răspunsurile AI</code></pre>
 
       <h2 id="citare-recomandata">Citare recomandată</h2>
 
-      <p>Matescu, Alex. „Cadrul metodologic AI Visibility Lab”. <em>AI Visibility Lab Documentation</em>, AVL-202, versiunea 1.11.1, 2026. https://delamatescu.ro/lab/metodologie</p>
+      <p>Matescu, Alex. „Cadrul metodologic AI Visibility Lab”. <em>AI Visibility Lab Documentation</em>, AVL-202, versiunea ${doc.version}, 2026. https://delamatescu.ro/lab/metodologie</p>
 
       <h2 id="istoricul-versiunilor">Istoricul versiunilor</h2>
 

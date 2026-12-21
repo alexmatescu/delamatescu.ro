@@ -1,6 +1,11 @@
+import { avlMeta } from "@/data/avl-documents";
+
+/** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
+const doc = avlMeta("AVL-MKT-001");
+
 export const avlMkt001MarketScopeEligibilityHtml = `
       <div class="avl-doc-card">
-        <p class="avl-doc-overline">Document sursă · Activ</p>
+        <p class="avl-doc-overline">Document sursă · ${doc.status}</p>
         <p class="avl-doc-title">AVL-MKT-001 — Market Scope & Eligibility Protocol</p>
         <p class="avl-doc-lead">Protocolul de delimitare a pieței și de eligibilitate a furnizorilor</p>
 
@@ -10,13 +15,13 @@ export const avlMkt001MarketScopeEligibilityHtml = `
         <tr><th scope="row">Nivel</th><td>C — Methodology</td></tr>
         <tr><th scope="row">Familie</th><td>Market Measurement — <code>AVL-MKT-*</code></td></tr>
         <tr><th scope="row">Rol</th><td>protocol normativ de familie</td></tr>
-        <tr><th scope="row">Versiune</th><td>1.0.0</td></tr>
-        <tr><th scope="row">Statut</th><td>Activ</td></tr>
+        <tr><th scope="row">Versiune</th><td>${doc.version}</td></tr>
+        <tr><th scope="row">Statut</th><td>${doc.status}</td></tr>
         <tr><th scope="row">Autor</th><td><a href="/despre">Alex Matescu</a></td></tr>
         <tr><th scope="row">Organizație</th><td><a href="/lab">AI Visibility Lab</a></td></tr>
-        <tr><th scope="row">Data publicării</th><td>2 octombrie 2026</td></tr>
-        <tr><th scope="row">Ultima actualizare</th><td>9 noiembrie 2026</td></tr>
-        <tr><th scope="row">Ultima verificare</th><td>9 noiembrie 2026</td></tr>
+        <tr><th scope="row">Data publicării</th><td>${doc.dataPublicarii}</td></tr>
+        <tr><th scope="row">Ultima actualizare</th><td>${doc.ultimaActualizare}</td></tr>
+        <tr><th scope="row">Ultima verificare</th><td>${doc.ultimaVerificare}</td></tr>
         <tr><th scope="row">Limbă</th><td>română</td></tr>
         <tr><th scope="row">URL canonic</th><td><a href="https://delamatescu.ro/lab/metodologie/protocol-delimitare-piata-eligibilitate">https://delamatescu.ro/lab/metodologie/protocol-delimitare-piata-eligibilitate</a></td></tr>
         <tr><th scope="row">Documente normative superioare</th><td><a href="/lab/introducere">AVL-001 — AI Visibility Lab Foundation</a>, <a href="/lab/metodologie">AVL-202 — Cadrul metodologic AI Visibility Lab</a></td></tr>
@@ -116,7 +121,7 @@ export const avlMkt001MarketScopeEligibilityHtml = `
 
       <p>AVL-MKT-001 este primul document al familiei <strong>Market Measurement</strong> (<code>AVL-MKT-*</code>), o familie funcțională în interiorul Nivelului C — Methodology. Arhitectura familiei este descrisă în <a href="/lab/metodologie">AVL-202, secțiunea 14</a>; namespace-ul și identificatorii sunt definiți în <a href="/lab/introducere">AVL-001</a>.</p>
 
-      <p>Versiunea curentă, <strong>1.0.0</strong>, este <strong>activă</strong> din 9 noiembrie 2026. Draftul a fost publicat la 2 octombrie 2026 ca pre-înregistrare: criteriile au devenit vizibile și datate înainte ca populația pieței să fie cunoscută. Versiunea 1.0.0 preia rezultatele pilotului intern și închide deciziile deschise (secțiunea „Decizii închise la activarea 1.0.0”). La data acestei versiuni:</p>
+      <p>Versiunea curentă, <strong>${doc.version}</strong>, este <strong>activă</strong> din 9 noiembrie 2026. Draftul a fost publicat la 2 octombrie 2026 ca pre-înregistrare: criteriile au devenit vizibile și datate înainte ca populația pieței să fie cunoscută. Versiunea 1.0.0 preia rezultatele pilotului intern și închide deciziile deschise (secțiunea „Decizii închise la activarea 1.0.0”). La data acestei versiuni:</p>
 
       <ul>
         <li>au fost rulate cinci piloturi de Market Discovery (<code>MKT-RO-AIV-2026Q4-PILOT</code>, <code>-PILOT-2</code>, <code>-PILOT-3</code>, <code>-PILOT-4</code> și <code>-PILOT-5</code>); <code>-PILOT-4</code> a fost declarat invalid;</li>

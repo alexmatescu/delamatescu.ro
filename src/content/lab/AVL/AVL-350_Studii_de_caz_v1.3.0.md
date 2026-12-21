@@ -19,8 +19,6 @@ source_note: "Sursă .md regenerată la 5 noiembrie 2026 din pagina publicată (
 |---|---|
 | Document ID        | AVL-350                   |
 | Nivel              | D2 — Case Studies         |
-| Versiune           | 1.3.0                     |
-| Statut             | Activ                     |
 | Autor              | [Alex Matescu](/despre)   |
 | Organizație        | [AI Visibility Lab](/lab) |
 | Ultima actualizare | 4 septembrie 2026         |

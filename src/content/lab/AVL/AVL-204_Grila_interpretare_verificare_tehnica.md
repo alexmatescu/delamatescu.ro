@@ -43,7 +43,7 @@ keywords:
 
 AVL-204 este un document de nivel C — Methodology în corpusul AI Visibility Lab Documentation. Definește regulile prin care observațiile produse de [AVL-203](/lab/metodologie/protocol-verificare-tehnica) devin diagnostic și recomandări (AVL-203 §12).
 
-Versiunea curentă, **0.3.3**, este un **draft pentru revizuire** și nu este activă. Regulile de diagnostic din §6 și criteriile de prioritizare din §7 sunt propuneri de lucru, revizuite după prima implementare candidată, o rulare de test și prima rulare T0; deciziile rămase deschise înainte de activare sunt enumerate în §15.
+Versiunea curentă este un **draft pentru revizuire** și nu este activă. Regulile de diagnostic din §6 și criteriile de prioritizare din §7 sunt propuneri de lucru, revizuite după prima implementare candidată, o rulare de test și prima rulare T0; deciziile rămase deschise înainte de activare sunt enumerate în §15.
 
 > **Exemplu aplicat.** Diagnosticul primei rulări `T0`, pe delamatescu.ro, cu fiecare zonă și raportul pentru client, e documentat în studiul de caz [CS-002](/lab/studii-de-caz/verificare-tehnica-delamatescu-ro).
 
@@ -53,8 +53,6 @@ Identificatorul AVL-204 a fost alocat la 22 octombrie 2026 ca următorul număr 
 | --- | --- |
 | Document ID | AVL-204 |
 | Nivel | C — Methodology |
-| Versiune | 0.3.3 |
-| Statut | Draft pentru revizuire |
 | Autor | Alex Matescu |
 | Organizație | AI Visibility Lab |
 | Data creării | 22 octombrie 2026 |

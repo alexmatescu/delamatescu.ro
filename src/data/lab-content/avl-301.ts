@@ -1,3 +1,8 @@
+import { avlMeta } from "@/data/avl-documents";
+
+/** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
+const doc = avlMeta("AVL-301");
+
 export const avl301ExperimentePubliceHtml = `
       <div class="avl-doc-card">
         <p class="avl-doc-overline">Document sursă</p>
@@ -8,11 +13,11 @@ export const avl301ExperimentePubliceHtml = `
         <tbody>
         <tr><th scope="row">Document ID</th><td>AVL-301</td></tr>
         <tr><th scope="row">Nivel</th><td>D — Experimente publice</td></tr>
-        <tr><th scope="row">Versiune</th><td>1.1.0</td></tr>
-        <tr><th scope="row">Statut</th><td>În pregătire</td></tr>
+        <tr><th scope="row">Versiune</th><td>${doc.version}</td></tr>
+        <tr><th scope="row">Statut</th><td>${doc.status}</td></tr>
         <tr><th scope="row">Autor</th><td><a href="/despre">Alex Matescu</a></td></tr>
         <tr><th scope="row">Organizație</th><td><a href="/lab">AI Visibility Lab</a></td></tr>
-        <tr><th scope="row">Ultima actualizare</th><td>26 august 2026</td></tr>
+        <tr><th scope="row">Ultima actualizare</th><td>${doc.ultimaActualizare}</td></tr>
         </tbody>
         </table>
       </div>

@@ -1,8 +1,8 @@
 ---
 document_id: "PLAN-STD-DOC"
 title: "Plan de implementare — Standard comun pentru documentele Ichnometria și AI Visibility Lab"
-version: "0.4.0"
-status: "Etapa 0 încheiată; Etapa 1 în lucru"
+version: "0.5.0"
+status: "Etapele 0 și 1 încheiate; Etapa 1 așteaptă commitul"
 author: "Alex Matescu"
 prepared_with: "Claude Code (analiză și redactare)"
 language: "ro-RO"
@@ -155,14 +155,14 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 **Obiectiv.** Fiecare document AVL își declară metadatele o singură dată, iar versiunea curentă nu mai e scrisă de mână nicăieri în acest repo.
 **Proiect.** delamatescu.ro.
 
-- [ ] **E1.1** Frontmatter YAML pentru AVL-001, AVL-201, AVL-501 și AVL-101–105, cu valorile din tabelul de control existent. Textul public nu se schimbă, deci versiunile nu cresc.
-- [ ] **E1.2** Manifestul public generat la build din frontmatter (sau din registrul de conținut, C-11).
-- [ ] **E1.3** Cardurile și tabelele de control din `src/data/lab-content/avl-*.ts` citesc din frontmatter. Textul care numește versiunea curentă a documentului se reformulează fără număr; istoricul rămâne (R-02).
-- [ ] **E1.4** Celelalte referințe R-01 din acest repo (Anexa A, după E0.2) citesc din sursă.
-- [ ] **E1.5** Referințele R-02 se marchează explicit.
-- [ ] **E1.6** Scriptul `scripts/check-version-literals.mjs`: eșuează la orice versiune curentă scrisă de mână; trec numai referințele marcate R-02 și declarațiile R-03.
-- [ ] **E1.7** Verificarea R-03 pentru instrumentul AVL-203: versiunile declarate în `__init__.py` se compară cu manifestul.
-- [ ] **E1.8** Scriptul E1.6 intră în skill-urile de publicare (`publica-document-metodologic`, `publica-articol-lab`, `publica-studiu-de-caz`), ca pas obligatoriu.
+- [x] **E1.1** Frontmatter YAML pentru AVL-001, AVL-201, AVL-501 și AVL-101–105, cu valorile din tabelul de control existent. Textul public nu se schimbă, deci versiunile nu cresc.
+- [x] **E1.2** Manifestul public generat la build din frontmatter (sau din registrul de conținut, C-11).
+- [x] **E1.3** Cardurile și tabelele de control din `src/data/lab-content/avl-*.ts` citesc din frontmatter. Textul care numește versiunea curentă a documentului se reformulează fără număr; istoricul rămâne (R-02).
+- [x] **E1.4** Celelalte referințe R-01 din acest repo (Anexa A, după E0.2) citesc din sursă.
+- [x] **E1.5** Referințele R-02 se marchează explicit.
+- [x] **E1.6** Scriptul `scripts/check-version-literals.mjs`: eșuează la orice versiune curentă scrisă de mână; trec numai referințele marcate R-02 și declarațiile R-03.
+- [x] **E1.7** Verificarea R-03 pentru instrumentul AVL-203: versiunile declarate în `__init__.py` se compară cu manifestul.
+- [x] **E1.8** Scriptul E1.6 intră în skill-urile de publicare (`publica-document-metodologic`, `publica-articol-lab`, `publica-studiu-de-caz`), ca pas obligatoriu.
 
 **Verificări.**
 - **V1.1** Paginile `/lab/metodologie/*` afișează aceleași valori înainte și după (comparație pe HTML-ul randat).
@@ -276,7 +276,7 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 |---|---|---|
 | Q-01 | D-01 se aplică numai documentelor sau și site-urilor? | **Închis 2026-12-21 → D-06:** numai documentelor. |
 | Q-02 | Textul ghidului de portal (E3.5). | De scris în pilot, de aprobat de Alex. |
-| Q-03 | Unde se publică manifestul AVL (ruta exactă) și dacă intră în `llms.txt` și în sitemap. | De decis tehnic în E1.2. |
+| Q-03 | Unde se publică manifestul AVL (ruta exactă) și dacă intră în `llms.txt` și în sitemap. | **Închis 2026-12-21 (Claude):** `https://delamatescu.ro/lab/metodologie/documente.json`, generat la build în `public/`. Nu intră în `llms.txt` și nici în sitemap: e un fișier de date pentru instrumente, nu o pagină. |
 | Q-04 | Seria de referință pentru rapoartele din proiectele complete (nu din comenzile de audit). | **Închis 2026-12-21 (Claude, D-05):** proiect complet = `ICH-C-AAAA-NNN · <punct>`; comandă de audit = `Comanda <8 caractere din ID>`. STANDARD.md §4.2. |
 | Q-06 | Tabelul de control din `.md`-urile AVL (C-21): se scot rândurile versiune, statut și date și se generează la randare, sau rămân ca oglindă verificată de script? | **Închis 2026-12-21 → D-08:** rândurile versiune și statut se scot și se generează la afișare. |
 | Q-05 | Documentele LEGAL aflate la avocat (D-02) se regenerează cu noul cadru înainte sau după revizuire? | **Închis 2026-12-21 → D-07:** documentele nu au ajuns la avocat; se regenerează cu noul aspect; avocatul nu influențează designul. |
@@ -301,6 +301,19 @@ Fiecare intrare: data, ID-ul pasului sau al verificării, ce s-a făcut, dovada 
 | 2026-12-21 | V0.3 | Fără contradicții: STANDARD.md §1 respectă regula „Methodology documentation” din `AGENTS.md` Ichnometria; §4–§5 respectă AVL-001 §18 (câmpurile) și §19 (MAJOR.MINOR.PATCH, versiunile înlocuite rămân accesibile). | citirea AVL-001 §18–§19 și `AGENTS.md:35` | Claude |
 | 2026-12-21 | E0.4 | STANDARD.md v0.2.0 aprobat de Alex (D-09); Q-06 închis (D-08). Etapa 0 încheiată. | răspunsul lui Alex | Alex |
 | 2026-12-21 | — | Etapa 0 comisă înainte de înregistrarea aprobării (scriptul de actualizare a eșuat, commitul a rulat separat); aprobarea și D-08 adăugate în commitul următor. | commit `c9b8a8a` | Claude |
+| 2026-12-21 | E1.1 | Frontmatter pentru AVL-001, AVL-201, AVL-501 și pachetul AVL-101–105 (listă `documents:`); rândurile „Versiune” și „Statut” scoase din tabelele de control ale celor 12 fișiere `.md` (D-08). Versiunile nu cresc: paginile publicate rămân identice. | `src/content/lab/AVL/*.md` | Claude |
+| 2026-12-21 | E1.2 | `scripts/lib/avl-documents.mjs` citește frontmatter-ul; `scripts/build-avl-manifest.mjs` scrie `src/data/avl-documents.json` și manifestul public `public/lab/metodologie/documente.json` (17 documente). Pluginul din `vite.config.ts` le regenerează la fiecare build și la fiecare modificare în dev. Q-03 închis. | manifestul servit cu 200 `application/json` în dev și prezent în `.output/public` după build | Claude |
+| 2026-12-21 | E1.3 | Cele 17 pagini `avl-*.ts` citesc din manifest cardul (statutul), rândurile „Versiune”, „Statut”, „Data creării”, „Data publicării”, „Ultima actualizare”, „Ultima verificare”, „Versiunea curentă, X” și citarea recomandată. Fiecare valoare înlocuită a fost comparată întâi cu frontmatter-ul: toate au coincis. În `.md`, textul nu mai numește versiunea curentă. | `src/data/avl-documents.ts`, `src/data/lab-content/avl-*.ts` | Claude |
+| 2026-12-21 | E1.4 | Indexul `/lab/metodologie` (`src/data/lab.ts`), statutul și versiunea altor documente în AVL-001 și AVL-202, exemplul din `--help` al CLI-ului AVL-203 citesc din sursă. Fraza din `MarketDiscovery.tsx` devine fapt datat (R-02): „AVL-MKT-001 a devenit activ la 9 noiembrie 2026, cu versiunea 1.0.0”. Constatarea C-24 adăugată în inventar. | `INVENTAR-VERSIUNI.md` §C-24 | Claude |
+| 2026-12-21 | E1.5 | 56 de excepții declarate, fiecare cu motivul: 52 R-02, 4 R-03. Excepțiile se potrivesc pe text, nu pe număr de linie; una rămasă fără folosință apare ca avertisment. | `scripts/version-literals.allow.json` | Claude |
+| 2026-12-21 | E1.6 | `scripts/check-version-literals.mjs`: manifeste la zi; D-08; cardul și tabelul din pagini; rândurile cu date rămase în `.md` egale cu frontmatter-ul; orice identificator AVL urmat de versiunea lui curentă, „Versiunea curentă, X”, „<statut>, vX”. Domeniul: `src/`, `.claude/skills/`, `scripts/`, `public/llms.txt` (`docs/` rămâne în afară: înregistrări datate). Testat invers: o versiune schimbată numai în frontmatter, o versiune curentă scrisă de mână și o dată greșită în `.md` sunt prinse, fiecare cu exit 1. | rulări locale | Claude |
+| 2026-12-21 | E1.7 | Instrumentul AVL-203 v0.6.0: `plan freeze` și `capture` refuză (cod 5) dacă AVL-203 sau AVL-204 din manifest diferă de versiunile implementate sau dacă manifestul nu poate fi citit (`scripts/avl203/sources.py`). Scriptul E1.6 raportează diferența ca avertisment. Copia din Ichnometria trebuie adusă la zi (E4.4). | 157 de teste `unittest` trec, între ele 5 noi (`tests/test_sources.py`) | Claude |
+| 2026-12-21 | E1.8 | Pasul obligatoriu `node scripts/check-version-literals.mjs` și regulile R-01/R-02 în `publica-document-metodologic` (Fazele 7, 8, 9 și checklist), `publica-articol-lab` (Faza 10 și checklist) și `publica-studiu-de-caz` (verificarea tehnică și checklist). | `.claude/skills/*/SKILL.md` | Claude |
+| 2026-12-21 | V1.1 | HTML-ul celor 17 pagini AVL și `labNav` identice, octet cu octet, înainte și după (instantaneu prin esbuild). Singura schimbare vizibilă intenționată: fraza din `/lab/market-discovery` (E1.4). | comparația instantaneelor, 18 din 18 identice | Claude |
+| 2026-12-21 | V1.2 | `build-content-registry.mjs --strict`: 204 intrări, aceleași 2 anomalii preexistente (LAB-13, LAB-14); fișierele registrului neschimbate față de `HEAD`. | rulare locală | Claude |
+| 2026-12-21 | V1.3 | `check-version-literals.mjs` exit 0: 386 de fișiere, 17 documente, 56 de excepții. | rulare locală | Claude |
+| 2026-12-21 | V1.4 | Manifestul public are versiune și statut pentru toate cele 17 documente. | `public/lab/metodologie/documente.json` | Claude |
+| 2026-12-21 | V1.5 | `tsc` 0 erori; ESLint 0 erori pe fișierele modificate; vitest 8/8 (5 teste noi pentru manifest); `npm run build` trece; `sync-sitemap --check` și `check-llms` ok. Test dinamic în dev: versiunea AVL-205 schimbată numai în frontmatter a apărut imediat în pagină, în index și în manifest, apoi a fost readusă. | rulări locale | Claude |
 
 ## Anexa A — Linia de bază: versiuni AVL scrise de mână (2026-12-21)
 

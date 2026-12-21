@@ -1,3 +1,8 @@
+import { avlMeta, statutVersiune } from "@/data/avl-documents";
+
+/** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
+const doc = avlMeta("AVL-001");
+
 export const avl001IntroductionHtml = `
       <div class="avl-doc-card">
         <p class="avl-doc-overline">Document sursă</p>
@@ -8,12 +13,12 @@ export const avl001IntroductionHtml = `
         <tbody>
         <tr><th scope="row">Document ID</th><td>AVL-001</td></tr>
         <tr><th scope="row">Nivel</th><td>A — Foundation</td></tr>
-        <tr><th scope="row">Versiune</th><td>1.6.0</td></tr>
-        <tr><th scope="row">Statut</th><td>Activ</td></tr>
+        <tr><th scope="row">Versiune</th><td>${doc.version}</td></tr>
+        <tr><th scope="row">Statut</th><td>${doc.status}</td></tr>
         <tr><th scope="row">Autor</th><td><a href="/despre">Alex Matescu</a></td></tr>
         <tr><th scope="row">Organizație</th><td><a href="/lab">AI Visibility Lab</a></td></tr>
-        <tr><th scope="row">Data publicării</th><td>iulie 2026</td></tr>
-        <tr><th scope="row">Ultima actualizare</th><td>9 noiembrie 2026</td></tr>
+        <tr><th scope="row">Data publicării</th><td>${doc.dataPublicarii}</td></tr>
+        <tr><th scope="row">Ultima actualizare</th><td>${doc.ultimaActualizare}</td></tr>
         <tr><th scope="row">Limba</th><td>română</td></tr>
         <tr><th scope="row">URL canonic</th><td><a href="https://delamatescu.ro/lab/introducere">https://delamatescu.ro/lab/introducere</a></td></tr>
         </tbody>
@@ -458,7 +463,7 @@ export const avl001IntroductionHtml = `
         <li><a href="/lab/metodologie">AVL-202 — Cadrul metodologic AI Visibility Lab</a> (documentul-cadru al Nivelului C)</li>
         <li><a href="/lab/metodologie/standard-dovezi-masurare-trasabilitate">AVL-200 — Standard dovezi, măsurare și trasabilitate</a></li>
         <li><a href="/lab/metodologie/tabula-rasa-f0">AVL-201 — Tabula Rasa F0</a></li>
-        <li>familia Market Measurement (<code>AVL-MKT-*</code>): <a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a> (Activ, v1.0.0) și AVL-MKT-002 — Market Query Panel (planificat)</li>
+        <li>familia Market Measurement (<code>AVL-MKT-*</code>): <a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a> (${statutVersiune("AVL-MKT-001")}) și AVL-MKT-002 — Market Query Panel (planificat)</li>
         <li>documentele ulterioare dedicate etapelor sursei canonice, prezenței distribuite și re-măsurării</li>
         <li>standardele de scor și evaluare</li>
       </ul>
@@ -493,7 +498,7 @@ export const avl001IntroductionHtml = `
       <p>Documentele <code>AVL-MKT-*</code> sunt exclusiv documente normative și metodologice. Documentele familiei sunt:</p>
 
       <ul>
-        <li><a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a> (Activ, v1.0.0);</li>
+        <li><a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a> (${statutVersiune("AVL-MKT-001")});</li>
         <li>AVL-MKT-002 — Market Query Panel (planificat, nepublicat).</li>
       </ul>
 
@@ -570,7 +575,7 @@ export const avl001IntroductionHtml = `
 
       <p>O observație sau ipoteză nu trebuie citată ca informație confirmată oficial.</p>
 
-      <p>Citarea recomandată: Matescu, Alex. „AI Visibility Lab Foundation”. AI Visibility Lab Documentation, AVL-001, versiunea 1.6.0, 2026.</p>
+      <p>Citarea recomandată: Matescu, Alex. „AI Visibility Lab Foundation”. AI Visibility Lab Documentation, AVL-001, versiunea ${doc.version}, 2026.</p>
 
       <h2>19. Versiuni, revizuiri și corecții</h2>
 
@@ -694,7 +699,7 @@ export const avl001IntroductionHtml = `
         <li><a href="/lab/metodologie/standard-dovezi-masurare-trasabilitate">AVL-200 — Standard dovezi, măsurare și trasabilitate</a></li>
         <li><a href="/lab/metodologie/tabula-rasa-f0">AVL-201 — Tabula Rasa F0</a></li>
         <li><a href="/lab/metodologie">AVL-202 — Cadrul metodologic AI Visibility Lab</a></li>
-        <li><a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a> (Activ, v1.0.0)</li>
+        <li><a href="/lab/metodologie/protocol-delimitare-piata-eligibilitate">AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</a> (${statutVersiune("AVL-MKT-001")})</li>
       </ul>
 
       <h2>25. Istoricul versiunilor</h2>

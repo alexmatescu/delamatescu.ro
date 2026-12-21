@@ -1,3 +1,19 @@
+---
+# Sursa unică a metadatelor (STANDARD.md §6). Versiunea și statutul nu se mai scriu în tabelul de control (D-08).
+document_id: "AVL-001"
+title: "AI Visibility Lab Foundation"
+subtitle: "Despre laborator, standardele cercetării și modul de interpretare a documentației"
+level: "A — Foundation"
+version: "1.6.0"
+status: "Activ"
+author: "Alex Matescu"
+organization: "AI Visibility Lab"
+language: "ro-RO"
+date_published: "2026-07"
+date_modified: "2026-11-09"
+canonical: "https://delamatescu.ro/lab/introducere"
+---
+
 **AI VISIBILITY LAB**
 
 AI Visibility Lab Foundation
@@ -8,8 +24,6 @@ documentației
 | **Document ID** | AVL-001 |
 |----|----|
 | **Nivel** | A — Foundation |
-| **Versiune** | 1.6.0 |
-| **Statut** | Activ |
 | **Autor** | Alex Matescu |
 | **Organizație** | AI Visibility Lab |
 | **Data publicării** | iulie 2026 |
@@ -743,7 +757,7 @@ suficiente dovezi pentru confirmare.
 
 - familia Market Measurement (`AVL-MKT-*`): [AVL-MKT-001 — Market Scope &
   Eligibility Protocol](/lab/metodologie/protocol-delimitare-piata-eligibilitate)
-  (Activ, v1.0.0) și AVL-MKT-002 — Market Query Panel
+  și AVL-MKT-002 — Market Query Panel
   (planificat)
 
 - documentele ulterioare dedicate etapelor sursei canonice, prezenței distribuite și re-măsurării
@@ -790,8 +804,7 @@ Documentele `AVL-MKT-*` sunt exclusiv documente normative și
 metodologice. Documentele familiei sunt:
 
 - [AVL-MKT-001 — Market Scope & Eligibility
-  Protocol](/lab/metodologie/protocol-delimitare-piata-eligibilitate)
-  (Activ, v1.0.0);
+  Protocol](/lab/metodologie/protocol-delimitare-piata-eligibilitate);
 
 - AVL-MKT-002 — Market Query Panel (planificat, nepublicat).
 
@@ -912,7 +925,7 @@ O observație sau ipoteză nu trebuie citată ca informație confirmată
 oficial.
 
 Citarea recomandată: Matescu, Alex. „AI Visibility Lab Foundation”. AI
-Visibility Lab Documentation, AVL-001, versiunea 1.6.0, 2026.
+Visibility Lab Documentation, AVL-001, versiunea curentă, 2026.
 
 # 19. Versiuni, revizuiri și corecții
 

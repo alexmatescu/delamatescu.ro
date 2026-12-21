@@ -1,0 +1,341 @@
+{
+  "$comment": "Excepțiile de la regula R-01 (STANDARD.md §5): versiuni folosite (R-02, înghețate) și versiuni implementate (R-03, verificate). Citit de scripts/check-version-literals.mjs. O intrare nouă cere motivul; o intrare rămasă nefolosită apare ca avertisment.",
+  "exceptions": [
+    {
+      "file": "src/content/arhitectura/evidence-release-pipeline-audit.md",
+      "contains": "Din AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-001_AI_Visibility_Lab_Foundation_v1.0.1.md",
+      "contains": "ă în decembrie 2026, sub AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "versiunea fixată pentru instanța MKT-RO-AIV-2026Q4"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-001_AI_Visibility_Lab_Foundation_v1.0.1.md",
+      "contains": "§17 aliniat la activarea AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-202_Cadrul-metodologic-AI-Visibility-Lab.md",
+      "contains": "AVL-MKT-001 v1.0.0 / Activ",
+      "kind": "R-02",
+      "reason": "diagrama activării: pasul „v1.0.0 / Activ” din 9 noiembrie 2026"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-202_Cadrul-metodologic-AI-Visibility-Lab.md",
+      "contains": "AVL-MKT-001 a fost activat la versiunea 1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-202_Cadrul-metodologic-AI-Visibility-Lab.md",
+      "contains": "consemnează că, până la AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-202_Cadrul-metodologic-AI-Visibility-Lab.md",
+      "contains": "R: aliniere la activarea AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-202_Cadrul-metodologic-AI-Visibility-Lab.md",
+      "contains": "Methodology actualizate: AVL-203 trece la v0.6.3",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-203_Protocol_minim_verificare_tehnica_site.md",
+      "contains": "e câmpul a fost mutat în AVL-205 0.3.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-204_Grila_interpretare_verificare_tehnica.md",
+      "contains": "e câmpul a fost mutat în AVL-205 0.3.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-205_Fisa_entitatii.md",
+      "contains": "L-001; AVL-202; AVL-200; AVL-201 (§6.4, §7, §10.1; v1.6.0",
+      "kind": "R-02",
+      "reason": "dependență fixată: versiunea AVL-201 pe care se sprijină documentul"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-205_Fisa_entitatii.md",
+      "contains": "ă la URL-urile oficiale. AVL-201 folosește din versiunea 1.6.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-205_Fisa_entitatii.md",
+      "contains": "re | PATCH: trimiteri la AVL-201 1.6.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-205_Fisa_entitatii.md",
+      "contains": "(decizie Alex Matescu): AVL-201 1.6.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/AVL/AVL-MKT-001_protocol-delimitare-piata-eligibilitate.md",
+      "contains": "AVL-MKT-001 v1.0.0 / Activ",
+      "kind": "R-02",
+      "reason": "diagrama activării: pasul „v1.0.0 / Activ” din 9 noiembrie 2026"
+    },
+    {
+      "file": "src/content/lab/articles/26.cum-alegi-furnizorul-de-servicii-seo-geo-aeo.md",
+      "contains": "tion.com se pot schimba. AVL-MKT-001 este activ din 9 noiembrie 2026 (v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/content/lab/articles/26.cum-alegi-furnizorul-de-servicii-seo-geo-aeo.md",
+      "contains": "| Nota de volatilitate: AVL-MKT-001 trecut din draft în Activ (v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/26. cum-alegi-furnizorul-de-servicii-seo-geo-aeo.ts",
+      "contains": "tion.com se pot schimba. AVL-MKT-001 este activ din 9 noiembrie 2026 (v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/26. cum-alegi-furnizorul-de-servicii-seo-geo-aeo.ts",
+      "contains": "td>Nota de volatilitate: AVL-MKT-001 trecut din draft în Activ (v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/audit-ai-visibility.ts",
+      "contains": "are-piata-eligibilitate\">AVL-MKT-001</a>, activ din 9 noiembrie 2026 (v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-001.ts",
+      "contains": "ă în decembrie 2026, sub AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "versiunea fixată pentru instanța MKT-RO-AIV-2026Q4"
+    },
+    {
+      "file": "src/data/lab-content/avl-001.ts",
+      "contains": "§17 aliniat la activarea AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-202.ts",
+      "contains": "AVL-MKT-001 v1.0.0 / Activ",
+      "kind": "R-02",
+      "reason": "diagrama activării: pasul „v1.0.0 / Activ” din 9 noiembrie 2026"
+    },
+    {
+      "file": "src/data/lab-content/avl-202.ts",
+      "contains": "<p>AVL-MKT-001 a fost activat la versiunea 1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-202.ts",
+      "contains": "consemnează că, până la AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-202.ts",
+      "contains": "R: aliniere la activarea AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-202.ts",
+      "contains": "Methodology actualizate: AVL-203 trece la v0.6.3",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-203.ts",
+      "contains": "e câmpul a fost mutat în AVL-205 0.3.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-204.ts",
+      "contains": "e câmpul a fost mutat în AVL-205 0.3.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-205.ts",
+      "contains": "ă la URL-urile oficiale. AVL-201 folosește din versiunea 1.6.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-205.ts",
+      "contains": "><td>PATCH: trimiteri la AVL-201 1.6.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-205.ts",
+      "contains": "(decizie Alex Matescu): AVL-201 1.6.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/data/lab-content/avl-mkt-001.ts",
+      "contains": "AVL-MKT-001 v1.0.0 / Activ",
+      "kind": "R-02",
+      "reason": "diagrama activării: pasul „v1.0.0 / Activ” din 9 noiembrie 2026"
+    },
+    {
+      "file": "src/pages/MarketDiscovery.tsx",
+      "contains": "cut înainte de activarea AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/pages/MarketDiscovery.tsx",
+      "contains": "2026, sub AVL-MKT-001 v1.0.0",
+      "kind": "R-02",
+      "reason": "fapt datat sau istoricul versiunilor"
+    },
+    {
+      "file": "src/pages/MarketVerification.tsx",
+      "contains": "AVL-MKT-001 v1.0.0, activ din 9 noiembrie 2026",
+      "kind": "R-02",
+      "reason": "fapt datat: activarea din 9 noiembrie 2026"
+    },
+    {
+      "file": ".claude/skills/evidence-release/SKILL.md",
+      "contains": "achet început înainte de AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/evidence-release/references/config-schema.md",
+      "contains": "r packages sealed before AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/evidence-release/references/naming-convention.md",
+      "contains": "For packages built after AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/evidence-release/references/release-policy.md",
+      "contains": "nversion before hashing (AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/evidence-release/references/release-policy.md",
+      "contains": "- Packages sealed before AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/evidence-release/scripts/convert_to_webp.mjs",
+      "contains": "ckage was started before AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/evidence-release/scripts/lib/common.mjs",
+      "contains": "r packages sealed before AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/mkt-evidence-package/SKILL.md",
+      "contains": "lare sigilată înainte de AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/mkt-evidence-package/SKILL.md",
+      "contains": "- **2026-10-16** — AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/mkt-evidence-package/references/config-schema.md",
+      "contains": "lări sigilate înainte de AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/mkt-evidence-package/references/package-policy.md",
+      "contains": "lare sigilată înainte de AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/mkt-evidence-package/scripts/convert_capture_folder.mjs",
+      "contains": "lare sigilată înainte de AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/mkt-evidence-package/scripts/convert_capture_folder.mjs",
+      "contains": "rea a început înainte de AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/mkt-evidence-package/scripts/lib/mkt.mjs",
+      "contains": "* for runs sealed before AVL-200 2.0.0",
+      "kind": "R-02",
+      "reason": "prag istoric: AVL-200 2.0.0 a introdus AVL200-REQ-041 (conversia WebP)"
+    },
+    {
+      "file": ".claude/skills/verificare-tehnica-avl203/CONFORMANCE.md",
+      "contains": "candidată pentru draftul AVL-203 v0.6.3",
+      "kind": "R-03",
+      "reason": "versiunea implementată de instrument; verificată față de sursă (E1.7)"
+    },
+    {
+      "file": ".claude/skills/verificare-tehnica-avl203/CONFORMANCE.md",
+      "contains": "nostic și raport trec la AVL-203 0.6.3",
+      "kind": "R-02",
+      "reason": "istoricul versiunilor implementate"
+    },
+    {
+      "file": ".claude/skills/verificare-tehnica-avl203/SKILL.md",
+      "contains": "candidată pentru draftul AVL-203 v0.6.3",
+      "kind": "R-03",
+      "reason": "versiunea implementată de instrument; verificată față de sursă (E1.7)"
+    },
+    {
+      "file": ".claude/skills/verificare-tehnica-avl203/scripts/avl203/__init__.py",
+      "contains": "candidată pentru draftul AVL-203 v0.6.3",
+      "kind": "R-03",
+      "reason": "versiunea implementată de instrument; verificată față de sursă (E1.7)"
+    },
+    {
+      "file": ".claude/skills/verificare-tehnica-avl203/scripts/avl203/__init__.py",
+      "contains": "RIFICARE-TEHNICA.md` §6. AVL-203 0.6.1–0.6.3",
+      "kind": "R-02",
+      "reason": "istoricul versiunilor implementate"
+    },
+    {
+      "file": ".claude/skills/verificare-tehnica-avl203/scripts/avl203/diagnose.py",
+      "contains": "\"Diagnosticul după grila AVL-204 v0.3.3",
+      "kind": "R-03",
+      "reason": "versiunea implementată de instrument; verificată față de sursă (E1.7)"
+    }
+  ]
+}

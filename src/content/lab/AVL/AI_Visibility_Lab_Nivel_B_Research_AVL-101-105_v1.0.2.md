@@ -1,3 +1,36 @@
+---
+# Sursa unică a metadatelor (STANDARD.md §6). Versiunea și statutul nu se mai scriu în tabelul de control (D-08).
+package_id: "AVL-101-105"
+level: "B — Research"
+status: "Activ"
+author: "Alex Matescu"
+organization: "AI Visibility Lab"
+language: "ro-RO"
+date_published: "2026-07"
+date_modified: "2026-10-13"
+documents:
+  - document_id: "AVL-101"
+    title: "Ce este GEO/AEO și AI Visibility"
+    version: "1.0.3"
+    canonical: "https://delamatescu.ro/lab/cercetare/ce-este-geo-aeo"
+  - document_id: "AVL-102"
+    title: "Cum aleg sistemele AI sursele și citările"
+    version: "1.0.3"
+    canonical: "https://delamatescu.ro/lab/cercetare/cum-aleg-motoarele-ai"
+  - document_id: "AVL-103"
+    title: "SEO și GEO: relații, diferențe și suprapuneri"
+    version: "1.0.3"
+    canonical: "https://delamatescu.ro/lab/cercetare/seo-vs-geo"
+  - document_id: "AVL-104"
+    title: "Cum se măsoară AI Visibility"
+    version: "1.1.0"
+    canonical: "https://delamatescu.ro/lab/cercetare/cum-se-masoara-ai-visibility"
+  - document_id: "AVL-105"
+    title: "Glosar GEO/AEO și AI Visibility"
+    version: "1.2.0"
+    canonical: "https://delamatescu.ro/lab/cercetare/glosar-geo-aeo"
+---
+
 **AI VISIBILITY LAB**
 
 Nivelul B — Research
@@ -45,8 +78,6 @@ Cititorul trebuie să verifice data ultimei actualizări și sursa oficială
 |---|---|
 | **Document ID** | AVL-101 |
 | **Nivel** | B — Research |
-| **Versiune** | 1.0.3 |
-| **Statut** | Activ |
 | **Autor** | [Alex Matescu](/despre) |
 | **Organizație** | [AI Visibility Lab](/lab) |
 | **Data publicării** | iulie 2026 |
@@ -162,8 +193,6 @@ Metodologia de măsurare folosită de AI Visibility Lab este documentată public
 |---|---|
 | **Document ID** | AVL-102 |
 | **Nivel** | B — Research |
-| **Versiune** | 1.0.3 |
-| **Statut** | Activ |
 | **Autor** | [Alex Matescu](/despre) |
 | **Organizație** | [AI Visibility Lab](/lab) |
 | **Data publicării** | iulie 2026 |
@@ -292,8 +321,6 @@ Pagina este actualizată pe măsură ce documentația oficială evoluează. Meto
 |---|---|
 | **Document ID** | AVL-103 |
 | **Nivel** | B — Research |
-| **Versiune** | 1.0.3 |
-| **Statut** | Activ |
 | **Autor** | [Alex Matescu](/despre) |
 | **Organizație** | [AI Visibility Lab](/lab) |
 | **Data publicării** | iulie 2026 |
@@ -412,8 +439,6 @@ Pagina este actualizată pe măsură ce documentația oficială evoluează.
 |---|---|
 | **Document ID** | AVL-104 |
 | **Nivel** | B — Research |
-| **Versiune** | 1.1.0 |
-| **Statut** | Activ |
 | **Autor** | [Alex Matescu](/despre) |
 | **Organizație** | [AI Visibility Lab](/lab) |
 | **Data publicării** | iulie 2026 |
@@ -552,8 +577,6 @@ Categoriile de bază HIT / HIT parțial / COLIZIUNE / CONFABULARE / NULL și pro
 |---|---|
 | **Document ID** | AVL-105 |
 | **Nivel** | B — Research |
-| **Versiune** | 1.2.0 |
-| **Statut** | Activ |
 | **Autor** | [Alex Matescu](/despre) |
 | **Organizație** | [AI Visibility Lab](/lab) |
 | **Data publicării** | iulie 2026 |

@@ -1668,8 +1668,9 @@ export const MarketDiscoveryHub = () => {
               </Link>
               <p className="text-xs text-muted-foreground max-w-md">
                 E un pilot: setul eligibil nu e încă Market Reference Set-ul
-                pieței și nu e un clasament. AVL-MKT-001 v1.0.0 e activ din 9
-                noiembrie 2026; prima rulare oficială are loc în decembrie 2026.
+                pieței și nu e un clasament. AVL-MKT-001 a devenit activ la 9
+                noiembrie 2026, cu versiunea 1.0.0; prima rulare oficială are
+                loc în decembrie 2026.
               </p>
             </div>
           </div>

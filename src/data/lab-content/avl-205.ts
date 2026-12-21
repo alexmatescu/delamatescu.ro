@@ -1,6 +1,11 @@
+import { avlMeta } from "@/data/avl-documents";
+
+/** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
+const doc = avlMeta("AVL-205");
+
 export const avl205FisaEntitatiiHtml = `
       <div class="avl-doc-card">
-        <p class="avl-doc-overline">Document sursă · Draft pentru revizuire</p>
+        <p class="avl-doc-overline">Document sursă · ${doc.status}</p>
         <p class="avl-doc-title">AVL-205 — Fișa entității</p>
         <p class="avl-doc-lead">Entity Sheet</p>
 
@@ -8,14 +13,14 @@ export const avl205FisaEntitatiiHtml = `
         <tbody>
         <tr><th scope="row">Document ID</th><td>AVL-205</td></tr>
         <tr><th scope="row">Nivel</th><td>C — Methodology</td></tr>
-        <tr><th scope="row">Versiune</th><td>0.3.0</td></tr>
-        <tr><th scope="row">Statut</th><td>Draft pentru revizuire</td></tr>
+        <tr><th scope="row">Versiune</th><td>${doc.version}</td></tr>
+        <tr><th scope="row">Statut</th><td>${doc.status}</td></tr>
         <tr><th scope="row">Autor</th><td><a href="/despre">Alex Matescu</a></td></tr>
         <tr><th scope="row">Organizație</th><td><a href="/lab">AI Visibility Lab</a></td></tr>
-        <tr><th scope="row">Data creării</th><td>3 noiembrie 2026</td></tr>
-        <tr><th scope="row">Data publicării</th><td>4 noiembrie 2026</td></tr>
-        <tr><th scope="row">Ultima actualizare</th><td>25 noiembrie 2026</td></tr>
-        <tr><th scope="row">Ultima verificare</th><td>25 noiembrie 2026</td></tr>
+        <tr><th scope="row">Data creării</th><td>${doc.dataCrearii}</td></tr>
+        <tr><th scope="row">Data publicării</th><td>${doc.dataPublicarii}</td></tr>
+        <tr><th scope="row">Ultima actualizare</th><td>${doc.ultimaActualizare}</td></tr>
+        <tr><th scope="row">Ultima verificare</th><td>${doc.ultimaVerificare}</td></tr>
         <tr><th scope="row">Limbă</th><td>română</td></tr>
         <tr><th scope="row">URL canonic</th><td><a href="https://delamatescu.ro/lab/metodologie/fisa-entitatii">https://delamatescu.ro/lab/metodologie/fisa-entitatii</a></td></tr>
         <tr><th scope="row">Dependențe normative</th><td><a href="/lab/introducere">AVL-001 — AI Visibility Lab Foundation</a>, <a href="/lab/metodologie">AVL-202 — Cadrul metodologic AI Visibility Lab</a>, <a href="/lab/metodologie/standard-dovezi-masurare-trasabilitate">AVL-200 — Standardul de dovezi, măsurare și trasabilitate</a>, <a href="/lab/metodologie/tabula-rasa-f0">AVL-201 — Tabula Rasa F0</a> (§6.4, §7, §10.1; v1.6.0)</td></tr>
@@ -118,7 +123,7 @@ export const avl205FisaEntitatiiHtml = `
 
       <p>Din versiunea 1.6.0 (4 noiembrie 2026), AVL-201 trimite la AVL-205 din §7, unde definește fișa entității, și din §10.1, unde cere fișa completă. Tot de la această dată, <a href="/lab/metodologie">AVL-202</a> (1.8.0) include AVL-205 în arhitectura metodologiei, în ordinea de lectură și în lista documentelor.</p>
 
-      <p>Versiunea curentă, <strong>0.3.0</strong>, este un <strong>draft pentru revizuire</strong> și nu este activă. Deciziile rămase deschise înainte de activare sunt enumerate în §25.</p>
+      <p>Versiunea curentă, <strong>${doc.version}</strong>, este un <strong>draft pentru revizuire</strong> și nu este activă. Deciziile rămase deschise înainte de activare sunt enumerate în §25.</p>
 
       <p>Identificatorul AVL-205 a fost alocat la 4 noiembrie 2026 ca următorul număr liber din seria documentelor Nivelului C, după scanarea registrului de conținut, și confirmat de Alex Matescu.</p>
 

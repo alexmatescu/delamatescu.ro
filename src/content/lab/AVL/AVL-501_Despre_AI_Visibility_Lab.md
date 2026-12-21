@@ -1,3 +1,19 @@
+---
+# Sursa unică a metadatelor (STANDARD.md §6). Versiunea și statutul nu se mai scriu în tabelul de control (D-08).
+document_id: "AVL-501"
+title: "Despre AI Visibility Lab"
+subtitle: "Ce este laboratorul, cum lucrează, ce publică și ce nu este"
+level: "F — Despre laborator"
+version: "2.0.0"
+status: "Activ"
+author: "Alex Matescu"
+organization: "AI Visibility Lab"
+language: "ro-RO"
+date_published: "2026-07-22"
+date_modified: "2026-10-13"
+canonical: "https://delamatescu.ro/lab/despre-laborator"
+---
+
 **AI VISIBILITY LAB**
 
 AVL-501
@@ -9,8 +25,6 @@ AVL-501
 | **Document ID** | AVL-501 |
 |----|----|
 | **Nivel** | F — Despre laborator |
-| **Versiune** | 2.0.0 |
-| **Statut** | Activ |
 | **Autor** | [Alex Matescu](/despre) |
 | **Organizație** | [AI Visibility Lab](/lab) |
 | **Data publicării** | 22 iulie 2026 |

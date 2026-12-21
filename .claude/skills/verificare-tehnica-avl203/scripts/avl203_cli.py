@@ -21,12 +21,13 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from avl203 import SCRIPT_VERSION  # noqa: E402
+from avl203 import GRID_VERSION, SCRIPT_VERSION  # noqa: E402
 from avl203 import analyze as analyze_mod  # noqa: E402
 from avl203 import capture as cap_mod  # noqa: E402
 from avl203 import client as client_mod  # noqa: E402
 from avl203 import integrity, plan as plan_mod  # noqa: E402
 from avl203 import report as report_mod  # noqa: E402
+from avl203 import sources  # noqa: E402
 from avl203.util import read_json, utc_stamp  # noqa: E402
 
 SKILL_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -57,6 +58,8 @@ def cmd_plan(a):
         _print_list("Avertismente:", warnings)
         print("plan valid" if not errors else "plan INVALID")
         return 0 if not errors else 2
+    if not _sources_ok("Planul NU a fost înghețat"):
+        return 5
     try:
         out, digest, warnings = plan_mod.freeze(a.plan, OPERATIONAL, UA_MANIFEST, a.out)
     except plan_mod.PlanError as e:
@@ -71,7 +74,19 @@ def cmd_plan(a):
     return 0
 
 
+def _sources_ok(prefix):
+    """R-03: o măsurătoare nouă pornește numai dacă instrumentul e la zi cu AVL-203 și AVL-204."""
+    try:
+        sources.check_source_versions()
+    except sources.SourceVersionError as e:
+        print(f"{prefix}: {e}", file=sys.stderr)
+        return False
+    return True
+
+
 def cmd_capture(a):
+    if not _sources_ok("Captura NU a pornit"):
+        return 5
     try:
         run, res = cap_mod.capture(a.plan, a.out, SKILL_DIR)
     except plan_mod.PlanError as e:
@@ -165,7 +180,7 @@ def main(argv=None):
     an.add_argument("--robots-manual", help="aplicarea manuală documentată a RFC 9309 (JSON), AVL203-REQ-041")
     dg = sub.add_parser("diagnose")
     dg.add_argument("--run", required=True)
-    dg.add_argument("--rules", required=True, help="versiunea grilei AVL-204 (ex. 0.3.3)")
+    dg.add_argument("--rules", required=True, help=f"versiunea grilei AVL-204 (implementată: {GRID_VERSION})")
     dg.add_argument("--analysis", help="directorul analizei (implicit: cea mai recentă)")
     rp = sub.add_parser("report")
     rp.add_argument("--run", required=True)

@@ -726,7 +726,10 @@ Verificat: `robots.txt` permite deja explicit Googlebot, Bingbot, GPTBot, ChatGP
 npx tsc --noEmit
 npm run lint
 npm run build
+node scripts/check-version-literals.mjs
 ```
+
+`check-version-literals` trebuie să dea exit 0 (STANDARD.md §5, regula R-01). Când textul numește un document AVL cu versiunea lui, versiunea e fie **folosită** (fapt datat: „la publicarea articolului”, „în vigoare la data măsurării”, dependență fixată), și atunci se declară în `scripts/version-literals.allow.json` cu `kind: "R-02"` și motivul, fie **curentă**, și atunci nu se scrie: se folosește `${statutVersiune("AVL-NNN")}` sau `avlDoc("AVL-NNN").version` din `@/data/avl-documents`, ori se reformulează fără număr.
 
 (verifică `package.json` înainte să presupui comenzile — pot diferi). Rulează teste relevante dacă există.
 
@@ -808,6 +811,7 @@ Pentru orice actualizare a unui articol publicat, raportul citează și rândul 
 - [ ] Draftul de lucru e închis (Pasul final 3): nicio copie a articolului în `docs/drafts/`, în afară de `outdated/`; textul existent doar în draft a fost semnalat userului.
 - [ ] Nu se pretinde că `llms.txt`/schema/FAQ/metadata garantează citarea AI (§11.1).
 - [ ] Typecheck, lint, build trec; runtime verificat dacă mediul permite.
+- [ ] `node scripts/check-version-literals.mjs` dă exit 0: nicio versiune AVL curentă scrisă de mână; versiunile folosite sunt declarate ca R-02.
 - [ ] Claim ledger inclus în raport.
 - [ ] La o actualizare a textului: „Istoricul versiunilor” are rândul nou (versiune, `date_modified`, modificări concrete), rândurile vechi sunt intacte, iar secțiunea e identică în `.md` și `.ts` și stă înaintea footerului (§6.4).
 - [ ] Cuprinsul (§6.5) e după byline și imaginea principală, listează toate `<h2>` și `<h3>` (doar `<h2>` peste 40 de titluri) cu textul exact; fiecare `href="#…"` are exact un `id` corespunzător; există doar în `.ts`.

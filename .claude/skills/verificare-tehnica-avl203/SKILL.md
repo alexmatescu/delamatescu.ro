@@ -11,8 +11,9 @@ Agent de execuție pentru `src/content/lab/AVL/AVL-203_Protocol_minim_verificare
 
 ## Statutul implementării
 
-- Implementarea curentă este **v0.5.2**, „implementare candidată pentru draftul AVL-203 v0.6.3 / AVL-204 v0.3.3”, **nevalidată** ca implementare de referință (AVL-203 §19.4). Nu declara rezultatele „conforme AVL-203 1.0.0”.
+- Implementarea curentă este **v0.6.0**, „implementare candidată pentru draftul AVL-203 v0.6.3 / AVL-204 v0.3.3”, **nevalidată** ca implementare de referință (AVL-203 §19.4). Nu declara rezultatele „conforme AVL-203 1.0.0”.
 - Ce acoperă codul, prin ce test și ce nu acoperă: `CONFORMANCE.md`.
+- **Versiunile documentelor sursă (R-03).** `plan freeze` și `capture` pornesc numai dacă AVL-203 și AVL-204 din manifestul AVL (`public/lab/metodologie/documente.json`, generat din frontmatter) au versiunile pe care le implementează instrumentul (`scripts/avl203/sources.py`). Altfel ies cu codul 5: adu întâi implementarea la zi. Manifestul se ia din `AVL_MANIFEST`, apoi din repo, apoi de pe delamatescu.ro.
 - Alegerile operaționale `OP-*` și istoricul propunerilor `P-01`…`P-11` (aprobate și preluate în AVL-203 0.5.0 / AVL-204 0.2.0): `docs/avl-203-204-registru-implementare.md`. Planul de lucru și deciziile DD-01…DD-09 (26 octombrie 2026, preluate în AVL-203 0.6.0 / AVL-204 0.3.0): `docs/PLAN-AVL-203-204-VERIFICARE-TEHNICA.md` §6.
 - **Domeniul (AVL203-REQ-043, AVL204-REQ-015):** verificarea se face numai pentru site-ul unei entități evaluate ca proiect sau client al laboratorului (inclusiv site-urile proprii), cu fișa entității completată de reprezentant. Nu pentru concurenți și nici pentru entitățile din Market Discovery; o verificare din afara domeniului nu se documentează ca rulare.
 - `scripts/run_avl203.sh` și `scripts/analyze_avl203.py` (v0.2.x) rămân doar pentru reproducerea rulărilor vechi. Nu le folosi pentru rulări noi.

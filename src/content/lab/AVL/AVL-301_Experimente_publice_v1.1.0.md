@@ -19,8 +19,6 @@ source_note: "Sursă .md regenerată la 5 noiembrie 2026 din pagina publicată (
 |---|---|
 | Document ID        | AVL-301                   |
 | Nivel              | D — Experimente publice   |
-| Versiune           | 1.1.0                     |
-| Statut             | În pregătire              |
 | Autor              | [Alex Matescu](/despre)   |
 | Organizație        | [AI Visibility Lab](/lab) |
 | Ultima actualizare | 26 august 2026            |

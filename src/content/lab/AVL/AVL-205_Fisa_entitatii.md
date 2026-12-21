@@ -51,7 +51,7 @@ Conținutul minim al fișei este stabilit de [AVL-201 §7](/lab/metodologie/tabu
 
 Din versiunea 1.6.0 (4 noiembrie 2026), AVL-201 trimite la AVL-205 din §7, unde definește fișa entității, și din §10.1, unde cere fișa completă. Tot de la această dată, [AVL-202](/lab/metodologie) (1.8.0) include AVL-205 în arhitectura metodologiei, în ordinea de lectură și în lista documentelor.
 
-Versiunea curentă, **0.3.0**, este un **draft pentru revizuire** și nu este activă. Deciziile rămase deschise înainte de activare sunt enumerate în §25.
+Versiunea curentă este un **draft pentru revizuire** și nu este activă. Deciziile rămase deschise înainte de activare sunt enumerate în §25.
 
 Identificatorul AVL-205 a fost alocat la 4 noiembrie 2026 ca următorul număr liber din seria documentelor Nivelului C, după scanarea registrului de conținut, și confirmat de Alex Matescu.
 
@@ -59,8 +59,6 @@ Identificatorul AVL-205 a fost alocat la 4 noiembrie 2026 ca următorul număr l
 | --- | --- |
 | Document ID | AVL-205 |
 | Nivel | C — Methodology |
-| Versiune | 0.3.0 |
-| Statut | Draft pentru revizuire |
 | Autor | Alex Matescu |
 | Organizație | AI Visibility Lab |
 | Data creării | 3 noiembrie 2026 |
