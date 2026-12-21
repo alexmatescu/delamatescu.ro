@@ -2,7 +2,7 @@
 document_id: "STD-DOC"
 title: "Standard pentru documentele Ichnometria și AI Visibility Lab"
 version: "0.2.0"
-status: "Pentru aprobare (E0.4)"
+status: "Aprobat"
 author: "Alex Matescu"
 prepared_with: "Claude Code"
 language: "ro-RO"
@@ -18,7 +18,7 @@ related:
 
 # Standard pentru documentele Ichnometria și AI Visibility Lab
 
-Versiunea 0.2.0 · 21 decembrie 2026 · Pentru aprobare
+Versiunea 0.2.0 · 21 decembrie 2026 · Aprobat de Alex Matescu
 
 Standardul se citește împreună cu machetele (SRC-02). În machete, prețurile, termenele, numerele de documente și observațiile din exemplele comerciale sunt fictive. Macheta contractuală arată doar așezarea în pagină.
 
@@ -194,4 +194,4 @@ Pașii, verificările și criteriile de succes sunt în `PLAN-STANDARD-DOCUMENTE
 | Versiune | Data | Statut | Modificări |
 |---|---|---|---|
 | 0.1 | 20 decembrie 2026 | Propunere de lucru | Prima propunere (SRC-01), cu machetele (SRC-02). |
-| 0.2.0 | 21 decembrie 2026 | Pentru aprobare | Corectat după codul ambelor proiecte și după deciziile D-01…D-07: documentele juridice în §1; precizarea despre seriile `ICH-*`; fonturile numai pentru documente; paleta obligatorie; seriile reale și referința rapoartelor (Q-04) în §4; regula valorilor curente, folosite și implementate (§5); sursele unice (§6); testul de dinamism (§8). Planul de implementare mutat în `PLAN-STANDARD-DOCUMENTE.md`. |
+| 0.2.0 | 21 decembrie 2026 | Aprobat | Corectat după codul ambelor proiecte și după deciziile D-01…D-07: documentele juridice în §1; precizarea despre seriile `ICH-*`; fonturile numai pentru documente; paleta obligatorie; seriile reale și referința rapoartelor (Q-04) în §4; regula valorilor curente, folosite și implementate (§5); sursele unice (§6); testul de dinamism (§8). Planul de implementare mutat în `PLAN-STANDARD-DOCUMENTE.md`. |

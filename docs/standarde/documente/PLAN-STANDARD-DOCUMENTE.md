@@ -1,8 +1,8 @@
 ---
 document_id: "PLAN-STD-DOC"
 title: "Plan de implementare — Standard comun pentru documentele Ichnometria și AI Visibility Lab"
-version: "0.3.0"
-status: "Etapa 0: E0.1–E0.3 făcute, E0.4 (aprobarea) în așteptare"
+version: "0.4.0"
+status: "Etapa 0 încheiată; Etapa 1 în lucru"
 author: "Alex Matescu"
 prepared_with: "Claude Code (analiză și redactare)"
 language: "ro-RO"
@@ -49,6 +49,8 @@ Fișierul este documentul de lucru al implementării. Îl folosim pas cu pas, î
 | D-04 | 2026-12-21 | Ce implementăm acum trebuie să fie dinamic și să genereze versiuni actualizate ale documentelor. Versiunea unui document nu se scrie nicăieri ca valoare fixă; se citește dintr-un singur loc. | Alex, SRC-05 | Regula R-01…R-03 (§4), arhitectura din §5, scriptul `check-version-literals` (E1), testul de dinamism M-01. |
 | D-06 | 2026-12-21 | Fonturile Lora și DM Sans se aplică **numai documentelor**. Site-urile delamatescu.ro și ichnometria.ro rămân cum sunt. | Alex, răspuns la Q-01 | Închide Q-01. Pachetul standardului (E2) nu atinge CSS-ul site-urilor. |
 | D-07 | 2026-12-21 | Documentele LEGAL nu au ajuns încă la avocat și se regenerează cu noul aspect. Revizuirea avocatului privește conținutul juridic, nu designul, și nu poate influența aspectul. | Alex, răspuns la Q-05 | Închide Q-05. Generatoarele LEGAL trec pe cadrul comun înainte de trimiterea la avocat (E5.1 are prioritate între generatoarele din E5). Avocatul primește documentele în aspectul final. |
+| D-08 | 2026-12-21 | Din tabelul de control al fiecărui `.md` AVL se scot rândurile cu versiunea și statutul; ele se generează la afișare din frontmatter. | Alex, răspuns la Q-06 | Închide Q-06. E1.3 include scoaterea rândurilor din `.md` și generarea lor în pagina web. |
+| D-09 | 2026-12-21 | STANDARD.md v0.2.0 aprobat. | Alex, E0.4 | Etapa 0 încheiată; pornește Etapa 1. |
 | D-05 | 2026-12-21 | Deciziile tehnice le ia Claude: pachetul standardului stă în delamatescu.ro; Ichnometria îl consumă printr-un script de sincronizare cu sumă de control; referințele rapoartelor se derivă din seriile existente, fără serie nouă. | Claude, conform rolurilor din §0 | E2, E3. |
 
 **Paleta din SRC-01, preluată prin D-02:**
@@ -138,7 +140,7 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 - [x] **E0.1** Inventarul ieșirilor din ambele proiecte, pe coloanele din SRC-01 §5: document, declanșator, destinatar, sursă de date, generator, format, loc de stocare, exemplu, responsabil. Include documentele create manual.
 - [x] **E0.2** Clasificarea celor 56 de fișiere din Anexa A în R-01, R-02 sau R-03, cu linia exactă.
 - [x] **E0.3** Standardul v0.2 în `docs/standarde/documente/STANDARD.md`: SRC-01 corectat cu D-01…D-05, regula R-01…R-03, distincția despre seriile `ICH-*` (C-05), seriile existente în locul `ICH-RAP` (C-04).
-- [ ] **E0.4** Aprobarea lui Alex.
+- [x] **E0.4** Aprobarea lui Alex.
 
 **Verificări.**
 - **V0.1** Fiecare rând din inventar trimite la un fișier sau o funcție care există la commitul curent.
@@ -276,7 +278,7 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 | Q-02 | Textul ghidului de portal (E3.5). | De scris în pilot, de aprobat de Alex. |
 | Q-03 | Unde se publică manifestul AVL (ruta exactă) și dacă intră în `llms.txt` și în sitemap. | De decis tehnic în E1.2. |
 | Q-04 | Seria de referință pentru rapoartele din proiectele complete (nu din comenzile de audit). | **Închis 2026-12-21 (Claude, D-05):** proiect complet = `ICH-C-AAAA-NNN · <punct>`; comandă de audit = `Comanda <8 caractere din ID>`. STANDARD.md §4.2. |
-| Q-06 | Tabelul de control din `.md`-urile AVL (C-21): se scot rândurile versiune, statut și date și se generează la randare, sau rămân ca oglindă verificată de script? | De decis tehnic în E1. Varianta care respectă D-04 strict: rândurile se generează. |
+| Q-06 | Tabelul de control din `.md`-urile AVL (C-21): se scot rândurile versiune, statut și date și se generează la randare, sau rămân ca oglindă verificată de script? | **Închis 2026-12-21 → D-08:** rândurile versiune și statut se scot și se generează la afișare. |
 | Q-05 | Documentele LEGAL aflate la avocat (D-02) se regenerează cu noul cadru înainte sau după revizuire? | **Închis 2026-12-21 → D-07:** documentele nu au ajuns la avocat; se regenerează cu noul aspect; avocatul nu influențează designul. |
 
 ## 10. Jurnal de execuție
@@ -297,6 +299,8 @@ Fiecare intrare: data, ID-ul pasului sau al verificării, ce s-a făcut, dovada 
 | 2026-12-21 | V0.1 | Toate căile din cele trei documente există (5 alarme false din cauza spațiilor din nume, verificate separat; `tokens.json` se creează la E2.1). | verificarea căilor, rulată local | Claude |
 | 2026-12-21 | V0.2 | Toate cele 56 de fișiere din Anexa A apar clasificate în `INVENTAR-VERSIUNI.md`. | verificarea acoperirii, rulată local | Claude |
 | 2026-12-21 | V0.3 | Fără contradicții: STANDARD.md §1 respectă regula „Methodology documentation” din `AGENTS.md` Ichnometria; §4–§5 respectă AVL-001 §18 (câmpurile) și §19 (MAJOR.MINOR.PATCH, versiunile înlocuite rămân accesibile). | citirea AVL-001 §18–§19 și `AGENTS.md:35` | Claude |
+| 2026-12-21 | E0.4 | STANDARD.md v0.2.0 aprobat de Alex (D-09); Q-06 închis (D-08). Etapa 0 încheiată. | răspunsul lui Alex | Alex |
+| 2026-12-21 | — | Etapa 0 comisă înainte de înregistrarea aprobării (scriptul de actualizare a eșuat, commitul a rulat separat); aprobarea și D-08 adăugate în commitul următor. | commit `c9b8a8a` | Claude |
 
 ## Anexa A — Linia de bază: versiuni AVL scrise de mână (2026-12-21)
 

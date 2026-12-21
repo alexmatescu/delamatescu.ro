@@ -2,7 +2,7 @@
 document_id: "PLAN-STD-DOC / E0.1"
 title: "Inventarul ieșirilor — documentele produse de Ichnometria și AI Visibility Lab"
 version: "0.1.0"
-status: "Pentru aprobare (E0.4)"
+status: "Aprobat împreună cu STANDARD.md (E0.4)"
 language: "ro-RO"
 date_created: "2026-12-21"
 date_modified: "2026-12-21"
