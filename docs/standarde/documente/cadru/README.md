@@ -1,0 +1,29 @@
+# Cadrul de documente (Etapa 2)
+
+Generează documentele Ichnometria și AI Visibility Lab din `../tokens.json`, cu două motoare care dau același rezultat:
+
+| Fișier | Rol |
+|---|---|
+| `model.mjs` | Forma unui document (blocuri), validarea, metricile fonturilor și ritmul vertical (`Rhythm`), comune ambelor motoare. Fără acces la disc: rulează și în browser. |
+| `html.mjs` | Cadrul HTML + CSS (E2.4). Antet și subsol cu `@page`, câte o pagină numită pentru fiecare document din dosar, numerotare `counter(page) / counter(pages)` pe tot dosarul. Se tipărește cu Chrome. |
+| `pdfmake.mjs` | Cadrul pdfmake ≥ 0.3 (E2.5). Fiecare document din dosar e o `section`, cu antet și subsol proprii. |
+| `genereaza.mjs` | Generează machetele și testul de stres din `../machete/machete.mjs` în ambele motoare (E2.6). |
+| `verifica.py` | Verificările V2.2–V2.4 pe PDF-urile generate. |
+
+## Utilizare
+
+```bash
+node docs/standarde/documente/cadru/genereaza.mjs \
+  --pdfmake /calea/către/node_modules/pdfmake     # opțional; fără el se generează doar HTML + PDF Chrome
+python3 docs/standarde/documente/cadru/verifica.py docs/standarde/documente/machete/out
+```
+
+Ieșirea merge în `machete/out/`, ignorat de git. `manifest.json` din ieșire are versiunea și amprenta SHA-256 a `tokens.json`, amprentele fonturilor și lista fișierelor. Amprenta scurtă apare și în metadatele PDF pdfmake (`Creator`, `Producer`) și în `<meta name="generator">` din HTML.
+
+## Reguli
+
+- **Nicio valoare vizuală în cod.** Culorile, fonturile, mărimile, marginile și distanțele vin din `tokens.json`. Distanțele verticale (`rhythm`) sunt între linii de bază și margini de bloc, măsurate în SRC-02. Fiecare motor le transformă în margini cu metricile fontului (`fonts.*.metrics`): CSS împarte surplusul de spațiu dintre rânduri sus și jos, pdfmake îl pune jos.
+- **Valorile curente (R-01) se citesc din sursă.** Pagina AVL a machetelor citește codul, versiunea, statutul și datele din `public/lab/metodologie/documente.json`.
+- **Fără ligaturi tipografice.** Altfel „fi” ajunge în stratul de text ca U+FB01 (Chrome) sau se pierde (pdfmake), iar căutarea nu găsește cuvântul.
+- **Limitele cunoscute ale cadrului HTML.** O casetă de margine `@page` are un singur stil, deci distribuția și numărul paginii stau în aceeași casetă din subsol. Chrome nu scrie metadate proprii în PDF, așa că amprenta tokens rămâne în HTML și în `manifest.json`.
+- **pdfmake 0.3.** În subsolul unei secțiuni, `absolutePosition` nu se afișează, așa că subsolul e poziționat relativ la zona lui.

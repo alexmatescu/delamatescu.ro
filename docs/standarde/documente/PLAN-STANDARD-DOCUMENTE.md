@@ -1,8 +1,8 @@
 ---
 document_id: "PLAN-STD-DOC"
 title: "Plan de implementare — Standard comun pentru documentele Ichnometria și AI Visibility Lab"
-version: "0.5.0"
-status: "Etapele 0 și 1 încheiate; Etapa 1 așteaptă commitul"
+version: "0.7.0"
+status: "Etapele 0, 1 și 2 încheiate; Etapa 3 urmează"
 author: "Alex Matescu"
 prepared_with: "Claude Code (analiză și redactare)"
 language: "ro-RO"
@@ -51,6 +51,7 @@ Fișierul este documentul de lucru al implementării. Îl folosim pas cu pas, î
 | D-07 | 2026-12-21 | Documentele LEGAL nu au ajuns încă la avocat și se regenerează cu noul aspect. Revizuirea avocatului privește conținutul juridic, nu designul, și nu poate influența aspectul. | Alex, răspuns la Q-05 | Închide Q-05. Generatoarele LEGAL trec pe cadrul comun înainte de trimiterea la avocat (E5.1 are prioritate între generatoarele din E5). Avocatul primește documentele în aspectul final. |
 | D-08 | 2026-12-21 | Din tabelul de control al fiecărui `.md` AVL se scot rândurile cu versiunea și statutul; ele se generează la afișare din frontmatter. | Alex, răspuns la Q-06 | Închide Q-06. E1.3 include scoaterea rândurilor din `.md` și generarea lor în pagina web. |
 | D-09 | 2026-12-21 | STANDARD.md v0.2.0 aprobat. | Alex, E0.4 | Etapa 0 încheiată; pornește Etapa 1. |
+| D-10 | 2026-12-21 | STANDARD.md v0.3.0 aprobat, cu cele trei reguli din Q-07: accentul ocru numai pe alb; fără ligaturi „fi”/„fl”; aceleași distanțe verticale pe toate documentele, după pagina ofertei din SRC-02. | Alex, răspuns la Q-07 | Închide Q-07. Etapa 2 încheiată; pornește Etapa 3. |
 | D-05 | 2026-12-21 | Deciziile tehnice le ia Claude: pachetul standardului stă în delamatescu.ro; Ichnometria îl consumă printr-un script de sincronizare cu sumă de control; referințele rapoartelor se derivă din seriile existente, fără serie nouă. | Claude, conform rolurilor din §0 | E2, E3. |
 
 **Paleta din SRC-01, preluată prin D-02:**
@@ -178,12 +179,12 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 **Obiectiv.** Fonturile, culorile și regulile de pagină există într-un singur loc, versionat.
 **Proiect.** delamatescu.ro.
 
-- [ ] **E2.1** `docs/standarde/documente/tokens.json`: paleta din §2, A4, margini (18 mm lateral; circa 27 mm sus, 24 mm jos), mărimi (titlu 23–25 pt, secțiuni 13–14 pt, text 11 pt, subsol 9 pt), spațieri.
-- [ ] **E2.2** Valorile lipsă din SRC-01 (fundalul blocurilor evidențiate, bara laterală, separatoarele din tabele) extrase din SRC-02.
-- [ ] **E2.3** Fonturile Lora și DM Sans, cu acoperire pentru ĂÂÎȘȚ și ăâîșț, cu licența și cu sumele de control.
-- [ ] **E2.4** Cadrul HTML + CSS (antet, bloc de identificare, subsol repetat cu `@page` și `counter(page)` / `counter(pages)`) generat din tokens.
-- [ ] **E2.5** Cadrul pdfmake (definiția de document, antet, subsol, stiluri) generat din aceleași tokens.
-- [ ] **E2.6** Reproducerea celor 8 pagini din SRC-02 din cod, cu date fictive.
+- [x] **E2.1** `docs/standarde/documente/tokens.json`: paleta din §2, A4, margini (18 mm lateral; circa 27 mm sus, 24 mm jos), mărimi (titlu 23–25 pt, secțiuni 13–14 pt, text 11 pt, subsol 9 pt), spațieri.
+- [x] **E2.2** Valorile lipsă din SRC-01 (fundalul blocurilor evidențiate, bara laterală, separatoarele din tabele) extrase din SRC-02.
+- [x] **E2.3** Fonturile Lora și DM Sans, cu acoperire pentru ĂÂÎȘȚ și ăâîșț, cu licența și cu sumele de control.
+- [x] **E2.4** Cadrul HTML + CSS (antet, bloc de identificare, subsol repetat cu `@page` și `counter(page)` / `counter(pages)`) generat din tokens.
+- [x] **E2.5** Cadrul pdfmake (definiția de document, antet, subsol, stiluri) generat din aceleași tokens.
+- [x] **E2.6** Reproducerea celor 8 pagini din SRC-02 din cod, cu date fictive.
 
 **Verificări.**
 - **V2.1** Comparația vizuală a celor 8 pagini cu SRC-02.
@@ -280,6 +281,7 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 | Q-04 | Seria de referință pentru rapoartele din proiectele complete (nu din comenzile de audit). | **Închis 2026-12-21 (Claude, D-05):** proiect complet = `ICH-C-AAAA-NNN · <punct>`; comandă de audit = `Comanda <8 caractere din ID>`. STANDARD.md §4.2. |
 | Q-06 | Tabelul de control din `.md`-urile AVL (C-21): se scot rândurile versiune, statut și date și se generează la randare, sau rămân ca oglindă verificată de script? | **Închis 2026-12-21 → D-08:** rândurile versiune și statut se scot și se generează la afișare. |
 | Q-05 | Documentele LEGAL aflate la avocat (D-02) se regenerează cu noul cadru înainte sau după revizuire? | **Închis 2026-12-21 → D-07:** documentele nu au ajuns la avocat; se regenerează cu noul aspect; avocatul nu influențează designul. |
+| Q-07 | STANDARD.md v0.3.0 (Etapa 2) adaugă trei lucruri care schimbă aspectul, nu doar îl măsoară: (a) accentul ocru numai pe alb, pentru că pe fundalul blocurilor are contrast 4,30:1, sub 4,5:1; (b) fără ligaturi „fi”/„fl”, ca textul să se poată căuta; (c) aceleași distanțe verticale pe toate documentele, luate de pe pagina ofertei, deși machetele au distanțe diferite de la o pagină la alta. Se confirmă? | **Închis 2026-12-21 → D-10:** da la (a), (b) și (c); STANDARD.md v0.3.0 aprobat. |
 
 ## 10. Jurnal de execuție
 
@@ -314,6 +316,20 @@ Fiecare intrare: data, ID-ul pasului sau al verificării, ce s-a făcut, dovada 
 | 2026-12-21 | V1.3 | `check-version-literals.mjs` exit 0: 386 de fișiere, 17 documente, 56 de excepții. | rulare locală | Claude |
 | 2026-12-21 | V1.4 | Manifestul public are versiune și statut pentru toate cele 17 documente. | `public/lab/metodologie/documente.json` | Claude |
 | 2026-12-21 | V1.5 | `tsc` 0 erori; ESLint 0 erori pe fișierele modificate; vitest 8/8 (5 teste noi pentru manifest); `npm run build` trece; `sync-sitemap --check` și `check-llms` ok. Test dinamic în dev: versiunea AVL-205 schimbată numai în frontmatter a apărut imediat în pagină, în index și în manifest, apoi a fost readusă. | rulări locale | Claude |
+| 2026-12-21 | E2.1 | `docs/standarde/documente/tokens.json` v1.0.0: pagina A4 (margini 51 pt = 18 mm lateral, 76,5 pt sus, 68 pt jos), linia antetului la 76 pt de sus, linia subsolului la 67 pt de jos, paleta (Ichnometria `#0F3D32` / `#946C2A`, AVL `#2F4B7C`, text `#212C2A`, secundar `#50605C`, separatoare `#D9DFDA`), fonturile, scara tipografică și spațierile. | `tokens.json` | Claude |
+| 2026-12-21 | E2.2 | Valorile lipsă din SRC-01, măsurate în SRC-02 cu pypdf (operatorii de culoare, font și poziție din fluxul fiecărei pagini): fundalul blocurilor evidențiate `#F2F5EF` (și capul de tabel), bara laterală de 2 pt în culoarea mărcii, separatoarele de 0,65 pt `#D9DFDA`, linia antetului de 1,1 pt în culoarea mărcii; mărimi reale: titlu 25 pt (Lora), introducere 12 pt, etichete 8 pt, valori 10,4 pt, secțiuni 14 pt, numere 15 pt (Lora), titluri de pas 12 pt, subsol 9 pt. Corpul de text din machete are 10,7–10,8 pt; tokens păstrează 11 pt, valoarea aprobată în STANDARD.md §2.2. | `tokens.json`; măsurătorile din SRC-02 | Claude |
+| 2026-12-21 | E2.3 | Lora 3.021 și DM Sans 4.004, statice, Regular și Bold, din depozitele oficiale (OFL 1.1), cu licențele și sumele SHA-256 în `fonts/SURSE.md`. Acoperire verificată cu fontkit: ĂÂÎȘȚ ăâîșț, Ş Ţ ş ţ, „” «» – — … · €, fără glife lipsă. Monograma Ichnometria (512 px) din logo-ul de pe ichnometria.ro, aceeași imagine ca în SRC-02. | `docs/standarde/documente/fonts/`, `assets/` | Claude |
+| 2026-12-21 | E1 | Etapa 1 comisă și publicată pe `main`: `21fe196` (52 de fișiere). Starea planului corectată după commit. | `git log` | Claude |
+| 2026-12-21 | E2.4 | `cadru/html.mjs`: un dosar → un HTML tipărit cu Chrome. Fiecare document din dosar are pagina lui numită `@page dN`, cu antetul (monogramă, denumire, tipul documentului, linia de 1,1 pt) și subsolul (domeniu, referință, distribuție, `counter(page) / counter(pages)`) în casete de margine. Distanțele verticale vin din `tokens.rhythm`, calculate cu metricile fontului (`Rhythm`, `model.mjs`); liniile sunt fundaluri care nu ocupă loc. Fonturile se preîncarcă: altfel Chrome pune Times în antet. Limite: distribuția și numărul paginii stau într-o singură casetă, cu un singur stil; Chrome nu scrie metadate proprii în PDF. | `docs/standarde/documente/cadru/html.mjs`, `model.mjs`, `README.md` | Claude |
+| 2026-12-21 | E2.5 | `cadru/pdfmake.mjs`: același dosar → definiția pdfmake 0.3, câte o `section` pe document, cu antet și subsol proprii și paginare pe tot dosarul. Rezolvate pe parcurs: subsolul unei secțiuni nu afișează `absolutePosition` (poziționat relativ); ligatura „fi” se pierdea la extragerea textului („Verifcă”), deci ligaturile sunt oprite; cuvintele mai lungi de 28 de caractere (URL-uri) se rup oriunde, restul între cuvinte. Testat cu pdfmake 0.3.13 din `ichnometria.ro/node_modules`, fără modificări în acel repo. | `docs/standarde/documente/cadru/pdfmake.mjs` | Claude |
+| 2026-12-21 | E2.6 | `machete/machete.mjs`: cele 8 pagini din SRC-02 ca date fictive, în 6 dosare (ghid, ghid de acces, ofertă + contract + anexă cu paginarea 1–3 / 3, raport, document metodologic, fișă de lucru). Pagina AVL își citește codul, versiunea, statutul și datele din manifestul public (R-01). `cadru/genereaza.mjs` le produce în ambele motoare (HTML, PDF Chrome, PDF pdfmake) în `machete/out/` (ignorat de git), cu `manifest.json`: versiunea tokens 1.0.0 și amprenta SHA-256, care apare și în metadatele PDF și în HTML. | `docs/standarde/documente/machete/`, `cadru/genereaza.mjs` | Claude |
+| 2026-12-21 | E2.2 | STANDARD.md v0.3.0, „De confirmat”: §2.2 primește fundalul `#F2F5EF`, bara de 2 pt, separatoarele de 0,65 pt, linia antetului de 1,1 pt și trimiterea la `rhythm`; cele trei reguli de confirmat sunt în Q-07. v0.2.0 rămâne versiunea aprobată. | `STANDARD.md` §2.2, §9 | Claude |
+| 2026-12-21 | V2.1 | Comparație automată cu SRC-02: textele potrivite pe conținut, apoi poziția liniei de bază. Pagina de referință (oferta, p. 3) e la ±1,4 pt în pdfmake și la ±1,0 pt în Chrome. Antetul și subsolul sunt la ±1,8 pt pe toate paginile; excepție: în Chrome, distribuția e deplasată cu circa 30 pt spre dreapta pe p. 1 și 7, pentru că stă în caseta numărului de pagină. Pozițiile orizontale, fonturile, mărimile și culorile coincid; corpul de text are 11 pt (aprobat) față de 10,7–10,8 pt în machete. Pe celelalte pagini, corpul diferă cu până la 52 pt, pentru că SRC-02 nu are aceleași distanțe pe toate paginile: de la introducere la primul bloc 28–46 pt, de la ultimul rând al unui pas la separator 13–27 pt; separatorul de după ultimul pas apare pe p. 3, 4 și 7 și lipsește pe p. 1, 2 și 6. Cadrul aplică peste tot distanțele paginii de referință (Q-07 c). Aceleași 8 pagini și aceleași blocuri în ambele motoare; inspecție vizuală a PDF-urilor. | comparația pypdf a liniilor de bază; `machete/out/*.pdf` | Claude |
+| 2026-12-21 | V2.2 | `cadru/verifica.py`: în cele 16 PDF-uri sunt încorporate numai Lora și DM Sans; ĂÂÎȘȚ ăâîșț se extrag ca text, fără sedile; nicio ligatură U+FB0x și niciun „fi” pierdut. Abateri găsite și corectate în timpul verificării: Times-Bold în antetul Chrome (fontul nu se încărca), „Verifcă” în pdfmake, „ﬁ” în Chrome. | `python3 cadru/verifica.py machete/out` → exit 0 | Claude |
+| 2026-12-21 | V2.3 | Contrast WCAG: textul 14,40:1, textul secundar 6,63:1, Ichnometria 12,11:1, AVL 8,68:1, accentul 4,73:1 pe alb; pe fundalul blocurilor accentul ar avea 4,30:1, de aceea se folosește numai pe alb (Q-07 a). Statutul, distribuția și punctul de măsurare apar în cuvinte („Activ”, „Pentru client”, „T0 · măsurare inițială”). Separatoarele (1,35:1) sunt decorative și nu poartă informație. | `cadru/verifica.py` | Claude |
+| 2026-12-21 | V2.4 | Test de stres cu titlu de 4 rânduri, denumire de firmă lungă, URL de 150 de caractere și tabel de 64 de rânduri: o pagină (`90-stres-o-pagina`) și un dosar de 10 pagini, raport + anexă (`91-stres-zece-pagini`), în ambele motoare. Antetul și subsolul apar pe fiecare pagină, iar paginarea e „n / 10” pe tot dosarul. Anexa are referința proprie (`· A1`). Capul tabelului se repetă pe toate cele 7 pagini cu rânduri. URL-urile se rup în coloană și niciun text nu iese din margini. Abatere corectată: în Chrome, coloanele blocului de identificare nu aveau spațiu între ele (`metaColumnGap`). Test de dinamism: AVL-200 schimbat temporar la 2.0.1 în frontmatter → ambele PDF-uri arată 2.0.1, fără altă editare; sursa a fost restaurată și `check-version-literals` trece. | `cadru/verifica.py`; inspecție vizuală | Claude |
+| 2026-12-21 | S2 | Atins: machetele reproduse din cod au aceeași structură, aceleași fonturi, culori și poziții orizontale ca SRC-02, iar pe pagina de referință se potrivesc la ±1,4 pt; tokens au versiunea 1.0.0 și amprenta SHA-256 în fiecare ieșire. | V2.1–V2.4 | Claude |
+| 2026-12-21 | D-10 | Alex aprobă Q-07 (a), (b), (c) și STANDARD.md v0.3.0. Etapa 2 comisă pe `main` (commitul cu mesajul „Standard documente ICH + AVL: Etapa 2”). | răspunsul lui Alex; `git log` | Claude |
 
 ## Anexa A — Linia de bază: versiuni AVL scrise de mână (2026-12-21)
 

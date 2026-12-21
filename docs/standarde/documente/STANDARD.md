@@ -1,7 +1,7 @@
 ---
 document_id: "STD-DOC"
 title: "Standard pentru documentele Ichnometria și AI Visibility Lab"
-version: "0.2.0"
+version: "0.3.0"
 status: "Aprobat"
 author: "Alex Matescu"
 prepared_with: "Claude Code"
@@ -18,7 +18,7 @@ related:
 
 # Standard pentru documentele Ichnometria și AI Visibility Lab
 
-Versiunea 0.2.0 · 21 decembrie 2026 · Aprobat de Alex Matescu
+Versiunea 0.3.0 · 21 decembrie 2026 · Aprobat de Alex Matescu
 
 Standardul se citește împreună cu machetele (SRC-02). În machete, prețurile, termenele, numerele de documente și observațiile din exemplele comerciale sunt fictive. Macheta contractuală arată doar așezarea în pagină.
 
@@ -80,10 +80,13 @@ Valorile de mai jos sunt cele aprobate. Sursa lor tehnică unică este `docs/sta
   | Text secundar | `#50605C` | `#50605C` |
   | Separatoare | `#D9DFDA` | `#D9DFDA` |
 
-  Fundalul blocurilor evidențiate și grosimea barei laterale se iau din machete (E2.2) și se adaugă aici la versiunea următoare.
+  | Fundalul blocurilor evidențiate și al capului de tabel | `#F2F5EF` | `#F2F5EF` |
+
+  Valorile măsurate în machete (E2.2, v0.3.0): blocul evidențiat are bara laterală de 2 pt în culoarea mărcii și textul la 16 pt de marginea lui; separatoarele au 0,65 pt; linia de sub antet are 1,1 pt, în culoarea mărcii. Distanțele verticale dintre titlu, introducere, blocuri și rânduri sunt în `tokens.json` (`rhythm`), măsurate pe pagina ofertei din SRC-02, folosită ca referință: machetele nu au aceleași distanțe pe toate paginile. Corpul de text rămâne de 11 pt, valoarea aprobată; machetele folosesc 10,7–10,8 pt.
 - **Identitatea vizuală.** Ichnometria folosește monograma și denumirea, ca în machete. AI Visibility Lab folosește denumirea.
 - **Tabele și blocuri.** Capul de tabel se repetă pe fiecare pagină. Titlul rămâne lângă primul paragraf. Blocul de semnături nu se rupe între pagini.
 - **Accesibilitate.** Statutul se comunică și prin cuvinte, nu numai prin culoare. Documentul se citește și în tonuri de gri.
+- **Accentul și ligaturile (D-10).** (a) Accentul ocru `#946C2A` se folosește numai pe alb: contrastul lui e 4,73:1 pe alb și 4,30:1 pe fundalul blocurilor, sub pragul de 4,5:1 pentru text. Machetele îl folosesc deja numai pe alb. (b) Documentele nu folosesc ligaturi tipografice („fi”, „fl”), pentru ca textul copiat și căutarea să găsească cuvintele întregi.
 
 ## 3. Ce se schimbă în funcție de format
 
@@ -195,3 +198,4 @@ Pașii, verificările și criteriile de succes sunt în `PLAN-STANDARD-DOCUMENTE
 |---|---|---|---|
 | 0.1 | 20 decembrie 2026 | Propunere de lucru | Prima propunere (SRC-01), cu machetele (SRC-02). |
 | 0.2.0 | 21 decembrie 2026 | Aprobat | Corectat după codul ambelor proiecte și după deciziile D-01…D-07: documentele juridice în §1; precizarea despre seriile `ICH-*`; fonturile numai pentru documente; paleta obligatorie; seriile reale și referința rapoartelor (Q-04) în §4; regula valorilor curente, folosite și implementate (§5); sursele unice (§6); testul de dinamism (§8). Planul de implementare mutat în `PLAN-STANDARD-DOCUMENTE.md`. |
+| 0.3.0 | 21 decembrie 2026 | Aprobat | §2.2: fundalul blocurilor evidențiate și al capului de tabel, bara laterală, grosimea separatoarelor și a liniei de antet, ritmul vertical în `tokens.json`, toate măsurate în SRC-02 (E2.2); regulile despre accent și ligaturi; aceleași distanțe verticale pe toate documentele, după pagina ofertei (D-10). |
