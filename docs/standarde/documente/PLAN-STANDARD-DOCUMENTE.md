@@ -1,8 +1,8 @@
 ---
 document_id: "PLAN-STD-DOC"
 title: "Plan de implementare — Standard comun pentru documentele Ichnometria și AI Visibility Lab"
-version: "0.2.0"
-status: "Aprobat pentru pornire — Etapa 0 neîncepută"
+version: "0.3.0"
+status: "Etapa 0: E0.1–E0.3 făcute, E0.4 (aprobarea) în așteptare"
 author: "Alex Matescu"
 prepared_with: "Claude Code (analiză și redactare)"
 language: "ro-RO"
@@ -84,6 +84,7 @@ Culoarea fundalului pentru blocurile evidențiate („Ce îți va fi util”, �
 | C-15 | Versiunile AVL sunt scrise de mână în **38 de fișiere din delamatescu.ro** și **18 din ichnometria.ro**. | Anexa A (comanda B-1) | Linia de bază pentru M-02. Fiecare fișier se clasifică în E0.2. |
 | C-16 | Fonturile din SRC-01 și SRC-02 (Lora, DM Sans) nu sunt folosite azi nicăieri. Ichnometria folosește Newsreader + Public Sans; delamatescu.ro folosește Fraunces + Inter (plus Bodoni Moda, Cinzel). | `ichnometria.ro/src/styles.css` (`--font-sans`, `--font-serif`); `src/styles.css`, `src/routes/__root.tsx` din acest repo | D-01 rezolvă documentele. Site-urile rămân neschimbate (Q-01). |
 | C-17 | Generatoarele pdfmake completează deja câmpul `info` al PDF-ului. | `contract-pdf.ts:94`, `legal-pdf.ts:226`, `privacy-pdf.ts:161`, `export-pdf.ts:130` și `:188` | `info` se completează din `DocumentMeta` (E3.3). |
+| C-19…C-23 | Statutul curent e scris de mână ca versiunea (C-19); versiunea AVL-205 a unei fișe e o valoare R-02 pe înregistrare (C-20); versiunea apare de trei ori pentru fiecare document AVL (C-21); documentele de cercetare au coloane „Versiune curentă” care sunt instantanee (C-22); exemplul din `--help` al CLI-ului AVL-203 (C-23). | `INVENTAR-VERSIUNI.md`, secțiunea „Constatări noi” | Preluate în STANDARD.md §5 și în E1, E3, E4. |
 | C-18 | În Ichnometria nu există un „ghid de portal”, deși SRC-01 §5 și SRC-02 p. 2 îl cer. | nicio potrivire pentru „ghid” + „portal” în `src/content` și `docs/` (în afară de `docs/legal/backlog-surse.md`) | Ghidul se scrie de la zero în pilot (E3.5). Textul trebuie aprobat de Alex. |
 
 ## 4. Regula celor trei feluri de versiuni
@@ -134,9 +135,9 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 **Obiectiv.** Un standard aprobat, scris după codul real, și o linie de bază măsurată.
 **Proiecte.** Ambele. Numai documentație, fără cod.
 
-- [ ] **E0.1** Inventarul ieșirilor din ambele proiecte, pe coloanele din SRC-01 §5: document, declanșator, destinatar, sursă de date, generator, format, loc de stocare, exemplu, responsabil. Include documentele create manual.
-- [ ] **E0.2** Clasificarea celor 56 de fișiere din Anexa A în R-01, R-02 sau R-03, cu linia exactă.
-- [ ] **E0.3** Standardul v0.2 în `docs/standarde/documente/STANDARD.md`: SRC-01 corectat cu D-01…D-05, regula R-01…R-03, distincția despre seriile `ICH-*` (C-05), seriile existente în locul `ICH-RAP` (C-04).
+- [x] **E0.1** Inventarul ieșirilor din ambele proiecte, pe coloanele din SRC-01 §5: document, declanșator, destinatar, sursă de date, generator, format, loc de stocare, exemplu, responsabil. Include documentele create manual.
+- [x] **E0.2** Clasificarea celor 56 de fișiere din Anexa A în R-01, R-02 sau R-03, cu linia exactă.
+- [x] **E0.3** Standardul v0.2 în `docs/standarde/documente/STANDARD.md`: SRC-01 corectat cu D-01…D-05, regula R-01…R-03, distincția despre seriile `ICH-*` (C-05), seriile existente în locul `ICH-RAP` (C-04).
 - [ ] **E0.4** Aprobarea lui Alex.
 
 **Verificări.**
@@ -253,7 +254,7 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 | ID | Măsura | Linia de bază (2026-12-21) | Ținta | Cum se măsoară |
 |---|---|---|---|---|
 | M-01 | **Testul de dinamism.** Pe o ramură, versiunea AVL-205 trece din 0.3.0 în 0.3.1 numai în frontmatter. | — | Fiecare loc R-01 afișează 0.3.1 în ambele proiecte, fără altă editare; un raport emis înainte arată 0.3.0; instrumentul AVL-203 semnalează diferența dacă e afectat; `check-version-literals` trece. | Ramura de test + build + sincronizare; rezultatul se trece în §10. |
-| M-02 | Fișiere cu versiuni curente scrise de mână | 56 (38 + 18; Anexa A, înainte de clasificare) | 0 cu R-01; restul marcate R-02 sau R-03 | `check-version-literals` în ambele repo-uri |
+| M-02 | Fișiere cu versiuni sau statuturi curente (R-01) scrise de mână | **38** de fișiere (după clasificarea E0.2; lista brută B-1 avea 56) | 0; restul marcate R-02 sau R-03 | `check-version-literals` în ambele repo-uri |
 | M-03 | Culori și margini scrise direct în generatoare | 4 palete, 3 variante de margini (Anexa C) | 0 în afara cadrului comun | `grep` după coduri hex și `pageMargins` în generatoare |
 | M-04 | Uniformitatea tokens | — (nu există) | Aceeași amprentă a `tokens.json` în ambele repo-uri | sumă de control în scriptul de sincronizare |
 | M-05 | Fidelitatea față de machete | — | Cele 8 pagini din SRC-02 reproduse din cod | comparație vizuală V2.1 |
@@ -274,7 +275,8 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 | Q-01 | D-01 se aplică numai documentelor sau și site-urilor? | **Închis 2026-12-21 → D-06:** numai documentelor. |
 | Q-02 | Textul ghidului de portal (E3.5). | De scris în pilot, de aprobat de Alex. |
 | Q-03 | Unde se publică manifestul AVL (ruta exactă) și dacă intră în `llms.txt` și în sitemap. | De decis tehnic în E1.2. |
-| Q-04 | Seria de referință pentru rapoartele din proiectele complete (nu din comenzile de audit). | De decis tehnic în E0.3, din seriile existente (D-05). |
+| Q-04 | Seria de referință pentru rapoartele din proiectele complete (nu din comenzile de audit). | **Închis 2026-12-21 (Claude, D-05):** proiect complet = `ICH-C-AAAA-NNN · <punct>`; comandă de audit = `Comanda <8 caractere din ID>`. STANDARD.md §4.2. |
+| Q-06 | Tabelul de control din `.md`-urile AVL (C-21): se scot rândurile versiune, statut și date și se generează la randare, sau rămân ca oglindă verificată de script? | De decis tehnic în E1. Varianta care respectă D-04 strict: rândurile se generează. |
 | Q-05 | Documentele LEGAL aflate la avocat (D-02) se regenerează cu noul cadru înainte sau după revizuire? | **Închis 2026-12-21 → D-07:** documentele nu au ajuns la avocat; se regenerează cu noul aspect; avocatul nu influențează designul. |
 
 ## 10. Jurnal de execuție
@@ -288,6 +290,13 @@ Fiecare intrare: data, ID-ul pasului sau al verificării, ce s-a făcut, dovada 
 | 2026-12-21 | — | Planul v0.1.0 salvat. | `docs/standarde/documente/PLAN-STANDARD-DOCUMENTE.md` | Claude |
 | 2026-12-21 | — | Corectură în Anexa A: un fișier cu spațiu în nume fusese numărat de două ori; totalul corect e 38 + 18 = 56. Comanda B-1 reverificată. | rularea B-1: `delamatescu 38`, `ichnometria 18` | Claude |
 | 2026-12-21 | D-06, D-07 | Q-01 și Q-05 închise; E5.1 actualizat. Planul trece la v0.2.0. | răspunsul lui Alex | Alex |
+| 2026-12-21 | — | Planul v0.2.0 comis și publicat pe `main`. | commit `ee81245` | Claude |
+| 2026-12-21 | E0.1 | Inventarul ieșirilor: 34 de ieșiri Ichnometria și 9 AI Visibility Lab, pe 8 familii. `~/ichnometria-catalog` identificat ca o clonă veche, deja integrată, în afara planului. | `INVENTAR-IESIRI.md` | Claude |
+| 2026-12-21 | E0.2 | Clasificarea celor 310 potriviri din 56 de fișiere + căutarea complementară: 38 de fișiere cu R-01, 9 cu R-03, restul R-02. Constatările C-19…C-23. M-02 corectat la 38. | `INVENTAR-VERSIUNI.md` | Claude |
+| 2026-12-21 | E0.3 | Standardul v0.2.0. Q-04 închis; Q-06 deschis. | `STANDARD.md` | Claude |
+| 2026-12-21 | V0.1 | Toate căile din cele trei documente există (5 alarme false din cauza spațiilor din nume, verificate separat; `tokens.json` se creează la E2.1). | verificarea căilor, rulată local | Claude |
+| 2026-12-21 | V0.2 | Toate cele 56 de fișiere din Anexa A apar clasificate în `INVENTAR-VERSIUNI.md`. | verificarea acoperirii, rulată local | Claude |
+| 2026-12-21 | V0.3 | Fără contradicții: STANDARD.md §1 respectă regula „Methodology documentation” din `AGENTS.md` Ichnometria; §4–§5 respectă AVL-001 §18 (câmpurile) și §19 (MAJOR.MINOR.PATCH, versiunile înlocuite rămân accesibile). | citirea AVL-001 §18–§19 și `AGENTS.md:35` | Claude |
 
 ## Anexa A — Linia de bază: versiuni AVL scrise de mână (2026-12-21)
 
