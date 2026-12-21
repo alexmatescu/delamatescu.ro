@@ -18,6 +18,7 @@ import { ceAVrutAutorulSaSpunaPost } from "@/data/blog-content/ce-a-vrut-autorul
 import { vremOAltaLumePost } from "@/data/blog-content/vrem-o-alta-lume-ce-parte-din-ea-suntem-dispusi-sa-construim";
 import { parteaMeaDeDrumPost } from "@/data/blog-content/partea-mea-de-drum";
 import { inteligentaArtificialaFricaUmanaPost } from "@/data/blog-content/inteligenta-artificiala-frica-umana-si-iluzia-controlului";
+import { ceBineSeVindeInteligentaArtificialaPost } from "@/data/blog-content/ce-bine-se-vinde-inteligenta-artificiala";
 
 /**
  * Structura articolelor de blog — câmpurile de mai jos sunt grupate și ordonate
@@ -183,6 +184,7 @@ const newPosts: Post[] = (
     vremOAltaLumePost,
     parteaMeaDeDrumPost,
     inteligentaArtificialaFricaUmanaPost,
+    ceBineSeVindeInteligentaArtificialaPost,
   ] satisfies NewPost[]
 ).map(withReadingTime);
 
