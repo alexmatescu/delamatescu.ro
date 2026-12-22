@@ -26,4 +26,5 @@ Ieșirea merge în `machete/out/`, ignorat de git. `manifest.json` din ieșire a
 - **Valorile curente (R-01) se citesc din sursă.** Pagina AVL a machetelor citește codul, versiunea, statutul și datele din `public/lab/metodologie/documente.json`.
 - **Fără ligaturi tipografice.** Altfel „fi” ajunge în stratul de text ca U+FB01 (Chrome) sau se pierde (pdfmake), iar căutarea nu găsește cuvântul.
 - **Limitele cunoscute ale cadrului HTML.** O casetă de margine `@page` are un singur stil, deci distribuția și numărul paginii stau în aceeași casetă din subsol. Chrome nu scrie metadate proprii în PDF, așa că amprenta tokens rămâne în HTML și în `manifest.json`.
+- **Monograma fără transparență.** `assets/ichnometria-monogram.png` e compusă peste alb (RGB, fără canal alfa): antetul e mereu alb, iar versiunea pentru browser a pdfmake, folosită și pe server în Ichnometria, nu poate decoda un PNG cu canal alfa în Node.
 - **pdfmake 0.3.** În subsolul unei secțiuni, `absolutePosition` nu se afișează, așa că subsolul e poziționat relativ la zona lui.

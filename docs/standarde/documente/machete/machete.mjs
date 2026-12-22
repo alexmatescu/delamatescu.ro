@@ -504,7 +504,125 @@ export function stres() {
     title: `Pasul ${n}: verificarea informației publice „${lungFirma}”`,
     text: `Comparăm datele din profilul public cu cele de pe site (${lungUrl}) și notăm fiecare diferență, cu data consultării.`,
   });
+  const clauza = (n) => [
+    `${n}.1. Prestatorul livrează `,
+    { text: "raportul de vizibilitate", bold: true },
+    ` în termen de 30 de zile de la confirmarea ofertei; beneficiarul ${lungFirma} pune la dispoziție accesul la ${lungUrl}.`,
+  ];
   return {
+    "92-stres-contract": [
+      {
+        brand: "ichnometria",
+        headerLabel: "Contract de colaborare",
+        title: "Contractul de colaborare ICH-C-STRES-001",
+        lead: "Text juridic lung, cu titluri pe două niveluri, liste numerotate cu subpuncte, text îngroșat în paragraf și un tabel simplu.",
+        footer: {
+          ...ICH,
+          reference: `ICH-C-STRES-001${SEP}rev. 01`,
+          distribution: "Pentru client",
+        },
+        info: {
+          title: "Test de stres: contract",
+          author: "Ichnometria",
+          subject: "Test de stres al cadrului",
+        },
+        blocks: [
+          {
+            type: "meta",
+            items: [
+              { label: "Contract", value: "ICH-C-STRES-001" },
+              { label: "Oferta", value: "ICH-OF-STRES-001" },
+              { label: "Beneficiar", value: lungFirma },
+              { label: "Serviciul", value: "Audit de vizibilitate" },
+              { label: "Perioada", value: "30 de zile" },
+              {
+                label: "Prețul",
+                value: ["1.000 lei, ", { text: "fără TVA", bold: true }],
+              },
+              { label: "Site", value: lungUrl },
+            ],
+          },
+          ...Array.from({ length: 6 }, (_, i) => [
+            {
+              type: "section",
+              text: `${i + 1}. Obiectul și obligațiile părților`,
+            },
+            { type: "paragraph", text: clauza(i + 1) },
+            {
+              type: "section",
+              level: 2,
+              text: `${i + 1}.2. Obligațiile prestatorului`,
+            },
+            {
+              type: "list",
+              ordered: true,
+              items: [
+                {
+                  text: [
+                    "Livrează documentele ",
+                    { text: "în format PDF", bold: true },
+                    ", semnate electronic.",
+                  ],
+                },
+                {
+                  text: "Păstrează confidențialitatea datelor primite.",
+                  items: [
+                    "datele de contact;",
+                    `adresele verificate (${lungUrl});`,
+                  ],
+                },
+                {
+                  text: "Informează beneficiarul despre orice întârziere: ĂÂÎȘȚ ăâîșț.",
+                },
+              ],
+            },
+          ]).flat(),
+          { type: "section", text: "7. Livrabilele" },
+          {
+            type: "table",
+            compact: true,
+            columns: [
+              { label: "Livrabil" },
+              { label: "Termen" },
+              { label: "Format" },
+            ],
+            rows: [
+              ["Raportul T0", "30 de zile", "PDF"],
+              [
+                ["Fișa entității, ", { text: "confirmată", bold: true }],
+                "15 zile",
+                "PDF",
+              ],
+              ["Anexa cu dovezi", "30 de zile", lungUrl],
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              { text: "Un punct fără număr." },
+              { text: "Al doilea punct." },
+            ],
+          },
+          {
+            type: "table",
+            compact: true,
+            head: false,
+            columns: [
+              { label: "Câmp", width: "30%" },
+              { label: "Valoare", width: "70%" },
+            ],
+            rows: [
+              ["Confirmat de", "client@exemplu.ro"],
+              [
+                "Amprenta pachetului (SHA-256)",
+                "3f6c0a8e5b1d4c7a9e2f0b6d8c1a4e7f3b9d2c5a8e1f4b7d0c3a6e9f2b5d8c1a",
+              ],
+            ],
+          },
+          { type: "signatures", parties: ["Prestator", "Beneficiar"] },
+        ],
+      },
+    ],
     "90-stres-o-pagina": [
       {
         brand: "ichnometria",

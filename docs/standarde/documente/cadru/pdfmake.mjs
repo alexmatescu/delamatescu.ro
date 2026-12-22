@@ -11,6 +11,7 @@
 import {
   Rhythm,
   palette,
+  runs,
   stamp,
   stepNumber,
   textMetrics,
@@ -33,6 +34,10 @@ export function fontMap(tokens) {
 }
 
 const fam = (tokens, f) => tokens.fonts[f].family;
+const chunk = (items, n) =>
+  Array.from({ length: Math.ceil(items.length / n) }, (_, i) =>
+    items.slice(i * n, i * n + n),
+  );
 const contentWidth = (tokens) =>
   tokens.page.width - tokens.page.margin.left - tokens.page.margin.right;
 
@@ -64,10 +69,17 @@ function wrapLong(text) {
       p.length > LUNG ? { text: p, wordBreak: "break-all" } : { text: p },
     );
 }
+const up = (s) => String(s).toLocaleUpperCase("ro-RO");
+/** Un text simplu sau o listă de fragmente ({ text, bold }), cu cuvintele lungi rupte. */
+function rich(text, upper) {
+  if (!Array.isArray(text)) return wrapLong(upper ? up(text) : text);
+  return runs(text).map((r) => ({
+    text: wrapLong(upper ? up(r.text) : r.text),
+    ...(r.bold ? { bold: true } : {}),
+  }));
+}
 const txt = (tokens, c, name, text, extra = {}) => ({
-  text: wrapLong(
-    tokens.type[name].upper ? String(text).toLocaleUpperCase("ro-RO") : text,
-  ),
+  text: rich(text, tokens.type[name].upper),
   ...style(tokens, c, name),
   ...extra,
 });
@@ -265,8 +277,9 @@ function blocks(tokens, doc) {
           unbreakable: true,
           stack: [
             rule(tokens, c, top),
-            {
-              columns: b.items.map((it) => ({
+            // Câte L.metaColumns pe rând; un bloc cu mai multe câmpuri continuă pe rândurile următoare.
+            ...chunk(b.items, L.metaColumns).map((rowItems) => ({
+              columns: rowItems.map((it) => ({
                 width: W / L.metaColumns,
                 stack: [
                   txt(tokens, c, "metaLabel", it.label, {
@@ -278,20 +291,62 @@ function blocks(tokens, doc) {
                 ],
               })),
               columnGap: 0,
-            },
+            })),
             rule(tokens, c, bm),
           ],
         });
         break;
       }
-      case "section":
+      case "section": {
+        // Nivelul 2 (subtitlu) folosește stilul și ritmul paragrafului „strong”.
+        const [rk, st] =
+          b.level === 2 ? ["strong", "strong"] : ["section", "section"];
         out.push(
-          txt(tokens, c, "section", b.text, {
-            margin: [0, r.text(before("section"), "section"), 0, 0],
+          txt(tokens, c, st, b.text, {
+            margin: [0, r.text(before(rk), st), 0, 0],
             headlineLevel: 1,
           }),
         );
         break;
+      }
+      case "list": {
+        // Fără coloane imbricate: pdfmake calculează greșit lățimea unei coloane „*” aflate în altă coloană „*”,
+        // iar cuvintele lungi ar ieși din pagină. Fiecare punct și fiecare subpunct e un rând separat.
+        const item = (marker, text, indent, D, bold) => {
+          const top = r.text(D, "paragraph");
+          return {
+            columns: [
+              txt(tokens, c, "paragraph", marker, {
+                width: L.listIndent,
+                bold,
+                color: c.primary,
+                margin: [0, top, 0, 0],
+              }),
+              txt(tokens, c, "paragraph", text, {
+                width: "*",
+                margin: [0, top, 0, 0],
+              }),
+            ],
+            columnGap: 0,
+            margin: [indent, 0, 0, 0],
+          };
+        };
+        b.items.forEach((it, i) => {
+          const marker = b.ordered ? `${(b.start ?? 1) + i}.` : "•";
+          out.push(
+            item(
+              marker,
+              it.text,
+              0,
+              i === 0 ? before("list") : R.list.itemGap,
+              true,
+            ),
+          );
+          for (const sub of it.items ?? [])
+            out.push(item("–", sub, L.listIndent, R.list.itemGap, false));
+        });
+        break;
+      }
       case "steps": {
         out.push(rule(tokens, c, r.edge(before("steps"))));
         const tm = r.metrics("stepTitle");
@@ -419,7 +474,7 @@ function blocks(tokens, doc) {
         const rows = b.rows.map((row) =>
           row.map((v, j) =>
             txt(tokens, c, "tableCell", v, {
-              bold: j === 0,
+              bold: j === 0 && (!b.compact || b.head === false),
               margin: [
                 X,
                 R.table.rowBaseline - cm.asc,
@@ -433,14 +488,24 @@ function blocks(tokens, doc) {
         out.push({
           margin: [0, top, 0, 0],
           table: {
-            headerRows: 1,
+            headerRows: b.head === false ? 0 : 1,
             dontBreakRows: true,
-            widths: b.columns.map((col) => (W * parseFloat(col.width)) / 100),
-            heights: (i) => (i === 0 ? L.tableHeadHeight : L.tableRowMinHeight),
-            body: [head, ...rows],
+            widths: b.columns.map((col) =>
+              col.width
+                ? (W * parseFloat(col.width)) / 100
+                : W / b.columns.length,
+            ),
+            heights: (i) =>
+              i === 0 && b.head !== false
+                ? L.tableHeadHeight
+                : b.compact
+                  ? undefined
+                  : L.tableRowMinHeight,
+            body: b.head === false ? rows : [head, ...rows],
           },
           layout: {
-            hLineWidth: (i) => (i <= 1 ? 0 : L.ruleWidth),
+            hLineWidth: (i) =>
+              i <= (b.head === false ? 0 : 1) ? 0 : L.ruleWidth,
             vLineWidth: () => 0,
             hLineColor: () => c.rule,
             paddingLeft: () => 0,

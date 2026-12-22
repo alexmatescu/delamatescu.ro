@@ -15,6 +15,7 @@
 import {
   Rhythm,
   palette,
+  runs,
   stamp,
   stepNumber,
   textMetrics,
@@ -27,6 +28,14 @@ const esc = (s) =>
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
+
+/** Un text simplu sau o listă de fragmente ({ text, bold }). */
+const inl = (text) =>
+  Array.isArray(text)
+    ? runs(text)
+        .map((r) => (r.bold ? `<strong>${esc(r.text)}</strong>` : esc(r.text)))
+        .join("")
+    : esc(text);
 
 /** Text pentru `content:` din CSS. */
 const cssStr = (s) =>
@@ -86,6 +95,10 @@ function pageRules(tokens, doc, i, assets) {
   const lblM = metric(lbl.size, lbl.font);
   const ftM = metric(tokens.type.footer.size, tokens.type.footer.font);
   const mono = brand.monogram && assets.monogram;
+  // Lățimile casetelor de margine se dau în pt: procentele s-ar raporta la toată foaia, iar casetele de sus s-ar suprapune
+  // (linia antetului ar apărea dublă); din caseta din stânga se scade spațiul monogramei (padding-left). Caseta din mijloc e centrată pe pagină: ca referința să înceapă la referenceX,
+  // are lățimea W − 2·referenceX.
+  const W = page.width - m.left - m.right;
   const left = [
     `content: ${cssStr(wm.text)}`,
     `font-family: ${family(tokens, wm.font)}`,
@@ -123,13 +136,12 @@ function pageRules(tokens, doc, i, assets) {
       extra,
     ].join("; ");
   const f = doc.footer;
-  // Caseta din mijloc e centrată pe pagină (CSS Paged Media): ca referința să înceapă la referenceX, are lățimea W − 2·referenceX.
-  const W = page.width - m.left - m.right;
+
   return `@page d${i} {
   size: ${page.size};
   margin: ${pt(m.top)} ${pt(m.right)} ${pt(m.bottom)} ${pt(m.left)};
-  @top-left { ${left.filter(Boolean).join("; ")}; width: 60% }
-  @top-right { ${right.join("; ")}; width: 40% }
+  @top-left { ${left.filter(Boolean).join("; ")}; width: ${pt(W * 0.6 - (mono ? wm.x : 0))} }
+  @top-right { ${right.join("; ")}; width: ${pt(W * 0.4)} }
   @bottom-left { ${foot(cssStr(f.domain), `font-weight: 700; color: ${c.primary}; width: ${pt(page.footer.referenceX)}`)} }
   @bottom-center { ${foot(cssStr(f.reference), `color: ${c.textSecondary}; text-align: left; width: ${pt(W - 2 * page.footer.referenceX)}`)} }
   @bottom-right { ${foot(`${cssStr(`${f.distribution ?? ""}     `)} counter(page) " / " counter(pages)`, `font-weight: 700; color: ${c.primary}; text-align: right; width: ${pt(page.footer.referenceX)}`)} }
@@ -160,6 +172,9 @@ function docCss(tokens, doc, i) {
     `${s} .row { display: flex; align-items: flex-start }`,
     `${s} .step-n { flex: 0 0 ${pt(L.stepIndent)} }`,
     `${s} .field-n { flex: 0 0 ${pt(L.fieldIndent)} }`,
+    `${s} .li-n { flex: 0 0 ${pt(L.listIndent)}; color: ${c.primary} }`,
+    `${s} strong { font-weight: 700 }`,
+    `${s} table.compact td { height: auto }`,
     `${s} .grow { flex: 1 1 auto; min-width: 0 }`,
     `${s} .meta { display: grid; grid-template-columns: repeat(${L.metaColumns}, 1fr) }`,
     `${s} .meta > div { min-width: 0; padding-right: ${pt(L.metaColumnGap)} }`,
@@ -216,12 +231,32 @@ function block(tokens, r, b, before, mt) {
       const bottom = r.edge(R.meta.valueToRule);
       const cols = b.items.map(
         (it) =>
-          `<div><dt class="t-metaLabel" ${mt(label)}>${esc(it.label)}</dt><dd class="t-metaValue" ${mt(value)}>${esc(it.value)}</dd></div>`,
+          `<div><dt class="t-metaLabel" ${mt(label)}>${esc(it.label)}</dt><dd class="t-metaValue" ${mt(value)}>${inl(it.value)}</dd></div>`,
       );
       return `<dl class="meta rule rule-b keep" style="margin-top:${pt(top)}; padding-bottom:${pt(bottom)}">${cols.join("")}</dl>`;
     }
     case "section":
-      return `<h2 class="t-section" ${mt(r.text(before("section"), "section"))}>${esc(b.text)}</h2>`;
+      // Nivelul 2 (subtitlu) folosește stilul și ritmul paragrafului „strong”.
+      return b.level === 2
+        ? `<h3 class="t-strong" ${mt(r.text(before("strong"), "strong"))}>${esc(b.text)}</h3>`
+        : `<h2 class="t-section" ${mt(r.text(before("section"), "section"))}>${esc(b.text)}</h2>`;
+    case "list": {
+      const items = b.items.map((it, i) => {
+        const top = r.text(
+          i === 0 ? before("list") : R.list.itemGap,
+          "paragraph",
+        );
+        const marker = b.ordered ? `${(b.start ?? 1) + i}.` : "•";
+        const subs = (it.items ?? [])
+          .map(
+            (sub) =>
+              `<li class="row" ${mt(r.text(R.list.itemGap, "paragraph"))}><span class="li-n t-paragraph">–</span><span class="grow t-paragraph">${inl(sub)}</span></li>`,
+          )
+          .join("");
+        return `<li class="row" ${mt(top)}><span class="li-n t-paragraph"><b>${esc(marker)}</b></span><div class="grow"><p class="t-paragraph">${inl(it.text)}</p>${subs ? `<ol>${subs}</ol>` : ""}</div></li>`;
+      });
+      return `<ol>${items.join("")}</ol>`;
+    }
     case "steps": {
       const top = r.edge(before("steps"));
       const items = b.items.map((it, i) => {
@@ -230,7 +265,7 @@ function block(tokens, r, b, before, mt) {
         const nm = r.metrics("stepNumber");
         const numTop = st + tm.asc + R.steps.numberDrop - nm.asc;
         const body = it.text
-          ? `<p class="t-body" ${mt(r.text(R.steps.titleToBody, "body"))}>${esc(it.text)}</p>`
+          ? `<p class="t-body" ${mt(r.text(R.steps.titleToBody, "body"))}>${inl(it.text)}</p>`
           : "";
         const pb = r.edge(R.steps.bodyToRule);
         return `<li class="row rule-b keep" style="padding-bottom:${pt(pb)}"><span class="step-n t-stepNumber" ${mt(numTop)}>${stepNumber(i)}</span><div class="grow"><h3 class="t-stepTitle" ${mt(st)}>${esc(it.title)}</h3>${body}</div></li>`;
@@ -242,7 +277,7 @@ function block(tokens, r, b, before, mt) {
       const t = r.text(R.callout.topToTitle, "calloutTitle");
       const x = r.text(R.callout.titleToBody, "body");
       const pb = r.edge(R.callout.bodyToBottom);
-      return `<aside class="callout keep" style="margin-top:${pt(top)}; padding-bottom:${pt(pb)}"><h3 class="t-calloutTitle" ${mt(t)}>${esc(b.title)}</h3><p class="t-body" ${mt(x)}>${esc(b.text)}</p></aside>`;
+      return `<aside class="callout keep" style="margin-top:${pt(top)}; padding-bottom:${pt(pb)}"><h3 class="t-calloutTitle" ${mt(t)}>${esc(b.title)}</h3><p class="t-body" ${mt(x)}>${inl(b.text)}</p></aside>`;
     }
     case "price": {
       // Rândul flex se aliniază la linia de bază: primul rând are înălțimea elementului mai înalt (suma, în serif).
@@ -259,17 +294,22 @@ function block(tokens, r, b, before, mt) {
       const head = b.columns
         .map(
           (c) =>
-            `<th class="t-tableHead" style="width:${c.width}; padding-top:${pt(R.table.headBaseline - hm.asc)}">${esc(c.label)}</th>`,
+            `<th class="t-tableHead" style="width:${c.width ?? `${100 / b.columns.length}%`}; padding-top:${pt(R.table.headBaseline - hm.asc)}">${esc(c.label)}</th>`,
         )
         .join("");
       const rows = b.rows
         .map(
           (row) =>
-            `<tr>${row.map((v, j) => `<td class="t-tableCell" style="padding-top:${pt(R.table.rowBaseline - cm.asc)}; padding-bottom:${pt(R.table.rowBottom - cm.desc)}${j === 0 ? "; font-weight:700" : ""}">${esc(v)}</td>`).join("")}</tr>`,
+            `<tr>${row.map((v, j) => `<td class="t-tableCell" style="padding-top:${pt(R.table.rowBaseline - cm.asc)}; padding-bottom:${pt(R.table.rowBottom - cm.desc)}${j === 0 && (!b.compact || b.head === false) ? "; font-weight:700" : ""}">${inl(v)}</td>`).join("")}</tr>`,
         )
         .join("");
       r.reset("E");
-      return `<table ${mt(top)}><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table>`;
+      const thead = b.head === false ? "" : `<thead><tr>${head}</tr></thead>`;
+      const widths =
+        b.head === false
+          ? `<colgroup>${b.columns.map((c) => `<col style="width:${c.width ?? `${100 / b.columns.length}%`}">`).join("")}</colgroup>`
+          : "";
+      return `<table${b.compact ? ' class="compact"' : ""} ${mt(top)}>${widths}${thead}<tbody>${rows}</tbody></table>`;
     }
     case "paragraph": {
       const tone = b.tone ?? "body";
@@ -280,7 +320,7 @@ function block(tokens, r, b, before, mt) {
         accent: ["accent", "accentNote"],
       };
       const [rk, style] = map[tone];
-      return `<p class="t-${style}" ${mt(r.text(before(rk), style))}>${esc(b.text)}</p>`;
+      return `<p class="t-${style}" ${mt(r.text(before(rk), style))}>${inl(b.text)}</p>`;
     }
     case "signatures": {
       const top = r.text(before("signatures"), "signatureLabel");

@@ -14,17 +14,22 @@
  *     blocks: [ ... ]                             // vezi BLOCK_TYPES
  *   }
  *
+ * Textul unui bloc (paragraf, pas, celulă, element de listă, valoare din
+ * blocul de identificare) e un șir sau o listă de fragmente:
+ *   ["Prețul este ", { text: "1.000 lei", bold: true }, "."]
+ *
  * Un dosar e o listă de documente randate într-un singur fișier: paginarea e
  * continuă („2 / 3”), iar antetul și subsolul se schimbă la fiecare document.
  */
 
 export const BLOCK_TYPES = [
   "meta", // { items: [{ label, value }] } — blocul de identificare, 3 coloane
-  "section", // { text } — titlu de secțiune
+  "section", // { text, level?: 1 | 2 } — titlu de secțiune; nivelul 2 e un subtitlu
   "steps", // { items: [{ title, text }] } — listă numerotată 01, 02…
   "callout", // { title, text } — bloc evidențiat
   "price", // { label, amount, note }
-  "table", // { columns: [{ label, width }], rows: [[...]] }
+  "table", // { columns: [{ label, width? }], rows: [[...]], compact?, head? } — compact: rânduri cât textul; head: false — fără cap de tabel (perechi câmp–valoare, prima coloană îngroșată)
+  "list", // { ordered?, start?, items: [{ text, items?: [text] }] } — listă, cu un nivel de subpuncte
   "paragraph", // { text, tone: "body" | "small" | "accent" | "strong" }
   "signatures", // { parties: ["Prestator", "Beneficiar"] }
   "fields", // { items: ["întrebare", ...] } — câmpuri de completat
@@ -46,6 +51,12 @@ export function colorOf(tokens, brand, name) {
   if (!c) throw new Error(`Culoare necunoscută: ${name}`);
   return c;
 }
+
+/** Fragmentele unui text: un șir devine un singur fragment. */
+export const runs = (text) =>
+  Array.isArray(text)
+    ? text.map((r) => (typeof r === "string" ? { text: r } : r))
+    : [{ text: String(text ?? "") }];
 
 /** Numerotarea pașilor din machete: 01, 02… */
 export const stepNumber = (i) => String(i + 1).padStart(2, "0");
