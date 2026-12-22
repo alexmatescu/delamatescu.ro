@@ -491,7 +491,10 @@ npm run lint
 npm run build
 npm run test   # dacă există teste relevante (proiectul are vitest — verifică ce acoperă)
 node scripts/check-version-literals.mjs
+node scripts/check-raw-html.mjs
 ```
+
+`check-raw-html` (TC-08, AVL-203 §8.1) randează cu serverul din build toate paginile din sitemap și trebuie să dea exit 0: numele site-ului, `<h1>`-ul, titlul din registru și conținutul din `<main>` sunt în HTML-ul livrat, fără JavaScript. Rulează-l după build și după sincronizarea sitemap-ului și a registrului. Nu slăbi verificarea ca să treacă; repară pagina.
 
 `check-version-literals` trebuie să dea exit 0 (STANDARD.md §5, regula R-01). Când textul numește un document AVL cu versiunea lui, versiunea e fie **folosită** (fapt datat: „la publicarea articolului”, „în vigoare la data măsurării”, dependență fixată), și atunci se declară în `scripts/version-literals.allow.json` cu `kind: "R-02"` și motivul, fie **curentă**, și atunci nu se scrie: se folosește `${statutVersiune("AVL-NNN")}` sau `avlDoc("AVL-NNN").version` din `@/data/avl-documents`, ori se reformulează fără număr. Într-un studiu de caz, versiunile protocoalelor după care s-a măsurat o fază sunt aproape mereu R-02: rămân cele de la data măsurării, chiar dacă documentul a avansat.
 

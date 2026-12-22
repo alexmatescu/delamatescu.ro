@@ -340,7 +340,10 @@ npx tsc --noEmit
 npm run lint
 npm run build
 node scripts/check-version-literals.mjs
+node scripts/check-raw-html.mjs
 ```
+
+`check-raw-html` (TC-08, AVL-203 §8.1) randează cu serverul din build toate paginile din sitemap și trebuie să dea exit 0: numele site-ului, `<h1>`-ul, titlul din registru și conținutul din `<main>` sunt în HTML-ul livrat, fără JavaScript. Rulează-l după build și după sincronizarea sitemap-ului și a registrului. Nu slăbi verificarea ca să treacă; repară pagina.
 
 `check-version-literals` trebuie să dea exit 0: manifestele sunt la zi și nicio versiune, niciun statut curent nu e scris de mână (Faza 7). Un avertisment „excepție nefolosită” înseamnă de obicei o excepție R-02 rămasă după o schimbare de versiune: verifică-l și, dacă linia nu mai există, scoate excepția.
 

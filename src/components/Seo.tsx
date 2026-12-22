@@ -1,3 +1,4 @@
+import { SITE_NAME } from "@/lib/site";
 import { useEffect } from "react";
 
 type SeoProps = {
@@ -77,6 +78,7 @@ export const alexMatescuWebSite = {
   "@id": "https://delamatescu.ro/#website",
   url: "https://delamatescu.ro/",
   name: "Alex Matescu",
+  alternateName: SITE_NAME,
   description:
     "Hubul personal al lui Alex Matescu pentru articole, proiecte, cercetare și scris.",
   inLanguage: "ro-RO",

@@ -1818,6 +1818,14 @@ Nu inventa comenzi care nu există.
 
 Build-ul trebuie să treacă înainte ca skill-ul să declare succes.
 
+După build rulează și:
+
+```bash
+node scripts/check-raw-html.mjs
+```
+
+`check-raw-html` (TC-08, AVL-203 §8.1) randează cu serverul din build toate paginile din sitemap și trebuie să dea exit 0: numele site-ului, `<h1>`-ul, titlul din registru și conținutul din `<main>` sunt în HTML-ul livrat, fără JavaScript. Rulează-l după build și după sincronizarea sitemap-ului și a registrului. Nu slăbi verificarea ca să treacă; repară pagina.
+
 Dacă build-ul eșuează din cauza modificărilor făcute:
 
 rezolvă problema.

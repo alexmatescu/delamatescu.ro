@@ -1,3 +1,4 @@
+import { SITE_NAME } from "@/lib/site";
 import { Link, Outlet, useLocation } from "@/lib/router-compat";
 import { useEffect, useState } from "react";
 import { ChevronDown, ChevronRight, Menu, X } from "lucide-react";
@@ -379,8 +380,8 @@ const SiteLayout = () => {
               </span>
             </p>
             <p className="mt-6 text-sm text-muted-foreground max-w-md">
-              Un hub personal pentru articole, carte și proiecte despre
-              claritate, disciplină, muncă și sens.
+              {SITE_NAME}: un hub personal pentru articole, carte și proiecte
+              despre claritate, disciplină, muncă și sens.
             </p>
           </div>
 
