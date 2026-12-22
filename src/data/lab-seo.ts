@@ -1,3 +1,4 @@
+import type { PinterestImagini } from "@/data/pinterest";
 import { alexMatescuPerson, alexMatescuWebSite } from "@/components/Seo";
 import { aiOglindaAmplificatorMeta } from "@/data/lab-content/14. ai-oglinda-amplificator-intentie-context-anthropic";
 import { deLaWebVisibilityLaMachineAccessibilityMeta } from "@/data/lab-content/15. de-la-web-visibility-la-machine-accessibility";
@@ -159,6 +160,8 @@ export type LabArticleMeta = {
     width?: number;
     height?: number;
   };
+  /** Fraza de pe Pin, varianta verticală sau excluderea, pe fiecare imagine. */
+  pinterest?: PinterestImagini;
 };
 
 /**

@@ -703,13 +703,29 @@ Dacă articolul are cel puțin o imagine, rulează după sitemap:
 node scripts/sync-pinterest.mjs
 ```
 
-Scriptul scrie `public/pinterest-blog.xml` și `public/pinterest-lab.xml` și face copii JPEG în `public/images/pinterest/` (Pinterest nu documentează WebP pentru RSS). Pinterest citește singur feedurile după deploy și creează câte un Pin pentru fiecare imagine; agentul nu postează nimic și nu are nevoie de acces la cont. Feedurile și copiile JPEG intră în același commit cu articolul. Copiile JPEG sunt excepția de la regula WebP (§5.3.1): nu le șterge.
+Scriptul scrie `public/pinterest-blog.xml` și `public/pinterest-lab.xml` și generează Pinurile verticale, 1000 × 1500 px, în `public/images/pinterest/` (`<nume>-pin.jpg`). Pinterest citește singur feedurile după deploy și creează câte un Pin pentru fiecare imagine; agentul nu postează nimic și nu are nevoie de acces la cont. Feedurile și Pinurile intră în același commit cu articolul, împreună cu `scripts/pinterest-imagini.json`. Fișierele JPEG de acolo sunt excepția de la regula WebP (§5.3.1): nu le șterge.
 
-Titlul și descrierea Pinului vin din articol: la imaginea principală, titlul și meta description; la imaginile din corp, `figcaption` (dacă are cel mult 100 de caractere, altfel titlul articolului) și `alt`. Nu scrie texte separate pentru Pinterest.
+**Fraza fiecărui Pin se alege la fiecare publicare**, din textul final al articolului, și se scrie în Meta `.ts` (la blog, în obiectul `Post`), pe calea imaginii:
+
+```ts
+pinterest: {
+  "/images/lab/{slug}/{imagine}.webp": { fraza: "Până unde ai merge pentru zece lei?" },
+},
+```
+
+- Fraza este extrasă **cuvânt cu cuvânt** din articol; scriptul verifică asta și se oprește dacă nu o găsește. `frazaAdaptata: true` ocolește verificarea și se folosește numai cu acordul lui Alex.
+- Alege o frază scurtă (ideal sub 70 de caractere), care se înțelege fără restul articolului, se potrivește cu ce arată imaginea și nu dezvăluie finalul. Fiecare imagine are fraza ei; nu repeta titlul articolului.
+- Când textul se schimbă înainte de publicare, recitește frazele.
+- Fără `fraza`, scriptul folosește `figcaption`, iar la hero-ul de blog subtitlul; dacă nu există nici acestea, se oprește.
+- `verticala: "/images/…"` înlocuiește șablonul cu o imagine 2:3 făcută special (minimum 1000 px lățime); `exclude: true` scoate imaginea din feed.
+
+Șablonul (`scripts/lib/pinterest-template.mjs`) desenează fiecare Pin de la zero, din imaginea originală și din aceste date. Nu scrie text peste imagini și nu edita manual un `-pin.jpg`: corectează fraza în sursă și rulează scriptul din nou. Randarea eșuează dacă textele s-ar suprapune sau n-ar încăpea; atunci alege o frază mai scurtă. După rulare, **deschide fiecare `-pin.jpg` nou** și verifică textul, diacriticele și potrivirea cu imaginea.
+
+Titlul și descrierea din feed vin din articol: la imaginea principală, titlul și meta description; la imaginile din corp, `figcaption` (dacă are cel mult 100 de caractere, altfel titlul articolului) și `alt`. Nu scrie texte separate pentru Pinterest.
 
 **Înainte de rulare, decide ce imagini nu pot fi republicate pe Pinterest** și pune-le `data-pin-nopin="true"` pe `<img>`: capturi de ecran și alte dovezi, fotografii în care apar alte persoane reale, imagini preluate de la terți (muzee, arhive, presă), chiar dacă licența permite folosirea lor în articol. Ilustrațiile proprii și diagramele proprii rămân fără atribut. Dacă o astfel de imagine este și imaginea principală, atributul de pe `<img>`-ul ei din corp o exclude. Un Pin deja creat nu se retrage prin feed, deci verificarea se face înainte de commit.
 
-Nu redenumi imaginile unui articol publicat fără motiv: Pinterest poate trata URL-ul nou ca pe o imagine nouă. Când o ilustrație este înlocuită, dă-i alt nume de fișier (copia JPEG existentă nu se regenerează).
+Nu redenumi imaginile unui articol publicat fără motiv: Pinterest poate trata URL-ul nou ca pe o imagine nouă. Când o ilustrație este înlocuită, dă-i alt nume de fișier. Nu scoate articole din `FARA_SABLON`: au Pinuri create înainte de șablon.
 
 Dacă data publicării se schimbă la commit (§0.4), rulează scriptul din nou. Verificarea finală: `node scripts/sync-pinterest.mjs --check` dă exit 0. Fără imagini, articolul nu apare în feed; nu e o eroare.
 
@@ -794,7 +810,7 @@ Scalează cu scopul din §0.2. Pentru **articol nou/rescriere majoră**, raportu
 11. Rezultate tehnice: `typecheck` / `lint` / `build` / `runtime check` — fiecare PASS/FAIL/NOT RUN.
 12. Limitări — ce nu a putut fi verificat (inclusiv, dacă e cazul, ora reală de publicare nedemonstrabilă pentru un articol legacy — §0.4).
 13. `llms.txt`: linia adăugată sau modificată, exact cum apare în fișier, ori „neschimbat”, cu motivul (Pasul final 2).
-14. Pinterest (§8.2.1): imaginile articolului intrate în feed și cele excluse, cu motivul, ori „articol fără imagini”.
+14. Pinterest (§8.2.1): imaginile articolului intrate în feed, fiecare cu fraza ei, și cele excluse, cu motivul, ori „articol fără imagini”.
 15. Draftul de lucru: calea lui și unde a ajuns, ori „fără draft în repo” (Pasul final 3).
 
 Pentru **update minor** (§0.2): rezumat de 2-3 rânduri, fișierele atinse, doar afirmațiile modificate din claim ledger, rezultatele tehnice.
@@ -826,7 +842,7 @@ Pentru orice actualizare a unui articol publicat, raportul citează și rândul 
 - [ ] FAQ folosit doar dacă e util; FAQ vizibil == FAQ în JSON-LD.
 - [ ] Canonical == rută == sitemap == wiring (`lab.ts`/`Lab.tsx`/`lab-seo.ts`).
 - [ ] `lastmod` din sitemap nu e falsificat; sitemap sincronizat prin `node scripts/sync-sitemap.mjs`, `--check` dă exit 0.
-- [ ] Feedul Pinterest (§8.2.1): imaginile care nu pot fi republicate au `data-pin-nopin="true"`; `node scripts/sync-pinterest.mjs --check` dă exit 0.
+- [ ] Feedul Pinterest (§8.2.1): fiecare imagine are fraza ei, extrasă din textul final; fiecare `-pin.jpg` nou a fost deschis și verificat; imaginile care nu pot fi republicate au `data-pin-nopin="true"`; `node scripts/sync-pinterest.mjs --check` dă exit 0.
 - [ ] `public/llms.txt` actualizat la final (Pasul final 2): linia articolului adăugată sau corectată în secțiunea articolelor, fără alte linii atinse; `node scripts/check-llms.mjs --require {canonical}` a dat exit 0.
 - [ ] Draftul de lucru e închis (Pasul final 3): nicio copie a articolului în `docs/drafts/`, în afară de `outdated/`; textul existent doar în draft a fost semnalat userului.
 - [ ] Nu se pretinde că `llms.txt`/schema/FAQ/metadata garantează citarea AI (§11.1).

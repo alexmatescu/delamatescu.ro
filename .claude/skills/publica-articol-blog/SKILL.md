@@ -1511,7 +1511,7 @@ Decizia lui Alex, 22 decembrie 2026. Dacă articolul are imagini, rulează după
 node scripts/sync-pinterest.mjs
 ```
 
-Se aplică integral regula din `publica-articol-lab` §8.2.1: ce scrie scriptul, de unde vin titlul și descrierea Pinului, ce imagini primesc `data-pin-nopin="true"` (capturi de ecran, fotografii ale altor persoane, imagini de la terți), de ce copiile JPEG din `public/images/pinterest/` nu se șterg. Particularitate de blog: `heroImage` nu are `<img>` în `html`, deci atributul nu o poate exclude; dacă imaginea hero nu poate fi republicată, oprește-te și întreabă-l pe Alex înainte să rulezi scriptul.
+Se aplică integral regula din `publica-articol-lab` §8.2.1: ce scrie scriptul, cum se alege fraza fiecărui Pin (câmpul `pinterest` din `Post`), de unde vin titlul și descrierea din feed, ce imagini primesc `data-pin-nopin="true"` (capturi de ecran, fotografii ale altor persoane, imagini de la terți), de ce fișierele JPEG din `public/images/pinterest/` nu se șterg. Particularitate de blog: `heroImage` nu are `<img>` în `html`, deci se exclude cu `pinterest: { "<heroImage.src>": { exclude: true } }`.
 
 Pinterest citește feedul după deploy. Agentul nu postează nimic.
 
@@ -2158,7 +2158,7 @@ NU:
 [ ] Articolul nu este noindex accidental.
 [ ] robots nu introduce blocaj accidental.
 [ ] sitemap sincronizat prin `node scripts/sync-sitemap.mjs`; `--check` dă exit 0.
-[ ] feedul Pinterest (§25.1): `node scripts/sync-pinterest.mjs --check` dă exit 0.
+[ ] feedul Pinterest (§25.1): fiecare imagine are fraza ei, extrasă din textul final; fiecare `-pin.jpg` nou a fost deschis și verificat; `node scripts/sync-pinterest.mjs --check` dă exit 0.
 [ ] `<loc>` corespunde canonical.
 [ ] lastmod este corect.
 [ ] llms.txt verificat la final (§27): linia „Blog” actualizată numai dacă devenise falsă; nicio linie individuală pentru articol; `node scripts/check-llms.mjs` a dat exit 0.
@@ -2308,7 +2308,7 @@ check-llms: PASS
 
 ## PINTEREST
 
-Imaginile intrate în feed și cele excluse, cu motivul / „articol fără imagini”
+Imaginile intrate în feed, fiecare cu fraza ei, și cele excluse, cu motivul / „articol fără imagini”
 
 ## DRAFT DE LUCRU
 
