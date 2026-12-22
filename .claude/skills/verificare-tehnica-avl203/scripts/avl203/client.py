@@ -202,7 +202,7 @@ def _method_rows(cfg, diag, docs):
 
 ANON_ORIGIN = "https://exemplu.ro"
 ANON_ENTITY = "Entitate exemplu"
-# Nota exemplului public Ichnometria (E3.8): textul se aprobă de Alex.
+# Nota exemplului public Ichnometria (E3.8), aprobată de Alex pe 2026-12-22 (D-12).
 ANON_NOTE = ("Exemplu public anonimizat: numele entității, adresele paginilor și textele-cheie au fost înlocuite. "
              "Stările, recomandările și limitele sunt cele ale rulării reale. Rapoartele pentru clienți nu se publică.")
 
