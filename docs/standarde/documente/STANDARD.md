@@ -1,13 +1,13 @@
 ---
 document_id: "STD-DOC"
 title: "Standard pentru documentele Ichnometria și AI Visibility Lab"
-version: "0.3.0"
+version: "0.4.0"
 status: "Aprobat"
 author: "Alex Matescu"
 prepared_with: "Claude Code"
 language: "ro-RO"
 date_created: "2026-12-20"
-date_modified: "2026-12-21"
+date_modified: "2026-12-22"
 supersedes: "Propunerea de lucru v0.1 din 20 decembrie 2026 (SRC-01)"
 plan: "PLAN-STANDARD-DOCUMENTE.md, pasul E0.3"
 related:
@@ -81,6 +81,7 @@ Valorile de mai jos sunt cele aprobate. Sursa lor tehnică unică este `docs/sta
   | Separatoare | `#D9DFDA` | `#D9DFDA` |
 
   | Fundalul blocurilor evidențiate și al capului de tabel | `#F2F5EF` | `#F2F5EF` |
+  | Starea negativă („lipsește”, o problemă), în grafice și marcaje (D-15) | `#9B2C1F` | `#9B2C1F` |
 
   Valorile măsurate în machete (E2.2, v0.3.0): blocul evidențiat are bara laterală de 2 pt în culoarea mărcii și textul la 16 pt de marginea lui; separatoarele au 0,65 pt; linia de sub antet are 1,1 pt, în culoarea mărcii. Distanțele verticale dintre titlu, introducere, blocuri și rânduri sunt în `tokens.json` (`rhythm`), măsurate pe pagina ofertei din SRC-02, folosită ca referință: machetele nu au aceleași distanțe pe toate paginile. Corpul de text rămâne de 11 pt, valoarea aprobată; machetele folosesc 10,7–10,8 pt.
 - **Identitatea vizuală.** Ichnometria folosește monograma și denumirea, ca în machete. AI Visibility Lab folosește denumirea.
@@ -199,3 +200,4 @@ Pașii, verificările și criteriile de succes sunt în `PLAN-STANDARD-DOCUMENTE
 | 0.1 | 20 decembrie 2026 | Propunere de lucru | Prima propunere (SRC-01), cu machetele (SRC-02). |
 | 0.2.0 | 21 decembrie 2026 | Aprobat | Corectat după codul ambelor proiecte și după deciziile D-01…D-07: documentele juridice în §1; precizarea despre seriile `ICH-*`; fonturile numai pentru documente; paleta obligatorie; seriile reale și referința rapoartelor (Q-04) în §4; regula valorilor curente, folosite și implementate (§5); sursele unice (§6); testul de dinamism (§8). Planul de implementare mutat în `PLAN-STANDARD-DOCUMENTE.md`. |
 | 0.3.0 | 21 decembrie 2026 | Aprobat | §2.2: fundalul blocurilor evidențiate și al capului de tabel, bara laterală, grosimea separatoarelor și a liniei de antet, ritmul vertical în `tokens.json`, toate măsurate în SRC-02 (E2.2); regulile despre accent și ligaturi; aceleași distanțe verticale pe toate documentele, după pagina ofertei (D-10). |
+| 0.4.0 | 22 decembrie 2026 | Aprobat | §2.2: culoarea stării negative `#9B2C1F` (cea folosită deja pe ichnometria.ro), pentru grafice și marcaje de stare, mereu alături de cuvânt (D-15). Tokens 1.2.0. |

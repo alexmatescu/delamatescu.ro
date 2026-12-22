@@ -57,6 +57,7 @@ Fișierul este documentul de lucru al implementării. Îl folosim pas cu pas, î
 | D-12 | 2026-12-22 | Nota exemplului public anonimizat al raportului Ichnometria aprobată, cu textul din Q-08. E3.8 aprobat. | Alex, răspuns la Q-08 | Închide Q-08. Etapa 3 încheiată; pornește Etapa 5. |
 | D-13 | 2026-12-22 | Textele noi din invitația de onboarding (EMAIL-INV-ONB v1.2) sunt aprobate: butonul „Deschide invitația” și rândul „Acces la proiect (linkul este personal și valabil până pe {data}):”, cu data citită din invitație. | Alex, răspuns la Q-09 | Închide Q-09. Invitația v1.2 rămâne pe ramura `standard-documente` până la integrarea ramurii. |
 | D-14 | 2026-12-22 | Textul fișei de lucru „Verifică o informație publică” v1.0 e aprobat. Fișa se publică pe o pagină nouă de resurse, atât pe ichnometria.ro (/resurse) cât și pe delamatescu.ro (/resurse). | Alex, răspuns la Q-10 | Închide Q-10. Pe ichnometria.ro pagina ajunge live la integrarea ramurii `standard-documente`. |
+| D-15 | 2026-12-22 | Standardul primește o culoare pentru starea negativă („lipsește”, o problemă): `#9B2C1F`, culoarea folosită deja pe ichnometria.ro. Se folosește în grafice și marcaje de stare, mereu alături de cuvânt. | Alex | STANDARD.md 0.4.0, tokens 1.2.0. Graficul simulatorului ia toate culorile din tokens (S5). |
 
 **Paleta din SRC-01, preluată prin D-02:**
 

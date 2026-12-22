@@ -72,7 +72,7 @@ def contrast(a, b):
 
 print("V2.3 contrast (WCAG, text ≥ 4,5:1)")
 C = TOKENS["colors"]
-text_colors = {"text": C["text"], "textSecondary": C["textSecondary"]}
+text_colors = {"text": C["text"], "textSecondary": C["textSecondary"], "negative": C["negative"]}
 for k, b in TOKENS["brands"].items():
     text_colors[f"{k}.primary"] = b["primary"]
     text_colors[f"{k}.accent"] = b["accent"]
