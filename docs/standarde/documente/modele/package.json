@@ -1,0 +1,15 @@
+{
+  "name": "standard-documente-modele",
+  "private": true,
+  "description": "Modelele editabile (DOCX, XLSX, PPTX) generate din tokens.json (PLAN-STANDARD-DOCUMENTE.md E5.3).",
+  "type": "module",
+  "scripts": {
+    "genereaza": "node genereaza.mjs"
+  },
+  "dependencies": {
+    "docx": "9.19.0",
+    "exceljs": "4.4.0",
+    "jszip": "3.10.2",
+    "pptxgenjs": "4.0.1"
+  }
+}

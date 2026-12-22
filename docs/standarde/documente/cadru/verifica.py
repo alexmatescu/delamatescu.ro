@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
-Verificările V2.2–V2.4 pe PDF-urile generate de genereaza.mjs (Etapa 2).
+Verificările V2.2–V2.4 pe PDF-urile generate de genereaza.mjs (Etapa 2) și pe exporturile PDF ale modelelor
+editabile (V5.2): paginile orizontale își folosesc propriile dimensiuni; diapozitivele (16:9) au numărul
+diapozitivului în subsol, nu „n / total”.
 
   V2.2  diacriticele (ĂÂÎȘȚ ăâîșț, cu virgulă) se extrag ca text; fără sedile, fără „fi” pierdut;
         fonturile Lora și DM Sans sunt încorporate, fără fonturi de rezervă.
@@ -30,7 +32,8 @@ def fail(msg):
     print("  ✗", msg)
 
 
-def runs(page):
+def runs(page, page_h=None):
+    page_h = page_h or PAGE_H
     out = []
 
     def v(text, cm, tm, fd, size):
@@ -39,7 +42,7 @@ def runs(page):
             return
         x = tm[4] * cm[0] + cm[4]
         y = tm[5] * cm[3] + cm[5]
-        out.append((round(PAGE_H - y, 1), round(x, 1), t))
+        out.append((round(page_h - y, 1), round(x, 1), t))
 
     page.extract_text(visitor_text=v)
     return out
@@ -112,21 +115,28 @@ for f in pdfs:
         fail(f"V2.2 {f.name}: lipsesc diacritice din setul de test")
     # V2.4: antet, subsol, numerotare, limite
     for i, p in enumerate(rd.pages, 1):
-        rr = runs(p)
-        foot = [r for r in rr if r[0] > PAGE_H - M["bottom"]]
+        # Dimensiunile fiecărei pagini: modelele editabile au și pagini orizontale (XLSX pe A4 culcat, diapozitive 16:9).
+        pw, ph = float(p.mediabox.width), float(p.mediabox.height)
+        slide = pw / ph > 1.6
+        rr = runs(p, ph)
+        foot = [r for r in rr if r[0] > ph - M["bottom"]]
         head = [r for r in rr if r[0] < M["top"]]
         foot_txt = " ".join(r[2] for r in sorted(foot, key=lambda r: r[1]))
         if not head:
             fail(f"V2.4 {f.name} p{i}: fără antet")
-        if not re.search(rf"\b{i}\s*/\s*{n}\b", foot_txt):
+        if slide:
+            # Diapozitivele au numărul diapozitivului (STANDARD.md §3), nu „n / total”.
+            if not re.search(rf"(^|\s){i}$", foot_txt):
+                fail(f"V2.4 {f.name} p{i}: numărul diapozitivului {i} lipsește din subsol ({foot_txt[:60]!r})")
+        elif not re.search(rf"\b{i}\s*/\s*{n}\b", foot_txt):
             fail(f"V2.4 {f.name} p{i}: numerotarea „{i} / {n}” lipsește din subsol ({foot_txt[:60]!r})")
         # Pe paginile de continuare, primul rând de text nu se lipește de linia antetului (CONTINUATION_GAP în model.mjs).
-        body = [r for r in rr if r[0] >= M["top"] and r[0] <= PAGE_H - M["bottom"]]
-        if body and min(r[0] for r in body) - RULE_Y < MIN_BELOW_RULE:
+        body = [r for r in rr if r[0] >= M["top"] and r[0] <= ph - M["bottom"]]
+        if not slide and body and min(r[0] for r in body) - RULE_Y < MIN_BELOW_RULE:
             y0, _, t0 = min(body)
             fail(f"V2.4 {f.name} p{i}: text la {y0 - RULE_Y:.1f} pt sub linia antetului (minim {MIN_BELOW_RULE}): {t0[:30]!r}")
         for y, x, t in rr:
-            if x < M["left"] - 0.5 - 16 or x > PAGE_W - M["right"]:
+            if x < M["left"] - 0.5 - 16 or x > pw - M["right"]:
                 fail(f"V2.4 {f.name} p{i}: text în afara marginilor la x={x}: {t[:30]!r}")
         # lățime: textul unui rând nu depășește marginea din dreapta (estimare din pozițiile cuvintelor)
     if f.name.startswith("91"):
