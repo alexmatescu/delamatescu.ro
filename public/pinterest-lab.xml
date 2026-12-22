@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generat de scripts/sync-pinterest.mjs. Nu se editează de mână. -->
+<rss version="2.0">
+  <channel>
+    <title>AI Visibility Lab — Articole (imagini pentru Pinterest)</title>
+    <link>https://delamatescu.ro/lab/articole</link>
+    <description>Imaginile articolelor publicate pe delamatescu.ro.</description>
+    <language>ro-RO</language>
+    <item>
+      <title>Poate Google să știe că ai scris cu AI? Și ce ai promis omului care te plătește?</title>
+      <link>https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai</link>
+      <guid isPermaLink="false">https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai#unde-era-avionul.webp</guid>
+      <pubDate>Mon, 07 Dec 2026 12:08:00 GMT</pubDate>
+      <description>Ce poate dovedi un filigran AI, cum tratează Google articolele generate și ce poate cere un client care plătește pentru analiza sau scrisul tău.</description>
+      <enclosure url="https://delamatescu.ro/images/pinterest/lab/poate-google-sa-stie-ca-ai-scris-cu-ai/unde-era-avionul.jpg" length="284634" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Ce poți susține din ceea ce ai verificat și ce ar mai trebui să afli?</title>
+      <link>https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai</link>
+      <guid isPermaLink="false">https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai#ce-ai-verificat-de-fapt.webp</guid>
+      <pubDate>Mon, 07 Dec 2026 12:08:00 GMT</pubDate>
+      <description>Tabel cu trei exemple de dovezi: o captură verificată, un filigran într-un pasaj și o scădere de afișări. Fiecare lasă o întrebare deschisă. Din articolul „Poate Google să știe că ai scris cu AI? Și ce ai promis omului care te plătește?”, de Alex Matescu.</description>
+      <enclosure url="https://delamatescu.ro/images/pinterest/lab/poate-google-sa-stie-ca-ai-scris-cu-ai/ce-ai-verificat-de-fapt.jpg" length="237090" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Ce ar trebui să-i pot arăta clientului depinde de întrebarea pentru care m-a plătit.</title>
+      <link>https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai</link>
+      <guid isPermaLink="false">https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai#alex-imi-arati-cautarea.webp</guid>
+      <pubDate>Mon, 07 Dec 2026 12:08:00 GMT</pubDate>
+      <description>Două trasee pornesc de la cererea clientului. O căutare executată produce răspunsuri datate. O estimare produce ipoteze de verificat. Din articolul „Poate Google să știe că ai scris cu AI? Și ce ai promis omului care te plătește?”, de Alex Matescu.</description>
+      <enclosure url="https://delamatescu.ro/images/pinterest/lab/poate-google-sa-stie-ca-ai-scris-cu-ai/alex-imi-arati-cautarea.jpg" length="216258" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>

@@ -729,7 +729,7 @@ Această verificare de existență este permisă și nu reprezintă comparație 
 
 # 12.6 `date`
 
-Pentru articol nou, data publicării este data commitului și push-ului (decizia autorului, 22 octombrie 2026). Până atunci, valoarea e provizorie și se declară ca atare în raport. Dacă userul cere explicit commit și push după încheierea skill-ului, agentul fixează data curentă în `Europe/Bucharest` imediat înainte de commit, fără confirmare separată. Dacă ziua s-a schimbat față de valoarea provizorie, actualizează `date`/`dateModified` în `.ts` și `date_published`/`date_modified` în `.md`, apoi rulează `node scripts/sync-sitemap.mjs` (care aliniază `<lastmod>`) și `npx tsc --noEmit` înainte de commit. Deploy-ul îl face userul, manual: agentul nu generează comenzi sau pași de deploy.
+Pentru articol nou, data publicării este data commitului și push-ului (decizia autorului, 22 octombrie 2026). Până atunci, valoarea e provizorie și se declară ca atare în raport. Dacă userul cere explicit commit și push după încheierea skill-ului, agentul fixează data curentă în `Europe/Bucharest` imediat înainte de commit, fără confirmare separată. Dacă ziua s-a schimbat față de valoarea provizorie, actualizează `date`/`dateModified` în `.ts` și `date_published`/`date_modified` în `.md`, apoi rulează `node scripts/sync-sitemap.mjs` (care aliniază `<lastmod>`), `node scripts/sync-pinterest.mjs` (§25.1) și `npx tsc --noEmit` înainte de commit. Deploy-ul îl face userul, manual: agentul nu generează comenzi sau pași de deploy.
 
 Nu backdata fără instrucțiune explicită.
 
@@ -1439,13 +1439,9 @@ actualizează-l sau verifică generarea automată.
 
 ## RSS / Atom / Feed
 
-Dacă există:
+Există doar feedurile de imagini pentru Pinterest (`public/pinterest-blog.xml`, `public/pinterest-lab.xml`), generate de script: §25.1.
 
-actualizează sau verifică feed-ul.
-
-Dacă nu există:
-
-nu crea unul.
+Nu crea alt feed.
 
 ## Sitemap
 
@@ -1504,6 +1500,20 @@ NU modifica mecanic:
 `priority`
 
 Nu le trata drept factori GEO.
+
+---
+
+# 25.1 FEEDUL PINTEREST
+
+Decizia lui Alex, 22 decembrie 2026. Dacă articolul are imagini, rulează după sitemap:
+
+```bash
+node scripts/sync-pinterest.mjs
+```
+
+Se aplică integral regula din `publica-articol-lab` §8.2.1: ce scrie scriptul, de unde vin titlul și descrierea Pinului, ce imagini primesc `data-pin-nopin="true"` (capturi de ecran, fotografii ale altor persoane, imagini de la terți), de ce copiile JPEG din `public/images/pinterest/` nu se șterg. Particularitate de blog: `heroImage` nu are `<img>` în `html`, deci atributul nu o poate exclude; dacă imaginea hero nu poate fi republicată, oprește-te și întreabă-l pe Alex înainte să rulezi scriptul.
+
+Pinterest citește feedul după deploy. Agentul nu postează nimic.
 
 ---
 
@@ -2148,6 +2158,7 @@ NU:
 [ ] Articolul nu este noindex accidental.
 [ ] robots nu introduce blocaj accidental.
 [ ] sitemap sincronizat prin `node scripts/sync-sitemap.mjs`; `--check` dă exit 0.
+[ ] feedul Pinterest (§25.1): `node scripts/sync-pinterest.mjs --check` dă exit 0.
 [ ] `<loc>` corespunde canonical.
 [ ] lastmod este corect.
 [ ] llms.txt verificat la final (§27): linia „Blog” actualizată numai dacă devenise falsă; nicio linie individuală pentru articol; `node scripts/check-llms.mjs` a dat exit 0.
@@ -2294,6 +2305,10 @@ Articolul a fost adăugat ca fișier independent în `src/data/blog-content/`, �
 
 Linia „Blog”: neschimbată (cu motivul) / modificată (textul nou)
 check-llms: PASS
+
+## PINTEREST
+
+Imaginile intrate în feed și cele excluse, cu motivul / „articol fără imagini”
 
 ## DRAFT DE LUCRU
 
