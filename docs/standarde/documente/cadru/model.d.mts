@@ -13,7 +13,7 @@ export type Tokens = {
 export type Brand = "ichnometria" | "avl" | "comun";
 
 /** Un text simplu sau o listă de fragmente. */
-export type RichText = string | Array<string | { text: string; bold?: boolean }>;
+export type RichText = string | Array<string | { text: string; bold?: boolean; link?: string }>;
 
 export type Block =
   | { type: "meta"; items: Array<{ label: string; value: RichText }> }
@@ -21,7 +21,7 @@ export type Block =
   | { type: "steps"; items: Array<{ title: string; text?: RichText }> }
   | { type: "callout"; title: string; text: RichText }
   | { type: "price"; label: string; amount: string; note?: string }
-  | { type: "table"; columns: Array<{ label: string; width?: string }>; rows: RichText[][]; compact?: boolean; head?: boolean }
+  | { type: "table"; columns: Array<{ label: string; width?: string }>; rows: RichText[][]; compact?: boolean; head?: boolean; keep?: boolean }
   | { type: "list"; ordered?: boolean; start?: number; items: Array<{ text: RichText; items?: RichText[] }> }
   | { type: "paragraph"; text: RichText; tone?: "body" | "small" | "strong" | "accent" }
   | { type: "signatures"; parties: string[] }
@@ -42,7 +42,7 @@ export type FrameDocument = {
 export const BLOCK_TYPES: readonly string[];
 export function palette(tokens: Tokens, brand: Brand): Record<string, string>;
 export function colorOf(tokens: Tokens, brand: Brand, name?: string): string;
-export function runs(text: RichText): Array<{ text: string; bold?: boolean }>;
+export function runs(text: RichText): Array<{ text: string; bold?: boolean; link?: string }>;
 export function stepNumber(i: number): string;
 export function validateDocument(tokens: Tokens, doc: FrameDocument): FrameDocument;
 export function stamp(tokens: Tokens): string;

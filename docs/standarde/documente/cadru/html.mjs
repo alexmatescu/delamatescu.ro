@@ -33,7 +33,13 @@ const esc = (s) =>
 const inl = (text) =>
   Array.isArray(text)
     ? runs(text)
-        .map((r) => (r.bold ? `<strong>${esc(r.text)}</strong>` : esc(r.text)))
+        .map((r) => {
+          const t = r.bold ? `<strong>${esc(r.text)}</strong>` : esc(r.text);
+          // Linkurile păstrează culoarea textului și se recunosc după subliniere, ca în pdfmake.
+          return r.link
+            ? `<a href="${esc(r.link)}" style="color: inherit; text-decoration: underline">${t}</a>`
+            : t;
+        })
         .join("")
     : esc(text);
 
@@ -309,7 +315,10 @@ function block(tokens, r, b, before, mt) {
         b.head === false
           ? `<colgroup>${b.columns.map((c) => `<col style="width:${c.width ?? `${100 / b.columns.length}%`}">`).join("")}</colgroup>`
           : "";
-      return `<table${b.compact ? ' class="compact"' : ""} ${mt(top)}>${widths}${thead}<tbody>${rows}</tbody></table>`;
+      const cls = [b.compact ? "compact" : "", b.keep ? "keep" : ""]
+        .filter(Boolean)
+        .join(" ");
+      return `<table${cls ? ` class="${cls}"` : ""} ${mt(top)}>${widths}${thead}<tbody>${rows}</tbody></table>`;
     }
     case "paragraph": {
       const tone = b.tone ?? "body";

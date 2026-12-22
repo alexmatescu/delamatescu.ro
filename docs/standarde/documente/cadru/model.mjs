@@ -17,6 +17,7 @@
  * Textul unui bloc (paragraf, pas, celulă, element de listă, valoare din
  * blocul de identificare) e un șir sau o listă de fragmente:
  *   ["Prețul este ", { text: "1.000 lei", bold: true }, "."]
+ * Un fragment poate avea și `link` (URL): se afișează subliniat, în culoarea textului.
  *
  * Un dosar e o listă de documente randate într-un singur fișier: paginarea e
  * continuă („2 / 3”), iar antetul și subsolul se schimbă la fiecare document.
@@ -28,7 +29,7 @@ export const BLOCK_TYPES = [
   "steps", // { items: [{ title, text }] } — listă numerotată 01, 02…
   "callout", // { title, text } — bloc evidențiat
   "price", // { label, amount, note }
-  "table", // { columns: [{ label, width? }], rows: [[...]], compact?, head? } — compact: rânduri cât textul; head: false — fără cap de tabel (perechi câmp–valoare, prima coloană îngroșată)
+  "table", // { columns: [{ label, width? }], rows: [[...]], compact?, head?, keep? } — compact: rânduri cât textul; head: false — fără cap de tabel (perechi câmp–valoare, prima coloană îngroșată); keep: tot tabelul pe aceeași pagină
   "list", // { ordered?, start?, items: [{ text, items?: [text] }] } — listă, cu un nivel de subpuncte
   "paragraph", // { text, tone: "body" | "small" | "accent" | "strong" }
   "signatures", // { parties: ["Prestator", "Beneficiar"] }

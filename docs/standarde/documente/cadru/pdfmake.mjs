@@ -73,10 +73,17 @@ const up = (s) => String(s).toLocaleUpperCase("ro-RO");
 /** Un text simplu sau o listă de fragmente ({ text, bold }), cu cuvintele lungi rupte. */
 function rich(text, upper) {
   if (!Array.isArray(text)) return wrapLong(upper ? up(text) : text);
-  return runs(text).map((r) => ({
-    text: wrapLong(upper ? up(r.text) : r.text),
-    ...(r.bold ? { bold: true } : {}),
-  }));
+  return runs(text).map((r) => {
+    const extra = {
+      ...(r.bold ? { bold: true } : {}),
+      ...(r.link ? { link: r.link, decoration: "underline" } : {}),
+    };
+    const t = wrapLong(upper ? up(r.text) : r.text);
+    // Un cuvânt lung (URL) se rupe în fragmente; linkul și îngroșarea trec pe fiecare fragment, altfel se pierd.
+    return Array.isArray(t)
+      ? { text: t.map((piece) => ({ ...piece, ...extra })) }
+      : { text: t, ...extra };
+  });
 }
 const txt = (tokens, c, name, text, extra = {}) => ({
   text: rich(text, tokens.type[name].upper),
@@ -487,8 +494,12 @@ function blocks(tokens, doc) {
         r.reset("E");
         out.push({
           margin: [0, top, 0, 0],
+          // keep: tabelul întreg pe o pagină (tabele scurte, de exemplu identificarea unui document).
+          ...(b.keep ? { unbreakable: true } : {}),
           table: {
             headerRows: b.head === false ? 0 : 1,
+            // Capul tabelului nu rămâne singur la capătul paginii.
+            ...(b.head === false ? {} : { keepWithHeaderRows: 1 }),
             dontBreakRows: true,
             widths: b.columns.map((col) =>
               col.width
