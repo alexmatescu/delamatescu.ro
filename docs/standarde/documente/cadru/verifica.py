@@ -20,6 +20,8 @@ OUT = Path(sys.argv[1])
 TOKENS = json.loads(Path(sys.argv[2] if len(sys.argv) > 2 else Path(__file__).parent.parent / "tokens.json").read_text())
 PAGE_W, PAGE_H = TOKENS["page"]["width"], TOKENS["page"]["height"]
 M = TOKENS["page"]["margin"]
+RULE_Y = TOKENS["page"]["header"]["ruleFromTop"]
+MIN_BELOW_RULE = 20  # pt, de la linia antetului la prima linie de bază a textului
 fails = []
 
 
@@ -118,6 +120,11 @@ for f in pdfs:
             fail(f"V2.4 {f.name} p{i}: fără antet")
         if not re.search(rf"\b{i}\s*/\s*{n}\b", foot_txt):
             fail(f"V2.4 {f.name} p{i}: numerotarea „{i} / {n}” lipsește din subsol ({foot_txt[:60]!r})")
+        # Pe paginile de continuare, primul rând de text nu se lipește de linia antetului (CONTINUATION_GAP în model.mjs).
+        body = [r for r in rr if r[0] >= M["top"] and r[0] <= PAGE_H - M["bottom"]]
+        if body and min(r[0] for r in body) - RULE_Y < MIN_BELOW_RULE:
+            y0, _, t0 = min(body)
+            fail(f"V2.4 {f.name} p{i}: text la {y0 - RULE_Y:.1f} pt sub linia antetului (minim {MIN_BELOW_RULE}): {t0[:30]!r}")
         for y, x, t in rr:
             if x < M["left"] - 0.5 - 16 or x > PAGE_W - M["right"]:
                 fail(f"V2.4 {f.name} p{i}: text în afara marginilor la x={x}: {t[:30]!r}")

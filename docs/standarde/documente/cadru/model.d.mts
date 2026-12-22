@@ -26,7 +26,13 @@ export type Block =
   | { type: "paragraph"; text: RichText; tone?: "body" | "small" | "strong" | "accent" }
   | { type: "signatures"; parties: string[] }
   | { type: "fields"; items: string[] }
-  | { type: "related"; label: string; items: string[] };
+  | { type: "related"; label: string; items: string[] }
+  | {
+      type: "bars";
+      /** Seriile, în ordinea segmentelor; culoarea e a documentului (de exemplu stările unui răspuns). */
+      series: Array<{ label: string; color: string }>;
+      rows: Array<{ label: string; sublabel?: string; values: number[]; note?: string }>;
+    };
 
 export type FrameDocument = {
   brand: Brand;
@@ -46,3 +52,6 @@ export function runs(text: RichText): Array<{ text: string; bold?: boolean; link
 export function stepNumber(i: number): string;
 export function validateDocument(tokens: Tokens, doc: FrameDocument): FrameDocument;
 export function stamp(tokens: Tokens): string;
+
+/** Spațiul dintre linia antetului și conținut pe paginile de continuare (pt). */
+export const CONTINUATION_GAP: number;

@@ -13,6 +13,7 @@
  * margini de sus explicite.
  */
 import {
+  CONTINUATION_GAP,
   Rhythm,
   palette,
   runs,
@@ -145,9 +146,9 @@ function pageRules(tokens, doc, i, assets) {
 
   return `@page d${i} {
   size: ${page.size};
-  margin: ${pt(m.top)} ${pt(m.right)} ${pt(m.bottom)} ${pt(m.left)};
-  @top-left { ${left.filter(Boolean).join("; ")}; width: ${pt(W * 0.6 - (mono ? wm.x : 0))} }
-  @top-right { ${right.join("; ")}; width: ${pt(W * 0.4)} }
+  margin: ${pt(m.top + CONTINUATION_GAP)} ${pt(m.right)} ${pt(m.bottom)} ${pt(m.left)};
+  @top-left { ${left.filter(Boolean).join("; ")}; margin-bottom: ${pt(CONTINUATION_GAP)}; width: ${pt(W * 0.6 - (mono ? wm.x : 0))} }
+  @top-right { ${right.join("; ")}; margin-bottom: ${pt(CONTINUATION_GAP)}; width: ${pt(W * 0.4)} }
   @bottom-left { ${foot(cssStr(f.domain), `font-weight: 700; color: ${c.primary}; width: ${pt(page.footer.referenceX)}`)} }
   @bottom-center { ${foot(cssStr(f.reference), `color: ${c.textSecondary}; text-align: left; width: ${pt(W - 2 * page.footer.referenceX)}`)} }
   @bottom-right { ${foot(`${cssStr(`${f.distribution ?? ""}     `)} counter(page) " / " counter(pages)`, `font-weight: 700; color: ${c.primary}; text-align: right; width: ${pt(page.footer.referenceX)}`)} }
@@ -192,6 +193,9 @@ function docCss(tokens, doc, i) {
     `${s} th { background: ${c.surface}; text-align: left; vertical-align: top; height: ${pt(L.tableHeadHeight)}; padding: 0 ${pt(L.tableCellPaddingX)} }`,
     `${s} td { vertical-align: top; height: ${pt(L.tableRowMinHeight)}; padding: 0 ${pt(L.tableCellPaddingX)}; background: ${line("bottom")} }`,
     `${s} tr, ${s} .keep { break-inside: avoid }`,
+    `${s} .bar { display: flex; border: ${pt(L.ruleWidth)} solid ${c.rule} }`,
+    `${s} .legend { display: flex; flex-wrap: wrap; gap: 0 ${pt(10)}; margin-top: ${pt(10)}; padding-left: ${pt(L.tableCellPaddingX)} }`,
+    `${s} .legend i { display: inline-block; width: ${pt(8)}; height: ${pt(8)}; margin-right: ${pt(4)} }`,
     `${s} h2 { break-after: avoid }`,
     `${s} .sig { display: grid; grid-template-columns: 1fr 1fr; column-gap: ${pt(L.signatureColumnGap)} }`,
     `${s} .related b { font-weight: 400; color: ${c.text} }`,
@@ -206,10 +210,15 @@ function docBody(tokens, doc) {
   const out = [];
   if (doc.eyebrow)
     out.push(
-      `<p class="t-eyebrow" ${mt(r.text(R.ruleToEyebrow, "eyebrow"))}>${esc(doc.eyebrow)}</p>`,
+      `<p class="t-eyebrow" ${mt(r.text(R.ruleToEyebrow - CONTINUATION_GAP, "eyebrow"))}>${esc(doc.eyebrow)}</p>`,
     );
   out.push(
-    `<h1 class="t-title" ${mt(r.text(doc.eyebrow ? R.eyebrowToTitle : R.ruleToTitle, "title"))}>${esc(doc.title)}</h1>`,
+    `<h1 class="t-title" ${mt(
+      r.text(
+        doc.eyebrow ? R.eyebrowToTitle : R.ruleToTitle - CONTINUATION_GAP,
+        "title",
+      ),
+    )}>${esc(doc.title)}</h1>`,
   );
   let afterLead = false;
   if (doc.lead) {
@@ -319,6 +328,38 @@ function block(tokens, r, b, before, mt) {
         .filter(Boolean)
         .join(" ");
       return `<table${cls ? ` class="${cls}"` : ""} ${mt(top)}>${widths}${thead}<tbody>${rows}</tbody></table>`;
+    }
+    case "bars": {
+      // Bare segmentate: eticheta, bara (lățimea fiecărui segment = valoarea / total) și nota, apoi legenda.
+      const top = r.edge(before("table"));
+      const cm = r.metrics("tableCell");
+      const pad = `padding-top:${pt(R.table.rowBaseline - cm.asc)}; padding-bottom:${pt(R.table.rowBottom - cm.desc)}`;
+      const bar = (values) => {
+        const total = values.reduce((a, v) => a + v, 0);
+        const segs = total
+          ? values
+              .map((v, i) =>
+                v > 0
+                  ? `<span style="flex:${v}; background:${esc(b.series[i]?.color ?? "")}"></span>`
+                  : "",
+              )
+              .join("")
+          : "";
+        return `<div class="bar" style="height:${pt(cm.size)}">${segs}</div>`;
+      };
+      const rows = b.rows
+        .map(
+          (row) =>
+            `<tr><td class="t-tableCell" style="width:30%; ${pad}; font-weight:700">${esc(row.label)}${row.sublabel ? `<br><span class="t-small">${esc(row.sublabel)}</span>` : ""}</td><td style="${pad}">${bar(row.values)}</td><td class="t-tableCell" style="width:20%; ${pad}">${esc(row.note ?? "")}</td></tr>`,
+        )
+        .join("");
+      const legend = b.series
+        .map(
+          (sr) =>
+            `<span class="t-small"><i style="background:${esc(sr.color)}"></i>${esc(sr.label)}</span>`,
+        )
+        .join("");
+      return `<div class="bars keep" ${mt(top)}><table class="compact"><tbody>${rows}</tbody></table><div class="legend">${legend}</div></div>`;
     }
     case "paragraph": {
       const tone = b.tone ?? "body";

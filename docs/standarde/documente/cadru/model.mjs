@@ -35,7 +35,15 @@ export const BLOCK_TYPES = [
   "signatures", // { parties: ["Prestator", "Beneficiar"] }
   "fields", // { items: ["întrebare", ...] } — câmpuri de completat
   "related", // { label, items: ["AVL-001", ...] }
+  "bars", // { series: [{ label, color }], rows: [{ label, sublabel?, values: [n, ...], note? }] } — bare segmentate (o valoare pe serie), cu legenda; culorile seriilor sunt ale documentului, nu ale mărcii; ritmul tabelului
 ];
+
+/**
+ * Spațiul dintre linia antetului și conținut pe paginile de continuare (pt). Marginea de sus din tokens se oprește
+ * la linia antetului; motoarele o măresc cu atât, iar distanța primului reper (supratitlu sau titlu) scade cu
+ * aceeași valoare, deci prima pagină a unui document rămâne neschimbată.
+ */
+export const CONTINUATION_GAP = 24;
 
 /** Culorile efective ale unei mărci (primară, accent, text...). */
 export function palette(tokens, brand) {

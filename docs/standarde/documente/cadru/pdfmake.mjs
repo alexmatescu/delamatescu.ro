@@ -9,6 +9,7 @@
  * căi pe disc în Node). Distanțele verticale se calculează cu Rhythm.
  */
 import {
+  CONTINUATION_GAP,
   Rhythm,
   palette,
   runs,
@@ -244,14 +245,22 @@ function blocks(tokens, doc) {
   if (doc.eyebrow)
     out.push(
       txt(tokens, c, "eyebrow", doc.eyebrow, {
-        margin: [0, r.text(R.ruleToEyebrow, "eyebrow"), 0, 0],
+        margin: [
+          0,
+          r.text(R.ruleToEyebrow - CONTINUATION_GAP, "eyebrow"),
+          0,
+          0,
+        ],
       }),
     );
   out.push(
     txt(tokens, c, "title", doc.title, {
       margin: [
         0,
-        r.text(doc.eyebrow ? R.eyebrowToTitle : R.ruleToTitle, "title"),
+        r.text(
+          doc.eyebrow ? R.eyebrowToTitle : R.ruleToTitle - CONTINUATION_GAP,
+          "title",
+        ),
         0,
         0,
       ],
@@ -527,6 +536,115 @@ function blocks(tokens, doc) {
         });
         break;
       }
+      case "bars": {
+        // Bare segmentate: eticheta, bara (lățimea fiecărui segment = valoarea / total) și nota, apoi legenda.
+        const top = r.edge(before("table"));
+        const cm = r.metrics("tableCell");
+        const X = L.tableCellPaddingX;
+        const [wL, wN] = [W * 0.3, W * 0.2];
+        const barW = W - wL - wN - 2 * X;
+        const barH = cm.size;
+        const mt = R.table.rowBaseline - cm.asc;
+        const mb = R.table.rowBottom - cm.desc;
+        const bar = (values) => {
+          const total = values.reduce((a, v) => a + v, 0);
+          if (!total)
+            return [
+              {
+                type: "rect",
+                x: 0,
+                y: 0,
+                w: barW,
+                h: barH,
+                lineColor: c.rule,
+                lineWidth: L.ruleWidth,
+              },
+            ];
+          let x = 0;
+          return values.flatMap((v, i) => {
+            const w = (v / total) * barW;
+            const rect =
+              w > 0
+                ? [
+                    {
+                      type: "rect",
+                      x,
+                      y: 0,
+                      w,
+                      h: barH,
+                      color: b.series[i]?.color ?? c.rule,
+                    },
+                  ]
+                : [];
+            x += w;
+            return rect;
+          });
+        };
+        const body = b.rows.map((row) => [
+          {
+            stack: [
+              txt(tokens, c, "tableCell", row.label, { bold: true }),
+              ...(row.sublabel ? [txt(tokens, c, "small", row.sublabel)] : []),
+            ],
+            margin: [X, mt, X, mb],
+          },
+          { canvas: bar(row.values), margin: [X, mt + cm.asc - barH, X, mb] },
+          txt(tokens, c, "tableCell", row.note ?? "", {
+            margin: [X, mt, X, mb],
+          }),
+        ]);
+        const sw = cm.size * 0.8;
+        r.reset("E");
+        out.push({
+          margin: [0, top, 0, 0],
+          unbreakable: true,
+          stack: [
+            {
+              table: {
+                dontBreakRows: true,
+                widths: [wL, W - wL - wN, wN],
+                body,
+              },
+              layout: {
+                hLineWidth: (i) => (i === 0 ? 0 : L.ruleWidth),
+                vLineWidth: () => 0,
+                hLineColor: () => c.rule,
+                paddingLeft: () => 0,
+                paddingRight: () => 0,
+                paddingTop: () => 0,
+                paddingBottom: () => 0,
+              },
+            },
+            {
+              margin: [X, cm.size, 0, 0],
+              columnGap: cm.size,
+              columns: b.series.map((sr) => ({
+                width: "auto",
+                columns: [
+                  {
+                    width: sw,
+                    canvas: [
+                      {
+                        type: "rect",
+                        x: 0,
+                        y: 1,
+                        w: sw,
+                        h: sw,
+                        color: sr.color,
+                      },
+                    ],
+                  },
+                  txt(tokens, c, "small", sr.label, {
+                    width: "auto",
+                    margin: [cm.size * 0.4, 0, 0, 0],
+                  }),
+                ],
+              })),
+            },
+          ],
+        });
+        break;
+      }
       case "paragraph": {
         const map = {
           body: ["paragraph", "paragraph"],
@@ -620,7 +738,7 @@ export function pdfDefinition(tokens, docs, assets = {}) {
   docs.forEach((d) => validateDocument(tokens, d));
   const { page } = tokens;
   const m = page.margin;
-  const margins = [m.left, m.top, m.right, m.bottom];
+  const margins = [m.left, m.top + CONTINUATION_GAP, m.right, m.bottom];
   const info = docs[0].info ?? {};
   return {
     info: {
