@@ -620,6 +620,8 @@ function blocks(tokens, doc) {
               columnGap: cm.size,
               columns: b.series.map((sr) => ({
                 width: "auto",
+                // Coloanele interioare ar moșteni columnGap-ul legendei.
+                columnGap: 0,
                 columns: [
                   {
                     width: sw,
