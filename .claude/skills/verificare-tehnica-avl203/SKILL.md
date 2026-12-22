@@ -20,7 +20,7 @@ Agent de execuție pentru `src/content/lab/AVL/AVL-203_Protocol_minim_verificare
 
 ## Copia Ichnometria (excepție aprobată)
 
-Acest skill are o singură copie, în repo-ul privat Ichnometria (`.claude/skills/verificare-tehnica-avl203`, versiunea `v0.5.2-ichnometria.1`). Este singura excepție de la regula „un agent, un singur loc” (decizia lui Alex, 12 decembrie 2026):
+Acest skill are o singură copie, în repo-ul privat Ichnometria (`.claude/skills/verificare-tehnica-avl203`, versiunea `v0.7.0-ichnometria.1`). Este singura excepție de la regula „un agent, un singur loc” (decizia lui Alex, 12 decembrie 2026):
 
 - **aici** se rulează verificările pe site-urile proprii ale laboratorului, adică cercetarea publicată pe /lab;
 - **în Ichnometria** se rulează auditele pentru clienți, aplicarea comercială. Datele clienților nu intră în acest repo, care este public.

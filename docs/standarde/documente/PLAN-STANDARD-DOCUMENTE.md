@@ -2,7 +2,7 @@
 document_id: "PLAN-STD-DOC"
 title: "Plan de implementare — Standard comun pentru documentele Ichnometria și AI Visibility Lab"
 version: "0.9.0"
-status: "Etapele 0, 1 și 2 încheiate; Etapa 3 în lucru pe ramura standard-documente (ichnometria.ro)"
+status: "Etapele 0, 1, 2 și 4 încheiate; din Etapa 3 rămâne E3.8 (ramura standard-documente, ichnometria.ro)"
 author: "Alex Matescu"
 prepared_with: "Claude Code (analiză și redactare)"
 language: "ro-RO"
@@ -206,7 +206,7 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 - [x] **E3.4** Blocarea exportului final când lipsesc câmpuri obligatorii sau au rămas substituenți (`{{`, „DEMO”, „TODO”, texte de exemplu).
 - [x] **E3.5** Pilot 1 — **ghidul de portal**, după SRC-02 p. 2. Textul se aprobă de Alex.
 - [x] **E3.6** Pilot 2 — **dosarul ofertă–contract–anexă** (`contract-pdf.ts`), după SRC-02 p. 3–5: numărul ofertei pe ofertă, numărul contractului pe contract, contractul și numărul anexei pe anexă (sufixul A1), paginare continuă pe dosar.
-- [ ] **E3.7** Pilot 3 — **raportul pentru client**, după SRC-02 p. 6: identitatea Ichnometria (D-03), referințele metodologice citite din manifest, versiunea folosită la măsurare înghețată ca dată (R-02).
+- [x] **E3.7** Pilot 3 — **raportul pentru client**, după SRC-02 p. 6: identitatea Ichnometria (D-03), referințele metodologice citite din manifest, versiunea folosită la măsurare înghețată ca dată (R-02).
 - [ ] **E3.8** Același raport fictiv exportat separat pentru client și ca exemplu public anonimizat.
 
 **Verificări.**
@@ -224,11 +224,11 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 **Obiectiv.** Raportul pentru client respectă D-03 și cadrul comun, în ambele copii ale instrumentului.
 **Proiecte.** delamatescu.ro (originalul), apoi ichnometria.ro (copia).
 
-- [ ] **E4.1** Parametrul `brand` în `client.py`: Ichnometria pentru client, AVL pentru publicațiile laboratorului.
-- [ ] **E4.2** Cadrul HTML din E2.4, cu subsolul repetat și paginarea.
-- [ ] **E4.3** Blocul de referințe metodologice citit din manifest, cu versiune și statut.
-- [ ] **E4.4** Verificarea R-03 (E1.7) rulează înaintea generării raportului.
-- [ ] **E4.5** Modificările aduse în copia Ichnometria prin `sync-check.sh`; divergențele existente din C-08 documentate.
+- [x] **E4.1** Parametrul `brand` în `client.py`: Ichnometria pentru client, AVL pentru publicațiile laboratorului.
+- [x] **E4.2** Cadrul HTML din E2.4, cu subsolul repetat și paginarea.
+- [x] **E4.3** Blocul de referințe metodologice citit din manifest, cu versiune și statut.
+- [x] **E4.4** Verificarea R-03 (E1.7) rulează înaintea generării raportului.
+- [x] **E4.5** Modificările aduse în copia Ichnometria prin `sync-check.sh`; divergențele existente din C-08 documentate.
 
 **Verificări.**
 - **V4.1** Un raport de minimum trei pagini, pe date fictive, cu subsol și paginare pe fiecare pagină, în motorul Chrome instalat.
@@ -341,6 +341,12 @@ Fiecare intrare: data, ID-ul pasului sau al verificării, ce s-a făcut, dovada 
 | 2026-12-21 | E3.7–E3.8 | Decizie tehnică: raportul pentru client din Ichnometria este raportul AVL-203 (I-30/D-04), generat de `client.py` cu Chrome; nu există un raport pdfmake. E3.7 și E3.8 se fac deci în Etapa 4, împreună cu E4.1–E4.5, pe cadrul HTML. | INVENTAR-IESIRI.md I-30, D-04 | Claude |
 | 2026-12-22 | E3.5 | Ghidul de portal, draft pentru aprobare (Q-02): `src/content/portal-guide.ts` (textul) și `src/lib/portal-guide-pdf.ts` (documentul pe cadrul comun, după SRC-02 p. 2). Pașii au fost verificați pe codul portalului, iar draftul inițial a fost corectat în trei locuri: e-mailul de invitație nu are buton, ci linkul sub „Acces la proiect:” (`legal-onboarding-email.ts`); confirmarea informării despre colaborare vine înaintea chestionarului, iar informarea privind datele nu-l blochează (`ClientNextSteps.tsx`); „Documente” conține informarea primită, confirmările și copiile chestionarului și ale fișei, nu ofertele (`portal_.documente.tsx`). Șase pași au fost comasați în patru, ca ghidul să încapă pe o pagină. Adresa de contact vine din `contact.ts` (`ownerEmail`), versiunea din subsol din `document-types.ts`. Distribuția este „Public”, pentru că ghidul e reutilizabil (SRC-01 §3). Test nou: `portal-guide-pdf.test.ts` (sursele, exportul final fără substituenți, o pagină). PDF de control: 1 pagină, `verifica.py` trece. `PORTAL_GUIDE_STATUS` rămâne `draft` și ghidul nu e legat de nicio pagină și de niciun e-mail până la aprobare. | `src/content/portal-guide.ts`, `src/lib/portal-guide-pdf.ts`, `portal-guide-pdf.test.ts` | Claude |
 | 2026-12-22 | D-11 | Alex aprobă textul ghidului (adresa admin@ichnometria.ro, fără pasul despre întâlnire). `PORTAL_GUIDE_STATUS` trece pe `approved`; documentul se emite cu statutul `issued`, iar exportul final trece fără probleme (testul din `portal-guide-pdf.test.ts`). Ghidul nu e încă legat de o pagină din portal sau de e-mailul de invitație: legarea se face după Etapa 3, când se decide unde apare (SRC-01 §3: în portal sau ca atașament). | răspunsul lui Alex | Claude |
+| 2026-12-22 | E4.1–E4.2 | `client.py` (instrumentul AVL-203 v0.7.0) descrie raportul pentru client în blocurile cadrului (`build_model`), iar `cadru/randeaza-html.mjs` (nou) îl randează într-un HTML de sine stătător, cu fonturile și monograma încorporate (`html.mjs` acceptă acum `fontUrls`). Chrome îl tipărește. Raportul nu mai are CSS propriu. Zonele și recomandările sunt blocuri `steps`, cu starea scrisă în cuvinte, îngroșat, la începutul textului. Legenda stărilor e un tabel câmp–valoare. `--brand ichnometria` (implicit) sau `avl` (implicit cu `--exemplu-public`), D-03. Raportul Ichnometria pentru client cere `--referinta` din seria existentă (STANDARD.md §4.2). Subsolul are referința și distribuția („Pentru client”, „Public”, „Intern” pentru rulările TEST). Textul de identitate al mărcii Ichnometria e cel deja folosit în copia Ichnometria („Realizat de Alex Matescu conform metodologiei AI Visibility Lab și oferit de Ichnometria.ro”). Textele pe zone și recomandările sunt aceleași. | `client.py`, `avl203_cli.py`, `cadru/randeaza-html.mjs`, `cadru/html.mjs`; commit `40f8560` | Claude |
+| 2026-12-22 | E4.3–E4.4 | Tabelul „Metoda”: versiunea AVL-203 și AVL-204 folosită la măsurare vine din rulare (`config.json`, `diagnostic.json`; R-02), iar titlul, statutul și adresa din manifest (`sources.method_documents`; R-01). Dacă versiunea folosită diferă de cea curentă, statutul arată „versiunea curentă e …”. Fraza scrisă de mână „ambele în stadiu de draft” a fost scoasă. Înainte de generare se verifică R-03: dacă AVL-203 sau AVL-204 au avansat, raportul nu se generează. Manifestul se găsește și în copia sincronizată din ichnometria.ro. | `client.py`, `sources.py`; `tests/test_client.py` | Claude |
+| 2026-12-22 | V4.1 | Raport de control din copia rulării T0 a delamatescu.ro (`AVL203-delamatescu-ro-T0-20261026T085234Z`, analiza `20261026T121156Z`, copiată în afara `evidence/`), în Chrome-ul instalat: 4 pagini, atât pentru client (`ICH-C-DEMO-001 · T0`, Ichnometria), cât și ca exemplu public (AI Visibility Lab). Pe fiecare pagină apar antetul, domeniul, referința, distribuția și „n / 4”. `verifica.py` trece: numai Lora și DM Sans, diacritice extrase corect, fără ligaturi. Tabelul metodei arată v0.5.0 și v0.3.0, versiunile acelei rulări, cu „versiunea curentă e 0.6.3 / 0.3.3”. Inspecție vizuală a paginilor. | `pypdf`, `cadru/verifica.py` | Claude |
+| 2026-12-22 | V4.2 | `test_document_sursa_avansat_opreste_raportul`: cu AVL-203 la 9.9.9 în manifest, raportul nu se generează, iar mesajul spune „AVL-203: documentul e la 9.9.9, instrumentul implementează …”. 164 de teste trec în original. | `tests/test_client.py` | Claude |
+| 2026-12-22 | E4.5, V4.3 | Copia Ichnometria adusă de la v0.5.2-ichnometria.1 la **v0.7.0-ichnometria.1**: fișierele fără modificări locale au fost copiate din original (inclusiv `sources.py` și `test_sources.py`, din v0.6.0). În `client.py` s-a reaplicat auditul independent, ca două rânduri în lista de limite. Modificarea locală a subsolului a devenit textul mărcii Ichnometria din original. `plan.py`, `diagnose.py`, `report.py` și `plan-template.json` nu s-au schimbat în original de la copiere, deci și-au păstrat varianta locală. SKILL.md și CONFORMANCE.md din copie au proveniența și versiunea actualizate. Sincronizarea standardului aduce acum și `cadru/html.mjs` și `cadru/randeaza-html.mjs`. `sync-check.sh`: în afara celor 10 modificări locale documentate (divergențele C-08), copia e identică cu sursa. 173 de teste Python trec (164 originale + 9 locale), iar vitest dă 910 teste trecute; `tsc` trece. | `sync-check.sh`; `scripts/sync-standard-documente.mjs` | Claude |
+| 2026-12-22 | E3.7 | Încheiat prin E4.1–E4.4: raportul pentru client are identitatea Ichnometria, referințele metodologice din manifest și versiunea folosită la măsurare, înghețată ca dată. Rămâne E3.8, exemplul public anonimizat al unui raport Ichnometria. Textul actual al exemplului public („entitatea evaluată e site-ul propriu al laboratorului”) e scris pentru AI Visibility Lab și nu se potrivește unui raport Ichnometria anonimizat. | — | Claude |
 
 ## Anexa A — Linia de bază: versiuni AVL scrise de mână (2026-12-21)
 
