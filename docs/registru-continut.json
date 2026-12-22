@@ -1,10 +1,160 @@
 {
-  "generat": "2026-12-21",
+  "generat": "2026-12-22",
   "pragReverificareZile": 180,
-  "totalIntrari": 204,
+  "totalIntrari": 210,
   "totalAnomalii": 2,
   "anomaliiGlobale": [],
   "intrari": [
+    {
+      "id": "LAB-34",
+      "titlu": "Când vizibilitatea rămâne constantă, dar rezultatele se schimbă",
+      "suprafata": "lab/articole",
+      "ruta": "/lab/articole/cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba",
+      "slug": "cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba",
+      "categorie": "Entities & Citations",
+      "tip": "Analiză de caz",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-22T10:42:00+02:00",
+      "dataModificare": "2026-12-22",
+      "ultimaVerificare": "2026-12-22",
+      "fisierMd": "src/content/lab/articles/34.cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba.md",
+      "fisierTs": "src/data/lab-content/34. cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": true,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-22",
+      "imagine": null,
+      "jsonLd": "@graph",
+      "nrCitari": 8,
+      "zileDeLaVerificare": 0,
+      "anomalii": []
+    },
+    {
+      "id": "LAB-35",
+      "titlu": "Când scriu „Alex Matescu”, Claude îmi spune „Salut, Alex!”",
+      "suprafata": "lab/articole",
+      "ruta": "/lab/articole/cand-scriu-alex-matescu-claude-imi-spune-salut-alex",
+      "slug": "cand-scriu-alex-matescu-claude-imi-spune-salut-alex",
+      "categorie": "Entities & Citations",
+      "tip": "Analiză de caz",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-22T10:42:01+02:00",
+      "dataModificare": "2026-12-22",
+      "ultimaVerificare": "2026-12-22",
+      "fisierMd": "src/content/lab/articles/35.cand-scriu-alex-matescu-claude-imi-spune-salut-alex.md",
+      "fisierTs": "src/data/lab-content/35. cand-scriu-alex-matescu-claude-imi-spune-salut-alex.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": true,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-22",
+      "imagine": null,
+      "jsonLd": "@graph",
+      "nrCitari": 9,
+      "zileDeLaVerificare": 0,
+      "anomalii": []
+    },
+    {
+      "id": "LAB-36",
+      "titlu": "De ce nu vreau să apar în toate căutările despre Alex Mateescu",
+      "suprafata": "lab/articole",
+      "ruta": "/lab/articole/de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu",
+      "slug": "de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu",
+      "categorie": "Entities & Citations",
+      "tip": "Analiză de caz",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-22T10:42:02+02:00",
+      "dataModificare": "2026-12-22",
+      "ultimaVerificare": "2026-12-22",
+      "fisierMd": "src/content/lab/articles/36.de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu.md",
+      "fisierTs": "src/data/lab-content/36. de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": true,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-22",
+      "imagine": null,
+      "jsonLd": "@graph",
+      "nrCitari": 6,
+      "zileDeLaVerificare": 0,
+      "anomalii": []
+    },
+    {
+      "id": "LAB-37",
+      "titlu": "Cine publică dovada pe care AI-ul o folosește ca să mă confirme?",
+      "suprafata": "lab/articole",
+      "ruta": "/lab/articole/cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme",
+      "slug": "cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme",
+      "categorie": "Entities & Citations",
+      "tip": "Analiză de caz",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-22T10:42:03+02:00",
+      "dataModificare": "2026-12-22",
+      "ultimaVerificare": "2026-12-22",
+      "fisierMd": "src/content/lab/articles/37.cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme.md",
+      "fisierTs": "src/data/lab-content/37. cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": true,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-22",
+      "imagine": null,
+      "jsonLd": "@graph",
+      "nrCitari": 9,
+      "zileDeLaVerificare": 0,
+      "anomalii": []
+    },
+    {
+      "id": "LAB-38",
+      "titlu": "AI-ul știe cine sunt. Atunci de ce îmi arată fotografia altcuiva?",
+      "suprafata": "lab/articole",
+      "ruta": "/lab/articole/ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva",
+      "slug": "ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva",
+      "categorie": "Entities & Citations",
+      "tip": "Analiză de caz",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-22T10:42:04+02:00",
+      "dataModificare": "2026-12-22",
+      "ultimaVerificare": "2026-12-22",
+      "fisierMd": "src/content/lab/articles/38.ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva.md",
+      "fisierTs": "src/data/lab-content/38. ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": true,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-22",
+      "imagine": null,
+      "jsonLd": "@graph",
+      "nrCitari": 11,
+      "zileDeLaVerificare": 0,
+      "anomalii": []
+    },
     {
       "id": "LAB-33",
       "titlu": "Poate Google să știe că ai scris cu AI? Și ce ai promis omului care te plătește?",
@@ -32,7 +182,7 @@
       "imagine": "https://delamatescu.ro/images/lab/poate-google-sa-stie-ca-ai-scris-cu-ai/unde-era-avionul.webp",
       "jsonLd": "@graph",
       "nrCitari": 12,
-      "zileDeLaVerificare": 14,
+      "zileDeLaVerificare": 15,
       "anomalii": []
     },
     {
@@ -62,7 +212,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 7,
-      "zileDeLaVerificare": 22,
+      "zileDeLaVerificare": 23,
       "anomalii": []
     },
     {
@@ -92,7 +242,7 @@
       "imagine": "https://delamatescu.ro/images/lab/clientul-ajunge-pe-site-dupa-selectia-ai.webp",
       "jsonLd": "@graph",
       "nrCitari": 20,
-      "zileDeLaVerificare": 37,
+      "zileDeLaVerificare": 38,
       "anomalii": []
     },
     {
@@ -122,7 +272,7 @@
       "imagine": "https://delamatescu.ro/images/lab/viitorul-pare-evident-abia-dupa-ce-s-a-intamplat.webp",
       "jsonLd": "@graph",
       "nrCitari": 19,
-      "zileDeLaVerificare": 37,
+      "zileDeLaVerificare": 38,
       "anomalii": []
     },
     {
@@ -152,7 +302,7 @@
       "imagine": "https://delamatescu.ro/images/lab/scrisul-de-mana-si-ai-visibility.webp",
       "jsonLd": "@graph",
       "nrCitari": 5,
-      "zileDeLaVerificare": 38,
+      "zileDeLaVerificare": 39,
       "anomalii": []
     },
     {
@@ -182,7 +332,7 @@
       "imagine": "https://delamatescu.ro/images/lab/de-departe-totul-pare-perfect-de-aproape-incepe-realitatea.webp",
       "jsonLd": "@graph",
       "nrCitari": 4,
-      "zileDeLaVerificare": 42,
+      "zileDeLaVerificare": 43,
       "anomalii": []
     },
     {
@@ -212,7 +362,7 @@
       "imagine": "https://delamatescu.ro/images/lab/de-unde-isi-iau-informatiile-ai-surse-citari-romania/00-traseul-informatiei.webp",
       "jsonLd": "@graph",
       "nrCitari": 19,
-      "zileDeLaVerificare": 44,
+      "zileDeLaVerificare": 45,
       "anomalii": []
     },
     {
@@ -242,7 +392,7 @@
       "imagine": "https://delamatescu.ro/images/lab/cum-aleg-furnizorul-de-servicii.webp",
       "jsonLd": "@graph",
       "nrCitari": 3,
-      "zileDeLaVerificare": 48,
+      "zileDeLaVerificare": 49,
       "anomalii": []
     },
     {
@@ -272,7 +422,7 @@
       "imagine": "https://delamatescu.ro/images/lab/reclame-chatgpt-google-social-media.webp",
       "jsonLd": "@graph",
       "nrCitari": 27,
-      "zileDeLaVerificare": 53,
+      "zileDeLaVerificare": 54,
       "anomalii": []
     },
     {
@@ -302,7 +452,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 10,
-      "zileDeLaVerificare": 54,
+      "zileDeLaVerificare": 55,
       "anomalii": []
     },
     {
@@ -332,7 +482,7 @@
       "imagine": "https://delamatescu.ro/images/lab/costurile-ai-variatii-finantari-plata-la-cine.webp",
       "jsonLd": "@graph",
       "nrCitari": 16,
-      "zileDeLaVerificare": 54,
+      "zileDeLaVerificare": 55,
       "anomalii": []
     },
     {
@@ -362,7 +512,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 8,
-      "zileDeLaVerificare": 59,
+      "zileDeLaVerificare": 60,
       "anomalii": []
     },
     {
@@ -392,7 +542,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 6,
-      "zileDeLaVerificare": 60,
+      "zileDeLaVerificare": 61,
       "anomalii": []
     },
     {
@@ -422,7 +572,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 4,
-      "zileDeLaVerificare": 61,
+      "zileDeLaVerificare": 62,
       "anomalii": []
     },
     {
@@ -452,7 +602,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 11,
-      "zileDeLaVerificare": 81,
+      "zileDeLaVerificare": 82,
       "anomalii": []
     },
     {
@@ -482,7 +632,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 12,
-      "zileDeLaVerificare": 81,
+      "zileDeLaVerificare": 82,
       "anomalii": []
     },
     {
@@ -512,7 +662,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 13,
-      "zileDeLaVerificare": 81,
+      "zileDeLaVerificare": 82,
       "anomalii": []
     },
     {
@@ -542,7 +692,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 15,
-      "zileDeLaVerificare": 80,
+      "zileDeLaVerificare": 81,
       "anomalii": []
     },
     {
@@ -572,7 +722,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 20,
-      "zileDeLaVerificare": 82,
+      "zileDeLaVerificare": 83,
       "anomalii": []
     },
     {
@@ -602,7 +752,7 @@
       "imagine": "https://delamatescu.ro/images/blog/ai-oglinda-amplificator.webp",
       "jsonLd": "@graph",
       "nrCitari": 4,
-      "zileDeLaVerificare": 82,
+      "zileDeLaVerificare": 83,
       "anomalii": [
         "imagine în afara `/images/lab/`: `/images/blog/ai-oglinda-amplificator.webp`"
       ]
@@ -634,7 +784,7 @@
       "imagine": "https://delamatescu.ro/images/blog/Subscription_highlights_Ir7y0f1.width-2000.format-webp.webp",
       "jsonLd": "@graph",
       "nrCitari": 10,
-      "zileDeLaVerificare": 116,
+      "zileDeLaVerificare": 117,
       "anomalii": [
         "imagine în afara `/images/lab/`: `/images/blog/Subscription_highlights_Ir7y0f1.width-2000.format-webp.webp`"
       ]
@@ -666,7 +816,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 6,
-      "zileDeLaVerificare": 124,
+      "zileDeLaVerificare": 125,
       "anomalii": []
     },
     {
@@ -696,7 +846,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 7,
-      "zileDeLaVerificare": 124,
+      "zileDeLaVerificare": 125,
       "anomalii": []
     },
     {
@@ -726,7 +876,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 25,
-      "zileDeLaVerificare": 66,
+      "zileDeLaVerificare": 67,
       "anomalii": []
     },
     {
@@ -756,7 +906,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 12,
-      "zileDeLaVerificare": 124,
+      "zileDeLaVerificare": 125,
       "anomalii": []
     },
     {
@@ -786,7 +936,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 8,
-      "zileDeLaVerificare": 124,
+      "zileDeLaVerificare": 125,
       "anomalii": []
     },
     {
@@ -816,7 +966,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 8,
-      "zileDeLaVerificare": 126,
+      "zileDeLaVerificare": 127,
       "anomalii": []
     },
     {
@@ -846,7 +996,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 18,
-      "zileDeLaVerificare": 125,
+      "zileDeLaVerificare": 126,
       "anomalii": []
     },
     {
@@ -996,7 +1146,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 13,
-      "zileDeLaVerificare": 80,
+      "zileDeLaVerificare": 81,
       "anomalii": []
     },
     {
@@ -1026,7 +1176,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 5,
-      "zileDeLaVerificare": 54,
+      "zileDeLaVerificare": 55,
       "anomalii": []
     },
     {
@@ -1056,7 +1206,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 11,
-      "zileDeLaVerificare": 2,
+      "zileDeLaVerificare": 3,
       "anomalii": []
     },
     {
@@ -1085,7 +1235,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 26,
+      "zileDeLaVerificare": 27,
       "anomalii": []
     },
     {
@@ -1114,7 +1264,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 56,
+      "zileDeLaVerificare": 57,
       "anomalii": []
     },
     {
@@ -1143,7 +1293,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 81,
+      "zileDeLaVerificare": 82,
       "anomalii": []
     },
     {
@@ -1172,7 +1322,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 42,
+      "zileDeLaVerificare": 43,
       "anomalii": []
     },
     {
@@ -1201,7 +1351,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 66,
+      "zileDeLaVerificare": 67,
       "anomalii": []
     },
     {
@@ -1230,7 +1380,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 42,
+      "zileDeLaVerificare": 43,
       "anomalii": []
     },
     {
@@ -1557,6 +1707,34 @@
       "anomalii": []
     },
     {
+      "id": "acum-ca-putem-ajunge-la-toata-lumea-mai-trebuie-sa-o-facem",
+      "titlu": "Acum că putem ajunge la toată lumea, mai trebuie să o facem?",
+      "suprafata": "blog",
+      "ruta": "/blog/acum-ca-putem-ajunge-la-toata-lumea-mai-trebuie-sa-o-facem",
+      "slug": "acum-ca-putem-ajunge-la-toata-lumea-mai-trebuie-sa-o-facem",
+      "categorie": "Reflecții",
+      "tip": "Eseu",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-22",
+      "dataModificare": "2026-12-22",
+      "ultimaVerificare": null,
+      "fisierMd": "src/content/blog/acum-ca-putem-ajunge-la-toata-lumea-mai-trebuie-sa-o-facem.md",
+      "fisierTs": "src/data/blog-content/acum-ca-putem-ajunge-la-toata-lumea-mai-trebuie-sa-o-facem.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": null,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-22",
+      "imagine": "/images/blog/acum-ca-putem-ajunge-la-toata-lumea-mai-trebuie-sa-o-facem.webp",
+      "zileDeLaVerificare": null,
+      "anomalii": []
+    },
+    {
       "id": "ce-bine-se-vinde-inteligenta-artificiala",
       "titlu": "Ce bine se vinde inteligența artificială!",
       "suprafata": "blog",
@@ -1749,7 +1927,7 @@
       },
       "sitemapLastmod": "2026-12-08",
       "imagine": "/images/blog/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale.webp",
-      "zileDeLaVerificare": 13,
+      "zileDeLaVerificare": 14,
       "anomalii": []
     },
     {
@@ -1833,7 +2011,7 @@
       },
       "sitemapLastmod": "2026-11-22",
       "imagine": "/images/blog/nu-ne-am-pierdut-memoria-am-uitat-sa-privim-contextul.webp",
-      "zileDeLaVerificare": 29,
+      "zileDeLaVerificare": 30,
       "anomalii": []
     },
     {
@@ -1889,7 +2067,7 @@
       },
       "sitemapLastmod": "2026-11-13",
       "imagine": "/images/blog/toata-lumea-stie-toata-lumea-poate.webp",
-      "zileDeLaVerificare": 39,
+      "zileDeLaVerificare": 40,
       "anomalii": []
     },
     {
@@ -1917,7 +2095,7 @@
       },
       "sitemapLastmod": "2026-11-07",
       "imagine": "/images/blog/am-crezut-ca-lucrurile-au-un-singur-sens.webp",
-      "zileDeLaVerificare": 44,
+      "zileDeLaVerificare": 45,
       "anomalii": []
     },
     {
@@ -1945,7 +2123,7 @@
       },
       "sitemapLastmod": "2026-12-07",
       "imagine": "/images/blog/ai-schimba-lumea-eu-ce-fac-intre-timp.webp",
-      "zileDeLaVerificare": 56,
+      "zileDeLaVerificare": 57,
       "anomalii": []
     },
     {
@@ -1973,7 +2151,7 @@
       },
       "sitemapLastmod": "2026-10-26",
       "imagine": "/images/blog/imbatraneste-si-sufletul-odata-cu-trupul.webp",
-      "zileDeLaVerificare": 56,
+      "zileDeLaVerificare": 57,
       "anomalii": []
     },
     {

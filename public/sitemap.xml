@@ -186,6 +186,36 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://delamatescu.ro/lab/articole/ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://delamatescu.ro/lab/articole/cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://delamatescu.ro/lab/articole/de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://delamatescu.ro/lab/articole/cand-scriu-alex-matescu-claude-imi-spune-salut-alex</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://delamatescu.ro/lab/articole/cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://delamatescu.ro/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -437,6 +467,12 @@
     <loc>https://delamatescu.ro/proiecte/blogging</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://delamatescu.ro/blog/acum-ca-putem-ajunge-la-toata-lumea-mai-trebuie-sa-o-facem</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://delamatescu.ro/blog/ce-bine-se-vinde-inteligenta-artificiala</loc>

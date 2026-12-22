@@ -19,6 +19,11 @@ import { clientulAjungePeSiteMeta } from "@/data/lab-content/30. clientul-ajunge
 import { viitorulPareEvidentMeta } from "@/data/lab-content/31. viitorul-pare-evident-abia-dupa-ce-s-a-intamplat";
 import { dincoloDeRobotsTxtGoogleAgentMeta } from "@/data/lab-content/32. dincolo-de-robots-txt-ce-ne-spune-google-agent";
 import { poateGoogleSaStieMeta } from "@/data/lab-content/33. poate-google-sa-stie-ca-ai-scris-cu-ai";
+import { vizibilitateaRamaneConstantaMeta } from "@/data/lab-content/34. cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba";
+import { candScriuAlexMatescuClaudeMeta } from "@/data/lab-content/35. cand-scriu-alex-matescu-claude-imi-spune-salut-alex";
+import { deCeNuVreauSaAparMateescuMeta } from "@/data/lab-content/36. de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu";
+import { cinePublicaDovadaMeta } from "@/data/lab-content/37. cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme";
+import { aiUlStieCineSuntFotografiaMeta } from "@/data/lab-content/38. ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva";
 import { auditSiteFaraAccesCodMeta } from "@/data/lab-content/7. audit-site-fara-acces-cod";
 import { catDureazaIndexareCitareAiMeta } from "@/data/lab-content/4. cat-dureaza-indexare-citare-ai";
 import { ceEsteEntitateAiStudiuDeCazMeta } from "@/data/lab-content/10. ce-este-entitate-ai-studiu-de-caz";
@@ -198,6 +203,11 @@ export const labArticleMeta: LabArticleMeta[] = [
   viitorulPareEvidentMeta,
   dincoloDeRobotsTxtGoogleAgentMeta,
   poateGoogleSaStieMeta,
+  vizibilitateaRamaneConstantaMeta,
+  candScriuAlexMatescuClaudeMeta,
+  deCeNuVreauSaAparMateescuMeta,
+  cinePublicaDovadaMeta,
+  aiUlStieCineSuntFotografiaMeta,
 ];
 
 const findArticleMetaBySlug = (slug: string) =>

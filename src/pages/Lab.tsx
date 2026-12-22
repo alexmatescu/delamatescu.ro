@@ -63,6 +63,11 @@ import { clientulAjungePeSiteHtml } from "@/data/lab-content/30. clientul-ajunge
 import { viitorulPareEvidentHtml } from "@/data/lab-content/31. viitorul-pare-evident-abia-dupa-ce-s-a-intamplat";
 import { dincoloDeRobotsTxtGoogleAgentHtml } from "@/data/lab-content/32. dincolo-de-robots-txt-ce-ne-spune-google-agent";
 import { poateGoogleSaStieHtml } from "@/data/lab-content/33. poate-google-sa-stie-ca-ai-scris-cu-ai";
+import { vizibilitateaRamaneConstantaHtml } from "@/data/lab-content/34. cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba";
+import { candScriuAlexMatescuClaudeHtml } from "@/data/lab-content/35. cand-scriu-alex-matescu-claude-imi-spune-salut-alex";
+import { deCeNuVreauSaAparMateescuHtml } from "@/data/lab-content/36. de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu";
+import { cinePublicaDovadaHtml } from "@/data/lab-content/37. cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme";
+import { aiUlStieCineSuntFotografiaHtml } from "@/data/lab-content/38. ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva";
 import { auditSiteFaraAccesCodHtml } from "@/data/lab-content/7. audit-site-fara-acces-cod";
 import { catDureazaIndexareCitareAiHtml } from "@/data/lab-content/4. cat-dureaza-indexare-citare-ai";
 import { ceEsteEntitateAiStudiuDeCazHtml } from "@/data/lab-content/10. ce-este-entitate-ai-studiu-de-caz";
@@ -166,6 +171,16 @@ const labPageContent: Record<string, string> = {
   "/lab/articole/dincolo-de-robots-txt-ce-ne-spune-google-agent":
     dincoloDeRobotsTxtGoogleAgentHtml,
   "/lab/articole/poate-google-sa-stie-ca-ai-scris-cu-ai": poateGoogleSaStieHtml,
+  "/lab/articole/cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba":
+    vizibilitateaRamaneConstantaHtml,
+  "/lab/articole/cand-scriu-alex-matescu-claude-imi-spune-salut-alex":
+    candScriuAlexMatescuClaudeHtml,
+  "/lab/articole/de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu":
+    deCeNuVreauSaAparMateescuHtml,
+  "/lab/articole/cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme":
+    cinePublicaDovadaHtml,
+  "/lab/articole/ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva":
+    aiUlStieCineSuntFotografiaHtml,
   "/lab/audit-ai-visibility": auditAiVisibilityHtml,
   "/lab/despre-laborator": avl501DespreLaboratorHtml,
 };

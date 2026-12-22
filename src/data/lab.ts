@@ -349,6 +349,34 @@ export const labNav: LabPage[] = [
           "Poate Google să știe că ai scris cu AI? Și ce ai promis omului care te plătește?",
         lead: "Ce poate dovedi un filigran AI, cum tratează Google articolele generate și ce poate cere un client care plătește pentru analiza sau scrisul tău.",
       },
+      {
+        to: "/lab/articole/cand-vizibilitatea-ramane-constanta-dar-rezultatele-se-schimba",
+        label:
+          "Când vizibilitatea rămâne constantă, dar rezultatele se schimbă",
+        lead: "La căutarea „Alex Matescu Sibiu”, șase din opt sisteme m-au identificat în fiecare lună. Doar patru au făcut-o de fiecare dată. Ce ascunde acel 75%?",
+      },
+      {
+        to: "/lab/articole/cand-scriu-alex-matescu-claude-imi-spune-salut-alex",
+        label: "Când scriu „Alex Matescu”, Claude îmi spune „Salut, Alex!”",
+        lead: "Ce înseamnă, de fapt, când un AI nu te găsește? Claude m-a salutat când am scris numele și mi-a descris site-ul când i-am dat adresa. Am verificat ce ascund cele 21 de rezultate NULL din Tabula Rasa.",
+      },
+      {
+        to: "/lab/articole/de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu",
+        label: "De ce nu vreau să apar în toate căutările despre Alex Mateescu",
+        lead: "În decembrie, Bing m-a găsit la 13 din 14 căutări. Singura apariție în plus a venit când am scris „Alex Mateescu”. Pe mine mă cheamă Matescu.",
+      },
+      {
+        to: "/lab/articole/cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme",
+        label:
+          "Cine publică dovada pe care AI-ul o folosește ca să mă confirme?",
+        lead: "Am scris despre confuzia dintre mine și un avocat. Când am întrebat din nou, ChatGPT mi-a citat studiul. Câte confirmări am dacă eu am scris și sursa?",
+      },
+      {
+        to: "/lab/articole/ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva",
+        label:
+          "AI-ul știe cine sunt. Atunci de ce îmi arată fotografia altcuiva?",
+        lead: "ChatGPT mi-a găsit profilul profesional și mi-a afișat fotografia altcuiva. Cum verific separat textul, portretul, coperta unei cărți și previzualizarea unui site.",
+      },
     ],
   },
   {
