@@ -95,6 +95,34 @@ class ClientModelTest(unittest.TestCase):
         self.assertEqual([r[0] for r in legend["rows"]],
                          [client.LABELS[s] for s in (dg.NONE, dg.POSSIBLE, dg.CONFIRMED, dg.UNDETERMINED)])
 
+    def test_exemplu_public_ichnometria_anonimizat(self):
+        # E3.8, V3.4: numele, domeniul, căile și identificatorul rulării nu ajung în exportul public.
+        run, an = fake_run(self.tmp)
+        plan_path = os.path.join(run, "manifest", "plan.frozen.json")
+        with open(plan_path, encoding="utf-8") as f:
+            plan = json.load(f)
+        plan["pages"].append({"category": "despre", "url": "https://exemplu-secret.ro/despre-noi", "key_texts": [{"text": "Ion Popescu"}]})
+        plan["origin"], plan["entity"] = "https://exemplu-secret.ro", {"name": "Atelier Secret", "entity_id": "atelier-secret"}
+        plan["pages"][0]["url"] = "https://exemplu-secret.ro/"
+        write(plan_path, plan)
+        m = client.build_model(run, an, brand="ichnometria", public_example=True, manifest=manifest(self.tmp))
+        blob = json.dumps(m, ensure_ascii=False)
+        for secret in ("exemplu-secret", "Atelier Secret", "/despre-noi", "Ion Popescu", "AVL203-exemplu-T0"):
+            self.assertNotIn(secret, blob)
+        self.assertEqual(m["footer"]["reference"], "Exemplu anonimizat")
+        self.assertEqual(m["footer"]["distribution"], "Public")
+        self.assertIn("https://exemplu.ro/pagina-1", blob)
+        self.assertIn(client.ANON_NOTE, blob)
+
+    def test_scurgerea_opreste_exportul(self):
+        run, an = fake_run(self.tmp)
+        orig = client.Anonymizer.text
+        self.addCleanup(setattr, client.Anonymizer, "text", orig)
+        client.Anonymizer.text = lambda self, t: t  # anonimizare stricată: identificatorii rămân
+        with self.assertRaises(client.ClientReportError) as c:
+            client.build_model(run, an, brand="ichnometria", public_example=True, manifest=manifest(self.tmp))
+        self.assertIn("identificatori", str(c.exception))
+
     def test_html_pe_cadru(self):
         run, an = fake_run(self.tmp)
         page = client.build_html(run, an, reference="ICH-C-2027-001 · T0", manifest=manifest(self.tmp))

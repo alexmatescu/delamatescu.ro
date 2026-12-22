@@ -200,6 +200,74 @@ def _method_rows(cfg, diag, docs):
     return rows
 
 
+ANON_ORIGIN = "https://exemplu.ro"
+ANON_ENTITY = "Entitate exemplu"
+# Nota exemplului public Ichnometria (E3.8): textul se aprobă de Alex.
+ANON_NOTE = ("Exemplu public anonimizat: numele entității, adresele paginilor și textele-cheie au fost înlocuite. "
+             "Stările, recomandările și limitele sunt cele ale rulării reale. Rapoartele pentru clienți nu se publică.")
+
+
+class Anonymizer:
+    """Exemplul public al unui raport Ichnometria (PLAN-STANDARD-DOCUMENTE.md E3.8, V3.4).
+
+    Înlocuiește în textele care vin din rulare numele entității, domeniul, adresele și căile paginilor și
+    textele-cheie; apoi `leaks` caută orice identificator rămas. Referințele metodologice și textul mărcii
+    nu trec prin anonimizare: ele nu vin din rulare.
+    """
+
+    def __init__(self, plan, cfg):
+        host = urlsplit(plan["origin"]).netloc
+        bare = host.removeprefix("www.")
+        self.pairs = []
+        pages = sorted(plan["pages"], key=lambda p: len(p["url"]), reverse=True)
+        paths = {}
+        n = 0
+        for p in plan["pages"]:
+            if _path(p["url"]) != "/" and _path(p["url"]) not in paths:
+                n += 1
+                paths[_path(p["url"])] = f"/pagina-{n}"
+        for p in pages:
+            self.pairs.append((p["url"], ANON_ORIGIN + paths.get(_path(p["url"]), "/")))
+        for scheme in ("https://", "http://"):
+            for h in (f"www.{bare}", bare):
+                self.pairs.append((scheme + h, ANON_ORIGIN))
+        self.pairs += [(f"www.{bare}", "exemplu.ro"), (bare, "exemplu.ro")]
+        self.pairs += sorted(paths.items(), key=lambda kv: len(kv[0]), reverse=True)
+        self.pairs.append((plan["entity"]["name"], ANON_ENTITY))
+        texts = list(dict.fromkeys(k["text"] for p in plan["pages"] for k in p.get("key_texts", [])))
+        self.pairs += [(t, f"text-cheie {i}") for i, t in enumerate(texts, 1)]
+        label = bare.split(".")[0]
+        self.secrets = [bare, label, plan["entity"]["name"], plan["entity"].get("entity_id", ""), cfg["run_id"],
+                        plan.get("plan_id", ""), *paths, *texts]
+        self.secrets = [x for x in self.secrets if x and len(x) >= 4 or (x and x.startswith("/"))]
+
+    def text(self, t):
+        for old, new in self.pairs:
+            t = t.replace(old, new)
+        return t
+
+    def __call__(self, value):
+        if isinstance(value, str):
+            return self.text(value)
+        if isinstance(value, list):
+            return [self(v) for v in value]
+        if isinstance(value, dict):
+            return {k: (self(v) if k in ("text", "title", "value", "rows", "items", "label") else v) for k, v in value.items()}
+        return value
+
+    def leaks(self, value):
+        blob = json.dumps(value, ensure_ascii=False).lower()
+        found = []
+        for x in self.secrets:
+            needle = x.lower()
+            if x.startswith("/"):  # o cale apare ca segment de adresă sau între paranteze, nu în cuvinte
+                if any(needle + end in blob for end in (",", ")", " ", ".", "/", '"')):
+                    found.append(x)
+            elif needle in blob:
+                found.append(x)
+        return found
+
+
 def build_model(run, analysis_dir, brand="ichnometria", public_example=False, reference=None, manifest=None):
     """Raportul ca document al cadrului comun (STANDARD.md §2; PLAN-STANDARD-DOCUMENTE.md E4.1–E4.4)."""
     if brand not in BRANDS:
@@ -276,6 +344,11 @@ def build_model(run, analysis_dir, brand="ichnometria", public_example=False, re
             "Am analizat codul trimis de server, nu pagina așa cum o afișează browserul după rularea JavaScript.",
             "Rezultatul descrie site-ul la data măsurătorii. O schimbare ulterioară se evaluează la o nouă măsurătoare.",
             "Instrumentul care aplică metoda e în curs de validare.")]},
+    ]
+    anon = Anonymizer(plan, cfg) if brand == "ichnometria" and public_example else None
+    if anon:
+        blocks = anon(blocks)
+    blocks += [
         {"type": "section", "text": "Metoda"},
         {"type": "table", "compact": True,
          "columns": [{"label": "Document", "width": "13%"}, {"label": "Titlul"}, {"label": "Versiunea", "width": "13%"},
@@ -283,14 +356,19 @@ def build_model(run, analysis_dir, brand="ichnometria", public_example=False, re
          "rows": _method_rows(cfg, diag, docs)},
         {"type": "paragraph", "tone": "small", "text": "Versiunea e cea folosită la măsurare. Documentele sunt publice: "
          + " · ".join(docs[d]["canonical"].removeprefix("https://") for d in ("AVL-203", "AVL-204")) + "."},
-        {"type": "paragraph", "tone": "small", "text": f"{B['made_by']} Identificatorul măsurătorii: {cfg['run_id']}. "
+        {"type": "paragraph", "tone": "small", "text": f"{B['made_by']} " + (ANON_NOTE if anon else
+         f"Identificatorul măsurătorii: {cfg['run_id']}. "
          + ("Exemplu public de livrabil: entitatea evaluată e site-ul propriu al laboratorului. Rapoartele pentru clienți nu se publică."
-            if public_example else "Document destinat clientului; nu este publicat.")},
+            if public_example else "Document destinat clientului; nu este publicat."))},
     ]
     title = "Verificarea tehnică a site-ului"
     eyebrow = (f"{plan['entity']['name']}   /   Rulare test, document intern, nu se trimite clientului"
                if label == "TEST" else plan["entity"]["name"])
-    ref = reference or cfg["run_id"]
+    if anon:
+        eyebrow, site = anon.text(eyebrow), "exemplu.ro"
+        ref = "Exemplu anonimizat"
+    else:
+        ref = reference or cfg["run_id"]
     model = {"brand": brand, "headerLabel": B["header"], "eyebrow": eyebrow, "title": title,
              "lead": f"Site-ul {site}, verificat pentru accesul motoarelor de căutare și al asistenților AI.",
              "footer": {"domain": tokens["brands"][brand]["domain"], "reference": ref,
@@ -298,6 +376,10 @@ def build_model(run, analysis_dir, brand="ichnometria", public_example=False, re
              "info": {"title": f"{ref} · {title} — {site}", "author": B["author"],
                       "subject": f"Verificarea tehnică AVL-203 a site-ului {site}"},
              "blocks": blocks}
+    if anon:
+        leaks = anon.leaks({k: v for k, v in model.items() if k != "blocks"} | {"blocks": blocks[:len(blocks) - 4]})
+        if leaks:
+            raise ClientReportError(f"exemplul anonimizat încă conține identificatori ai entității: {', '.join(leaks)}")
     check_excluded(json.dumps(model, ensure_ascii=False))
     return model
 
