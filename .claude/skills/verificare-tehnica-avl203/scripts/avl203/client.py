@@ -3,16 +3,24 @@
 `client_report` traduce diagnosticul unei analize pentru entitatea evaluată: câte o întrebare pe
 zonă, starea în cuvinte simple, recomandările cu prioritate și limitele verificării. Constatările,
 ID-urile regulilor și dovezile rămân în `report.md`, care nu se trimite clientului. Textul folosește
-aceleași stări ca grila și trece prin verificarea formulărilor excluse (AVL-204 §8). PDF-ul se
-obține din HTML cu Chrome headless.
+aceleași stări ca grila și trece prin verificarea formulărilor excluse (AVL-204 §8).
+
+Raportul e un document al cadrului comun (docs/standarde/documente, STANDARD.md): `build_model` îl
+descrie în blocurile cadrului, `cadru/randeaza-html.mjs` (Node) îl randează cu antetul, subsolul
+repetat și paginarea, iar Chrome headless îl tipărește. Marca (`brand`) e Ichnometria pentru client
+și AI Visibility Lab pentru publicațiile laboratorului (D-03). Referințele metodologice vin din
+manifestul AVL, după verificarea R-03 (`sources.method_documents`).
 """
-import html
+import json
 import os
 import shutil
 import subprocess
+import tempfile
+from pathlib import Path
 from urllib.parse import urlsplit
 
 from . import diagnose as dg
+from . import sources
 from .report import check_excluded
 from .util import read_json, write_text_new
 
@@ -29,7 +37,6 @@ QUESTIONS = {"Z1": "Se deschide site-ul corect, la o singură adresă oficială?
              "Z6": "Primesc crawlerele aceeași pagină ca un vizitator obișnuit?"}
 LABELS = {dg.NONE: "Nicio problemă observată", dg.POSSIBLE: "Problemă posibilă", dg.CONFIRMED: "Problemă confirmată",
           dg.UNDETERMINED: "Nu a putut fi stabilit", "neevaluată": "Neevaluat"}
-CSS_STATE = {dg.NONE: "ok", dg.POSSIBLE: "possible", dg.CONFIRMED: "confirmed", dg.UNDETERMINED: "undetermined", "neevaluată": "undetermined"}
 MEASUREMENT = {"T0": "măsurătoare de referință (T0)"}
 CHROME_PATHS = ["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
                 "/Applications/Chromium.app/Contents/MacOS/Chromium"]
@@ -152,7 +159,51 @@ def _follow_ups(diag):
     return out
 
 
-def build_html(run, analysis_dir, public_example=False):
+BRANDS = {
+    # D-03 (PLAN-STANDARD-DOCUMENTE.md): Ichnometria e identitatea documentelor pentru client; AI Visibility Lab, a
+    # publicațiilor laboratorului. Metoda e a laboratorului în ambele cazuri și se citează din manifest.
+    "ichnometria": {"author": "Ichnometria", "header": "Verificare tehnică",
+                    "made_by": "Realizat de Alex Matescu conform metodologiei AI Visibility Lab și oferit de Ichnometria.ro."},
+    "avl": {"author": "AI Visibility Lab", "header": "Audit AI Visibility",
+            "made_by": "Realizat de Alex Matescu, AI Visibility Lab · delamatescu.ro/lab/audit-ai-visibility. Metodologie: delamatescu.ro/lab/metodologie."},
+}
+CADRU_REL = ["docs/standarde/documente/cadru", "src/generated/standard-documente/cadru"]
+RENDERER = "randeaza-html.mjs"
+
+
+def find_cadru():
+    """Cadrul comun de documente: în delamatescu.ro (sursa) sau în copia sincronizată din ichnometria.ro."""
+    env = os.environ.get("AVL203_CADRU")
+    if env:
+        return env
+    for parent in Path(__file__).resolve().parents:
+        for rel in CADRU_REL:
+            if (parent / rel / RENDERER).is_file():
+                return str(parent / rel)
+    raise ClientReportError("cadrul de documente nu a fost găsit (setează AVL203_CADRU la directorul cadru/)")
+
+
+def _distribution(label, public_example):
+    if label == "TEST":
+        return "Intern"
+    return "Public" if public_example else "Pentru client"
+
+
+def _method_rows(cfg, diag, docs):
+    """Versiunea folosită vine din rulare (R-02); titlul, statutul și adresa, din manifest (R-01)."""
+    used = {"AVL-203": cfg["protocol"]["version"], "AVL-204": diag["grid"]["version"]}
+    rows = []
+    for doc_id, v in used.items():
+        d = docs[doc_id]
+        status = d["status"] if d["version"] == v else f"versiunea curentă e {d['version']}"
+        rows.append([doc_id, d["title"], f"v{v}", status])
+    return rows
+
+
+def build_model(run, analysis_dir, brand="ichnometria", public_example=False, reference=None, manifest=None):
+    """Raportul ca document al cadrului comun (STANDARD.md §2; PLAN-STANDARD-DOCUMENTE.md E4.1–E4.4)."""
+    if brand not in BRANDS:
+        raise ClientReportError(f"marcă necunoscută „{brand}” (ichnometria sau avl)")
     obs = read_json(os.path.join(analysis_dir, "observations.json"))
     diag = read_json(os.path.join(analysis_dir, "diagnostic.json"))
     plan = read_json(os.path.join(run, "manifest", "plan.frozen.json"))
@@ -160,77 +211,111 @@ def build_html(run, analysis_dir, public_example=False):
     if obs["integrity"]["status"] == "INVALID":
         raise ClientReportError("integritatea rulării e INVALID; raportul pentru client nu se generează")
     label = cfg["measurement_point"]
-    e = html.escape
+    if brand == "ichnometria" and not public_example and label != "TEST" and not reference:
+        raise ClientReportError("raportul Ichnometria pentru client cere referința documentului (--referinta), "
+                                "de exemplu „ICH-C-2027-001 · T0” sau „Comanda 1a2b3c4d” (STANDARD.md §4.2)")
+    try:  # R-03: instrumentul nu produce documentul dacă AVL-203 sau AVL-204 au avansat
+        docs = sources.method_documents(manifest)
+    except sources.SourceVersionError as e:
+        raise ClientReportError(f"raportul nu se generează: {e}") from e
+    B = BRANDS[brand]
     answers = _answers(diag, obs, plan)
     recs = [r for r in diag["recommendations"] if r["priority"]]
     follow = _follow_ups(diag)
     site = urlsplit(plan["origin"]).netloc
+    tokens = read_json(os.path.join(find_cadru(), "..", "tokens.json"))
 
-    H = ["<!doctype html><html lang=\"ro\"><head><meta charset=\"utf-8\">",
-         f"<title>Verificarea tehnică — {e(site)}</title><style>{CSS}</style></head><body>"]
-    if label == "TEST":
-        H.append("<p class=\"test\">RULARE TEST — document intern, nu se trimite clientului (AVL203-REQ-026).</p>")
+    blocks = []
     if obs["integrity"]["status"] != "VALID":
-        H.append("<p class=\"test\">Integritatea rulării e parțială: unele artefacte nu au putut fi verificate.</p>")
-    H += ["<header><p class=\"overline\">AI Visibility Lab · Audit AI Visibility</p>",
-          "<h1>Verificarea tehnică a site-ului</h1>",
-          f"<p class=\"entity\">{e(plan['entity']['name'])}</p>",
-          "<dl class=\"meta\">",
-          f"<div><dt>Data măsurătorii</dt><dd>{_date(cfg['start_utc'])}</dd></div>",
-          f"<div><dt>Tipul</dt><dd>{e(MEASUREMENT.get(label, label))}</dd></div>",
-          f"<div><dt>Pagini testate</dt><dd>{len(plan['pages'])}</dd></div>",
-          "</dl></header>",
-          "<section class=\"intro\"><h2>Ce am verificat</h2>",
-          "<p>Această verificare răspunde la prima întrebare a auditului: <strong>poate fi accesată informația de pe site?</strong> "
-          "Am cerut paginile site-ului așa cum le cer motoarele de căutare și crawlerele asistenților AI și am verificat ce primesc: "
-          "răspunsul serverului, regulile de acces, harta site-ului, descrierea paginilor și textul livrat.</p>",
-          f"<p class=\"conclusion\">{e(_conclusion(diag))}</p></section>",
-          "<section><h2>Rezultatul pe zone</h2><ol class=\"zones\">"]
-    for i, z in enumerate(QUESTIONS, 1):
-        st = diag["zones"][z]["state"]
-        H.append(f"<li class=\"zone\"><div class=\"zhead\"><span class=\"num\">{i}</span><h3>{e(QUESTIONS[z])}</h3>"
-                 f"<span class=\"pill {CSS_STATE[st]}\">{LABELS[st]}</span></div><p>{e(answers[z])}</p></li>")
-    H.append("</ol></section>")
-
-    H.append("<section><h2>Ce recomandăm</h2>")
+        blocks.append({"type": "callout", "title": "Integritate parțială",
+                       "text": "Unele artefacte ale rulării nu au putut fi verificate."})
+    blocks += [
+        {"type": "meta", "items": [{"label": "Data măsurătorii", "value": _date(cfg["start_utc"])},
+                                   {"label": "Punctul de măsurare", "value": MEASUREMENT.get(label, label)},
+                                   {"label": "Pagini testate", "value": str(len(plan["pages"]))}]},
+        {"type": "section", "text": "Ce am verificat"},
+        {"type": "paragraph", "text": ["Această verificare răspunde la prima întrebare a auditului: ",
+                                       {"text": "poate fi accesată informația de pe site?", "bold": True},
+                                       " Am cerut paginile site-ului așa cum le cer motoarele de căutare și crawlerele asistenților AI "
+                                       "și am verificat ce primesc: răspunsul serverului, regulile de acces, harta site-ului, "
+                                       "descrierea paginilor și textul livrat."]},
+        {"type": "callout", "title": "Pe scurt", "text": _conclusion(diag)},
+        {"type": "section", "text": "Rezultatul pe zone"},
+        {"type": "steps", "items": [{"title": QUESTIONS[z],
+                                     "text": [{"text": LABELS[diag["zones"][z]["state"]], "bold": True}, ". ", answers[z]]}
+                                    for z in QUESTIONS]},
+        {"type": "section", "text": "Ce recomandăm"},
+    ]
     if recs:
-        H.append("<ol class=\"recs\">")
-        for r in recs:
-            H.append(f"<li><p><strong>{e(r['priority'])} · {e(r['element'])}</strong> ({e(LABELS[r['state']].lower())})</p>"
-                     f"<p>{e(r['action'])}</p><p class=\"small\">Cum verificăm după intervenție: {e(r['follow_up'])}.</p></li>")
-        H.append("</ol>")
+        blocks.append({"type": "steps", "items": [
+            {"title": f"{r['priority']} · {r['element']}",
+             "text": [{"text": LABELS[r["state"]], "bold": True}, f". {r['action']} Cum verificăm după intervenție: {r['follow_up']}."]}
+            for r in recs]})
     else:
-        H.append("<p>Din această verificare nu rezultă nicio intervenție tehnică necesară pe site.</p>")
+        blocks.append({"type": "paragraph", "text": "Din această verificare nu rezultă nicio intervenție tehnică necesară pe site."})
     if follow:
-        H.append("<h3 class=\"sub\">Ce rămâne de verificat</h3><ul>" + "".join(f"<li>{e(t)}</li>" for t in follow) + "</ul>")
-    H.append("</section>")
+        blocks += [{"type": "section", "level": 2, "text": "Ce rămâne de verificat"},
+                   {"type": "list", "items": [{"text": t} for t in follow]}]
+    blocks += [
+        {"type": "section", "text": "Paginile testate"},
+        {"type": "table", "compact": True, "columns": [{"label": "Pagina", "width": "32%"}, {"label": "Adresa"}],
+         "rows": [[CATEGORIES.get(p["category"], p["category"]), p["url"]] for p in plan["pages"]]},
+        {"type": "paragraph", "tone": "small", "text": "Celelalte pagini ale site-ului, de exemplu articolele, nu au fost testate individual."},
+        {"type": "section", "text": "Cum citești stările"},
+        {"type": "table", "compact": True, "head": False, "columns": [{"label": "Starea", "width": "32%"}, {"label": "Ce înseamnă"}],
+         "rows": [[LABELS[dg.NONE], "Condițiile testate nu au arătat nicio problemă. Nu e o certificare a site-ului."],
+                  [LABELS[dg.POSSIBLE], "Un semnal care poate afecta accesul sau înțelegerea paginii și care merită verificat."],
+                  [LABELS[dg.CONFIRMED], "O problemă vizibilă direct în datele capturate."],
+                  [LABELS[dg.UNDETERMINED], "Datele capturate nu permit o concluzie, în niciun sens."]]},
+        {"type": "section", "text": "Limitele verificării"},
+        {"type": "list", "items": [{"text": t} for t in (
+            "Verificarea arată dacă paginile pot fi accesate și citite. Nu arată dacă sunt indexate și nici dacă site-ul e menționat, "
+            "citat sau recomandat în răspunsurile AI. Acestea se măsoară separat, în celelalte etape ale auditului.",
+            "Cererile au fost trimise cu identificatorul fiecărui crawler, dar de pe infrastructura noastră, nu a furnizorilor. "
+            "Un furnizor poate primi un răspuns diferit, de exemplu din cauza unui firewall.",
+            "Am analizat codul trimis de server, nu pagina așa cum o afișează browserul după rularea JavaScript.",
+            "Rezultatul descrie site-ul la data măsurătorii. O schimbare ulterioară se evaluează la o nouă măsurătoare.",
+            "Instrumentul care aplică metoda e în curs de validare.")]},
+        {"type": "section", "text": "Metoda"},
+        {"type": "table", "compact": True,
+         "columns": [{"label": "Document", "width": "13%"}, {"label": "Titlul"}, {"label": "Versiunea", "width": "13%"},
+                     {"label": "Statutul", "width": "24%"}],
+         "rows": _method_rows(cfg, diag, docs)},
+        {"type": "paragraph", "tone": "small", "text": "Versiunea e cea folosită la măsurare. Documentele sunt publice: "
+         + " · ".join(docs[d]["canonical"].removeprefix("https://") for d in ("AVL-203", "AVL-204")) + "."},
+        {"type": "paragraph", "tone": "small", "text": f"{B['made_by']} Identificatorul măsurătorii: {cfg['run_id']}. "
+         + ("Exemplu public de livrabil: entitatea evaluată e site-ul propriu al laboratorului. Rapoartele pentru clienți nu se publică."
+            if public_example else "Document destinat clientului; nu este publicat.")},
+    ]
+    title = "Verificarea tehnică a site-ului"
+    eyebrow = (f"{plan['entity']['name']}   /   Rulare test, document intern, nu se trimite clientului"
+               if label == "TEST" else plan["entity"]["name"])
+    ref = reference or cfg["run_id"]
+    model = {"brand": brand, "headerLabel": B["header"], "eyebrow": eyebrow, "title": title,
+             "lead": f"Site-ul {site}, verificat pentru accesul motoarelor de căutare și al asistenților AI.",
+             "footer": {"domain": tokens["brands"][brand]["domain"], "reference": ref,
+                        "distribution": _distribution(label, public_example)},
+             "info": {"title": f"{ref} · {title} — {site}", "author": B["author"],
+                      "subject": f"Verificarea tehnică AVL-203 a site-ului {site}"},
+             "blocks": blocks}
+    check_excluded(json.dumps(model, ensure_ascii=False))
+    return model
 
-    H += ["<section class=\"keep\"><h2>Paginile testate</h2><table><thead><tr><th>Pagina</th><th>Adresa</th></tr></thead><tbody>"]
-    H += [f"<tr><td>{e(CATEGORIES.get(p['category'], p['category']))}</td><td>{e(p['url'])}</td></tr>" for p in plan["pages"]]
-    H += ["</tbody></table><p class=\"small\">Celelalte pagini ale site-ului, de exemplu articolele, nu au fost testate individual.</p></section>",
-          "<section class=\"keep\"><h2>Cum citești stările</h2><dl class=\"legend\">",
-          f"<div><dt><span class=\"pill ok\">{LABELS[dg.NONE]}</span></dt><dd>Condițiile testate nu au arătat nicio problemă. Nu e o certificare a site-ului.</dd></div>",
-          f"<div><dt><span class=\"pill possible\">{LABELS[dg.POSSIBLE]}</span></dt><dd>Un semnal care poate afecta accesul sau înțelegerea paginii și care merită verificat.</dd></div>",
-          f"<div><dt><span class=\"pill confirmed\">{LABELS[dg.CONFIRMED]}</span></dt><dd>O problemă vizibilă direct în datele capturate.</dd></div>",
-          f"<div><dt><span class=\"pill undetermined\">{LABELS[dg.UNDETERMINED]}</span></dt><dd>Datele capturate nu permit o concluzie, în niciun sens.</dd></div>",
-          "</dl></section>",
-          "<section class=\"keep\"><h2>Limitele verificării</h2><ul>",
-          "<li>Verificarea arată dacă paginile pot fi accesate și citite. Nu arată dacă sunt indexate și nici dacă site-ul e menționat, "
-          "citat sau recomandat în răspunsurile AI. Acestea se măsoară separat, în celelalte etape ale auditului.</li>",
-          "<li>Cererile au fost trimise cu identificatorul fiecărui crawler, dar de pe infrastructura noastră, nu a furnizorilor. "
-          "Un furnizor poate primi un răspuns diferit, de exemplu din cauza unui firewall.</li>",
-          "<li>Am analizat codul trimis de server, nu pagina așa cum o afișează browserul după rularea JavaScript.</li>",
-          "<li>Rezultatul descrie site-ul la data măsurătorii. O schimbare ulterioară se evaluează la o nouă măsurătoare.</li>",
-          "<li>Metoda e publică: protocolul AVL-203 și grila AVL-204, ambele în stadiu de draft. Instrumentul care le aplică e în curs de validare.</li>",
-          "</ul></section>",
-          "<footer><p>Realizat de Alex Matescu, AI Visibility Lab · delamatescu.ro/lab/audit-ai-visibility</p>",
-          f"<p>Metodologie: delamatescu.ro/lab/metodologie · Identificatorul măsurătorii: {e(cfg['run_id'])}</p>",
-          ("<p>Exemplu public de livrabil: entitatea evaluată e site-ul propriu al laboratorului. Rapoartele pentru clienți nu se publică.</p>"
-           if public_example else "<p>Document destinat clientului; nu este publicat.</p>"),
-          "</footer></body></html>"]
-    text = "\n".join(H)
-    check_excluded(text)
-    return text
+
+def build_html(run, analysis_dir, brand="ichnometria", public_example=False, reference=None, manifest=None):
+    model = build_model(run, analysis_dir, brand, public_example, reference, manifest)
+    node = os.environ.get("AVL203_NODE") or shutil.which("node")
+    if not node:
+        raise ClientReportError("Node.js nu a fost găsit (setează AVL203_NODE); cadrul de documente rulează în Node")
+    with tempfile.TemporaryDirectory() as tmp:
+        src, out = os.path.join(tmp, "dosar.json"), os.path.join(tmp, "raport.html")
+        with open(src, "w", encoding="utf-8") as f:
+            json.dump({"docs": [model]}, f, ensure_ascii=False)
+        r = subprocess.run([node, os.path.join(find_cadru(), RENDERER), src, out], capture_output=True, text=True, timeout=60)
+        if r.returncode != 0:
+            raise ClientReportError(f"cadrul de documente a refuzat raportul: {r.stderr.strip()}")
+        with open(out, encoding="utf-8") as f:
+            return f.read()
 
 
 def find_chrome():
@@ -240,13 +325,14 @@ def find_chrome():
     return None
 
 
-def client_report(run, analysis_dir, pdf=True, public_example=False):
+def client_report(run, analysis_dir, pdf=True, public_example=False, brand=None, reference=None):
+    brand = brand or ("avl" if public_example else "ichnometria")
     name = "client-report-exemplu-public" if public_example else "client-report"
     html_path = os.path.join(analysis_dir, name + ".html")
     pdf_path = os.path.join(analysis_dir, name + ".pdf")
     if pdf and os.path.exists(pdf_path):
         raise FileExistsError(pdf_path)
-    write_text_new(html_path, build_html(run, analysis_dir, public_example))
+    write_text_new(html_path, build_html(run, analysis_dir, brand, public_example, reference))
     if not pdf:
         return html_path
     chrome = find_chrome()
@@ -255,52 +341,3 @@ def client_report(run, analysis_dir, pdf=True, public_example=False):
     subprocess.run([chrome, "--headless=new", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={pdf_path}",
                     "file://" + os.path.abspath(html_path)], check=True, capture_output=True, timeout=120)
     return pdf_path
-
-
-CSS = """
-@page { size: A4; margin: 18mm 17mm 18mm 17mm; }
-:root { --ink:#1d2433; --muted:#5b6475; --line:#dfe3ea; --soft:#f5f7fa; --accent:#2f4b7c;
-  --ok:#1f6f43; --ok-bg:#e5f3ea; --pos:#8a5a00; --pos-bg:#fbf0d9; --conf:#a12a2a; --conf-bg:#f8e3e3; --und:#4a5568; --und-bg:#eceff3; }
-* { box-sizing: border-box; }
-html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { margin:0; background:#fff; color:var(--ink); font: 10.5pt/1.5 -apple-system, "Helvetica Neue", Arial, sans-serif; }
-header { border-bottom: 2px solid var(--accent); padding-bottom: 10pt; margin-bottom: 14pt; }
-.overline { margin:0; color:var(--accent); font-size:8.5pt; letter-spacing:.08em; text-transform:uppercase; font-weight:600; }
-h1 { margin:4pt 0 2pt; font-size:21pt; line-height:1.2; }
-.entity { margin:0 0 10pt; font-size:12pt; color:var(--muted); }
-.meta { display:flex; gap:22pt; margin:0; }
-.meta dt { font-size:8pt; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
-.meta dd { margin:0; font-weight:600; }
-h2 { font-size:13pt; margin:16pt 0 6pt; color:var(--accent); }
-h3 { font-size:10.5pt; margin:0; }
-h3.sub { margin:10pt 0 4pt; }
-p { margin:0 0 6pt; }
-.conclusion { background:var(--soft); border-left:3px solid var(--accent); padding:8pt 10pt; }
-.zones, .recs { list-style:none; padding:0; margin:0; }
-.zone { border:1px solid var(--line); border-radius:6pt; padding:8pt 10pt; margin-bottom:6pt; break-inside:avoid; }
-.zhead { display:flex; align-items:center; gap:8pt; margin-bottom:4pt; }
-.zhead h3 { flex:1; }
-.num { width:16pt; height:16pt; border-radius:50%; background:var(--accent); color:#fff; font-size:8pt; font-weight:700;
-  display:inline-flex; align-items:center; justify-content:center; flex:none; }
-.zone p { margin:0; }
-.pill { font-size:8pt; font-weight:600; padding:2pt 7pt; border-radius:10pt; white-space:nowrap; }
-.pill.ok { color:var(--ok); background:var(--ok-bg); }
-.pill.possible { color:var(--pos); background:var(--pos-bg); }
-.pill.confirmed { color:var(--conf); background:var(--conf-bg); }
-.pill.undetermined { color:var(--und); background:var(--und-bg); }
-.recs li { border-left:3px solid var(--accent); padding-left:8pt; margin-bottom:8pt; }
-ul { margin:0 0 6pt; padding-left:14pt; }
-li { margin-bottom:3pt; }
-table { width:100%; border-collapse:collapse; font-size:9.5pt; }
-th, td { text-align:left; padding:4pt 6pt; border-bottom:1px solid var(--line); }
-th { color:var(--muted); font-weight:600; font-size:8.5pt; text-transform:uppercase; letter-spacing:.04em; }
-.small { font-size:9pt; color:var(--muted); }
-.legend { margin:0; }
-.legend div { display:flex; gap:8pt; align-items:baseline; margin-bottom:4pt; }
-.legend dt { width:120pt; flex:none; }
-.legend dd { margin:0; }
-.keep { break-inside:avoid; }
-.test { background:var(--conf-bg); color:var(--conf); padding:6pt 10pt; font-weight:600; }
-footer { margin-top:18pt; padding-top:8pt; border-top:1px solid var(--line); font-size:8.5pt; color:var(--muted); }
-footer p { margin:0 0 2pt; }
-"""

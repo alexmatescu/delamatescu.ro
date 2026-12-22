@@ -58,10 +58,24 @@ class EndToEndTest(unittest.TestCase):
         self.assertEqual(code, 0, err)
         with open(out.strip(), encoding="utf-8") as f:
             page = f.read()
-        self.assertIn("RULARE TEST", page)
+        self.assertIn("Rulare test, document intern", page)
         self.assertIn("Problemă confirmată", page)
         self.assertIn("Rezultatul pe zone", page)
         self.assertNotIn("R-Z", page)  # fără ID-uri de reguli în raportul pentru client
+        # E4.1–E4.3: identitatea Ichnometria implicit, pe cadrul comun, cu metoda citită din manifest
+        self.assertIn('<meta name="author" content="Ichnometria">', page)
+        self.assertIn("STD-DOC-TOKENS", page)
+        self.assertIn("ichnometria.ro", page)
+        self.assertIn("Intern", page)
+        for doc_id in ("AVL-203", "AVL-204"):
+            self.assertIn(doc_id, page)
+        self.assertNotIn("url(\"file:", page)  # HTML de sine stătător: fonturile sunt încorporate
+        code, out, err = cli("client-report", "--run", run, "--no-pdf", "--exemplu-public")
+        self.assertEqual(code, 0, err)
+        with open(out.strip(), encoding="utf-8") as f:
+            public = f.read()
+        self.assertIn('<meta name="author" content="AI Visibility Lab">', public)
+        self.assertIn("delamatescu.ro/lab", public)
         # reanaliza nu atinge dovezile brute
         self.assertEqual(cli("verify", "--run", run)[0], 0)
 

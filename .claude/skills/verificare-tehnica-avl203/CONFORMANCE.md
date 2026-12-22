@@ -1,8 +1,10 @@
-# Matricea de conformitate — implementarea v0.6.0
+# Matricea de conformitate — implementarea v0.7.0
 
 Implementare candidată pentru draftul AVL-203 v0.6.3 / AVL-204 v0.3.3, **nevalidată** ca implementare de referință (AVL-203 §19.4). Matricea arată ce acoperă codul, prin ce test și ce rămâne în afara lui. Nu este o declarație de conformitate cu o versiune 1.0.0.
 
 Stare la 26 octombrie 2026, după 152 de teste locale (server pe 127.0.0.1). Rulări pe un site real (delamatescu.ro): `TEST` cu v0.3.0 (grila 0.1.0) și `T0` (`AVL203-delamatescu-ro-T0-20261026T085234Z`) cu v0.4.0 (grila 0.2.0); aceeași rulare `T0`, reanalizată offline cu v0.5.0 și grila 0.3.0 în `derived/analysis-20261026T121156Z`.
+
+Modificări v0.7.0 (22 decembrie 2026): raportul pentru client (`client-report`) trece pe cadrul comun de documente (`docs/standarde/documente`; PLAN-STANDARD-DOCUMENTE.md E4.1–E4.4): marca aleasă cu `--brand` (Ichnometria pentru client, AI Visibility Lab pentru publicațiile laboratorului, D-03), referința documentului cu `--referinta`, subsolul și paginarea pe fiecare pagină, tabelul metodei din manifest și verificarea R-03 înainte de generare. Textele pe zone, stările și recomandările sunt aceleași; s-a scos fraza cu statutul documentelor scris de mână („ambele în stadiu de draft”), înlocuită de statutul citit din manifest. Teste: `tests/test_client.py`, `tests/test_cli.py`. Nicio cerință sau regulă AVL-203/AVL-204 schimbată.
 
 Modificări v0.6.0 (21 decembrie 2026): înainte de `plan freeze` și `capture`, instrumentul compară `PROTOCOL_VERSION` și `GRID_VERSION` cu versiunile curente ale AVL-203 și AVL-204 din manifestul AVL (`scripts/avl203/sources.py`; regula R-03 din `docs/standarde/documente/STANDARD.md` §5). Dacă un document a avansat sau manifestul nu poate fi citit, măsurătoarea nu pornește (cod de ieșire 5). Rulările existente rămân citibile: au versiunile înghețate în plan. Teste: `tests/test_sources.py`. Nicio cerință sau regulă AVL-203/AVL-204 schimbată.
 

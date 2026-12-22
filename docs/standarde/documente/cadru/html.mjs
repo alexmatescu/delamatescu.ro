@@ -64,13 +64,13 @@ function typeCss(tokens, c, name) {
     .join("; ");
 }
 
-function fontFaces(tokens, fontBase) {
+function fontFaces(tokens, fontBase, fontUrls) {
   const faces = [];
   for (const key of ["serif", "sans"]) {
     const f = tokens.fonts[key];
     for (const [w, file] of Object.entries(f.files))
       faces.push(
-        `@font-face { font-family: "${f.family}"; font-weight: ${w === "bold" ? 700 : 400}; src: url("${fontBase}/${file}") format("truetype"); }`,
+        `@font-face { font-family: "${f.family}"; font-weight: ${w === "bold" ? 700 : 400}; src: url("${fontUrls?.[file] ?? `${fontBase}/${file}`}") format("truetype"); }`,
       );
   }
   return faces.join("\n");
@@ -353,13 +353,14 @@ function block(tokens, r, b, before, mt) {
  * Randează un dosar (listă de documente) în HTML.
  * @param {object} tokens  conținutul tokens.json
  * @param {object[]} docs  documente în forma din model.mjs
- * @param {{fontBase: string, monogram?: string}} assets  URL-ul directorului cu fonturi; URL/data-URL monogramă
+ * @param {{fontBase?: string, fontUrls?: Record<string, string>, monogram?: string}} assets  URL-ul directorului cu fonturi
+ *   sau, pentru un HTML de sine stătător, URL-ul (data-URL) fiecărui fișier de font; URL/data-URL monogramă
  */
 export function renderHtml(tokens, docs, assets) {
   docs.forEach((d) => validateDocument(tokens, d));
   const info = docs[0].info ?? {};
   const css = [
-    fontFaces(tokens, assets.fontBase),
+    fontFaces(tokens, assets.fontBase, assets.fontUrls),
     ...docs.map((d, i) => pageRules(tokens, d, i, assets)),
     // Fără ligaturi: Chrome ar scrie „ﬁ” (U+FB01) în stratul de text, iar căutarea după „fi” n-ar mai găsi cuvântul.
     "html { -webkit-print-color-adjust: exact; print-color-adjust: exact; font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'clig' 0 } body { margin: 0 }",

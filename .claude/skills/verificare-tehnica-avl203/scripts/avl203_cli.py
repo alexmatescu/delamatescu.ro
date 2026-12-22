@@ -9,7 +9,7 @@
   avl203_cli.py analyze --run DIR [--robots-manual FIȘIER]
   avl203_cli.py diagnose --run DIR --rules 0.3.3 [--analysis DIR]
   avl203_cli.py report  --run DIR [--analysis DIR]
-  avl203_cli.py client-report --run DIR [--analysis DIR] [--no-pdf] [--exemplu-public]
+  avl203_cli.py client-report --run DIR [--analysis DIR] [--no-pdf] [--exemplu-public] [--brand ichnometria|avl] [--referinta REF]
 
 Coduri de ieșire: 0 succes; 1 integritate PARTIAL; 2 plan invalid / utilizare greșită;
 3 captura nu a putut porni; 4 integritate INVALID.
@@ -149,7 +149,8 @@ def cmd_report(a):
 
 def cmd_client_report(a):
     try:
-        path = client_mod.client_report(a.run, a.analysis or report_mod.latest_analysis(a.run), pdf=not a.no_pdf, public_example=a.public_example)
+        path = client_mod.client_report(a.run, a.analysis or report_mod.latest_analysis(a.run), pdf=not a.no_pdf,
+                                         public_example=a.public_example, brand=a.brand, reference=a.reference)
     except (FileNotFoundError, FileExistsError, report_mod.ExcludedClaim, client_mod.ClientReportError) as e:
         print(f"eroare: {e}", file=sys.stderr)
         return 2
@@ -191,6 +192,12 @@ def main(argv=None):
     cr.add_argument("--no-pdf", action="store_true", help="doar HTML, fără Chrome")
     cr.add_argument("--exemplu-public", dest="public_example", action="store_true",
                     help="varianta publicabilă, numai pentru site-urile proprii ale laboratorului")
+    cr.add_argument("--brand", choices=["ichnometria", "avl"],
+                    help="identitatea documentului (D-03): ichnometria pentru client (implicit), avl pentru publicațiile "
+                         "laboratorului (implicit cu --exemplu-public)")
+    cr.add_argument("--referinta", dest="reference",
+                    help="referința documentului din seria existentă (STANDARD.md §4.2), de exemplu „ICH-C-2027-001 · T0”; "
+                         "obligatorie pentru raportul Ichnometria pentru client")
     a = ap.parse_args(argv)
     return {"plan": cmd_plan, "capture": cmd_capture, "verify": cmd_verify, "analyze": cmd_analyze,
             "diagnose": cmd_diagnose, "report": cmd_report, "client-report": cmd_client_report}[a.cmd](a)

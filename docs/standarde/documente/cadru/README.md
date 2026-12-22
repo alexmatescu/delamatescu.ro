@@ -7,6 +7,7 @@ Generează documentele Ichnometria și AI Visibility Lab din `../tokens.json`, c
 | `model.mjs` | Forma unui document (blocuri), validarea, metricile fonturilor și ritmul vertical (`Rhythm`), comune ambelor motoare. Fără acces la disc: rulează și în browser. |
 | `html.mjs` | Cadrul HTML + CSS (E2.4). Antet și subsol cu `@page`, câte o pagină numită pentru fiecare document din dosar, numerotare `counter(page) / counter(pages)` pe tot dosarul. Se tipărește cu Chrome. |
 | `pdfmake.mjs` | Cadrul pdfmake ≥ 0.3 (E2.5). Fiecare document din dosar e o `section`, cu antet și subsol proprii. |
+| `randeaza-html.mjs` | Randează un dosar dat ca JSON într-un HTML de sine stătător, cu fonturile și monograma încorporate, pentru instrumentele care nu sunt în JavaScript: raportul AVL-203 (`client.py`, E4.2). Merge la fel în copia sincronizată din ichnometria.ro. |
 | `genereaza.mjs` | Generează machetele și testul de stres din `../machete/machete.mjs` în ambele motoare (E2.6). |
 | `verifica.py` | Verificările V2.2–V2.4 pe PDF-urile generate. |
 
