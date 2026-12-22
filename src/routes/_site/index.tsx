@@ -7,8 +7,8 @@ const BASE = "https://delamatescu.ro";
 
 export const Route = createFileRoute("/_site/")({
   component: Home,
-  head: () =>
-    buildSeoHead({
+  head: () => {
+    const seo = buildSeoHead({
       title:
         "Alex Matescu — Inginer, antreprenor, fondator și coordonator AI Visibility Lab și autor",
       description:
@@ -40,5 +40,17 @@ export const Route = createFileRoute("/_site/")({
           },
         ],
       },
-    }),
+    });
+    return {
+      ...seo,
+      meta: [
+        ...seo.meta,
+        // Verificarea domeniului în Pinterest — a nu se șterge.
+        {
+          name: "p:domain_verify",
+          content: "9ca2bfe0fd36dbf1dc4598836b4c6a96",
+        },
+      ],
+    };
+  },
 });
