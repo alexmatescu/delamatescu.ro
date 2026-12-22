@@ -1,4 +1,4 @@
-import { avlMeta, statutVersiune } from "@/data/avl-documents";
+import { avlMeta, statutVersiune, versiuneSiStatut } from "@/data/avl-documents";
 
 /** Versiunea, statutul și datele vin din frontmatter (STANDARD.md §5, R-01). */
 const doc = avlMeta("AVL-202");
@@ -797,7 +797,7 @@ Market Query Panel + răspunsurile AI</code></pre>
 
       <p><em>Entity Sheet</em></p>
 
-      <p><strong>Versiune 0.3.0 · Draft pentru revizuire</strong></p>
+      <p><strong>${versiuneSiStatut("AVL-205")}</strong></p>
 
       <p>Descrie fișa entității, documentul de identitate al entității evaluate și intrarea obligatorie a baseline-ului (AVL-201 §7): rolul ei, cine dă informația, fluxul de la chestionarul clientului la confirmarea clientului și definiția fiecărui câmp — forma canonică și variantele, rolul și domeniul de activitate, locația, atributele verificabile, activele oficiale, relațiile, harta coliziunilor, prezența distribuită și, în anexa de politici tehnice, politica crawlere. Fișa nu conține măsurarea: stările verificării se înregistrează în documentele <code>T0</code>. Nu introduce cerințe proprii și nu modifică conținutul minim stabilit de AVL-201.</p>
 
@@ -811,7 +811,7 @@ Market Query Panel + răspunsurile AI</code></pre>
 
       <p><em>Core Technical Web Measurement Protocol</em></p>
 
-      <p><strong>Versiune 0.6.3 · Draft pentru revizuire</strong></p>
+      <p><strong>${versiuneSiStatut("AVL-203")}</strong></p>
 
       <p>Setul minim și repetabil de verificări tehnice care documentează ce livrează un server în condiții declarate: accesibilitatea HTTP și redirecturile, variantele de host și protocol, robots.txt, descoperirea sitemap-ului, semnalele raw HTML, conținutul important prezent în HTML-ul brut, paritatea răspunsurilor pentru User-Agent-uri declarate și integritatea dovezilor. Definește și compoziția planului de măsurare și trecerea de la observații la diagnostic și recomandări, după grila AVL-204. Nu confundă accesibilitatea tehnică cu indexarea, citarea sau recomandarea.</p>
 
@@ -825,7 +825,7 @@ Market Query Panel + răspunsurile AI</code></pre>
 
       <p><em>Technical Diagnostic Interpretation Grid</em></p>
 
-      <p><strong>Versiune 0.3.3 · Draft pentru revizuire</strong></p>
+      <p><strong>${versiuneSiStatut("AVL-204")}</strong></p>
 
       <p>Regulile publice prin care observațiile AVL-203 devin diagnostic și recomandări: stările diagnosticului, zonele verificate, regulile de diagnostic, prioritizarea recomandărilor, afirmațiile excluse și aplicarea identică pentru orice entitate evaluată. Regulile se fixează înaintea rulării, ca diagnosticul să poată fi verificat și să nu poată fi ajustat după rezultat.</p>
 
@@ -843,7 +843,7 @@ Market Query Panel + răspunsurile AI</code></pre>
 
       <h4>AVL-MKT-001 — Market Scope &amp; Eligibility Protocol</h4>
 
-      <p><strong>Versiune 1.0.0 · Activ</strong></p>
+      <p><strong>${versiuneSiStatut("AVL-MKT-001")}</strong></p>
 
       <p>Definește obiectul pieței, criteriile de eligibilitate, dovezile necesare, Market Discovery, Market Verification, publicarea registrelor și regulile de constituire a Market Reference Set.</p>
 

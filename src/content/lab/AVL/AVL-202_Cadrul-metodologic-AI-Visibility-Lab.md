@@ -821,8 +821,6 @@ Acoperă:
 
 **Entity Sheet**
 
-**Versiune 0.3.0 · Draft pentru revizuire**
-
 Descrie fișa entității, documentul de identitate al entității evaluate și intrarea obligatorie a baseline-ului (AVL-201 §7): rolul ei, cine dă informația, fluxul de la chestionarul clientului la confirmarea clientului și definiția fiecărui câmp — forma canonică și variantele, rolul și domeniul de activitate, locația, atributele verificabile, activele oficiale, relațiile, harta coliziunilor, prezența distribuită și, în anexa de politici tehnice, politica crawlere. Fișa nu conține măsurarea: stările verificării se înregistrează în documentele `T0`. Nu introduce cerințe proprii și nu modifică conținutul minim stabilit de AVL-201.
 
 **Rol:** instrument al etapei de baseline în ramura Core Methodology; detaliază AVL-201 §7, fără a-l înlocui.
@@ -835,8 +833,6 @@ Descrie fișa entității, documentul de identitate al entității evaluate și 
 
 **Core Technical Web Measurement Protocol**
 
-**Versiune 0.6.3 · Draft pentru revizuire**
-
 Setul minim și repetabil de verificări tehnice care documentează ce livrează un server în condiții declarate: accesibilitatea HTTP și redirecturile, variantele de host și protocol, robots.txt, descoperirea sitemap-ului, semnalele raw HTML, conținutul important prezent în HTML-ul brut, paritatea răspunsurilor pentru User-Agent-uri declarate și integritatea dovezilor. Definește și compoziția planului de măsurare și trecerea de la observații la diagnostic și recomandări, după grila AVL-204. Nu confundă accesibilitatea tehnică cu indexarea, citarea sau recomandarea.
 
 **Rol:** protocol al ramurii Core Methodology; componentă reutilizabilă la baseline și remăsurări, fără a înlocui AVL-201.
@@ -848,8 +844,6 @@ Setul minim și repetabil de verificări tehnice care documentează ce livrează
 ## AVL-204 — Grila de interpretare a verificării tehnice
 
 **Technical Diagnostic Interpretation Grid**
-
-**Versiune 0.3.3 · Draft pentru revizuire**
 
 Regulile publice prin care observațiile AVL-203 devin diagnostic și recomandări: stările diagnosticului, zonele verificate, regulile de diagnostic, prioritizarea recomandărilor, afirmațiile excluse și aplicarea identică pentru orice entitate evaluată. Regulile se fixează înaintea rulării, ca diagnosticul să poată fi verificat și să nu poată fi ajustat după rezultat.
 
@@ -866,8 +860,6 @@ Regulile publice prin care observațiile AVL-203 devin diagnostic și recomandă
 Familia normativă pentru definirea piețelor, construirea instrumentelor de măsurare și compararea longitudinală a reprezentării piețelor în sistemele AI (secțiunea 14).
 
 ### AVL-MKT-001 — Market Scope & Eligibility Protocol
-
-**Versiune 1.0.0 · Activ**
 
 Definește obiectul pieței, criteriile de eligibilitate, dovezile necesare, Market Discovery, Market Verification, publicarea registrelor și regulile de constituire a Market Reference Set.
 

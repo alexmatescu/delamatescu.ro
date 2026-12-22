@@ -12,7 +12,8 @@
  *   3. Paginile `src/data/lab-content/avl-*.ts` iau din manifest versiunea,
  *      statutul și datele din card și din tabelul de control.
  *   4. Nicio linie din domeniul verificat nu scrie un identificator AVL urmat
- *      de versiunea lui curentă, „Versiunea curentă, X” sau „<statut>, vX”,
+ *      de versiunea lui curentă, „Versiunea curentă, X”, „<statut>, vX” sau
+ *      „Versiune X · <statut>”,
  *      în afara excepțiilor declarate în `scripts/version-literals.allow.json`
  *      (R-02: versiune folosită, înghețată; R-03: versiune implementată).
  *   5. R-03: versiunile implementate de instrumentul AVL-203 față de
@@ -110,6 +111,10 @@ const statusRe = new RegExp(
   `(?:${statusuri.map(esc).join("|")}), v\\d+\\.\\d+\\.\\d+`,
 );
 const curentaRe = /Versiunea curentă, (?:\*\*|<strong>)\d+\.\d+\.\d+/;
+// Rândul „Versiune X · <statut>” din listele de documente (M-01: AVL-202 avea patru, cu codul pe rândul de deasupra).
+const versiuneStatutRe = new RegExp(
+  `Versiune\\s+v?\\d+\\.\\d+\\.\\d+\\s*·\\s*(?:${statusuri.map(esc).join("|")})`,
+);
 
 const LUNI =
   "ianuarie februarie martie aprilie mai iunie iulie august septembrie octombrie noiembrie decembrie".split(
@@ -182,6 +187,7 @@ for (const abs of fisiere) {
     }
     if (curentaRe.test(linie)) motive.push("„Versiunea curentă, X”");
     if (statusRe.test(linie)) motive.push("„<statut>, vX”");
+    if (versiuneStatutRe.test(linie)) motive.push("„Versiune X · <statut>”");
     if (motive.length && !permis(f, linie))
       erori.push(
         `${loc}: versiune curentă scrisă de mână (${[...new Set(motive)].join("; ")})`,

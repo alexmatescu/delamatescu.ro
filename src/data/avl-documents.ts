@@ -78,6 +78,12 @@ export function statutVersiune(id: AvlDocumentId): string {
   return `${d.status}, v${d.version}`;
 }
 
+/** Rândul „Versiune <versiune> · <statut>” din listele de documente (AVL-202). */
+export function versiuneSiStatut(id: AvlDocumentId): string {
+  const d = avlDoc(id);
+  return `Versiune ${d.version} · ${d.status}`;
+}
+
 /** Începutul descrierii unui document din indexul `/lab/metodologie`. */
 export function statutSiVersiune(id: AvlDocumentId): string {
   return `${statutVersiune(id)}.`;
