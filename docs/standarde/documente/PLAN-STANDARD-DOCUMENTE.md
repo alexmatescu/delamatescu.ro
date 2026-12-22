@@ -55,6 +55,7 @@ Fișierul este documentul de lucru al implementării. Îl folosim pas cu pas, î
 | D-05 | 2026-12-21 | Deciziile tehnice le ia Claude: pachetul standardului stă în delamatescu.ro; Ichnometria îl consumă printr-un script de sincronizare cu sumă de control; referințele rapoartelor se derivă din seriile existente, fără serie nouă. | Claude, conform rolurilor din §0 | E2, E3. |
 | D-11 | 2026-12-22 | Textul ghidului de portal aprobat, cu adresa de contact admin@ichnometria.ro (din `contact.ts`) și fără pasul din SRC-02 „Pregătește o întrebare pentru întâlnire”. | Alex, răspuns la Q-02 | Închide Q-02. E3.5 încheiat; `PORTAL_GUIDE_STATUS` = `approved`. |
 | D-12 | 2026-12-22 | Nota exemplului public anonimizat al raportului Ichnometria aprobată, cu textul din Q-08. E3.8 aprobat. | Alex, răspuns la Q-08 | Închide Q-08. Etapa 3 încheiată; pornește Etapa 5. |
+| D-13 | 2026-12-22 | Textele noi din invitația de onboarding (EMAIL-INV-ONB v1.2) sunt aprobate: butonul „Deschide invitația” și rândul „Acces la proiect (linkul este personal și valabil până pe {data}):”, cu data citită din invitație. | Alex, răspuns la Q-09 | Închide Q-09. Invitația v1.2 rămâne pe ramura `standard-documente` până la integrarea ramurii. |
 
 **Paleta din SRC-01, preluată prin D-02:**
 
@@ -285,7 +286,7 @@ Stare: `[ ]` neînceput · `[~]` în lucru · `[x]` făcut, cu dovadă în §10.
 | Q-05 | Documentele LEGAL aflate la avocat (D-02) se regenerează cu noul cadru înainte sau după revizuire? | **Închis 2026-12-21 → D-07:** documentele nu au ajuns la avocat; se regenerează cu noul aspect; avocatul nu influențează designul. |
 | Q-07 | STANDARD.md v0.3.0 (Etapa 2) adaugă trei lucruri care schimbă aspectul, nu doar îl măsoară: (a) accentul ocru numai pe alb, pentru că pe fundalul blocurilor are contrast 4,30:1, sub 4,5:1; (b) fără ligaturi „fi”/„fl”, ca textul să se poată căuta; (c) aceleași distanțe verticale pe toate documentele, luate de pe pagina ofertei, deși machetele au distanțe diferite de la o pagină la alta. Se confirmă? | **Închis 2026-12-21 → D-10:** da la (a), (b) și (c); STANDARD.md v0.3.0 aprobat. |
 | Q-08 | Nota exemplului public anonimizat al raportului Ichnometria (E3.8): „Exemplu public anonimizat: numele entității, adresele paginilor și textele-cheie au fost înlocuite. Stările, recomandările și limitele sunt cele ale rulării reale. Rapoartele pentru clienți nu se publică.” | Închisă prin D-12. |
-| Q-09 | Textul nou din invitația de onboarding (EMAIL-INV-ONB v1.2, E5.2). Butonul: „Deschide invitația”. Rândul de deasupra linkului devine „Acces la proiect (linkul este personal și valabil până pe 5 ianuarie 2027):”, cu data citită din invitație. Restul textului rămâne neschimbat. | Deschisă: aprobarea lui Alex. Până atunci, v1.2 stă numai pe ramura `standard-documente`. |
+| Q-09 | Textul nou din invitația de onboarding (EMAIL-INV-ONB v1.2, E5.2). Butonul: „Deschide invitația”. Rândul de deasupra linkului devine „Acces la proiect (linkul este personal și valabil până pe 5 ianuarie 2027):”, cu data citită din invitație. Restul textului rămâne neschimbat. | Închisă prin D-13. |
 
 ## 10. Jurnal de execuție
 
