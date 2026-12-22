@@ -16,6 +16,7 @@ import { Route as SiteCalatoriaRouteImport } from './routes/_site/calatoria'
 import { Route as SiteContactRouteImport } from './routes/_site/contact'
 import { Route as SiteDespreRouteImport } from './routes/_site/despre'
 import { Route as SitePresaRouteImport } from './routes/_site/presa'
+import { Route as SiteResurseRouteImport } from './routes/_site/resurse'
 import { Route as SiteAdminAbonatiRouteImport } from './routes/_site/admin/abonati'
 import { Route as SiteAdminCranditRouteImport } from './routes/_site/admin/crandit'
 import { Route as SiteAdminMesajeRouteImport } from './routes/_site/admin/mesaje'
@@ -68,6 +69,11 @@ const SiteDespreRoute = SiteDespreRouteImport.update({
 const SitePresaRoute = SitePresaRouteImport.update({
   id: '/presa',
   path: '/presa',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteResurseRoute = SiteResurseRouteImport.update({
+  id: '/resurse',
+  path: '/resurse',
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteAdminAbonatiRoute = SiteAdminAbonatiRouteImport.update({
@@ -180,6 +186,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof SiteContactRoute
   '/despre': typeof SiteDespreRoute
   '/presa': typeof SitePresaRoute
+  '/resurse': typeof SiteResurseRoute
   '/admin/abonati': typeof SiteAdminAbonatiRoute
   '/admin/crandit': typeof SiteAdminCranditRoute
   '/admin/mesaje': typeof SiteAdminMesajeRoute
@@ -206,6 +213,7 @@ export interface FileRoutesByTo {
   '/contact': typeof SiteContactRoute
   '/despre': typeof SiteDespreRoute
   '/presa': typeof SitePresaRoute
+  '/resurse': typeof SiteResurseRoute
   '/': typeof SiteIndexRoute
   '/admin/abonati': typeof SiteAdminAbonatiRoute
   '/admin/crandit': typeof SiteAdminCranditRoute
@@ -235,6 +243,7 @@ export interface FileRoutesById {
   '/_site/contact': typeof SiteContactRoute
   '/_site/despre': typeof SiteDespreRoute
   '/_site/presa': typeof SitePresaRoute
+  '/_site/resurse': typeof SiteResurseRoute
   '/_site/': typeof SiteIndexRoute
   '/_site/admin/abonati': typeof SiteAdminAbonatiRoute
   '/_site/admin/crandit': typeof SiteAdminCranditRoute
@@ -265,6 +274,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/despre'
     | '/presa'
+    | '/resurse'
     | '/admin/abonati'
     | '/admin/crandit'
     | '/admin/mesaje'
@@ -291,6 +301,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/despre'
     | '/presa'
+    | '/resurse'
     | '/'
     | '/admin/abonati'
     | '/admin/crandit'
@@ -319,6 +330,7 @@ export interface FileRouteTypes {
     | '/_site/contact'
     | '/_site/despre'
     | '/_site/presa'
+    | '/_site/resurse'
     | '/_site/'
     | '/_site/admin/abonati'
     | '/_site/admin/crandit'
@@ -394,6 +406,13 @@ declare module '@tanstack/react-router' {
       path: '/presa'
       fullPath: '/presa'
       preLoaderRoute: typeof SitePresaRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/resurse': {
+      id: '/_site/resurse'
+      path: '/resurse'
+      fullPath: '/resurse'
+      preLoaderRoute: typeof SiteResurseRouteImport
       parentRoute: typeof SiteRoute
     }
     '/_site/admin/abonati': {
@@ -538,6 +557,7 @@ interface SiteRouteChildren {
   SiteContactRoute: typeof SiteContactRoute
   SiteDespreRoute: typeof SiteDespreRoute
   SitePresaRoute: typeof SitePresaRoute
+  SiteResurseRoute: typeof SiteResurseRoute
   SiteIndexRoute: typeof SiteIndexRoute
   SiteAdminAbonatiRoute: typeof SiteAdminAbonatiRoute
   SiteAdminCranditRoute: typeof SiteAdminCranditRoute
@@ -566,6 +586,7 @@ const SiteRouteChildren: SiteRouteChildren = {
   SiteContactRoute: SiteContactRoute,
   SiteDespreRoute: SiteDespreRoute,
   SitePresaRoute: SitePresaRoute,
+  SiteResurseRoute: SiteResurseRoute,
   SiteIndexRoute: SiteIndexRoute,
   SiteAdminAbonatiRoute: SiteAdminAbonatiRoute,
   SiteAdminCranditRoute: SiteAdminCranditRoute,

@@ -397,14 +397,22 @@ const SiteLayout = () => {
                   </Link>
                 </li>
               ))}
-              {/* Nu face parte din `nav` (deci nu apare în meniul principal, care
-                  are deja 8 intrări) — dar rămâne accesibil din footer. */}
+              {/* Presa și Resursele nu fac parte din `nav` (deci nu apar în meniul principal,
+                  care are deja 8 intrări), dar rămân accesibile din footer. */}
               <li>
                 <Link
                   to="/presa"
                   className="text-muted-foreground hover:text-foreground transition-colors"
                 >
                   Presă
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/resurse"
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  Resurse gratuite
                 </Link>
               </li>
             </ul>

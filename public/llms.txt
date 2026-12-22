@@ -22,6 +22,7 @@ Acest fișier este întreținut de Alex Matescu și oferă un punct de referinț
 
 - [Despre](https://delamatescu.ro/despre): biografie, parcurs profesional în inginerie, antreprenoriat și scris
 - [Cum folosesc inteligența artificială](https://delamatescu.ro/despre/cum-folosesc-ai): ce face AI-ul și ce face autorul la textele și ilustrațiile de pe site; răspunderea editorială
+- [Resurse gratuite](https://delamatescu.ro/resurse): fișe de lucru gratuite în PDF, de tipărit și completat; prima: „Verifică o informație publică” (v1.0), editată de Ichnometria și publicată și pe [ichnometria.ro/resurse](https://ichnometria.ro/resurse)
 - [Călătoria](https://delamatescu.ro/calatoria): parcursul de la Strâmba Jiu și Gorj la Craiova, Timișoara, București și Sibiu
 - [Blog](https://delamatescu.ro/blog): peste 150 de eseuri, activ din 2014 — Reflecții, Leadership, Experiențe, Jurnal de bord, Habits, Dragoste, Dreaming moments, Sfaturi utile, Tehnologie și societate, Filosofie și dezvoltare personală
 - [CRANDIT — Mitul succesului peste noapte](https://delamatescu.ro/carte): carte despre succes durabil, construită din experiențe trăite, disciplină și costuri asumate (manuscris finalizat și corectat. Ediție de prepublicare (ARC) în 50 de exemplare, în pregătire la tipografie din decembrie 2026, pentru recomandări înainte de publicarea oficială)
