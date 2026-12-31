@@ -225,7 +225,7 @@ export const ceBineSeVindeInteligentaArtificialaPost = {
 
 <p>Eu, de exemplu, de unde am căpătat convingerea că aș putea să las un agent să facă în locul meu acele căutări pe internet?</p>
 
-<p>Îl mai văzusem făcând lucruri asemănătoare. Pe unele le făcuse chiar pentru mine. Am încercat, am dat de niște limitări și am început să mă uit mai atent la cât timp îmi ia fiecare dintre activitățile pe care voiam să i le deleg. Pot să fac eu căutările și să-i las lui o bună parte din munca de după, de la organizarea capturilor până la centralizarea rezultatelor.</p>
+<p>Îl mai văzusem făcând lucruri asemănătoare. Pe unele le făcuse chiar pentru mine. Am încercat, am dat de niște limitări și am început să mă uit mai atent la <a href="/blog/cat-ma-costa-sa-economisesc">cât timp îmi ia fiecare dintre activitățile</a> pe care voiam să i le deleg. Pot să fac eu căutările și să-i las lui o bună parte din munca de după, de la organizarea capturilor până la centralizarea rezultatelor.</p>
 
 <p>E foarte posibil ca, în lipsa entuziasmului cu care am urmărit ce le-a ieșit altora, să nu mă fi apucat prea curând să văd ce pot face eu.</p>
 

@@ -233,7 +233,7 @@ Revenind la inteligența artificială, mă gândesc că o parte din agitația pe
 
 Eu, de exemplu, de unde am căpătat convingerea că aș putea să las un agent să facă în locul meu acele căutări pe internet?
 
-Îl mai văzusem făcând lucruri asemănătoare. Pe unele le făcuse chiar pentru mine. Am încercat, am dat de niște limitări și am început să mă uit mai atent la cât timp îmi ia fiecare dintre activitățile pe care voiam să i le deleg. Pot să fac eu căutările și să-i las lui o bună parte din munca de după, de la organizarea capturilor până la centralizarea rezultatelor.
+Îl mai văzusem făcând lucruri asemănătoare. Pe unele le făcuse chiar pentru mine. Am încercat, am dat de niște limitări și am început să mă uit mai atent la [cât timp îmi ia fiecare dintre activitățile](/blog/cat-ma-costa-sa-economisesc) pe care voiam să i le deleg. Pot să fac eu căutările și să-i las lui o bună parte din munca de după, de la organizarea capturilor până la centralizarea rezultatelor.
 
 E foarte posibil ca, în lipsa entuziasmului cu care am urmărit ce le-a ieșit altora, să nu mă fi apucat prea curând să văd ce pot face eu.
 

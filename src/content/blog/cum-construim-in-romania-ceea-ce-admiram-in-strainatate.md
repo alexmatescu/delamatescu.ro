@@ -167,7 +167,7 @@ Totuși, mă preocupă întrebarea despre ceea ce rămâne comun, în jurul gosp
 
 E firesc să ne dorim o casă bună, siguranță, o mașină și vacanțe. Le vreau și eu. Dar mă întreb ce se întâmplă după ce reușim să câștigăm un pic de spațiu de manevră. Rămâne toată energia noastră orientată către următoarea îmbunătățire personală sau începe să ajungă ceva și în locul din jur?
 
-Nu toată lumea trebuie să deschidă o afacere. Un om poate contribui prin meseria făcută bine, prin felul în care își plătește și își tratează angajații, printr-o inițiativă locală, printr-un copil pe care îl ajută să învețe, prin participarea la o decizie care privește comunitatea. Poate contribui și din străinătate, prin cunoaștere, relații, proiecte și colaborări.
+[Nu toată lumea trebuie să deschidă o afacere](/blog/vrem-o-alta-lume-ce-parte-din-ea-suntem-dispusi-sa-construim). Un om poate contribui prin meseria făcută bine, prin felul în care își plătește și își tratează angajații, printr-o inițiativă locală, printr-un copil pe care îl ajută să învețe, prin participarea la o decizie care privește comunitatea. Poate contribui și din străinătate, prin cunoaștere, relații, proiecte și colaborări.
 
 Mi se pare că aici începe un alt fel de a privi dezvoltarea: să mă intereseze și ce devine posibil pentru ceilalți datorită lucrurilor pe care le fac eu.
 

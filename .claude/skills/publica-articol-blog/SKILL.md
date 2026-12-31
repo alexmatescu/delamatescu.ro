@@ -1469,6 +1469,18 @@ actualizează numai intrarea articolului nou.
 
 ---
 
+# 24.1 SERII — ADĂUGAREA AUTOMATĂ A SLUG-ULUI
+
+Regulă cerută de Alex, 31 decembrie 2026. La fiecare articol nou, verifică dacă face parte dintr-o serie din `src/data/blog-series.ts`. Semnele: titlul sau textul numește seria ori un număr de episod, textul continuă explicit un episod anterior, sau userul o spune.
+
+- **Episod al unei serii existente:** adaugă slug-ul în lista `slugs` a seriei, în ordinea de lectură (un episod nou merge de regulă la final). Fără să ceri confirmare; menționează în raport seria și poziția.
+- **Serie nouă** (al doilea articol care continuă un altul): adaugă în același fișier o intrare cu titlul folosit de autor și ambele slug-uri. Dacă autorul nu i-a dat un nume, întreabă-l; nu inventa unul.
+- **Neclar** dacă e episod sau doar pe aceeași temă: întreabă. O temă comună nu face o serie; pentru ea există câmpul opțional `related` din articol.
+
+Apoi rulează `npx vitest run src/lib/blog-related.test.ts`; trebuie să treacă.
+
+---
+
 # 25. SITEMAP
 
 **Sitemap-ul nu se mai editează de mână (decizia lui Alex, 22 noiembrie 2026).** Rulează:
@@ -2166,6 +2178,7 @@ NU:
 [ ] Articolul nu este noindex accidental.
 [ ] robots nu introduce blocaj accidental.
 [ ] sitemap sincronizat prin `node scripts/sync-sitemap.mjs`; `--check` dă exit 0.
+[ ] serie verificată (§24.1): slug adăugat în `blog-series.ts` sau „nu face parte dintr-o serie”.
 [ ] feedul Pinterest (§25.1): fiecare imagine are fraza ei, extrasă din textul final; fiecare `-pin.jpg` nou a fost deschis și verificat; `node scripts/sync-pinterest.mjs --check` dă exit 0.
 [ ] `<loc>` corespunde canonical.
 [ ] lastmod este corect.

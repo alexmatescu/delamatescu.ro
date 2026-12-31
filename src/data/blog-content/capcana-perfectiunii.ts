@@ -129,6 +129,6 @@ export const capcanaPerfectiuniiPost = {
 <p>Nu mă întorc de la Uffizi cu dorința de a face lucruri neglijente. Îmi place munca bine făcută și vreau să-mi păstrez exigența. Însă vreau să o desprind de credința că orice imperfecțiune anulează valoarea și că o execuție fără cusur ar trebui să oblige lumea să mă recunoască.</p>
 <p>Mama își dorea să ajung departe. Pot să înțeleg dorința ei și, în același timp, să încerc un alt drum către ea. Unul în care lucrarea poate fi arătată înainte să fie invulnerabilă, în care feedbackul nu este pedeapsă și în care oamenii nu apar doar la final, ca să dea verdictul.</p>
 <p>Am intrat la Uffizi purtând în mine un copil care învățase să caute greșeala. Am ieșit gândindu-mă la poveste, la emoție, la viziune și la întreaga lume care face posibilă întâlnirea cu o operă.</p>
-<p>Iar acum, când mă întorc la ceea ce am eu de scris, întrebarea despre ce mai trebuie corectat rămâne. Doar că lângă ea a apărut una pe care vreau să o iau la fel de în serios: cine ar putea primi ceea ce încerc să spun și ce am de făcut ca să ajungă la el?</p>
+<p>Iar acum, când mă întorc la ceea ce am eu de scris, întrebarea despre ce mai trebuie corectat rămâne. Doar că lângă ea a apărut una pe care vreau să o iau la fel de în serios: cine ar putea primi ceea ce încerc să spun și <a href="/blog/am-crezut-ca-lucrurile-au-un-singur-sens">ce am de făcut ca să ajungă la el</a>?</p>
 `,
 } satisfies NewPost;

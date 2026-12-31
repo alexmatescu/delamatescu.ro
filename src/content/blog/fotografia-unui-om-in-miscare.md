@@ -123,7 +123,7 @@ Un copil născut într-o familie înstărită poate ajunge, pe parcursul vieții
 
 Niciuna dintre situații nu este garantată, iar posibilitatea unei tranziții nu înseamnă că aceasta este la fel de accesibilă tuturor.
 
-Există circumstanțe asupra cărora omul are control și circumstanțe asupra cărora nu are. Există oportunități pe care unii le primesc înainte de a înțelege ce înseamnă o oportunitate și oportunități pe care alții le caută o viață întreagă.
+Există [circumstanțe asupra cărora omul are control](/blog/vasla-si-curentul) și circumstanțe asupra cărora nu are. Există oportunități pe care unii le primesc înainte de a înțelege ce înseamnă o oportunitate și oportunități pe care alții le caută o viață întreagă.
 
 Dar faptul că o tranziție este dificilă nu o face imposibilă, după cum faptul că o poziție este privilegiată nu o face permanentă.
 

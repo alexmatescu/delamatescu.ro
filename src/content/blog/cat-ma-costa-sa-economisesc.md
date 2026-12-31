@@ -151,7 +151,7 @@ Depinde și ce anume mi-am dorit să știu să fac luni dimineață.
 
 Am povestit [cum am încercat să automatizez o parte din activitatea pe care o desfășor în AI Visibility Lab](https://delamatescu.ro/blog/ce-bine-se-vinde-inteligenta-artificiala). În cadrul experimentului *Tabula Rasa* mă interesează, printre altele, ce rezultate îmi apar atunci când fac anumite căutări pe Google și pe Bing. Peste câteva luni vreau să pot vedea și să-ți pot arăta și ție ce anume mi-a apărut pe ecran la momentul respectiv.
 
-După ce am petrecut o bună bucată de vreme explicându-i unui agent cum să facă acele căutări și cum să salveze capturile de ecran, m-am lovit de restricțiile privind interogările automate. Am rămas, deocamdată, la varianta în care fac eu căutările și capturile, iar de acolo încolo îi pot da agentului să prelucreze imaginile și să mă ajute cu organizarea și analiza rezultatelor.
+După ce am petrecut o bună bucată de vreme explicându-i unui agent cum să facă acele căutări și cum să salveze capturile de ecran, [m-am lovit de restricțiile privind interogările automate](/blog/ce-bine-se-vinde-inteligenta-artificiala). Am rămas, deocamdată, la varianta în care fac eu căutările și capturile, iar de acolo încolo îi pot da agentului să prelucreze imaginile și să mă ajute cu organizarea și analiza rezultatelor.
 
 În timp ce încercam să-mi dau seama cum aș putea face să funcționeze automatizarea, puteam foarte bine să deschid browserul, să fac acele căutări și să-mi văd mai departe de treabă.
 

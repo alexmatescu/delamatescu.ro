@@ -11,6 +11,8 @@ import ArticleTocSidebar, {
   parseArticleToc,
 } from "@/components/ArticleTocSidebar";
 import ArticleTocMobile from "@/components/ArticleTocMobile";
+import SeriesNav from "@/components/SeriesNav";
+import { relatedPosts, seriesFor } from "@/lib/blog-related";
 
 const formatDate = (iso: string) =>
   new Date(iso).toLocaleDateString("ro-RO", {
@@ -38,7 +40,8 @@ const BlogPost = () => {
     );
   }
 
-  const related = posts.filter((p) => p.slug !== post.slug).slice(0, 2);
+  const related = relatedPosts(post, posts);
+  const series = seriesFor(post.slug, posts);
   const tocItems = post.html ? parseArticleToc(post.html) : [];
 
   return (
@@ -159,6 +162,7 @@ const BlogPost = () => {
               ))}
             </div>
           )}
+          {series && <SeriesNav series={series} />}
           {post.aiDisclosure !== false && isAiAssistedDate(post.date) && (
             <AiDisclosure
               images={

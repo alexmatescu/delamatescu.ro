@@ -211,7 +211,7 @@ Evident, nu în sensul în care înțelegem noi oboseala. Un model nu devine nea
 
 *Efortul nu a dispărut. O parte din el a fost transferată către infrastructura pe care utilizatorul nu o vede.*
 
-Dar întrebarea mea rămâne. Dacă acceptăm că performanța intelectuală a unui om depinde de condițiile în care acesta funcționează, de ce ne raportăm uneori la inteligența artificială ca și cum performanța ei ar trebui să fie independentă de orice condiții?
+Dar întrebarea mea rămâne. Dacă acceptăm că [performanța intelectuală a unui om depinde de condițiile în care acesta funcționează](/blog/nu-ne-am-pierdut-memoria-am-uitat-sa-privim-contextul), de ce ne raportăm uneori la inteligența artificială ca și cum performanța ei ar trebui să fie independentă de orice condiții?
 
 De partea cealaltă există un AI pe care ni-l imaginăm omnipotent. Un AI disponibil 24 de ore din 24, care nu îmi cere nimic, nu mă refuză, nu obosește, nu pleacă în concediu, nu întârzie dimineața și nu are o problemă personală pentru care trebuie să plece mai devreme.
 

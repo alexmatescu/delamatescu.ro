@@ -133,7 +133,7 @@ Nu mă interesează aici să transform sumele afișate în concluzii despre o pi
 
 Tocmai de aceea vreau să separ utilitatea promovării de promisiunea că promovarea, singură, îți va asigura succesul. Să fii văzut îți poate aduce ocazia de a fi evaluat. Ceea ce poți livra, consecvența, resursele și relația cu oamenii vor conta în continuare.
 
-Ar fi prea ușor să trec de la convingerea copilului că orice om vizibil își merită locul la convingerea adultului că orice om vizibil a ajuns acolo doar fiindcă s-a promovat. Aș păstra aceeași nevoie de a explica totul printr-un singur lucru.
+Ar fi prea ușor să trec de la convingerea copilului că [orice om vizibil își merită locul](/blog/capcana-perfectiunii) la convingerea adultului că orice om vizibil a ajuns acolo doar fiindcă s-a promovat. Aș păstra aceeași nevoie de a explica totul printr-un singur lucru.
 
 Astăzi îmi este mai util să întreb ce anume susține acea vizibilitate, ce rezultate pot fi verificate și ce se întâmplă după ce atenția a fost câștigată.
 

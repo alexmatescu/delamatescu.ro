@@ -169,7 +169,7 @@ export const indicatoareCareNuIndicaPost = {
 
 <p>Nu mi se pare că un om își pierde autonomia în momentul în care recunoaște că altcineva știe ceva ce el nu știe. Cred însă că poate pierde o parte din ea în momentul în care refuză să recunoască asta și începe să ia decizii pe baza informațiilor pe care și-ar dori să le aibă, confundându-le cu cele pe care le are.</p>
 
-<p>Dar există și cealaltă extremă. Dacă, de fiecare dată când întâlnesc o problemă, aștept ca altcineva să îmi spună ce să fac, cât din capacitatea mea de a lua decizii mai exersez? Unde se termină folosirea unei resurse și unde începe delegarea propriei responsabilități?</p>
+<p>Dar există și cealaltă extremă. Dacă, de fiecare dată când întâlnesc o problemă, aștept ca altcineva să îmi spună ce să fac, cât din capacitatea mea de a lua decizii mai exersez? Unde se termină folosirea unei resurse și unde începe <a href="/blog/partea-mea-de-drum">delegarea propriei responsabilități</a>?</p>
 
 <p>Nu știu dacă există un răspuns care să se aplice tuturor situațiilor. Mi se pare însă că autonomia are mai mult de-a face cu felul în care aleg să îmi continui drumul decât cu numărul oamenilor fără de care aș fi putut să îl parcurg.</p>
 

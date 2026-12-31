@@ -174,7 +174,7 @@ export const imbatranesteSiSufletulOdataCuTrupulPost = {
 <p>Despre a avea ce pune pe masă, despre a avea o locuință, despre a le asigura copiilor o viață mai bună și despre a nu ajunge în situația de a depinde de ajutorul altora.</p>
 <p>Iar când un om trăiește decenii întregi având siguranța drept principal obiectiv, mă întreb cât de ușor îi este să se desprindă de această mentalitate.</p>
 <p>Să presupunem că, după pensionare, are suficienți bani pentru câteva călătorii. Ar alege să plece?</p>
-<p>Poate da. Dar poate că ar considera o asemenea cheltuială inutilă, chiar dacă și-ar permite-o. Pentru că banii au reprezentat întotdeauna siguranță, nu experiențe. Pentru că orice sumă cheltuită pe o plăcere înseamnă o sumă care nu mai există pentru o eventuală nevoie.</p>
+<p>Poate da. Dar poate că ar considera o asemenea cheltuială inutilă, chiar dacă și-ar permite-o. Pentru că <a href="/blog/abundenta-abundenta">banii au reprezentat întotdeauna siguranță, nu experiențe</a>. Pentru că orice sumă cheltuită pe o plăcere înseamnă o sumă care nu mai există pentru o eventuală nevoie.</p>
 <p>Mă gândesc că diferența dintre doi oameni de 70 de ani nu este dată întotdeauna de câți bani au în cont. Uneori este dată de întrebarea pe care și-o pun când se gândesc la viitor.</p>
 <p>Unul se întreabă cât trebuie să economisească pentru a fi în siguranță. Celălalt se întreabă ce experiență și-ar mai dori să trăiască.</p>
 <p>Desigur, ar fi nedrept să transform această observație într-o judecată. Pentru cineva cu o pensie mică, probleme de sănătate și cheltuieli mari, grija pentru bani nu este o simplă mentalitate, ci o necesitate. Nu poți cere unui om să fie preocupat de călătorii atunci când nu știe dacă își va permite medicamentele.</p>

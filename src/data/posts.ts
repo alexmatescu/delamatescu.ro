@@ -69,6 +69,8 @@ export type Post = {
    */
   articleType?: string;
   tags?: string[];
+  /** Slug-uri recomandate manual în „Continuă lectura”, înaintea celor automate. */
+  related?: string[];
 
   // --- Structured data suplimentar (~ about/faq/citations) ---
   /** Entități tematice (schema.org `about`). Identic cu `about` din Lab. */

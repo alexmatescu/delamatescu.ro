@@ -305,7 +305,7 @@ Vorbesc despre o posibilitate, mai ales pentru o parte a muncii bazate pe cunoa�
 
 ## Putem avea timp pentru viață înainte de pensionare?
 
-Mă preocupă de ceva vreme ideea că ne organizăm viața în jurul a câteva decenii de muncă, urmând ca libertatea să vină mai târziu, la pensie. Înțeleg nevoia de siguranță pe care o acoperă pensionarea. Dar mi-e greu să accept, ca ideal personal, că trebuie să amân o parte atât de mare din viață până când corpul și energia mea vor fi altele.
+Mă preocupă de ceva vreme ideea că ne organizăm viața în jurul a câteva decenii de muncă, urmând ca [libertatea să vină mai târziu, la pensie](/blog/imbatraneste-si-sufletul-odata-cu-trupul). Înțeleg nevoia de siguranță pe care o acoperă pensionarea. Dar mi-e greu să accept, ca ideal personal, că trebuie să amân o parte atât de mare din viață până când corpul și energia mea vor fi altele.
 
 Văd oameni care continuă să fie activi la vârste înaintate și oameni care își restrâng lumea mult mai devreme. Mă întreb dacă nu am putea distribui altfel munca și libertatea de-a lungul vieții: să avem perioade în care construim intens și perioade în care ne refacem, să schimbăm direcția fără să simțim că anulăm tot ce am făcut înainte, să rămânem utili fără să fim permanent ocupați.
 

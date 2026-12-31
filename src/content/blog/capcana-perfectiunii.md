@@ -147,5 +147,5 @@ Mama își dorea să ajung departe. Pot să înțeleg dorința ei și, în acela
 
 Am intrat la Uffizi purtând în mine un copil care învățase să caute greșeala. Am ieșit gândindu-mă la poveste, la emoție, la viziune și la întreaga lume care face posibilă întâlnirea cu o operă.
 
-Iar acum, când mă întorc la ceea ce am eu de scris, întrebarea despre ce mai trebuie corectat rămâne. Doar că lângă ea a apărut una pe care vreau să o iau la fel de în serios: cine ar putea primi ceea ce încerc să spun și ce am de făcut ca să ajungă la el?
+Iar acum, când mă întorc la ceea ce am eu de scris, întrebarea despre ce mai trebuie corectat rămâne. Doar că lângă ea a apărut una pe care vreau să o iau la fel de în serios: cine ar putea primi ceea ce încerc să spun și [ce am de făcut ca să ajungă la el](/blog/am-crezut-ca-lucrurile-au-un-singur-sens)?
 

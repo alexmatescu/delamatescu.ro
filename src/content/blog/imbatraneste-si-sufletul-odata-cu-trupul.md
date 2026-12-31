@@ -182,7 +182,7 @@ Iar când un om trăiește decenii întregi având siguranța drept principal ob
 
 Să presupunem că, după pensionare, are suficienți bani pentru câteva călătorii. Ar alege să plece?
 
-Poate da. Dar poate că ar considera o asemenea cheltuială inutilă, chiar dacă și-ar permite-o. Pentru că banii au reprezentat întotdeauna siguranță, nu experiențe. Pentru că orice sumă cheltuită pe o plăcere înseamnă o sumă care nu mai există pentru o eventuală nevoie.
+Poate da. Dar poate că ar considera o asemenea cheltuială inutilă, chiar dacă și-ar permite-o. Pentru că [banii au reprezentat întotdeauna siguranță, nu experiențe](/blog/abundenta-abundenta). Pentru că orice sumă cheltuită pe o plăcere înseamnă o sumă care nu mai există pentru o eventuală nevoie.
 
 Mă gândesc că diferența dintre doi oameni de 70 de ani nu este dată întotdeauna de câți bani au în cont. Uneori este dată de întrebarea pe care și-o pun când se gândesc la viitor.
 

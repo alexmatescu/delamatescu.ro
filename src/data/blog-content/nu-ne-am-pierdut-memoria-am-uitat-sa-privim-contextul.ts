@@ -337,7 +337,7 @@ export const nuNeAmPierdutMemoriaPost = {
 
 <p>Iar asta mă face să mă întreb dacă nu cumva greșim atunci când evaluăm progresul uman exclusiv prin ceea ce poate face un om izolat, fără să luăm în considerare sistemele de cunoaștere și instrumentele la care are acces.</p>
 
-<p>Un om obișnuit din prezent poate realiza anumite lucruri care, cu două secole în urmă, ar fi necesitat efortul coordonat al multor persoane. Poate comunica instantaneu cu oameni aflați pe alte continente, poate accesa lucrări științifice, poate studia o limbă străină, poate construi produse digitale și poate folosi instrumente de inteligență artificială pentru a explora probleme pe care altădată nici nu ar fi știut cum să le abordeze.</p>
+<p>Un om obișnuit din prezent poate realiza anumite lucruri care, <a href="/blog/toata-lumea-stie-toata-lumea-poate">cu două secole în urmă, ar fi necesitat efortul coordonat al multor persoane</a>. Poate comunica instantaneu cu oameni aflați pe alte continente, poate accesa lucrări științifice, poate studia o limbă străină, poate construi produse digitale și poate folosi instrumente de inteligență artificială pentru a explora probleme pe care altădată nici nu ar fi știut cum să le abordeze.</p>
 
 <p>Nu înseamnă că este individual mai inteligent decât oamenii de acum două secole.</p>
 

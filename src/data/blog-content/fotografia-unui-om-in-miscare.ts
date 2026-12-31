@@ -109,7 +109,7 @@ export const fotografiaUnuiOmInMiscarePost = {
     <p>Nu există o garanție că cineva care a fost cândva într-una dintre categorii va rămâne acolo pururea, după cum nu există nici garanția că, de îndată ce ai ajuns undeva, nu mai poți ieși de acolo, alterna, te poți mișca înainte sau înapoi, poți face salturi spectaculoase sau orice alte feluri de tranziții.</p>
     <p>Un copil născut într-o familie înstărită poate ajunge, pe parcursul vieții sale, într-o situație financiară precară. Un copil care a crescut într-un mediu cu posibilități materiale limitate poate ajunge să construiască lucruri de care să beneficieze generații întregi.</p>
     <p>Niciuna dintre situații nu este garantată, iar posibilitatea unei tranziții nu înseamnă că aceasta este la fel de accesibilă tuturor.</p>
-    <p>Există circumstanțe asupra cărora omul are control și circumstanțe asupra cărora nu are. Există oportunități pe care unii le primesc înainte de a înțelege ce înseamnă o oportunitate și oportunități pe care alții le caută o viață întreagă.</p>
+    <p>Există <a href="/blog/vasla-si-curentul">circumstanțe asupra cărora omul are control</a> și circumstanțe asupra cărora nu are. Există oportunități pe care unii le primesc înainte de a înțelege ce înseamnă o oportunitate și oportunități pe care alții le caută o viață întreagă.</p>
     <p>Dar faptul că o tranziție este dificilă nu o face imposibilă, după cum faptul că o poziție este privilegiată nu o face permanentă.</p>
     <p>Mă gândesc că ar trebui să luăm în considerare aceste lucruri nu doar atunci când îi evaluăm pe ceilalți, ci mai ales atunci când ne evaluăm pe noi înșine.</p>
     <h2 id="nu-toate-deplasarile-se-produc-in-aceeasi-directie">Nu toate deplasările se produc în aceeași direcție</h2>
