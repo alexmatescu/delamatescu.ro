@@ -2,6 +2,24 @@
 
 Cea mai recentă intrare sus.
 
+## v0.9.5 · 2026-12-31 · exemplul „telefonul fără fir” (cerut de autor)
+
+- S6 „De la curier la agent”: un paragraf nou după cel despre propagarea erorilor. Analogie din experiența comună, fără sursă externă; `claims.csv` neschimbat.
+
+## v0.9.4 · 2026-12-31 · actualizare editorială de ritm (cerută de autor)
+
+- **Corpul articolului,** de la prima întrebare până la „Cine ține caii pregătiți?”: fraze scurte legate, mai puține pauze, ton mai editorial. Deschiderea e varianta aprobată de autor în conversație.
+- **Deschidere:** nota „Scena e reconstruită după descrierea lui Marco Polo…” a ieșit din text (delimitarea rămâne în „Surse și metodologie”); atribuirea către Márton Vér pentru estimarea lui Painter și anul studiului lui Minetti (2003) rămân în notele [9] și [3].
+- **Neatinse:** titluri, legende, alt text, tabel, bibliografie, „Surse și metodologie”, nota de volatilitate, footer.
+- Nicio afirmație factuală nouă; `claims.csv` neschimbat.
+
+## v0.9.3 · 2026-12-13 · integrarea imaginilor (sesiunea principală)
+
+- **Coperta:** `image` și `image_alt` în frontmatter (destinația la publicare: `/images/lab/de-la-reteaua-yam-la-agentii-ai/e1-coperta-schimb-de-cai.webp`). În corp e o singură afișare, după nota de documentare, cu legenda „ilustrație conceptuală…, generată cu AI”.
+- **S4 „Viteza aparține rețelei, nu calului”:** schema text (blocul de cod) e înlocuită de `imagini/stafeta-yam-mesajul-continua.svg`, cu legenda din spec. 3a. Cele două formule (durata totală, viteza medie) au rămas în text, într-o frază, pentru că SVG-ul nu le conține. Lista „cai odihniți, îngrijitori, provizii” din schema text nu mai apare: ține de E2 (MATRICE). Ideea „Curierul poate rămâne și el” e acoperită de diagramă („Și curierul poate fi schimbat…”).
+- **S6 „De la curier la agent”:** `imagini/curier-agent-ai-natura-sarcinii.svg`, după paragraful „Un agent AI e un program…”, cu legenda de analogie.
+- Nicio afirmație factuală nouă; `claims.csv` neschimbat.
+
 ## v0.9.2 · 2026-12-12 · revizie punctuală după auditul editorial extern al v0.9.1
 
 Baza: `draft.md` v0.9.1 cu cele două paragrafe rescrise de autor (viteza din S4, lanțul de agenți din S6), comise în f71dacd peste 2b2ff15. Intrarea: `E1-Yam-audit-si-prompt-Claude-Code.md` (audit extern, 12 decembrie 2026, verdict `NEEDS_REVISION` cu intervenții locale). Executată în sesiunea principală, fără subagenți și fără reluarea cercetării. Lungime (numărare automată, aceeași metodă pe ambele versiuni): 2.947 → 2.893 de cuvinte de proză (−54).

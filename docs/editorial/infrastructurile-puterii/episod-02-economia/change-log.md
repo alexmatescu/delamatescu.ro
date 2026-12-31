@@ -2,6 +2,29 @@
 
 Cea mai recentă intrare sus.
 
+
+## v0.9.3 · 2026-12-31 · actualizare editorială de ritm (cerută de autor)
+
+- **Corpul articolului:** fraze scurte legate, mai puține pauze, ton mai editorial, ca în E1 v0.9.4. 35 paragrafe rescrise.
+- **Neatinse:** titluri, legende, alt text, liste, tabele, citate, bibliografie, „Surse și metodologie”, notele de final.
+- Nicio afirmație factuală nouă; `claims.csv` neschimbat.
+
+## 2026-12-13 · integrarea imaginilor (sesiunea principală, fără schimbare de versiune)
+
+- Integrat: coperta. Coperta are `image`/`image_alt` în frontmatter (destinația `/images/lab/{slug}/…webp` la publicare) și o singură afișare în corp, după nota de documentare, cu legenda care o marchează ca ilustrație conceptuală generată cu AI. Fără schimbări de conținut; `claims.csv` neschimbat. Inventarul complet: `IMAGINI-INVENTAR.md`.
+
+## v0.9.2 · 2026-12-13 · ajustări locale la revizia seriei (SERIES_REVIEW + RESUME punctual)
+
+Bază: f84713e (v0.9.1). Fără schimbări de structură, cifre sau surse. Verificarea: `../verificare-revizii-2026-12-13.md`.
+
+| ID | Pasaj | Înainte | După | Motiv |
+|---|---|---|---|---|
+| V-E2-06 | S5, prima frază despre centrele de date | „repetă forma, la altă scară” | „ridică aceeași problemă, la altă scară” | Tiparul cablului (preț mare, apoi scădere, capacitate nefolosită) nu e arătat pentru centrele de date; rămâne problema capacității construite înaintea cererii. |
+| V-E2-03 | S6, Anthropic | „Tokenii nu sunt energie, dar arată cât de mult calcul cere o sarcină.” | „Tokenii nu sunt energie și nici o măsură exactă a calculului, dar dau o idee despre volumul de lucru al modelului pentru o sarcină.” | Calculul pe token diferă între modele. C-E2-038. |
+| V-E2-07 | S7, după cifrele CSO | „Costul unei infrastructuri globale cade … pe locurile unde se află stațiile.” | „O parte din povara unei infrastructuri globale se resimte … în locurile unde se află stațiile.” | Ponderea locală nu dovedește că întregul cost e local. C-E2-050. |
+
+IEA redeschis direct și confirmat (vezi `qa.md` §16).
+
 ## v0.9.1 · 2026-12-13 · decizia autorului (fără modificări de text)
 
 - Lungimea v0.9.1 (3.243 de cuvinte) acceptată de Alex; tăieturile din `qa.md` nu se aplică.

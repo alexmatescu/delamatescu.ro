@@ -58,10 +58,10 @@
 <use href="#result" transform="translate(112 1160) scale(.62)" style="color:#315d52"/>
 <text x="168" y="1157" class="label">Rezultat</text>
 <text x="168" y="1186" class="note">sinteză</text>
-<text x="40" y="1270" class="body">Comparație funcțională simplificată.</text>
-<text x="40" y="1304" class="body">Sistemele AI pot avea organizări diferite.</text>
-<text x="40" y="1338" class="note">Un pas poate transforma informația fără să</text>
-<text x="40" y="1372" class="note">execute o acțiune externă. Legătura dintre</text>
-<text x="40" y="1406" class="note">trasee este o analogie, fără a presupune</text>
-<text x="40" y="1440" class="note">o descendență tehnică.</text>
+<text x="360" y="1270" text-anchor="middle" class="body">Comparație funcțională simplificată.</text>
+<text x="360" y="1304" text-anchor="middle" class="body">Sistemele AI pot avea organizări diferite.</text>
+<text x="360" y="1338" text-anchor="middle" class="note">Un pas poate transforma informația fără să</text>
+<text x="360" y="1372" text-anchor="middle" class="note">execute o acțiune externă. Legătura dintre</text>
+<text x="360" y="1406" text-anchor="middle" class="note">trasee este o analogie, fără a presupune</text>
+<text x="360" y="1440" text-anchor="middle" class="note">o descendență tehnică.</text>
 </svg>

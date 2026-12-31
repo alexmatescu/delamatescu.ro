@@ -36,11 +36,11 @@
 <use href="#book" transform="translate(110 1226) scale(.8)" style="color:#315d52"/>
 <text x="168" y="1222" class="body">Vocabular</text>
 <text x="168" y="1254" class="note">Semnale → cuvinte</text>
-<text x="40" y="1322" class="body">Reproducerea semnalului nu cere</text>
-<text x="40" y="1356" class="body">cunoașterea conținutului depeșei.</text>
-<text x="40" y="1390" class="note">Pozițiile sunt reproduse succesiv. Săgețile</text>
-<text x="40" y="1424" class="note">indică sensul transmiterii. Aparatele sunt</text>
-<text x="40" y="1458" class="note">stilizate; poziția ilustrată nu codifică aici</text>
-<text x="40" y="1492" class="note">un cuvânt anume. Accesul separat la vocabular</text>
-<text x="40" y="1526" class="note">nu garantează, singur, confidențialitatea.</text>
+<text x="360" y="1322" text-anchor="middle" class="body">Reproducerea semnalului nu cere</text>
+<text x="360" y="1356" text-anchor="middle" class="body">cunoașterea conținutului depeșei.</text>
+<text x="360" y="1390" text-anchor="middle" class="note">Pozițiile sunt reproduse succesiv. Săgețile</text>
+<text x="360" y="1424" text-anchor="middle" class="note">indică sensul transmiterii. Aparatele sunt</text>
+<text x="360" y="1458" text-anchor="middle" class="note">stilizate; poziția ilustrată nu codifică aici</text>
+<text x="360" y="1492" text-anchor="middle" class="note">un cuvânt anume. Accesul separat la vocabular</text>
+<text x="360" y="1526" text-anchor="middle" class="note">nu garantează, singur, confidențialitatea.</text>
 </svg>

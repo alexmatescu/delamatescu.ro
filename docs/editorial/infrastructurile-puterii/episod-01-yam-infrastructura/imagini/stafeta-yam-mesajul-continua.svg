@@ -46,8 +46,8 @@
 <path d="M110 804V832" stroke="#767166" stroke-width="3" marker-end="url(#grayArrow)"/>
 <use href="#horse" transform="translate(70 822) scale(.55)" style="color:#315d52"/>
 <text x="175" y="864" class="label">Calul odihnit preia etapa</text>
-<text x="40" y="962" class="body">Și curierul poate fi schimbat,</text>
-<text x="40" y="996" class="body">în funcție de organizarea ștafetei.</text>
-<text x="40" y="1044" class="note">Schemă simplificată · Fără scară</text>
-<text x="40" y="1078" class="note">Distanțele și numărul cailor variau.</text>
+<text x="360" y="962" text-anchor="middle" class="body">Și curierul poate fi schimbat,</text>
+<text x="360" y="996" text-anchor="middle" class="body">în funcție de organizarea ștafetei.</text>
+<text x="360" y="1044" text-anchor="middle" class="note">Schemă simplificată · Fără scară</text>
+<text x="360" y="1078" text-anchor="middle" class="note">Distanțele și numărul cailor variau.</text>
 </svg>

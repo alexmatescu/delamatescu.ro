@@ -2,6 +2,17 @@
 
 Cea mai recentă versiune sus.
 
+
+## v0.9.2 · 2026-12-31 · actualizare editorială de ritm (cerută de autor)
+
+- **Corpul articolului:** fraze scurte legate, mai puține pauze, ton mai editorial, ca în E1 v0.9.4. 29 paragrafe rescrise.
+- **Neatinse:** titluri, legende, alt text, liste, tabele, citate, bibliografie, „Surse și metodologie”, notele de final.
+- Nicio afirmație factuală nouă; `claims.csv` neschimbat.
+
+## 2026-12-13 · integrarea imaginilor (sesiunea principală, fără schimbare de versiune)
+
+- Integrat: coperta. Coperta are `image`/`image_alt` în frontmatter (destinația `/images/lab/{slug}/…webp` la publicare) și o singură afișare în corp, după nota de documentare, cu legenda care o marchează ca ilustrație conceptuală generată cu AI. Fără schimbări de conținut; `claims.csv` neschimbat. Inventarul complet: `IMAGINI-INVENTAR.md`.
+
 ## v0.9.1 · 2026-12-13 · revizie după auditul extern (A1–A9, `audit-extern-v0.9.0.md`)
 
 Baza auditului: 1ad7aa0. `draft.md` și `claims.csv` erau identice cu baza (diferențele după 1ad7aa0 erau doar în `qa.md`, `change-log.md` și `imagini.md`, pentru decizia autorului și imaginile livrate). Nicio corecție nu era deja aplicată.

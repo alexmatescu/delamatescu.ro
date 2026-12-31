@@ -28,7 +28,7 @@
 <path d="M295 304V290H640V304" fill="none" stroke="#243D38" stroke-width="2.5"/>
 <text x="467.5" y="274" text-anchor="middle" font-size="23" font-weight="700" fill="#243D38">Operație de 10 ori mai ieftină</text>
 <path d="M40 950H680" stroke="#D2D7CE" stroke-width="2"/>
-<text x="40" y="988" font-size="23" fill="#53625E" font-weight="400">Sub bare: cost pe operație × număr de operații = cost total.</text>
-<text x="40" y="1026" font-size="23" fill="#53625E" font-weight="400">Ilustrează calculul; nu demonstrează</text>
-<text x="40" y="1064" font-size="23" fill="#53625E" font-weight="400">efectul de recul în economia reală.</text>
+<text x="360" y="988" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">Sub bare: cost pe operație × număr de operații = cost total.</text>
+<text x="360" y="1026" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">Ilustrează calculul; nu demonstrează</text>
+<text x="360" y="1064" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">efectul de recul în economia reală.</text>
 </g></svg>

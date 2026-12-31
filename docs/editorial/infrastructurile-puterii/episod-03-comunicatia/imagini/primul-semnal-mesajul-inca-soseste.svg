@@ -56,7 +56,7 @@
 <text x="40" y="818" class="note">Timpul până la primul simbol, în exemplul ilustrat.</text>
 <text x="40" y="868" class="label">Debit</text>
 <text x="40" y="902" class="note">Câte simboluri sosesc în același interval de timp.</text>
-<text x="40" y="958" class="note">Exemplu schematic, fără valori istorice. Sunt</text>
-<text x="40" y="992" class="note">ilustrate sosirile la destinație, în condiții</text>
-<text x="40" y="1026" class="note">simplificate și fără erori de transmisie.</text>
+<text x="360" y="958" text-anchor="middle" class="note">Exemplu schematic, fără valori istorice. Sunt</text>
+<text x="360" y="992" text-anchor="middle" class="note">ilustrate sosirile la destinație, în condiții</text>
+<text x="360" y="1026" text-anchor="middle" class="note">simplificate și fără erori de transmisie.</text>
 </svg>

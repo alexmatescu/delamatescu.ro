@@ -2,6 +2,27 @@
 
 Cea mai recentă versiune sus.
 
+
+## v0.9.4 · 2026-12-31 · actualizare editorială de ritm (cerută de autor)
+
+- **Corpul articolului:** fraze scurte legate, mai puține pauze, ton mai editorial, ca în E1 v0.9.4. 31 paragrafe rescrise.
+- **Neatinse:** titluri, legende, alt text, liste, tabele, citate, bibliografie, „Surse și metodologie”, notele de final.
+- Nicio afirmație factuală nouă; `claims.csv` neschimbat.
+
+## 2026-12-13 · integrarea imaginilor (sesiunea principală, fără schimbare de versiune)
+
+- Integrat: coperta. Coperta are `image`/`image_alt` în frontmatter (destinația `/images/lab/{slug}/…webp` la publicare) și o singură afișare în corp, după nota de documentare, cu legenda care o marchează ca ilustrație conceptuală generată cu AI. Fără schimbări de conținut; `claims.csv` neschimbat. Inventarul complet: `IMAGINI-INVENTAR.md`.
+
+## v0.9.3 · 2026-12-13 · ajustări locale la revizia seriei (SERIES_REVIEW + RESUME punctual)
+
+Bază: f84713e (v0.9.2). Fără schimbări de structură, cifre sau surse. Verificarea: `../verificare-revizii-2026-12-13.md`.
+
+| ID | Pasaj | Înainte | După | Motiv |
+|---|---|---|---|---|
+| V-E3-03 | S3 | „nu poate divulga ce transmite” | „nu poate divulga ce înseamnă semnalele” | Operatorul putea divulga pozițiile (cazul Blanc); separarea vocabularului nu e garanție. |
+| V-E3-05 | S6, puntea spre E5 | „un semnal introdus din afară” | „un semnal care nu aparține mesajului” | Semnalul Blanc era introdus de un operator al rețelei, la instrucțiuni din afară; coerență cu E5. C-E3-064. |
+| V-S-04 | S7 | „Dependența de acest strat devine vizibilă când cedează.” / „moștenește, odată cu viteza lor, și disponibilitatea lor” | „Un incident recent arată ce înseamnă această dependență.” / „nu poate fi mai disponibil decât ele” | Ambele formule reluau E1 S7 („moștenește, odată cu puterea lor…”; „devin vizibile mai ales când lipsesc”). |
+
 ## v0.9.2 · 2026-12-13 · verificare țintită (mod RESUME, `suplimentare.md` §4)
 
 Nu există audit extern pentru E3. Verificarea țintită a urmat criteriile din `suplimentare.md` §4.

@@ -44,9 +44,9 @@
 <path d="M420 1258H486" stroke="#53625E" stroke-width="3" marker-end="url(#arrow)"/>
 <rect x="494" y="1234" width="146" height="48" rx="24" fill="#FAFCF8" stroke="#315d52" stroke-width="2"/>
 <text x="567" y="1266" text-anchor="middle" font-size="24" font-weight="700" fill="#315d52">Rezultat</text>
-<text x="40" y="1358" font-size="24" fill="#243D38" font-weight="600">Spațiul și capacitatea se pregătesc înainte de cerere.</text>
-<text x="40" y="1394" font-size="23" fill="#53625E" font-weight="400">Întreținerea continuă, iar o parte din resurse</text>
-<text x="40" y="1430" font-size="23" fill="#53625E" font-weight="400">se consumă la fiecare folosire.</text>
-<text x="40" y="1466" font-size="23" fill="#53625E" font-weight="400">Analogie de funcții, nu de mecanism.</text>
-<text x="40" y="1502" font-size="23" fill="#53625E" font-weight="400">Finanțarea și costurile diferă între contexte.</text>
+<text x="360" y="1358" text-anchor="middle" font-size="24" fill="#243D38" font-weight="600">Spațiul și capacitatea se pregătesc înainte de cerere.</text>
+<text x="360" y="1394" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">Întreținerea continuă, iar o parte din resurse</text>
+<text x="360" y="1430" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">se consumă la fiecare folosire.</text>
+<text x="360" y="1466" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">Analogie de funcții, nu de mecanism.</text>
+<text x="360" y="1502" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">Finanțarea și costurile diferă între contexte.</text>
 </g></svg>

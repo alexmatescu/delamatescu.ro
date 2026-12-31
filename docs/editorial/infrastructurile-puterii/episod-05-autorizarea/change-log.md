@@ -2,6 +2,30 @@
 
 Cea mai recentă versiune sus.
 
+
+## v0.9.4 · 2026-12-31 · actualizare editorială de ritm (cerută de autor)
+
+- **Corpul articolului:** fraze scurte legate, mai puține pauze, ton mai editorial, ca în E1 v0.9.4. 29 paragrafe rescrise.
+- **Neatinse:** titluri, legende, alt text, liste, tabele, citate, bibliografie, „Surse și metodologie”, notele de final.
+- Nicio afirmație factuală nouă; `claims.csv` neschimbat.
+
+## 2026-12-13 · integrarea imaginilor (sesiunea principală, fără schimbare de versiune)
+
+- Integrat: coperta și cele două diagrame (S4 după „Accesul la cont nu stabilește…”; S6 după „Aici se leagă firul seriei.”). Coperta are `image`/`image_alt` în frontmatter (destinația `/images/lab/{slug}/…webp` la publicare) și o singură afișare în corp, după nota de documentare, cu legenda care o marchează ca ilustrație conceptuală generată cu AI. Fără schimbări de conținut; `claims.csv` neschimbat. Inventarul complet: `IMAGINI-INVENTAR.md`.
+
+## v0.9.3 · 2026-12-13 · ajustări locale la revizia seriei (SERIES_REVIEW + RESUME punctual)
+
+Bază: f84713e (v0.9.2). Deciziile lui Alex neatinse; T1–T9 neaplicate; fără schimbări de structură, cifre sau surse. Verificarea: `../verificare-revizii-2026-12-13.md`.
+
+| ID | Pasaj | Înainte | După | Motiv |
+|---|---|---|---|---|
+| V-E5-09 | S5, „Aici se leagă firul seriei” | „un răspuns greșit nu spune în ce verigă a apărut eroarea: la sursă, la recuperare, la asociere sau la interpretare” | „doar din răspunsul greșit, nu putem stabili întotdeauna unde a apărut eroarea: la sursă, la recuperare, la asociere, la interpretare sau în mai multe locuri deodată” | Armonizare cu E4 v0.9.1 (cerută de Alex). C-E5-057. |
+| V-E5-10 | S4, Weaver | „Episoadele anterioare au urmat cele trei niveluri…” | „Al treilea și al patrulea episod au urmat cele trei niveluri…” | E1 și E2 nu folosesc cadrul. C-E5-041. |
+| V-E5-11 | S9 | „erau valabile doar în teritoriile lui Kublai” | „erau folosite doar în teritoriile lui Kublai” | Ca în S1 și la Dang (prin Vér). C-E5-019. |
+| V-S-03 | Deschidere, fraza de tranziție | „Primul episod al seriei a urmat mesajul care trece din stație în stație. Acesta rămâne la poarta stației, în clipa în care cineva arată o tăbliță și cere un cal.” | „Să ne oprim la poarta unei stații, în clipa în care cineva arată o asemenea tăbliță și cere un cal.” | Repeta formula deschiderii E2. Descrierea plăcii și fraza de orientare neschimbate. |
+
+Fraza din S5 (V-E5-09) e în paragraful după care sesiunea principală poate așeza diagrama `e5-instructiunea-si-controlul-actiunii.svg`.
+
 ## v0.9.2 · 2026-12-13 · deciziile autorului după revizie (sesiunea principală)
 
 - **Lungimea:** 4.326 de cuvinte (+ fraza de mai jos) acceptate de Alex: „rămâne mai mare, ca episod final de serie”. T1–T9 nu se aplică.
