@@ -824,6 +824,15 @@ const Book = () => {
         </section>
       )}
 
+      <section className="bg-[#151515] container-editorial pt-20 text-center">
+        <Link
+          to="/crandit"
+          className="font-trajan text-xl text-[#c9a86c] underline underline-offset-8 decoration-[#c9a86c]/40 hover:decoration-[#c9a86c]"
+        >
+          Descoperă Universul CRANDIT
+        </Link>
+      </section>
+
       {/* WAITLIST */}
       <section className="bg-[#151515] container-editorial pb-24 pt-20">
         <NewsletterForm

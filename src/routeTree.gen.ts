@@ -23,6 +23,7 @@ import { Route as SiteAdminMesajeRouteImport } from './routes/_site/admin/mesaje
 import { Route as SiteBlogIndexRouteImport } from './routes/_site/blog/index'
 import { Route as SiteBlogSlugRouteImport } from './routes/_site/blog/$slug'
 import { Route as SiteCarteIndexRouteImport } from './routes/_site/carte/index'
+import { Route as SiteCranditIndexRouteImport } from './routes/_site/crandit/index'
 import { Route as SiteDespreCumFolosescAiRouteImport } from './routes/_site/despre_.cum-folosesc-ai'
 import { Route as SiteLabIndexRouteImport } from './routes/_site/lab/index'
 import { Route as SiteLabSlugRouteImport } from './routes/_site/lab/$slug'
@@ -104,6 +105,11 @@ const SiteBlogSlugRoute = SiteBlogSlugRouteImport.update({
 const SiteCarteIndexRoute = SiteCarteIndexRouteImport.update({
   id: '/carte/',
   path: '/carte/',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteCranditIndexRoute = SiteCranditIndexRouteImport.update({
+  id: '/crandit/',
+  path: '/crandit/',
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteDespreCumFolosescAiRoute = SiteDespreCumFolosescAiRouteImport.update({
@@ -197,6 +203,7 @@ export interface FileRoutesByFullPath {
   '/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
   '/blog/': typeof SiteBlogIndexRoute
   '/carte/': typeof SiteCarteIndexRoute
+  '/crandit/': typeof SiteCranditIndexRoute
   '/lab/': typeof SiteLabIndexRoute
   '/proiecte/': typeof SiteProiecteIndexRoute
   '/carte/recomandari/trimite': typeof SiteCarteRecomandariTrimiteRoute
@@ -225,6 +232,7 @@ export interface FileRoutesByTo {
   '/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
   '/blog': typeof SiteBlogIndexRoute
   '/carte': typeof SiteCarteIndexRoute
+  '/crandit': typeof SiteCranditIndexRoute
   '/lab': typeof SiteLabIndexRoute
   '/proiecte': typeof SiteProiecteIndexRoute
   '/carte/recomandari/trimite': typeof SiteCarteRecomandariTrimiteRoute
@@ -255,6 +263,7 @@ export interface FileRoutesById {
   '/_site/proiecte/geo-ai-visibility': typeof SiteProiecteGeoAiVisibilityRoute
   '/_site/blog/': typeof SiteBlogIndexRoute
   '/_site/carte/': typeof SiteCarteIndexRoute
+  '/_site/crandit/': typeof SiteCranditIndexRoute
   '/_site/lab/': typeof SiteLabIndexRoute
   '/_site/proiecte/': typeof SiteProiecteIndexRoute
   '/_site/carte/recomandari/trimite': typeof SiteCarteRecomandariTrimiteRoute
@@ -285,6 +294,7 @@ export interface FileRouteTypes {
     | '/proiecte/geo-ai-visibility'
     | '/blog/'
     | '/carte/'
+    | '/crandit/'
     | '/lab/'
     | '/proiecte/'
     | '/carte/recomandari/trimite'
@@ -313,6 +323,7 @@ export interface FileRouteTypes {
     | '/proiecte/geo-ai-visibility'
     | '/blog'
     | '/carte'
+    | '/crandit'
     | '/lab'
     | '/proiecte'
     | '/carte/recomandari/trimite'
@@ -342,6 +353,7 @@ export interface FileRouteTypes {
     | '/_site/proiecte/geo-ai-visibility'
     | '/_site/blog/'
     | '/_site/carte/'
+    | '/_site/crandit/'
     | '/_site/lab/'
     | '/_site/proiecte/'
     | '/_site/carte/recomandari/trimite'
@@ -457,6 +469,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteCarteIndexRouteImport
       parentRoute: typeof SiteRoute
     }
+    '/_site/crandit/': {
+      id: '/_site/crandit/'
+      path: '/crandit'
+      fullPath: '/crandit/'
+      preLoaderRoute: typeof SiteCranditIndexRouteImport
+      parentRoute: typeof SiteRoute
+    }
     '/_site/despre_/cum-folosesc-ai': {
       id: '/_site/despre_/cum-folosesc-ai'
       path: '/despre/cum-folosesc-ai'
@@ -569,6 +588,7 @@ interface SiteRouteChildren {
   SiteProiecteGeoAiVisibilityRoute: typeof SiteProiecteGeoAiVisibilityRoute
   SiteBlogIndexRoute: typeof SiteBlogIndexRoute
   SiteCarteIndexRoute: typeof SiteCarteIndexRoute
+  SiteCranditIndexRoute: typeof SiteCranditIndexRoute
   SiteLabIndexRoute: typeof SiteLabIndexRoute
   SiteProiecteIndexRoute: typeof SiteProiecteIndexRoute
   SiteCarteRecomandariTrimiteRoute: typeof SiteCarteRecomandariTrimiteRoute
@@ -598,6 +618,7 @@ const SiteRouteChildren: SiteRouteChildren = {
   SiteProiecteGeoAiVisibilityRoute: SiteProiecteGeoAiVisibilityRoute,
   SiteBlogIndexRoute: SiteBlogIndexRoute,
   SiteCarteIndexRoute: SiteCarteIndexRoute,
+  SiteCranditIndexRoute: SiteCranditIndexRoute,
   SiteLabIndexRoute: SiteLabIndexRoute,
   SiteProiecteIndexRoute: SiteProiecteIndexRoute,
   SiteCarteRecomandariTrimiteRoute: SiteCarteRecomandariTrimiteRoute,

@@ -22,6 +22,16 @@ export const cranditBook = {
     "CRANDIT — Mitul succesului peste noapte este cartea lui Alex Matescu despre succes durabil, scrisă din experiențe trăite, lecții teoretice și practice, disciplină, claritate și costuri asumate.",
 } as const;
 
+/** CRANDIT, brandul și proiectul educațional din jurul cărții; pagina lui e /crandit. */
+export const cranditBrand = {
+  "@type": "Brand",
+  "@id": `${BASE}/crandit#brand`,
+  name: "CRANDIT",
+  url: `${BASE}/crandit`,
+  description:
+    "Proiect educațional fondat de Alex Matescu, pornit odată cu scrierea cărții CRANDIT — Mitul succesului peste noapte.",
+} as const;
+
 /** Taste the Corn — afacere fondată de Alex Matescu (iulie 2025, Shopping City Sibiu). */
 export const tasteTheCornOrganization = {
   "@type": "Organization",
