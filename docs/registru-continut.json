@@ -1,7 +1,7 @@
 {
-  "generat": "2026-12-29",
+  "generat": "2026-12-31",
   "pragReverificareZile": 180,
-  "totalIntrari": 212,
+  "totalIntrari": 213,
   "totalAnomalii": 2,
   "anomaliiGlobale": [],
   "intrari": [
@@ -32,7 +32,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 8,
-      "zileDeLaVerificare": 7,
+      "zileDeLaVerificare": 9,
       "anomalii": []
     },
     {
@@ -62,7 +62,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 9,
-      "zileDeLaVerificare": 7,
+      "zileDeLaVerificare": 9,
       "anomalii": []
     },
     {
@@ -92,7 +92,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 6,
-      "zileDeLaVerificare": 7,
+      "zileDeLaVerificare": 9,
       "anomalii": []
     },
     {
@@ -122,7 +122,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 9,
-      "zileDeLaVerificare": 7,
+      "zileDeLaVerificare": 9,
       "anomalii": []
     },
     {
@@ -152,7 +152,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 11,
-      "zileDeLaVerificare": 7,
+      "zileDeLaVerificare": 9,
       "anomalii": []
     },
     {
@@ -182,7 +182,7 @@
       "imagine": "https://delamatescu.ro/images/lab/poate-google-sa-stie-ca-ai-scris-cu-ai/unde-era-avionul.webp",
       "jsonLd": "@graph",
       "nrCitari": 12,
-      "zileDeLaVerificare": 22,
+      "zileDeLaVerificare": 24,
       "anomalii": []
     },
     {
@@ -212,7 +212,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 7,
-      "zileDeLaVerificare": 30,
+      "zileDeLaVerificare": 32,
       "anomalii": []
     },
     {
@@ -242,7 +242,7 @@
       "imagine": "https://delamatescu.ro/images/lab/clientul-ajunge-pe-site-dupa-selectia-ai.webp",
       "jsonLd": "@graph",
       "nrCitari": 20,
-      "zileDeLaVerificare": 45,
+      "zileDeLaVerificare": 47,
       "anomalii": []
     },
     {
@@ -272,7 +272,7 @@
       "imagine": "https://delamatescu.ro/images/lab/viitorul-pare-evident-abia-dupa-ce-s-a-intamplat.webp",
       "jsonLd": "@graph",
       "nrCitari": 19,
-      "zileDeLaVerificare": 45,
+      "zileDeLaVerificare": 47,
       "anomalii": []
     },
     {
@@ -302,7 +302,7 @@
       "imagine": "https://delamatescu.ro/images/lab/scrisul-de-mana-si-ai-visibility.webp",
       "jsonLd": "@graph",
       "nrCitari": 5,
-      "zileDeLaVerificare": 46,
+      "zileDeLaVerificare": 48,
       "anomalii": []
     },
     {
@@ -332,7 +332,7 @@
       "imagine": "https://delamatescu.ro/images/lab/de-departe-totul-pare-perfect-de-aproape-incepe-realitatea.webp",
       "jsonLd": "@graph",
       "nrCitari": 4,
-      "zileDeLaVerificare": 50,
+      "zileDeLaVerificare": 52,
       "anomalii": []
     },
     {
@@ -362,7 +362,7 @@
       "imagine": "https://delamatescu.ro/images/lab/de-unde-isi-iau-informatiile-ai-surse-citari-romania/00-traseul-informatiei.webp",
       "jsonLd": "@graph",
       "nrCitari": 19,
-      "zileDeLaVerificare": 52,
+      "zileDeLaVerificare": 54,
       "anomalii": []
     },
     {
@@ -392,7 +392,7 @@
       "imagine": "https://delamatescu.ro/images/lab/cum-aleg-furnizorul-de-servicii.webp",
       "jsonLd": "@graph",
       "nrCitari": 3,
-      "zileDeLaVerificare": 56,
+      "zileDeLaVerificare": 58,
       "anomalii": []
     },
     {
@@ -422,7 +422,7 @@
       "imagine": "https://delamatescu.ro/images/lab/reclame-chatgpt-google-social-media.webp",
       "jsonLd": "@graph",
       "nrCitari": 27,
-      "zileDeLaVerificare": 61,
+      "zileDeLaVerificare": 63,
       "anomalii": []
     },
     {
@@ -452,7 +452,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 10,
-      "zileDeLaVerificare": 62,
+      "zileDeLaVerificare": 64,
       "anomalii": []
     },
     {
@@ -482,7 +482,7 @@
       "imagine": "https://delamatescu.ro/images/lab/costurile-ai-variatii-finantari-plata-la-cine.webp",
       "jsonLd": "@graph",
       "nrCitari": 16,
-      "zileDeLaVerificare": 62,
+      "zileDeLaVerificare": 64,
       "anomalii": []
     },
     {
@@ -512,7 +512,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 8,
-      "zileDeLaVerificare": 67,
+      "zileDeLaVerificare": 69,
       "anomalii": []
     },
     {
@@ -542,7 +542,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 6,
-      "zileDeLaVerificare": 68,
+      "zileDeLaVerificare": 70,
       "anomalii": []
     },
     {
@@ -572,7 +572,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 4,
-      "zileDeLaVerificare": 69,
+      "zileDeLaVerificare": 71,
       "anomalii": []
     },
     {
@@ -602,7 +602,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 11,
-      "zileDeLaVerificare": 89,
+      "zileDeLaVerificare": 91,
       "anomalii": []
     },
     {
@@ -632,7 +632,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 12,
-      "zileDeLaVerificare": 89,
+      "zileDeLaVerificare": 91,
       "anomalii": []
     },
     {
@@ -662,7 +662,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 13,
-      "zileDeLaVerificare": 89,
+      "zileDeLaVerificare": 91,
       "anomalii": []
     },
     {
@@ -692,7 +692,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 15,
-      "zileDeLaVerificare": 88,
+      "zileDeLaVerificare": 90,
       "anomalii": []
     },
     {
@@ -722,7 +722,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 20,
-      "zileDeLaVerificare": 90,
+      "zileDeLaVerificare": 92,
       "anomalii": []
     },
     {
@@ -752,7 +752,7 @@
       "imagine": "https://delamatescu.ro/images/blog/ai-oglinda-amplificator.webp",
       "jsonLd": "@graph",
       "nrCitari": 4,
-      "zileDeLaVerificare": 90,
+      "zileDeLaVerificare": 92,
       "anomalii": [
         "imagine în afara `/images/lab/`: `/images/blog/ai-oglinda-amplificator.webp`"
       ]
@@ -784,7 +784,7 @@
       "imagine": "https://delamatescu.ro/images/blog/Subscription_highlights_Ir7y0f1.width-2000.format-webp.webp",
       "jsonLd": "@graph",
       "nrCitari": 10,
-      "zileDeLaVerificare": 124,
+      "zileDeLaVerificare": 126,
       "anomalii": [
         "imagine în afara `/images/lab/`: `/images/blog/Subscription_highlights_Ir7y0f1.width-2000.format-webp.webp`"
       ]
@@ -816,7 +816,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 6,
-      "zileDeLaVerificare": 132,
+      "zileDeLaVerificare": 134,
       "anomalii": []
     },
     {
@@ -846,7 +846,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 7,
-      "zileDeLaVerificare": 132,
+      "zileDeLaVerificare": 134,
       "anomalii": []
     },
     {
@@ -876,7 +876,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 25,
-      "zileDeLaVerificare": 74,
+      "zileDeLaVerificare": 76,
       "anomalii": []
     },
     {
@@ -906,7 +906,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 12,
-      "zileDeLaVerificare": 132,
+      "zileDeLaVerificare": 134,
       "anomalii": []
     },
     {
@@ -936,7 +936,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 8,
-      "zileDeLaVerificare": 132,
+      "zileDeLaVerificare": 134,
       "anomalii": []
     },
     {
@@ -966,7 +966,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 8,
-      "zileDeLaVerificare": 134,
+      "zileDeLaVerificare": 136,
       "anomalii": []
     },
     {
@@ -996,7 +996,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 18,
-      "zileDeLaVerificare": 133,
+      "zileDeLaVerificare": 135,
       "anomalii": []
     },
     {
@@ -1146,7 +1146,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 13,
-      "zileDeLaVerificare": 88,
+      "zileDeLaVerificare": 90,
       "anomalii": []
     },
     {
@@ -1176,7 +1176,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 5,
-      "zileDeLaVerificare": 62,
+      "zileDeLaVerificare": 64,
       "anomalii": []
     },
     {
@@ -1206,7 +1206,7 @@
       "imagine": null,
       "jsonLd": "@graph",
       "nrCitari": 11,
-      "zileDeLaVerificare": 10,
+      "zileDeLaVerificare": 12,
       "anomalii": []
     },
     {
@@ -1235,7 +1235,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 34,
+      "zileDeLaVerificare": 36,
       "anomalii": []
     },
     {
@@ -1264,7 +1264,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 64,
+      "zileDeLaVerificare": 66,
       "anomalii": []
     },
     {
@@ -1293,7 +1293,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 89,
+      "zileDeLaVerificare": 91,
       "anomalii": []
     },
     {
@@ -1322,7 +1322,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 50,
+      "zileDeLaVerificare": 52,
       "anomalii": []
     },
     {
@@ -1351,7 +1351,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 74,
+      "zileDeLaVerificare": 76,
       "anomalii": []
     },
     {
@@ -1380,7 +1380,7 @@
       },
       "sitemapLastmod": null,
       "imagine": null,
-      "zileDeLaVerificare": 50,
+      "zileDeLaVerificare": 52,
       "anomalii": []
     },
     {
@@ -1707,6 +1707,34 @@
       "anomalii": []
     },
     {
+      "id": "2026-spre-2027-la-multi-ani",
+      "titlu": "2026 spre 2027. La mulți ani!",
+      "suprafata": "blog",
+      "ruta": "/blog/2026-spre-2027-la-multi-ani",
+      "slug": "2026-spre-2027-la-multi-ani",
+      "categorie": "Reflecții",
+      "tip": "Reflecție",
+      "status": "publicat",
+      "statusNormativ": null,
+      "versiune": null,
+      "dataCreare": null,
+      "dataPublicare": "2026-12-31",
+      "dataModificare": "2026-12-31",
+      "ultimaVerificare": null,
+      "fisierMd": "src/content/blog/2026-spre-2027-la-multi-ani.md",
+      "fisierTs": "src/data/blog-content/2026-spre-2027-la-multi-ani.ts",
+      "wiring": {
+        "registru": true,
+        "pagina": true,
+        "nav": null,
+        "sitemap": true
+      },
+      "sitemapLastmod": "2026-12-31",
+      "imagine": null,
+      "zileDeLaVerificare": null,
+      "anomalii": []
+    },
+    {
       "id": "cat-din-mine-se-afla-in-ceea-ce-numesc-al-meu",
       "titlu": "Cât din mine se află în ceea ce numesc „al meu”?",
       "suprafata": "blog",
@@ -1717,7 +1745,7 @@
       "status": "publicat",
       "statusNormativ": null,
       "versiune": null,
-      "dataCreare": null,
+      "dataCreare": "2026-12-29",
       "dataPublicare": "2026-12-29",
       "dataModificare": "2026-12-29",
       "ultimaVerificare": null,
@@ -1983,7 +2011,7 @@
       },
       "sitemapLastmod": "2026-12-08",
       "imagine": "/images/blog/intre-bancnota-de-10-lei-si-portofelul-inteligentei-artificiale.webp",
-      "zileDeLaVerificare": 21,
+      "zileDeLaVerificare": 23,
       "anomalii": []
     },
     {
@@ -2067,7 +2095,7 @@
       },
       "sitemapLastmod": "2026-11-22",
       "imagine": "/images/blog/nu-ne-am-pierdut-memoria-am-uitat-sa-privim-contextul.webp",
-      "zileDeLaVerificare": 37,
+      "zileDeLaVerificare": 39,
       "anomalii": []
     },
     {
@@ -2123,7 +2151,7 @@
       },
       "sitemapLastmod": "2026-11-13",
       "imagine": "/images/blog/toata-lumea-stie-toata-lumea-poate.webp",
-      "zileDeLaVerificare": 47,
+      "zileDeLaVerificare": 49,
       "anomalii": []
     },
     {
@@ -2151,7 +2179,7 @@
       },
       "sitemapLastmod": "2026-11-07",
       "imagine": "/images/blog/am-crezut-ca-lucrurile-au-un-singur-sens.webp",
-      "zileDeLaVerificare": 52,
+      "zileDeLaVerificare": 54,
       "anomalii": []
     },
     {
@@ -2179,7 +2207,7 @@
       },
       "sitemapLastmod": "2026-12-07",
       "imagine": "/images/blog/ai-schimba-lumea-eu-ce-fac-intre-timp.webp",
-      "zileDeLaVerificare": 64,
+      "zileDeLaVerificare": 66,
       "anomalii": []
     },
     {
@@ -2207,7 +2235,7 @@
       },
       "sitemapLastmod": "2026-10-26",
       "imagine": "/images/blog/imbatraneste-si-sufletul-odata-cu-trupul.webp",
-      "zileDeLaVerificare": 64,
+      "zileDeLaVerificare": 66,
       "anomalii": []
     },
     {

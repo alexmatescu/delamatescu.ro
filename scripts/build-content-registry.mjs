@@ -241,7 +241,7 @@ function indexeazaSurseMd() {
     const fm = frontmatter(abs);
     const canonical = (fm.canonical || "").replace(/^<|>$/g, "");
     const numeFisier = path.basename(abs, ".md");
-    const slugFisier = numeFisier.replace(/^\d+[.\s]*/, "");
+    const slugFisier = numeFisier.replace(/^\d+[.\s]+/, "");
     const inregistrare = {
       abs,
       rel: rel(abs),

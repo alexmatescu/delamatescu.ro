@@ -1,6 +1,7 @@
 import data from "./blogger-posts.json";
 import { readingTimeFromHtml } from "@/lib/reading-time";
 import type { PinterestImagini } from "@/data/pinterest";
+import { anul2026Spre2027Post } from "@/data/blog-content/2026-spre-2027-la-multi-ani";
 import { oLumePreaMarePentruUnSingurOmPost } from "@/data/blog-content/o-lume-prea-mare-pentru-un-singur-om";
 import { capcanaPerfectiuniiPost } from "@/data/blog-content/capcana-perfectiunii";
 import { cumConstruimInRomaniaPost } from "@/data/blog-content/cum-construim-in-romania-ceea-ce-admiram-in-strainatate";
@@ -174,6 +175,7 @@ const legacyPosts: Post[] = data.posts as Post[];
  */
 const newPosts: Post[] = (
   [
+    anul2026Spre2027Post,
     oLumePreaMarePentruUnSingurOmPost,
     capcanaPerfectiuniiPost,
     cumConstruimInRomaniaPost,
