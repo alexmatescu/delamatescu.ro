@@ -261,6 +261,8 @@ Fără scripturi, resurse sau fonturi externe (DejaVu Sans / Arial, de sistem). 
 
 E4 pregătește E5 fără să-i consume argumentul: finalul pune întrebarea autorizării și a răspunderii, fără s-o trateze. E5 v0.9.2 (S5) reia „cele patru verigi” cu formula „un răspuns greșit nu spune în ce verigă a apărut eroarea”, mai absolută decât E4 v0.9.1 („nu permite întotdeauna identificarea sigură”). Nu e o contradicție factuală, dar formularea E5 ar trebui armonizată la aprobarea E5 (de pildă „nu spune, de regulă,…”). E5 nu a fost modificat.
 
+**Rezolvat în E5 v0.9.3 (2026-12-13, SERIES_REVIEW):** E5 S5 spune acum „doar din răspunsul greșit, nu putem stabili întotdeauna unde a apărut eroarea: la sursă, la recuperare, la asociere, la interpretare sau în mai multe locuri deodată”, în acord cu E4 („Lista nu e completă, iar cauzele se pot combina”; „nu permite întotdeauna identificarea sigură”). E4 nu s-a modificat. O propunere neaplicată pentru titlul S2 („Sfoara a rămas, cititorul nu”) e în `../SERIE-REVIEW.md` (P-S1).
+
 ### 15.6 Status
 
 `READY_FOR_EDITORIAL_REVIEW` (QA intern) pentru textul v0.9.1, cu A1–A9 tratate. Criteriul de închidere al auditului cere și „drepturile imaginilor închise”: pentru imaginile livrate (generate cu AI, SVG-uri proprii) proveniența e documentată; imaginea documentară lipsește. Rămân: reevaluarea externă a v0.9.1 (opțională, decizia lui Alex), Dumbarton Oaks neredeschis automat, aprobarea de publicare.

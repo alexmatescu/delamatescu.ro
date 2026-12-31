@@ -1,5 +1,7 @@
 # Episodul 5 — Specificații vizuale
 
+> **Starea finală (2026-12-13):** imaginile folosite efectiv, cu alt text, legende, poziții și statut, sunt în `../IMAGINI-INVENTAR.md`. Specificațiile de mai jos (§1–§4 și propunerile inițiale) sunt **istorice**. Unde diferă de inventar, sunt **înlocuite** și nu se mai aplică. Secțiunea „Imagini livrate de autor” consemnează livrarea; refacerile ulterioare (SVG-urile la 720) și integrarea sunt tot în inventar.
+
 *Pentru draftul v0.9.1 (2026-12-13).*
 
 Nu s-a generat și nu s-a descărcat nicio imagine finală. La publicare, imaginile devin WebP (`cwebp -q 80`) în `public/images/lab/{slug}.webp` (skill-ul `publica-articol-lab`). Nicio imagine cu drepturi incerte nu se publică.

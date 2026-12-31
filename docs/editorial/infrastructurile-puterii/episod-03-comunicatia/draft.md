@@ -3,7 +3,7 @@ title: "Mesajul fără mesager: momentul în care informația a început să că
 subtitle: "Infrastructurile puterii, episodul 3 din 5"
 description: "Cum au despărțit telegraful optic, cablul transatlantic și rețelele digitale mesajul de mesager și de ce un mesaj care ajunge nu e și înțeles."
 document_type: "article"
-version: "0.9.4"
+version: "0.9.5"
 status: "Draft"
 author: "Alex Matescu"
 author_url: "https://delamatescu.ro/despre"
@@ -46,6 +46,10 @@ related_articles:
   - title: "Public nu mai înseamnă accesibil: de ce fiecare sistem AI vede un internet diferit"
     url: "https://delamatescu.ro/lab/articole/public-nu-inseamna-accesibil-de-ce-fiecare-ai-vede-un-internet-diferit"
 version_history:
+  - version: "0.9.5"
+    date: "2026-12-31"
+    status: "Draft"
+    change: "Observațiile autorului după lectură: reformulate timpul telegrafului față de călăreț și bobinele lui Whitehouse; întrebările despre viteză și nivelurile lui Weaver trecute în liste; text de jos scurtat în cele două diagrame. Fără afirmații sau surse noi."
   - version: "0.9.4"
     date: "2026-12-31"
     status: "Draft"
@@ -82,7 +86,7 @@ Vestea a străbătut peste două sute de kilometri fără ca vreun om să-i str�
 
 ## Un mesaj traversează Franța fără să-și părăsească turnul
 
-Frații Chappe nu au inventat ideea de semnal la distanță, dar au transformat-o într-o instituție. După o demonstrație urmărită de comisari ai Convenției, guvernul a ordonat construirea unei linii între Paris și Lille, [4] care era gata în vara lui 1794, iar prima telegramă, trimisă pe 15 august, anunța recucerirea orașului Le Quesnoy. [5] Potrivit Muzeului Poștei din Paris, vestea a ajuns în jur de o jumătate de oră, față de o zi pentru un călăreț. [6]
+Frații Chappe nu au inventat ideea de semnal la distanță, dar au transformat-o într-o instituție. După o demonstrație urmărită de comisari ai Convenției, guvernul a ordonat construirea unei linii între Paris și Lille, [4] care era gata în vara lui 1794, iar prima telegramă, trimisă pe 15 august, anunța recucerirea orașului Le Quesnoy. [5] Potrivit Muzeului Poștei din Paris, vestea a ajuns în aproximativ o jumătate de oră, pe când un călăreț ar fi avut nevoie de o zi. [6]
 
 Pe acoperișul fiecărui turn, o bârnă lungă, cu câte un braț mai scurt la fiecare capăt, se rotea în trepte. [3] Înăuntru, operatorul urmărea turnul vecin, aflat la zece-cincisprezece kilometri, printr-o lunetă prinsă în zid, [3][5] îi copia poziția învârtind o manivelă și verifica, la a doua lunetă, îndreptată în sens opus, că turnul următor o repetase, [3] poziția contând abia când bârna cea mare ajungea la verticală sau la orizontală, pentru că, atât timp cât stătea oblic, nu însemna nimic. [4]
 
@@ -126,7 +130,7 @@ Până în anii 1830, explică istoricii Serviciului Poștal american, cuvântul
 
 Franța a început să-și înlocuiască telegraful optic în 1846, [5] iar ultimele posturi au fost abandonate în 1855. [6] În Statele Unite, Pony Express, ștafeta călare a vestului american, s-a încheiat oficial pe 26 octombrie 1861, după ce linia telegrafică transcontinentală fusese terminată. [12]
 
-Oceanul era altă problemă. Cablul așezat în august 1858 între Valentia, în Irlanda, și Newfoundland a funcționat cu întreruperi, iar primele cuvinte înregistrate în Newfoundland, potrivit jurnalelor stațiilor, au fost „Trimiteți mai repede”. Mesajul de felicitare al reginei Victoria către președintele american, de aproape o sută de cuvinte, a început să fie trimis pe 16 august la 16:15 și a fost terminat a doua zi dimineață, la 6:48, și între timp operatorul de la Valentia a întrerupt transmisia fără să anunțe că mesajul nu e complet, așa că textul a fost trimis mai departe, din greșeală, înainte să fie terminat. [13] Wildman Whitehouse, electricianul companiei, credea în curenții de înaltă tensiune și folosea bobine de inducție de un metru și jumătate, estimate la circa 2.000 de volți, pe care izolația nu le-a rezistat. [14] Cablul a amuțit în aceeași toamnă, la o dată pe care sursele o indică diferit, de la mijlocul lui septembrie la 20 octombrie. [14][15]
+Oceanul era altă problemă. Cablul așezat în august 1858 între Valentia, în Irlanda, și Newfoundland a funcționat cu întreruperi, iar primele cuvinte înregistrate în Newfoundland, potrivit jurnalelor stațiilor, au fost „Trimiteți mai repede”. Mesajul de felicitare al reginei Victoria către președintele american, de aproape o sută de cuvinte, a început să fie trimis pe 16 august la 16:15 și a fost terminat a doua zi dimineață, la 6:48, și între timp operatorul de la Valentia a întrerupt transmisia fără să anunțe că mesajul nu e complet, așa că textul a fost trimis mai departe, din greșeală, înainte să fie terminat. [13] Wildman Whitehouse, electricianul companiei, credea în curenții de înaltă tensiune și folosea bobine de inducție lungi de un metru și jumătate, care ar fi dat, după estimări, circa 2.000 de volți, o tensiune la care izolația nu a rezistat. [14] Cablul a amuțit în aceeași toamnă, la o dată pe care sursele o indică diferit, de la mijlocul lui septembrie la 20 octombrie. [14][15]
 
 Legătura durabilă a venit în 1866, când nava *Great Eastern* a pornit tot de la Valentia și a ajuns la Heart's Content, în Newfoundland, pe 27 iulie 1866. În aceeași expediție, a recuperat de pe fundul oceanului cablul pierdut cu un an înainte și l-a terminat, astfel că în septembrie existau două linii. [15] Cablurile din 1866 au lucrat la început cu circa opt cuvinte pe minut, apoi, pe măsură ce operatorii s-au obișnuit cu aparatele și cu ajutorul condensatoarelor, cu cincisprezece sau chiar șaptesprezece. [14]
 
@@ -134,7 +138,13 @@ Legătura durabilă a venit în 1866, când nava *Great Eastern* a pornit tot de
 
 Toate aceste sisteme au fost numite, la vremea lor, „rapide”, un cuvânt care ascunde cel puțin șase întrebări diferite.
 
-**Latența** e timpul în care un semnal ajunge de la un capăt la celălalt. **Debitul** e cât poate trece pe linie într-o unitate de timp. Din amândouă, împreună cu lungimea mesajului, rezultă **durata transmiterii**: cât trece până sosește și ultimul semn. **Disponibilitatea** spune cât din timp funcționează sistemul. **Fiabilitatea** spune cât de des ajunge corect ce a plecat. **Reziliența** e ce se întâmplă când o parte cade. **Securitatea** e cine poate citi sau introduce ceva pe linie.
+- **Latența:** timpul în care un semnal ajunge de la un capăt la celălalt.
+- **Debitul:** cât poate trece pe linie într-o unitate de timp.
+- **Durata transmiterii:** cât trece până sosește și ultimul semn; rezultă din latență, debit și lungimea mesajului.
+- **Disponibilitatea:** cât din timp funcționează sistemul.
+- **Fiabilitatea:** cât de des ajunge corect ce a plecat.
+- **Reziliența:** ce se întâmplă când o parte cade.
+- **Securitatea:** cine poate citi sau introduce ceva pe linie.
 
 Abraham Chappe dă o ilustrare aproape didactică a diferenței dintre primele două. Pe vreme bună, scrie el în 1840, primul semnal al unei depeșe trebuia să ajungă de la Paris la Toulon în zece-douăsprezece minute, însă o depeșă de două sute de semnale avansa, obișnuit, cu un semnal pe minut. Socoteala e a noastră, nu a lui: în acest ritm obișnuit, ultimul semnal al unei asemenea depeșe sosea la peste trei ore după primul. Fiecare turn trebuia să observe, să reproducă și să verifice fiecare poziție, iar ritmul liniei depindea de aceste gesturi, și când ceața apărea, pe rând, la diferite turnuri, între două semnale puteau trece minute sau ore, iar uneori depeșa trecea doar pe jumătate. [4] O telegramă de la Lille din octombrie 1794 consemnează singură ritmul: transmisia a început la ora unu și douăzeci și s-a încheiat la două și cinci. [16]
 
@@ -142,7 +152,7 @@ Cablurile din 1866 arată aceeași diferență, mutată în alt mediu. Inginerul
 
 ![Două linii de timp pe aceeași scară, pentru același mesaj de șase simboluri. Transmisiile încep simultan și primul simbol ajunge în același moment. Pe prima linie, simbolurile următoare sosesc rar; pe a doua, de două ori mai des, așa că mesajul se completează mai devreme.](./imagini/primul-semnal-mesajul-inca-soseste.svg)
 
-*Exemplu schematic, fără valori istorice. Latența și debitul sunt măsuri diferite ale vitezei.*
+*Exemplu schematic, fără valori istorice: sosiri la destinație, fără erori de transmisie. Latența și debitul sunt măsuri diferite ale vitezei.*
 
 Celelalte patru întrebări au propriile răspunsuri istorice:
 
@@ -183,9 +193,15 @@ Comparația are o limită clară. Între două turnuri Chappe stătea un om care
 
 În 1948, inginerul Claude Shannon a publicat lucrarea care a pus bazele teoriei informației. Problema fundamentală a comunicării, scria el, este să reproduci într-un punct, exact sau aproximativ, un mesaj ales în alt punct, iar mesajele au adesea un sens, dar „aceste aspecte semantice ale comunicării sunt irelevante pentru problema inginerească”. Ce contează e că mesajul real e ales dintr-un set de mesaje posibile, iar sistemul trebuie proiectat pentru oricare dintre ele. [19] Putem citi aici, retrospectiv, un răspuns tehnic la plângerea lui Polibiu despre focurile care nu puteau anunța decât ce fusese convenit dinainte.
 
-Un an mai târziu, matematicianul Warren Weaver a explicat teoria pentru publicul larg și a împărțit problemele comunicării pe trei niveluri: tehnic (cât de exact sunt transmise simbolurile), semantic (cât de aproape e sensul înțeles de destinatar de sensul voit de expeditor) și al efectului (cât de bine duce sensul primit la comportamentul dorit). [20] Weaver avertiza că a întreba „Acum mă înțelegi?” și a primi răspunsul „Desigur” nu certifică înțelegerea; se poate ca celălalt să nu fi înțeles nici întrebarea. [20]
+Un an mai târziu, matematicianul Warren Weaver a explicat teoria pentru publicul larg și a împărțit problemele comunicării pe trei niveluri: [20]
 
-Alergătorul chasqui repeta mesajul până era înțeles, pe când operatorul lui Chappe nu avea nevoie să-l înțeleagă deloc, iar un sistem de agenți AI le combină pe amândouă: agenții își transmit mesajele, de regulă, fără pierderi pe canal, dar le interpretează la fiecare pas. Într-un studiu despre eșecurile sistemelor cu mai mulți agenți, Mert Cemri și colaboratorii săi descriu un caz în care agentul care lucra cu o aplicație de telefon nu i-a comunicat agentului coordonator formatul cerut pentru numele de utilizator, iar coordonatorul nu a cerut lămuriri, de unde autentificări eșuate repetate și o sarcină ratată. [21] Nimic nu s-a pierdut pe drum. Informația care conta nu fusese spusă, iar lipsa ei nu a observat-o nimeni.
+- **tehnic:** cât de exact sunt transmise simbolurile;
+- **semantic:** cât de aproape e sensul înțeles de destinatar de sensul voit de expeditor;
+- **al efectului:** cât de bine duce sensul primit la comportamentul dorit.
+
+Weaver avertiza că a întreba „Acum mă înțelegi?” și a primi răspunsul „Desigur” nu certifică înțelegerea; se poate ca celălalt să nu fi înțeles nici întrebarea. [20]
+
+Alergătorul chasqui repeta mesajul până era înțeles, pe când operatorul lui Chappe nu avea nevoie să-l înțeleagă deloc, iar un sistem de agenți AI le combină pe amândouă: agenții își transmit mesajele, de regulă, fără pierderi pe canal, dar le interpretează la fiecare pas. Într-un studiu despre eșecurile sistemelor cu mai mulți agenți, Mert Cemri și colaboratorii săi descriu un caz în care agentul care lucra cu o aplicație de telefon nu i-a comunicat agentului coordonator formatul cerut pentru numele de utilizator, iar coordonatorul nu a cerut lămuriri, de unde au rezultat autentificări eșuate repetate și o sarcină ratată. [21] Nimic nu s-a pierdut pe drum. Informația care conta nu fusese spusă, iar lipsa ei nu a fost observată de nimeni.
 
 În termenii lui Weaver, telegraful a lucrat la scara unei țări pe primul nivel, cel tehnic, unde semnalul putea pleca fără om, iar întrebarea devenea dacă ajunge exact. Celelalte două niveluri au rămas deschise, pentru că turnurile lui Chappe puteau transmite orice număr, însă ce însemna fiecare număr stătea într-un vocabular pe care l-a scris cineva, alegând ce primește un număr și ce nu.
 

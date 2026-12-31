@@ -253,3 +253,15 @@ Lista completă, cu motivul, e în `change-log.md` (A: F1–F18; B: R1–R2; C: 
 ### 15.5 Status
 
 `READY_FOR_EDITORIAL_REVIEW` (QA intern) pentru textul v0.9.1, cu: **lungimea** de 3.243 de cuvinte **acceptată de Alex** (2026-12-13); **imaginile** neaprobate (corectura notei din diagrama 1 și lizibilitatea pe telefon, la sesiunea principală); **drepturile** imaginii documentare deschise; **aprobarea de publicare** neacordată. Audit extern: inexistent.
+
+## 16. Revizia seriei, v0.9.2 (2026-12-13, SERIES_REVIEW + RESUME punctual)
+
+Verificare internă a agentului, nu audit extern (E2 nu are audit extern). Detaliile pe observații: `../verificare-revizii-2026-12-13.md` (ID-urile V-E2-…).
+
+- **Text:** trei ajustări locale, fără cifre sau surse noi: „repetă forma” → „ridică aceeași problemă” (S5); tokenii nu sunt nici energie, nici o măsură exactă a calculului (S6); povara locală formulată ca parte, nu ca întreg (S7, după cifrele CSO). `claims.csv`: C-E2-038 și C-E2-050 actualizate.
+- **Reverificat la sursă:** IEA *Key Questions on Energy and AI*, rezumatul executiv, deschis direct (200) la 2026-12-13, după 403 în dimineața aceleiași zile. Pasajele din C-E2-032, 033, 037 (485/950 TWh, ~3%; supradimensionarea conexiunii; 30–70%; „at least an order of magnitude annually”), plus turbinele (+70%), memoria (cel puțin până la sfârșitul lui 2027), opoziția comunităților și alocarea costurilor de către autorități corespund textului. Căutarea pentru o ediție mai nouă: aprilie 2026 rămâne ediția curentă cu cifre pentru centrele de date; WEO 2026 (nota 18) e actualizarea din noiembrie.
+- **Diagrame:** cifrele din `e2-mai-ieftin-pe-operatie-cost-total.svg` (10 × 100 = 1.000; 1 × 3.000 = 3.000; 1 × 500 = 500) sunt identice cu textul. Nota corectată din `e2-pregatit-inainte-de-cerere.svg` („Spațiul și capacitatea se pregătesc înainte de cerere. Întreținerea continuă, iar o parte din resurse se consumă la fiecare folosire.”) e prezentă: observația din §15.1 e rezolvată.
+- **Lungime:** +16 cuvinte față de v0.9.1, în limita deciziei lui Alex.
+- **Validări:** YAML parsat (`version` 0.9.2, `date_published: null`); `claims.csv` 19 coloane, doar rândurile vizate schimbate.
+
+**Statut QA intern v0.9.2:** `READY_FOR_EDITORIAL_REVIEW`. Nu înseamnă aprobat, publicat sau auditat extern.

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1080" viewBox="0 0 720 1080" role="img" aria-labelledby="title desc" lang="ro">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="740" viewBox="0 0 720 740" role="img" aria-labelledby="title desc" lang="ro">
 <title id="title">Primul semnal a ajuns. Mesajul încă sosește.</title>
 <desc id="desc">Două linii temporale folosesc aceeași scară și arată sosirea acelorași șase simboluri în aceeași ordine. Transmisiile încep simultan, iar primul simbol ajunge în același moment. În primul caz simbolurile următoare sosesc mai rar. În al doilea sosesc de două ori mai des, astfel încât mesajul se completează mai devreme. Exemplu schematic fără valori istorice.</desc>
 <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 12 6 0 12Z" fill="#66766a"/></marker><style>text{font-family:Arial,Helvetica,sans-serif;fill:#253b35}.title{font-size:40px;font-weight:700}.heading{font-size:28px;font-weight:700}.label{font-size:27px;font-weight:700}.body{font-size:25px}.note{font-size:23px;fill:#596359}.muted{fill:#596359}</style></defs>
-<rect width="720" height="1080" rx="24" fill="#f7f3e9"/>
+<rect width="720" height="740" rx="24" fill="#f7f3e9"/>
 <text x="40" y="50" font-size="18" letter-spacing="2">INFRASTRUCTURILE PUTERII · EPISODUL 3</text>
 <text x="40" y="104" class="title">Primul semnal a ajuns.</text>
 <text x="40" y="152" class="title">Mesajul încă sosește.</text>
@@ -51,12 +51,4 @@
 <path d="M60 662V676M170 662V676M60 669H170" fill="none" stroke="#66766a" stroke-width="2.5"/>
 <text x="40" y="712" class="label">Aceeași latență</text>
 <text x="680" y="690" text-anchor="end" class="note">Timp →</text>
-<path d="M40 742H680" stroke="#d7dace" stroke-width="2"/>
-<text x="40" y="784" class="label">Latență</text>
-<text x="40" y="818" class="note">Timpul până la primul simbol, în exemplul ilustrat.</text>
-<text x="40" y="868" class="label">Debit</text>
-<text x="40" y="902" class="note">Câte simboluri sosesc în același interval de timp.</text>
-<text x="360" y="958" text-anchor="middle" class="note">Exemplu schematic, fără valori istorice. Sunt</text>
-<text x="360" y="992" text-anchor="middle" class="note">ilustrate sosirile la destinație, în condiții</text>
-<text x="360" y="1026" text-anchor="middle" class="note">simplificate și fără erori de transmisie.</text>
 </svg>

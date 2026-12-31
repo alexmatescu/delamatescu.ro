@@ -13,7 +13,7 @@
 | **Draftul** | `Draft` v0.9.2, `date_published: null`, nepublicat. v0.9.0 fusese scris pe 2026-12-12, fără fișierele de lucru; v0.9.1 a fost verificată la sursă; v0.9.2 e revizia după auditul extern. | agentul |
 | **QA intern** (acest raport) | `READY_FOR_EDITORIAL_REVIEW` pentru v0.9.2: A1–A8 tratate și verificate la sursă (§15), validările locale reluate (§13). Starea aceasta nu închide auditul extern. **Lungimea:** 4.045 de cuvinte (v0.9.1), **acceptată prin decizia autorului** (2026-12-13). v0.9.2 are **4.326** (+281, din adăugirile cerute de A1, A2, A3 și A5), plus **~50** din fraza de orientare adăugată la cererea lui Alex (≈4.376). **Lungimea v0.9.2 e acceptată de Alex** (2026-12-13: „rămâne mai mare, ca episod final de serie”). | agentul |
 | **Audit editorial extern** | **A avut loc** pe v0.9.1 (2026-12-13, `audit-extern-v0.9.1.md`): `NEEDS_REVISION`, intervenții locale A1–A8. v0.9.2 nu a fost reevaluată. Închiderea observațiilor o confirmă auditorul sau Alex, nu agentul. | sesiunea principală / auditorul extern |
-| **Dependențe** | E1 (v0.9.2), E2 (v0.9.0), E3 (v0.9.1) și E4 (v0.9.0) nu sunt aprobate. E5 trimite la E1 (scena curierului, paiza „nu întotdeauna necesară”, fragmentarea), la E3 (frauda Blanc, Weaver) și la E4 (cele patru verigi, Weaver). Dacă acestea se schimbă la aprobare, trimiterile se reverifică (§9). | Alex |
+| **Dependențe** | E1 (v0.9.2), E2 (v0.9.2), E3 (v0.9.3) și E4 (v0.9.1) nu sunt aprobate (actualizat 2026-12-13, SERIES_REVIEW). E5 trimite la E1 (scena curierului, paiza „nu întotdeauna necesară”, fragmentarea), la E3 (frauda Blanc, Weaver) și la E4 (cele patru verigi, Weaver). Dacă acestea se schimbă la aprobare, trimiterile se reverifică (§9). | Alex |
 | **Aprobarea autorului** | Textul nu e aprobat. Deschiderea cu paiza și unghiul Blanc **au fost aprobate de Alex** (2026-12-13; STATUS §3, decizia 1). `READY_FOR_EDITORIAL_REVIEW` nu înseamnă aprobat și nici publicat. | Alex |
 
 ## 1. Rezumatul verificărilor
@@ -265,3 +265,17 @@ Specificațiile sunt în `imagini.md`:
 4. La publicare: imaginile (organizate de sesiunea principală), fact-check-ul live (§12) și trimiterile spre versiunile finale E1–E4.
 
 **Statut QA intern v0.9.2:** `READY_FOR_EDITORIAL_REVIEW`. Nu înseamnă aprobat, nici publicat, nici auditat extern.
+
+## 16. Revizia seriei, v0.9.3 (2026-12-13, SERIES_REVIEW + RESUME punctual)
+
+Verificare internă a agentului, nu reevaluarea externă a v0.9.2. Detaliile pe observații: `../verificare-revizii-2026-12-13.md` (ID-urile V-E5-…). Deciziile lui Alex (paiza, Blanc, lungimea, fraza de orientare) neatinse; T1–T9 neaplicate.
+
+- **S5, armonizarea cu E4 (cerută):** „Episodul anterior a arătat că un răspuns greșit nu spune în ce verigă a apărut eroarea: …” → „Episodul anterior a arătat că, doar din răspunsul greșit, nu putem stabili întotdeauna unde a apărut eroarea: la sursă, la recuperare, la asociere, la interpretare sau în mai multe locuri deodată.” Sensul nu e extins: E4 spune că lista nu e completă și că, luat singur, răspunsul nu permite întotdeauna identificarea sigură. C-E5-057 actualizat.
+- **S4, Weaver:** „Episoadele anterioare au urmat cele trei niveluri…” → „Al treilea și al patrulea episod au urmat…” (E1 și E2 nu folosesc cadrul lui Weaver). C-E5-041 adnotat.
+- **S9:** tăblițele Phakpa „erau folosite”, nu „valabile”, doar în teritoriile lui Kublai, ca în S1 și la Dang (C-E5-019).
+- **Deschidere, fraza de tranziție:** „Primul episod al seriei a urmat mesajul… Acesta rămâne la poarta stației…” repeta formula deschiderii E2 („Primul episod al seriei a urmat mesajul de la o stație la alta. Acesta rămâne în urmă…”). Acum: „Să ne oprim la poarta unei stații, în clipa în care cineva arată o asemenea tăbliță și cere un cal.” Descrierea plăcii și fraza de orientare neschimbate. Legătura cu E1 rămâne în S1 și în final.
+- **Verificat, fără modificări:** A1–A8 în v0.9.2 (token valid / drepturi / mandat; Theodulus; propagarea; OWASP ca opțiuni combinabile; curierul în lanțul răspunderii; Du Camp și nota Moffatt). Textul și cele două SVG-uri spun același lucru.
+- **Lungime:** neschimbată (±0 cuvinte).
+- **Validări:** YAML parsat (`version` 0.9.3, `date_published: null`).
+
+**Statut QA intern v0.9.3:** `READY_FOR_EDITORIAL_REVIEW`. Reevaluarea externă a A1–A8 nu a avut loc; aprobarea autorului nu există; nepublicat.

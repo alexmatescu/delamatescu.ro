@@ -219,3 +219,15 @@ Distribuția subiectelor nu se schimbă. Se precizează doar proprietatea a trei
 | Operatorii Chappe recunosc pozițiile, nu sensul | E3 (S3, S6) | E5 (Blanc) trebuie să rămână compatibil: semnul era recunoscut ca formă, nu ca intrus |
 | Producerea răspunsului (sursă, recuperare, asociere) vs. evaluarea lui (verificarea ulterioară); lista neexhaustivă, cauze combinabile; diagnostic „nu întotdeauna” posibil din răspuns | E4 (S8) | E5 (S5) le folosește ca „cele patru verigi”; formularea E5 „un răspuns greșit nu spune în ce verigă…” e mai absolută decât E4 v0.9.1 (de armonizat la aprobarea E5, fără a modifica acum E5) |
 | Diagramele E4 (fișa cu scaune, „Andrei Marin”) | E4 (S4/S5, S7/S8) | Nu se reiau |
+
+## M. Revizia seriei (SERIES_REVIEW, 2026-12-13)
+
+Fără redistribuirea subiectelor. Formule găsite în mai multe episoade și tratate local (detalii în `verificare-revizii-2026-12-13.md`):
+
+| Formula | Unde era | Proprietar | Rezolvare |
+|---|---|---|---|
+| „Un agent care depinde de servicii externe moștenește, odată cu…” + „devin vizibile când lipsesc / devine vizibilă când cedează” | E1 S7 și E3 S7 | E1 | E3 v0.9.3 reformulat („Un incident recent arată ce înseamnă această dependență”; „nu poate fi mai disponibil decât ele”). |
+| „Primul episod al seriei a urmat mesajul… Acesta rămâne…” | deschiderea E2 și deschiderea E5 | E2 | E5 v0.9.3: „Să ne oprim la poarta unei stații…”. |
+| „… e întrebarea episodului următor, *Titlu* (în pregătire)” | finalurile E1–E4 | convenție de navigare | Neschimbată; propunere în `SERIE-REVIEW.md` (P-S2). |
+
+Cele trei niveluri ale lui Weaver aparțin E3 (introducere) și E4 (aplicare); E5 le trimite la „al treilea și al patrulea episod”, nu la toate episoadele anterioare.

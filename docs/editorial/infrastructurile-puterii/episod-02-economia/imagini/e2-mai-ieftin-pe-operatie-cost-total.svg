@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1094" viewBox="0 0 720 1094" role="img" aria-labelledby="title desc" lang="ro">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1030" viewBox="0 0 720 1030" role="img" aria-labelledby="title desc" lang="ro">
 <title id="title">Mai ieftin pe operație. Cât costă în total?</title><desc id="desc">Exemplu ipotetic, în unități de cost, cu trei bare pe aceeași scară. Inițial, 100 de operații a câte 10 unități costă în total 1.000. Dacă operația devine de 10 ori mai ieftină și volumul crește de 30 de ori, 3.000 de operații a câte o unitate costă 3.000. Dacă volumul crește doar de 5 ori, 500 de operații costă 500. Aceeași reducere a costului pe operație duce la totaluri diferite. Exemplul ilustrează calculul și nu demonstrează efectul de recul în economia reală.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#53625E"/></marker></defs>
-<rect width="720" height="1094" fill="#F6F3EB"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="720" height="1030" fill="#F6F3EB"/><g font-family="DejaVu Sans, Arial, sans-serif">
 <text x="40" y="47" font-size="18" fill="#53625E" font-weight="600">INFRASTRUCTURILE PUTERII · E2</text>
 <text x="40" y="103" font-size="40" fill="#243D38" font-weight="700">Mai ieftin pe operație.</text>
 <text x="40" y="151" font-size="40" fill="#243D38" font-weight="700">Cât costă în total?</text>
@@ -28,7 +28,6 @@
 <path d="M295 304V290H640V304" fill="none" stroke="#243D38" stroke-width="2.5"/>
 <text x="467.5" y="274" text-anchor="middle" font-size="23" font-weight="700" fill="#243D38">Operație de 10 ori mai ieftină</text>
 <path d="M40 950H680" stroke="#D2D7CE" stroke-width="2"/>
-<text x="360" y="988" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">Sub bare: cost pe operație × număr de operații = cost total.</text>
-<text x="360" y="1026" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">Ilustrează calculul; nu demonstrează</text>
-<text x="360" y="1064" text-anchor="middle" font-size="23" fill="#53625E" font-weight="400">efectul de recul în economia reală.</text>
+<text x="360" y="982" text-anchor="middle" font-size="17" fill="#53625E">Sub bare: cost pe operație × număr de operații = cost total.</text>
+<text x="360" y="1008" text-anchor="middle" font-size="17" fill="#53625E">Ilustrează calculul; nu demonstrează efectul de recul în economia reală.</text>
 </g></svg>

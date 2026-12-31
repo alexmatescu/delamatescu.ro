@@ -3,7 +3,7 @@ title: "Prețul vitezei: de la caii imperiilor la energia centrelor de date"
 subtitle: "Infrastructurile puterii, episodul 2 din 5"
 description: "Cine a plătit viteza poștei mongole și romane, de ce scăderea costului pe operație nu scade costul total și cine poartă azi costul centrelor de date."
 document_type: "article"
-version: "0.9.3"
+version: "0.9.4"
 status: "Draft"
 author: "Alex Matescu"
 author_url: "https://delamatescu.ro/despre"
@@ -46,6 +46,10 @@ related_articles:
   - title: "Cât costă, de fapt, inteligența artificială și cine plătește pentru ea?"
     url: "https://delamatescu.ro/lab/articole/costurile-ai-variatii-finantari-plata-la-cine"
 version_history:
+  - version: "0.9.4"
+    date: "2026-12-31"
+    status: "Draft"
+    change: "Observațiile autorului după lectură: cacofonia din porunca lui Ögödei reformulată („boilor de tracțiune”); în diagrame, capacitatea centrului de date pe un singur rând, text de jos micșorat sau scurtat unde repeta legenda. Fără afirmații sau surse noi."
   - version: "0.9.3"
     date: "2026-12-31"
     status: "Draft"
@@ -90,7 +94,7 @@ Astăzi, aceeași formă se numește, mai sec, cost de infrastructură, iar un r
 
 ## Economia ștafetei
 
-*Istoria secretă a mongolilor* păstrează porunca lui Ögödei în detaliu: hanul fixează „de acum înainte” numărul cailor castrați folosiți ca cai de poștă, al oilor pentru provizii, al iepelor cu lapte, al boilor pentru căruțe și al căruțelor. Cine face să lipsească „fie și o bucată de sfoară” sau o spiță de roată e vinovat, iar o notă a traducătorului explică pedeapsa formulată metaforic în text, confiscarea jumătății bunurilor. [3]
+*Istoria secretă a mongolilor* păstrează porunca lui Ögödei în detaliu: hanul fixează „de acum înainte” numărul cailor castrați folosiți drept cai de poștă, al oilor pentru provizii, al iepelor cu lapte, al boilor de tracțiune și al căruțelor. Cine face să lipsească „fie și o bucată de sfoară” sau o spiță de roată e vinovat, iar o notă a traducătorului explică pedeapsa formulată metaforic în text, confiscarea jumătății bunurilor. [3]
 
 Porunca nu numără curse, ci numără ce trebuie să existe în stație, indiferent dacă trece cineva. Iar oaspetele autorizat trebuia hrănit: istoricul Dai Matsui a arătat, din documente uigure, mongole și chinezești, că rația zilnică era cam aceeași în China și în Asia Centrală, adică o măsură *jin* de carne (în jur de 600 de grame), circa 0,84 litri de băutură alcoolică și un *jin* de cereale, iar în China și orez. [1]
 

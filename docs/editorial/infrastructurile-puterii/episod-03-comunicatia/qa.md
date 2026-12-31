@@ -290,3 +290,14 @@ Metoda de numărare e aceeași ca la E4: scriptul exclude frontmatter-ul, tabele
 ### 16.5 Status
 
 `READY_FOR_EDITORIAL_REVIEW` (QA intern) pentru textul v0.9.2. Rămân: **imaginile** neaprobate (lizibilitatea pe telefon a celor două SVG-uri, verificarea iconografică a coperții față de planșele Chappe); **imaginea documentară** și drepturile ei; **aprobarea de publicare**. Audit extern: inexistent.
+
+## 17. Revizia seriei, v0.9.3 (2026-12-13, SERIES_REVIEW + RESUME punctual)
+
+Verificare internă a agentului, nu audit extern (E3 nu are audit extern). Detaliile pe observații: `../verificare-revizii-2026-12-13.md` (ID-urile V-E3-…).
+
+- **Text:** „nu poate divulga ce transmite” → „nu poate divulga ce înseamnă semnalele” (S3: operatorul putea divulga pozițiile, cum arată chiar cazul Blanc; vocabularul separat nu e prezentat ca garanție); puntea spre E5, „semnal introdus din afară” → „semnal care nu aparține mesajului” (coerență cu „participantul compromis” din E5; C-E3-064 actualizat); două formule din E1 S7 reluate în S7 („moștenește, odată cu…”, „devine vizibilă când cedează”) reformulate.
+- **Fără surse redeschise:** modificările restrâng formulări, nu adaugă afirmații.
+- **Lungime:** +1 cuvânt.
+- **Validări:** YAML parsat (`version` 0.9.3, `date_published: null`).
+
+**Statut QA intern v0.9.3:** `READY_FOR_EDITORIAL_REVIEW`. Nu înseamnă aprobat, publicat sau auditat extern.
