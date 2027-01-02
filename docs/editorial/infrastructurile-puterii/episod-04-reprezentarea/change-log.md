@@ -3,6 +3,14 @@
 Cea mai recentă versiune sus.
 
 
+## v0.9.4 · 2027-01-02 · imaginile Hollerith 1890
+
+Trei imagini noi în secțiunea despre recensământ (mașina de tabulat, pantograful, schema cititorului), din arhiva autorului, cu status de propunere; precizat că o cartelă acționa mai multe contoare (sursa [10]). Originalele PNG sunt în `imagini/` (ignorate de Git); schema e WebP fără pierderi, celelalte q80. `claims.csv` neschimbat.
+
+## v0.9.3 · 2027-01-02 · observațiile autorului după lectură
+
+Observațiile autorului după lectură: concursul din 1888 și denumirile din 1890 reformulate; introducerea la cele patru locuri ale rupturii rescrisă; tabel comparativ; exemplul ipotetic cu rezervarea de hotel. Fără surse noi.
+
 ## v0.9.2 · 2026-12-31 · actualizare editorială de ritm (cerută de autor)
 
 - **Corpul articolului:** fraze scurte legate, mai puține pauze, ton mai editorial, ca în E1 v0.9.4. 29 paragrafe rescrise.

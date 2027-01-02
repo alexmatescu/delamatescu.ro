@@ -3,7 +3,7 @@ title: "Când realitatea devine date: de la nodurile incașilor la reprezentări
 subtitle: "Infrastructurile puterii, episodul 4 din 5"
 description: "Ce păstrează și ce pierde o înregistrare: de la sforile cu noduri ale incașilor și cartelele din 1890 la felul în care AI stabilește despre cine vorbește."
 document_type: "article"
-version: "0.9.2"
+version: "0.9.4"
 status: "Draft"
 author: "Alex Matescu"
 author_url: "https://delamatescu.ro/despre"
@@ -12,7 +12,7 @@ organization_url: "https://delamatescu.ro/lab"
 
 date_created: "2026-12-12"
 date_published: null
-date_modified: "2026-12-31"
+date_modified: "2027-01-02"
 last_reviewed: "2026-12-13"
 
 language: "ro-RO"
@@ -50,6 +50,14 @@ related_articles:
   - title: "Când internetul încearcă să afle cine ești: ce arată a patra măsurare Tabula Rasa"
     url: "https://delamatescu.ro/lab/articole/tabula-rasa-f3-cand-internetul-incearca-sa-afle-cine-esti"
 version_history:
+  - version: "0.9.4"
+    date: "2027-01-02"
+    status: "Draft"
+    change: "Trei imagini noi în secțiunea despre recensământ (mașina de tabulat, pantograful, schema cititorului), din arhiva autorului, cu status de propunere; precizat că o cartelă acționa mai multe contoare (sursa [10])."
+  - version: "0.9.3"
+    date: "2027-01-02"
+    status: "Draft"
+    change: "Observațiile autorului după lectură: concursul din 1888 și denumirile din 1890 reformulate; introducerea la cele patru locuri ale rupturii rescrisă; tabel comparativ; exemplul ipotetic cu rezervarea de hotel. Fără surse noi."
   - version: "0.9.2"
     date: "2026-12-31"
     status: "Draft"
@@ -100,9 +108,30 @@ Warren Weaver, la care s-a oprit episodul anterior, deosebea în 1949 problema t
 
 Trei secole mai târziu, problema era inversă: statul american nu pierduse convenția, ci avea atât de multe înregistrări, încât nu le mai putea număra.
 
-Prelucrarea recensământului din 1880 a durat aproape un deceniu, [9] așa că pentru 1890 Biroul Recensământului a organizat în 1888 un concurs, în care fiecare concurent trebuia să prelucreze datele din 1880 pentru patru zone din St. Louis. Ceilalți doi au transcris datele în 144,5 și 100,5 ore, iar Herman Hollerith, un fost angajat al biroului, a avut nevoie de 72,5 ore. La sortarea pe categorii (vârstă, rasă, sex), ceilalți au avut nevoie de 44,5 și 55,5 ore, iar el de 5,5. [10] A primit brevetul pe 8 ianuarie 1889, iar recensământul din 1890 a fost primul numărat electric. [11][9]
+Prelucrarea recensământului din 1880 a durat aproape un deceniu, [9] așa că pentru 1890 Biroul Recensământului a organizat în 1888 un concurs cu trei participanți, fiecare trebuind să prelucreze cu propria metodă datele din 1880 pentru patru zone din St. Louis. Unul dintre ei era Herman Hollerith, un fost angajat al biroului, care a transcris datele în 72,5 ore, în timp ce rivalii săi au avut nevoie de 144,5, respectiv 100,5 ore. Diferența a fost și mai mare la sortarea după vârstă, rasă și sex, pe care Hollerith a încheiat-o în 5,5 ore, iar ceilalți doi participanți în 44,5, respectiv 55,5 ore. [10] Hollerith a primit brevetul pe 8 ianuarie 1889, iar recensământul din 1890 a fost primul numărat electric. [11][9] În imaginea de ansamblu, cele patruzeci de cadrane ocupă aproape toată partea de sus a mașinii.
 
-Mecanismul pornea de la o cartelă de hârtie. Funcționarii transferau răspunsurile de pe formularele recenzorilor pe cartele cu un pantograf, așezând un stilet deasupra unei găuri dintr-un șablon și apăsând, iar fiecare gaură din șablon corespundea unei anumite categorii, între caracteristicile perforate fiind vârsta, sexul, culoarea și starea civilă. [9] Un funcționar pregătea cam 500 de cartele pe zi. [10] Cartela era apoi pusă într-un cititor care se închidea ca un fier de vafe, iar acolo unde exista o gaură, un ac cu arc trecea prin hârtie și atingea mercurul de dedesubt, închidea un circuit și avansa unul dintre cele patruzeci de cadrane ale mașinii, după care un clopoțel anunța că citirea s-a încheiat. [10] Aproape toate găurile celor circa 60 de milioane de cartele au fost perforate una câte una, iar cartelele erau mutate și stivuite cu mâna. [12]
+![Birou cu 40 de cadrane în patru rânduri, un cititor cu pârghie și un clopoțel. În dreapta se află masa de sortare.](./imagini/01-masina-de-tabulat-hollerith-1890.webp)
+
+*La recensământul american din 1890, mașina lui Hollerith însuma datele de pe cartele. Funcționarul așeza apoi fiecare cartelă în compartimentul indicat. Reconstituire ilustrată generată cu AI (ChatGPT).*
+
+Mecanismul pornea de la o cartelă de hârtie. Funcționarii transferau răspunsurile de pe formularele recenzorilor pe cartele cu un pantograf, așezând un stilet deasupra unei găuri dintr-un șablon și apăsând, iar fiecare gaură din șablon corespundea unei anumite categorii, între caracteristicile perforate fiind vârsta, sexul, culoarea și starea civilă. [9] Un funcționar pregătea cam 500 de cartele pe zi. [10] În ilustrație se vede cum brațul pantografului transmitea mișcarea de la stiletul din față la poansonul de deasupra cartelei.
+
+![Mâna apasă stiletul în șablonul din față. Brațul metalic transmite mișcarea poansonului care perforează cartela din spate.](./imagini/02-pantograf-hollerith-perforarea-cartelei.webp)
+
+*Funcționarul alegea pe șablon poziția unui răspuns. La apăsarea stiletului, poansonul perfora cartela în locul corespunzător. Reconstituire ilustrată generată cu AI (ChatGPT). Grila și înscrisurile sunt orientative.*
+
+Cartela era apoi pusă într-un cititor care se închidea ca un fier de vafe, iar acolo unde exista o gaură, un ac cu arc trecea prin hârtie și atingea mercurul de dedesubt, închidea un circuit și făcea să avanseze contorul corespunzător de pe unul dintre cele patruzeci de cadrane ale mașinii (o singură cartelă acționând astfel mai multe contoare), după care un clopoțel anunța că citirea s-a încheiat. [10] Schema arată ce se întâmpla în același timp sub două ace vecine, unul oprit de hârtie și celălalt trecut printr-o gaură.
+
+[![Secțiune prin cititor. În stânga, hârtia oprește acul. În dreapta, acul trece prin perforație și atinge mercurul.](./imagini/03-hollerith-cititorul-electric-de-cartele.webp)](./imagini/03-hollerith-cititorul-electric-de-cartele.webp)
+
+*Două poziții de pe aceeași cartelă, citite simultan. Acolo unde acul atingea mercurul, circuitul se închidea și contorul corespunzător avansa cu o unitate. Schemă de principiu realizată cu ChatGPT după descrierea U.S. Census Bureau, „The Hollerith Machine”.*
+
+<details>
+<summary>Descrierea schemei</summary>
+<p>Cu presa închisă, hârtia intactă oprește acul din stânga și comprimă arcul. Circuitul rămâne deschis, iar contorul stă pe loc. În dreapta, acul trece prin perforație și ajunge în mercur. Contactul închide circuitul și contorul avansează cu o unitate. Mai multe perforații pot activa simultan mai multe contoare.</p>
+</details>
+
+Aproape toate găurile celor circa 60 de milioane de cartele au fost perforate una câte una, iar cartelele erau mutate și stivuite cu mâna. [12]
 
 Rezultatul a fost cel promis: au fost prelucrate datele pentru aproape 63 de milioane de oameni, iar publicarea rezultatelor s-a încheiat cu optsprezece luni mai devreme decât în 1880, deși datele erau mai multe. [11] Biroul a folosit variante ale sistemului până în anii 1950. [11]
 
@@ -110,11 +139,11 @@ Rezultatul a fost cel promis: au fost prelucrate datele pentru aproape 63 de mil
 
 Pe primele cartele ale lui Hollerith, sensul fiecărei găuri era tipărit pe carton, însă în 1890 găurile erau împrăștiate pe toată cartela, iar sensul lor nu mai era scris pe ea, [13] ci stătea în șablonul de perforare, în cablajul mașinii și în mintea funcționarilor. Muzeul Smithsonian descrie o cartelă de probă din 1887, folosită pentru statisticile de mortalitate din Baltimore, cu prudența unui arheolog: patru rânduri de găuri numerotate de la 1 la 12 „s-ar putea referi” la luna decesului. [14] Peste mai bine de un secol, și o cartelă perforată cere o convenție ca să fie citită.
 
-Cartela nu putea conține decât ce avea o gaură, iar cineva trebuia să hotărască dinainte ce găuri există. Instrucțiunile pentru recenzorii din 1890 cereau ca, la rubrica „culoare sau rasă”, să fie scris unul dintre opt cuvinte: alb, negru, mulatru, *quadroon*, *octoroon*, chinez, japonez sau indian. Recenzorul trebuia să fie „deosebit de atent” la diferența dintre negri, mulatri, *quadroons* și *octoroons*, „negru” fiind cine avea trei sferturi sau mai mult „sânge negru”, „mulatru” cine avea între trei optimi și cinci optimi, *quadroon* cine avea un sfert și *octoroon* cine avea o optime „sau orice urmă”. [15] Instrucțiunile nu spun cum ar fi putut un recenzor, la ușa unei case, să măsoare o fracțiune de ascendență.
+Cartela nu putea conține decât ce avea o gaură, iar cineva trebuia să hotărască dinainte ce găuri există. Instrucțiunile pentru recenzorii din 1890 cereau ca, la rubrica „culoare sau rasă”, recenzorul să treacă una dintre opt denumiri: alb, negru, mulatru, *quadroon*, *octoroon*, chinez, japonez sau indian. Recenzorul trebuia să fie „deosebit de atent” la diferența dintre negri, mulatri, *quadroons* și *octoroons*, „negru” fiind cine avea trei sferturi sau mai mult „sânge negru”, „mulatru” cine avea între trei optimi și cinci optimi, *quadroon* cine avea un sfert și *octoroon* cine avea o optime „sau orice urmă”. [15] Instrucțiunile nu spun cum ar fi putut un recenzor, la ușa unei case, să măsoare o fracțiune de ascendență.
 
 Categoriile fuseseră cerute de Congres, iar statisticianul Walter Willcox scria în 1904 că o asemenea precizie „nu poate fi obținută” și că, după rezultatele „înșelătoare” din 1890, Biroul a renunțat în 1900 la această diferențiere după presupusa fracțiune de ascendență, clasificarea după rasă rămânând. [16] Odată perforată, însă, gaura pentru *octoroon* era numărată cu aceeași exactitate mecanică precum cea pentru vârstă, pentru că mașina nu avea cum să știe ce fel de judecată stătea în spatele fiecărei găuri.
 
-Aici se vede și limita cadrului lui Weaver, al cărui model începe cu o sursă care „alege un mesaj dorit dintr-un set de mesaje posibile” [8] și nu întreabă cine a făcut setul. Recenzorul din 1890 alegea între opt cuvinte, iar alegerea lui putea fi transmisă, perforată și numărată fără nicio pierdere tehnică. Prima deformare se produsese deja, înainte ca diagrama lui Weaver să înceapă, atunci când s-a decis ce cuvinte există.
+Aici se vede și limita cadrului lui Weaver, al cărui model începe cu o sursă care „alege un mesaj dorit dintr-un set de mesaje posibile” [8] și nu întreabă cine a făcut setul. Recenzorul din 1890 alegea între opt denumiri, iar alegerea lui putea fi transmisă, perforată și numărată fără nicio pierdere tehnică. Prima deformare se produsese deja, înainte ca diagrama lui Weaver să înceapă, atunci când s-a decis ce denumiri există.
 
 Al doilea episod al seriei a pornit de la un registru din epoca mongolă care spune despre un om pe nume Intu un singur lucru: că a dat un cal. Pentru majoritatea americanilor recenzați în 1890, nici atât nu se mai poate consulta în formularul individual al acelui recensământ, pentru că pe 10 ianuarie 1921 un incendiu în subsolul Departamentului Comerțului de la Washington, împreună cu apa folosită la stingerea lui, a distrus sau a deteriorat cea mai mare parte a formularelor originale. [17] În 1933, Congresul a autorizat eliminarea celor rămase, distruse în anii următori. [17][18] Tabelele rezultate din numărătoare au supraviețuit, iar formularele, rând cu rând, aproape deloc.
 
@@ -156,7 +185,7 @@ Analogia cu khipu are o limită clară, pentru că femeia din Peru știa ce puse
 
 ## Patru locuri în care se poate rupe firul
 
-Același simptom, un răspuns greșit despre cineva, poate avea cauze foarte diferite, iar pentru diagnostic contează să le ținem separate. Primele trei țin de producerea răspunsului, a patra și de evaluarea lui, lista nefiind completă, iar cauzele putându-se combina.
+Un răspuns greșit despre cineva arată la fel pe ecran, oriunde s-ar fi produs greșeala. Firul care leagă informația din lume de acel răspuns trece însă prin mai multe locuri și se poate rupe în oricare dintre ele: în sursa din care pornește informația, în recuperarea acesteia, în asocierea ei cu o persoană sau în interpretare. Le luăm pe rând, pentru că diagnosticul depinde de locul rupturii. Lista nu e completă, iar cauzele se pot combina.
 
 **Sursa poate fi greșită.** O pagină poate conține o informație falsă sau învechită, iar sistemul o poate reda corect. Weaver își imagina, în 1949, o căsuță suplimentară în diagrama lui, numită „zgomot semantic”, pentru distorsiunile de sens introduse chiar de sursă, fără intenție. [8]
 
@@ -168,13 +197,22 @@ Același simptom, un răspuns greșit despre cineva, poate avea cauze foarte dif
 
 Același răspuns greșit poate rezulta din cauze diferite, uneori combinate. Studiile Lab-ului insistă asupra acestui lucru: o contaminare a identității e un rezultat observabil, dar mecanismul care a produs-o nu poate fi dedus automat din răspuns. Răspunsul final, luat singur, nu permite întotdeauna identificarea sigură a locului în care s-a rupt firul, pentru asta trebuind văzute și sursele, condițiile în care au fost recuperate și dovezile verificării.
 
+| Locul rupturii | Ce merge prost | Sursa este corectă? | Exemplu din text |
+|---|---|---|---|
+| **Sursa** | Informația este falsă sau învechită, iar sistemul o poate reda fidel | Nu | „Zgomotul semantic” al lui Weaver: sensul e distorsionat chiar de sursă, fără intenție |
+| **Recuperarea** | Sistemul nu găsește sursa potrivită sau nu caută deloc | Poate fi, dar nu ajunge în răspuns | Asistentul care nu a căutat pe web la cinci interogări din măsurarea Tabula Rasa |
+| **Asocierea** | Informația este legată de entitatea greșită | Poate fi corectă | Afacerea de familie din 2021 confundată cu Taste the Corn; fotografia altui om lângă un text corect |
+| **Interpretarea** | O sursă este citită greșit, de sistem sau de cel care evaluează răspunsul | Poate fi corectă | Proiectul real tratat inițial drept confabulare în adjudecarea studiului |
+
 ## Când reprezentarea pune ceva în mișcare
 
 Sforile din *residencia* descrisă de Acosta nu erau doar memorie, ci intrau într-o procedură, ca „martori”, iar procedura privea un om și banii pe care îi datora. [1] O reprezentare devenea probă, cu urmări pentru cineva.
 
 Weaver avea un nume și pentru acest pas, al treilea nivel al comunicării, cel al efectului, adică măsura în care sensul primit duce la comportamentul dorit. [8] Cât timp o eroare de reprezentare rămâne un răspuns pe un ecran, cineva o poate citi, verifica și corecta. Când același răspuns devine punctul de plecare al unei acțiuni, precum un mesaj trimis, o rezervare, o plată sau o decizie despre cineva, întrebarea se schimbă, pentru că nu mai e doar dacă sistemul a înțeles corect, ci și cine i-a dat voie să acționeze pe baza a ceea ce a înțeles și cine răspunde dacă a înțeles greșit.
 
-Este întrebarea ultimului episod al seriei, *Cine îi dă voie agentului să acționeze?* (în pregătire).
+Să presupunem că cineva îi cere unui agent să îi rezerve o cameră la un hotel prezent în mai multe orașe. Accidental, rezervarea este făcută în alt oraș decât cel în care omul intenționează să meargă, dar e făcută pe numele lui, plătită și finalizată corect până în acel punct. La recepția hotelului din orașul bun, asistentul va da din umeri și nu va putea confirma rezervarea, iar dacă sistemul lui nu e conectat la sistemele hotelurilor din celelalte orașe, nici nu va putea identifica greșeala. Numele hotelului era cel bun, dar fusese legat de alt oraș. Și rămâne întrebarea: cine doarme în camera de hotel în noaptea respectivă, în timp ce titularul rezervării doarme în mașină?
+
+*Cine îi dă voie agentului să acționeze?* (în pregătire), ultimul episod al seriei, pornește de aici.
 
 ## Surse și metodologie
 

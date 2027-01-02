@@ -3,6 +3,14 @@
 Cea mai recentă versiune sus.
 
 
+## v0.9.6 · 2027-01-02 · imaginile din Tours și Paris
+
+Trei imagini noi în secțiunea „Mănușile cenușii de la Tours” (mărturisirea lui Lucas, agentul de la Paris, postul lui Guibout), din arhiva autorului, cu status de propunere; paragraful despre mecanism împărțit în trei, cu [12] și la cel despre pachet. Originalele PNG sunt în `imagini/` (ignorate de Git); WebP q80. `claims.csv` neschimbat.
+
+## v0.9.5 · 2027-01-02 · observația autorului după lectură
+
+Observația autorului după lectură: întrebările din „Lanțul răspunderii” trecute în listă. Intră și ajustările manuale ale autorului în S4, S9 și S11.
+
 ## v0.9.4 · 2026-12-31 · actualizare editorială de ritm (cerută de autor)
 
 - **Corpul articolului:** fraze scurte legate, mai puține pauze, ton mai editorial, ca în E1 v0.9.4. 29 paragrafe rescrise.

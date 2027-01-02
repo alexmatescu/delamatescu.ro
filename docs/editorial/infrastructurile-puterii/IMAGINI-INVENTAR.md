@@ -157,6 +157,45 @@ Specificațiile din `imagini.md` ale fiecărui episod sunt **istorice**. Unde di
 - **Poziție:** „deschidere”, după paragraful care începe „Documentare încheiată la 12 decembrie 2026, revizuită la 13…”
 - **Stare:** integrată; verificată tehnic; neaprobată.
 
+## E4 · reconstituire ilustrată · `01-masina-de-tabulat-hollerith-1890.webp`
+
+- **Cale:** `episod-04-reprezentarea/imagini/01-masina-de-tabulat-hollerith-1890.webp` → la publicare `/images/lab/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai/01-masina-de-tabulat-hollerith-1890.webp`
+- **Format:** WebP 1536 × 1024 (q80)
+- **Titlu:** Mașina de tabulat a lui Herman Hollerith
+- **Alt text:** „Birou cu 40 de cadrane în patru rânduri, un cititor cu pârghie și un clopoțel. În dreapta se află masa de sortare.”
+- **Legendă (în draft):** *La recensământul american din 1890, mașina lui Hollerith însuma datele de pe cartele. Funcționarul așeza apoi fiecare cartelă în compartimentul indicat. Reconstituire ilustrată generată cu AI (ChatGPT).*
+- **Descriere extinsă:** Vedere de ansamblu a mașinii de tabulat. Pe birou se văd teancurile de cartele și presa de citire. Un cablu leagă aparatul de masa de sortare.
+- **Referințe:** [U.S. Census Bureau — The Hollerith Machine](https://www.census.gov/about/history/bureau-history/census-innovations/technology/hollerith-machine.html), [The Henry Ford — Hollerith Tabulating Machine, 1890](https://www.thehenryford.org/collections/explore/artifact/141019)
+- **Limitele reprezentării:** desen generat cu AI, nu document de epocă; detaliile nu sunt probă istorică.
+- **Poziție:** „Recensământul care nu mai încăpea în mâinile oamenilor”.
+- **Stare:** integrată ca propunere; neaprobată.
+
+## E4 · reconstituire ilustrată · `02-pantograf-hollerith-perforarea-cartelei.webp`
+
+- **Cale:** `episod-04-reprezentarea/imagini/02-pantograf-hollerith-perforarea-cartelei.webp` → la publicare `/images/lab/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai/02-pantograf-hollerith-perforarea-cartelei.webp`
+- **Format:** WebP 1536 × 1024 (q80)
+- **Titlu:** Cum perfora funcționarul cartela cu pantograful
+- **Alt text:** „Mâna apasă stiletul în șablonul din față. Brațul metalic transmite mișcarea poansonului care perforează cartela din spate.”
+- **Legendă (în draft):** *Funcționarul alegea pe șablon poziția unui răspuns. La apăsarea stiletului, poansonul perfora cartela în locul corespunzător. Reconstituire ilustrată generată cu AI (ChatGPT). Grila și înscrisurile sunt orientative.*
+- **Descriere extinsă:** În prim-plan se află șablonul cu găuri de ghidare. În spate, cartela stă fixată între două ghidaje, sub poanson. Brațul metalic leagă cele două puncte de lucru.
+- **Referințe:** [U.S. Census Bureau — The Hollerith Machine](https://www.census.gov/about/history/bureau-history/census-innovations/technology/hollerith-machine.html), [Smithsonian Institution — Hollerith Pantograph Card Punch](https://www.si.edu/object/hollerith-pantograph-card-punch:nmah_694411)
+- **Limitele reprezentării:** desen generat cu AI, nu document de epocă; detaliile nu sunt probă istorică.
+- **Poziție:** „Recensământul care nu mai încăpea în mâinile oamenilor”.
+- **Stare:** integrată ca propunere; neaprobată.
+
+## E4 · schemă · `03-hollerith-cititorul-electric-de-cartele.webp`
+
+- **Cale:** `episod-04-reprezentarea/imagini/03-hollerith-cititorul-electric-de-cartele.webp` → la publicare `/images/lab/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai/03-hollerith-cititorul-electric-de-cartele.webp`
+- **Format:** WebP 3200 × 2080 (fără pierderi)
+- **Titlu:** Cum citea mașina o cartelă?
+- **Alt text:** „Secțiune prin cititor. În stânga, hârtia oprește acul. În dreapta, acul trece prin perforație și atinge mercurul.”
+- **Legendă (în draft):** *Două poziții de pe aceeași cartelă, citite simultan. Acolo unde acul atingea mercurul, circuitul se închidea și contorul corespunzător avansa cu o unitate. Schemă de principiu realizată cu ChatGPT după descrierea U.S. Census Bureau, „The Hollerith Machine”.*
+- **Descriere extinsă:** Cu presa închisă, hârtia intactă oprește acul din stânga și comprimă arcul. Circuitul rămâne deschis, iar contorul stă pe loc. În dreapta, acul trece prin perforație și ajunge în mercur. Contactul închide circuitul și contorul avansează cu o unitate. Mai multe perforații pot activa simultan mai multe contoare.
+- **Referințe:** [U.S. Census Bureau — The Hollerith Machine](https://www.census.gov/about/history/bureau-history/census-innovations/technology/hollerith-machine.html)
+- **Limitele reprezentării:** desen generat cu AI, nu document de epocă; detaliile nu sunt probă istorică.
+- **Poziție:** „Recensământul care nu mai încăpea în mâinile oamenilor”.
+- **Stare:** integrată ca propunere; neaprobată.
+
 ## E4 · diagramă · `e4-ce-intra-in-inregistrare.svg`
 
 - **Cale:** `episod-04-reprezentarea/imagini/e4-ce-intra-in-inregistrare.svg` → la publicare `/images/lab/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai/e4-ce-intra-in-inregistrare.svg`
@@ -226,6 +265,45 @@ Specificațiile din `imagini.md` ale fiecărui episod sunt **istorice**. Unde di
 - **Limitele reprezentării:** Opțiuni de proiectare, nu etape obligatorii; nu e o garanție de securitate.
 - **Poziție:** „Când eroarea devine faptă”, după paragraful care începe „Aici se leagă firul seriei. Episodul anterior a arătat că, d…”
 - **Stare:** integrată; verificată tehnic; neaprobată.
+
+## E5 · scenă ilustrată · `e5-01-tours-marturisirea-lui-lucas.webp`
+
+- **Cale:** `episod-05-autorizarea/imagini/e5-01-tours-marturisirea-lui-lucas.webp` → la publicare `/images/lab/cine-ii-da-voie-agentului-sa-actioneze/e5-01-tours-marturisirea-lui-lucas.webp`
+- **Format:** WebP 1536 × 1024 (q80)
+- **Titlu:** Mărturisirea lui Lucas la Tours
+- **Alt text:** „Lucas, sprijinit pe perne, vorbește cu un bărbat care ține o pană deasupra unui carnet. La fereastră se vede un telegraf optic.”
+- **Legendă (în draft):** *Tours, mai 1836. Potrivit lui Du Camp, Lucas a mărturisit în timpul anchetei că semnalele erau folosite pe ascuns. [12] Scenă imaginată cu AI (ChatGPT), în scop ilustrativ.*
+- **Descriere extinsă:** Într-o cameră luminată de fereastră, Lucas ridică o mână în timp ce vorbește. Bărbatul de lângă pat se oprește din scris. Silueta telegrafului leagă scena de postul de pe primărie.
+- **Referințe:** [Maxime Du Camp, Le Télégraphe et l’administration télégraphique (1867), sursa [12] din E5](https://fr.wikisource.org/wiki/Le_T%C3%A9l%C3%A9graphe_et_l%E2%80%99administration_t%C3%A9l%C3%A9graphique)
+- **Limitele reprezentării:** Înfățișarea personajelor, interlocutorul, camera și vederea de la fereastră țin de interpretarea artistică.
+- **Poziție:** „Mănușile cenușii de la Tours”.
+- **Stare:** integrată ca propunere; neaprobată.
+
+## E5 · scenă ilustrată · `e5-02-paris-renta-si-manusile-albe.webp`
+
+- **Cale:** `episod-05-autorizarea/imagini/e5-02-paris-renta-si-manusile-albe.webp` → la publicare `/images/lab/cine-ii-da-voie-agentului-sa-actioneze/e5-02-paris-renta-si-manusile-albe.webp`
+- **Format:** WebP 1536 × 1024 (q80)
+- **Titlu:** Mănușile albe și renta de 3%
+- **Alt text:** „Un bărbat consultă o foaie cu cotații lângă o pereche de mănuși albe pe hârtie de împachetat. Afară se vede o diligență.”
+- **Legendă (în draft):** *Paris. O pereche de mănuși albe îi transmitea lui Guibout că renta crescuse. [12] Scenă imaginată cu AI (ChatGPT), în scop ilustrativ. Cotațiile sunt fictive.*
+- **Descriere extinsă:** Agentul fraților Blanc consultă o foaie cu cotațiile rentei de 3%. Mănușile albe, hârtia și sfoara așteaptă pe masă. Dincolo de fereastră se văd bursa și o diligență.
+- **Referințe:** [Maxime Du Camp, Le Télégraphe et l’administration télégraphique (1867), sursa [12] din E5](https://fr.wikisource.org/wiki/Le_T%C3%A9l%C3%A9graphe_et_l%E2%80%99administration_t%C3%A9l%C3%A9graphique)
+- **Limitele reprezentării:** Imaginea exemplifică o creștere. Păstrează titlul secțiunii și distincția dintre cele două culori. Cotațiile din imagine sunt inventate.
+- **Poziție:** „Mănușile cenușii de la Tours”.
+- **Stare:** integrată ca propunere; neaprobată.
+
+## E5 · scenă ilustrată · `e5-03-tours-guibout-telegraful-chappe.webp`
+
+- **Cale:** `episod-05-autorizarea/imagini/e5-03-tours-guibout-telegraful-chappe.webp` → la publicare `/images/lab/cine-ii-da-voie-agentului-sa-actioneze/e5-03-tours-guibout-telegraful-chappe.webp`
+- **Format:** WebP 1536 × 1024 (q80)
+- **Titlu:** Guibout și semnalul fals de la Tours
+- **Alt text:** „Guibout acționează o manivelă sub brațele telegrafului optic. Pe masă se văd mănușile albe și registrul de semnale.”
+- **Legendă (în draft):** *Tours, postul nr. 4. Guibout introducea semnalul convenit într-o depeșă oficială, apoi anunța o eroare. [12] Scenă imaginată cu AI (ChatGPT), în scop ilustrativ. Poziția brațelor este orientativă.*
+- **Descriere extinsă:** O vedere în secțiune arată postul telegrafic și brațele mobile de pe acoperiș. În încăpere se văd manivela, scripeții, luneta și pachetul desfăcut. Perechea de mănuși leagă scena de cea din Paris.
+- **Referințe:** [Maxime Du Camp, Le Télégraphe et l’administration télégraphique (1867), sursa [12] din E5](https://fr.wikisource.org/wiki/Le_T%C3%A9l%C3%A9graphe_et_l%E2%80%99administration_t%C3%A9l%C3%A9graphique)
+- **Limitele reprezentării:** Poziția brațelor este convențională. Ilustrația nu identifică pozițiile istorice ale semnalului fals sau ale celui de eroare.
+- **Poziție:** „Mănușile cenușii de la Tours”.
+- **Stare:** integrată ca propunere; neaprobată.
 
 ## Opțiuni care nu sunt integrate
 

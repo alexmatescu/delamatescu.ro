@@ -3,7 +3,7 @@ title: "Cine îi dă voie agentului să acționeze? De la autorizațiile imperia
 subtitle: "Infrastructurile puterii, episodul 5 din 5"
 description: "Cine dă dreptul de a acționa și cine răspunde: de la tăblițele de autoritate mongole și o fraudă prin telegraf din 1834 la permisiunile agenților AI."
 document_type: "article"
-version: "0.9.4"
+version: "0.9.6"
 status: "Draft"
 author: "Alex Matescu"
 author_url: "https://delamatescu.ro/despre"
@@ -12,7 +12,7 @@ organization_url: "https://delamatescu.ro/lab"
 
 date_created: "2026-12-12"
 date_published: null
-date_modified: "2026-12-31"
+date_modified: "2027-01-02"
 last_reviewed: "2026-12-13"
 
 language: "ro-RO"
@@ -50,6 +50,14 @@ related_articles:
   - title: "Anatomia declinului (Ep. 3) – Mongolii și imperiul sfâșiat după Kublai Han"
     url: "https://delamatescu.ro/blog/anatomia-declinului-ep-3-mongolii-si"
 version_history:
+  - version: "0.9.6"
+    date: "2027-01-02"
+    status: "Draft"
+    change: "Trei imagini noi în secțiunea „Mănușile cenușii de la Tours” (mărturisirea lui Lucas, agentul de la Paris, postul lui Guibout), din arhiva autorului, cu status de propunere; paragraful despre mecanism împărțit în trei, cu [12] și la cel despre pachet."
+  - version: "0.9.5"
+    date: "2027-01-02"
+    status: "Draft"
+    change: "Observația autorului după lectură: întrebările din „Lanțul răspunderii” trecute în listă. Intră și ajustările manuale ale autorului în S4, S9 și S11."
   - version: "0.9.4"
     date: "2026-12-31"
     status: "Draft"
@@ -130,13 +138,29 @@ Accesul la cont nu stabilește însă și limitele mandatului. În exemplul nost
 
 *Exemplu ipotetic. Validitatea accesului, dreptul de a executa operația și limitele cererii sunt verificări distincte. Confirmarea, când este necesară, privește rezervarea concretă.*
 
-Al treilea și al patrulea episod au urmat cele trei niveluri ale comunicării descrise de Warren Weaver în 1949, până la ultimul, al efectului: mesajul înțeles produce sau nu ce voia expeditorul? [11] Pentru un agent, comportamentul nu mai e al unui om care a citit un mesaj, ci operația executată chiar de sistem. Aici se oprește însă cadrul lui Weaver, care măsoară efectul față de ce a dorit expeditorul și nu întreabă dacă expeditorul avea dreptul să-l dorească, dacă instrucțiunea venea într-adevăr de la el și nici cine răspunde când comportamentul îl lovește pe altcineva. Acestea nu mai sunt probleme de comunicare, ci de autoritate.
+Al treilea și al patrulea episod au urmat cele trei niveluri ale comunicării descrise de Warren Weaver în 1949, până la ultimul, al efectului: mesajul înțeles produce sau nu ce voia expeditorul? [11] Pentru un agent, comportamentul nu mai e al unui om care a citit un mesaj, ci operația executată chiar de sistem. Aici se oprește însă cadrul lui Weaver, care măsoară efectul față de ce a dorit expeditorul și nu întreabă dacă expeditorul avea dreptul să-l dorească, dacă instrucțiunea venea într-adevăr de la el și nici cine răspunde când comportamentul țintește pe altcineva. Acestea nu mai sunt probleme de comunicare, ci de autoritate.
 
 ## Mănușile cenușii de la Tours
 
 Al treilea episod al seriei a pomenit în trecere frauda fraților Blanc, ca exemplu de semn străin strecurat într-o rețea care nu înțelegea ce transmite, însă detaliile ei arată mai mult decât atât.
 
-Descrierea completă e a jurnalistului Maxime Du Camp, într-un articol din 1867. În mai 1836, directorul telegrafului din Tours a fost informat că Guibout și Lucas, operatorii postului nr. 4, aflat pe clădirea primăriei, foloseau semnalele pe ascuns, iar în timpul anchetei Lucas, bolnav și aproape de moarte, a mărturisit tot. [12] Mecanismul era acesta: un agent al fraților François și Joseph Blanc, speculanți la bursă din Bordeaux, urmărea la Paris cursul rentei de 3% și, dacă renta scădea, îi trimitea lui Guibout prin poștă o pereche de mănuși sau de ciorapi cenușii, iar dacă urca, mănuși albe sau un fular. Imediat după sosirea diligenței poștale de la Paris, Guibout introducea în prima depeșă oficială spre Bordeaux un semnal fals convenit, apoi transmitea semnalul pentru „eroare”. [12]
+Descrierea completă e a jurnalistului Maxime Du Camp, într-un articol din 1867. În mai 1836, directorul telegrafului din Tours a fost informat că Guibout și Lucas, operatorii postului nr. 4, aflat pe clădirea primăriei, foloseau semnalele pe ascuns, iar în timpul anchetei Lucas, bolnav și aproape de moarte, a mărturisit tot. [12] În scena imaginată aici, telegraful se vede prin fereastră, între Lucas și omul care îi ascultă mărturisirea.
+
+![Lucas, sprijinit pe perne, vorbește cu un bărbat care ține o pană deasupra unui carnet. La fereastră se vede un telegraf optic.](./imagini/e5-01-tours-marturisirea-lui-lucas.webp)
+
+*Tours, mai 1836. Potrivit lui Du Camp, Lucas a mărturisit în timpul anchetei că semnalele erau folosite pe ascuns. [12] Scenă imaginată cu AI (ChatGPT), în scop ilustrativ.*
+
+Mecanismul era acesta: un agent al fraților François și Joseph Blanc, speculanți la bursă din Bordeaux, urmărea la Paris cursul rentei de 3% și, dacă renta scădea, îi trimitea lui Guibout prin poștă o pereche de mănuși sau de ciorapi cenușii, iar dacă urca, mănuși albe sau un fular. [12] În ilustrație, vestea că renta a crescut stă pe hârtia de împachetat, gata de trimis la Tours.
+
+![Un bărbat consultă o foaie cu cotații lângă o pereche de mănuși albe pe hârtie de împachetat. Afară se vede o diligență.](./imagini/e5-02-paris-renta-si-manusile-albe.webp)
+
+*Paris. O pereche de mănuși albe îi transmitea lui Guibout că renta crescuse. [12] Scenă imaginată cu AI (ChatGPT), în scop ilustrativ. Cotațiile sunt fictive.*
+
+Imediat după sosirea diligenței poștale de la Paris, Guibout introducea în prima depeșă oficială spre Bordeaux un semnal fals convenit, apoi transmitea semnalul pentru „eroare”. [12] În ilustrația postului de la Tours, mănușile au ajuns pe masa lui Guibout. De aici, vestea își continua drumul prin mișcarea brațelor telegrafului.
+
+![Guibout acționează o manivelă sub brațele telegrafului optic. Pe masă se văd mănușile albe și registrul de semnale.](./imagini/e5-03-tours-guibout-telegraful-chappe.webp)
+
+*Tours, postul nr. 4. Guibout introducea semnalul convenit într-o depeșă oficială, apoi anunța o eroare. [12] Scenă imaginată cu AI (ChatGPT), în scop ilustrativ. Poziția brațelor este orientativă.*
 
 Semnalul fals mergea totuși până la capătul liniei, repetat din post în post, iar la Bordeaux directorul îl scotea din depeșă, numai că acolo operatorul turnului Saint-Michel îl citise deja și îl comunicase unui funcționar al fraților Blanc. [12] Între 22 august 1834 și 25 august 1836, frații au primit semnalul de 121 de ori, iar Guibout primea 300 de franci pe lună și 50 pentru fiecare semnal fals, într-o vreme în care câștiga un franc și jumătate pe zi. [12] Muzeul Poștei din Paris confirmă, în linii mari, frauda și legea care i-a urmat. [13]
 
@@ -166,7 +190,14 @@ Dualitatea nu ține de obiect, ci de cine îl emite și de cine îl folosește. 
 
 ## Lanțul răspunderii
 
-Când un agent face ceva greșit, întrebarea „cine e de vină?” ascunde mai multe întrebări: ce poate face sistemul, adică *capacitatea* lui tehnică, stabilită de cei care l-au construit, cine i-a dat voie să facă operația, adică *autorizarea*, ce componentă a executat-o efectiv, adică *execuția*, și cine o putea opri, corecta sau anula, adică *controlul*. Apoi, separat, vine ce răspundere au organizațiile implicate față de clienți și ce spune legea, care diferă de la o țară la alta. Delegarea execuției mută operația, dar nu mută de la sine răspunderea.
+Când un agent face ceva greșit, întrebarea „cine e de vină?” ascunde mai multe întrebări:
+
+- **capacitatea:** ce poate face sistemul din punct de vedere tehnic, așa cum l-au construit cei care l-au realizat?
+- **autorizarea:** cine i-a dat voie să facă operația?
+- **execuția:** ce componentă a executat-o efectiv?
+- **controlul:** cine o putea opri, corecta sau anula?
+
+Apoi, separat, vine ce răspundere au organizațiile implicate față de clienți și ce spune legea, care diferă de la o țară la alta. Delegarea execuției mută operația, dar nu mută de la sine răspunderea.
 
 Procesul de la Tours arată cât de ușor se pot pierde faptele printre aceste distincții. În martie 1837, juriul curții cu jurați a primit trei întrebări despre Guibout. A transmis alte semnale decât cele ale administrației? Da. A primit daruri ca să le transmită? Da. Transmițându-le, a făcut un act al funcției sale? Nu. Prin acest ultim răspuns, acuzații nu au fost achitați, ci absolviți. Faptele erau recunoscute, dar, în relatarea lui Du Camp, răspunsul juriului le scotea de sub articolele 177 și 179 din Codul penal, invocate în proces. Cazul, scrie el, „nu fusese prevăzut de lege”. [12]
 
@@ -184,13 +215,13 @@ Ar fi greșit să explicăm sfârșitul imperiului prin tăblițe sau prin poșt
 
 Nicio măsură nu rezolvă singură problema, iar OWASP admite că, din cauza felului în care funcționează modelele generative, nu e clar dacă există metode sigure de prevenire a injectării de instrucțiuni. [14] Consecințele se pot totuși limita, iar documentele citate în acest episod converg spre câteva practici, dintre care unele seamănă, ca funcție, cu ce au încercat administratorii poștei mongole, dar se deosebesc de ele prin scară și prin faptul că sunt verificate de programe, nu de oameni la poarta stației.
 
-Permisiunile trebuie să fie pe măsura sarcinii: un agent care citește nu are nevoie de dreptul de a șterge sau de a trimite, iar domeniile de acces cerute trebuie să fie cele minime. [8][16] Decizia dacă o acțiune e permisă trebuie luată în sistemele care o execută, nu lăsată pe seama modelului. [16] Conținutul venit din surse externe trebuie separat de instrucțiunile utilizatorului și marcat ca neverificat. [14] Acțiunile cu efecte importante, de la o plată la un mesaj trimis în numele cuiva, cer confirmarea unui om, pentru acțiunea concretă, nu pentru sarcină în general. [10][14][16] Grefierul lui Polo nota ora fiecărei sosiri. Echivalentul de azi e jurnalul de execuție, care arată ce a făcut agentul, când și cu ce drept. OWASP spune deschis că jurnalele și limitarea numărului de acțiuni nu previn abuzul, dar îi reduc paguba și dau timp ca el să fie observat. [16] Cheile vechi trebuie retrase: regula mongolă care cerea retragerea tăblițelor la fiecare schimbare de domnie era bună, numai că nu se aplica. [2]
+Permisiunile trebuie să fie pe măsura sarcinii: un agent care citește nu are nevoie de dreptul de a șterge sau de a trimite, iar domeniile de acces cerute trebuie să fie cele minime. [8][16] Decizia dacă o acțiune e permisă sau nu trebuie luată în sistemele care o execută, nu lăsată pe seama modelului. [16] Conținutul venit din surse externe trebuie separat de instrucțiunile utilizatorului și marcat ca neverificat. [14] Acțiunile cu efecte importante, de la o plată la un mesaj trimis în numele cuiva, cer confirmarea unui om, pentru acțiunea concretă, nu pentru sarcină în general. [10][14][16] Grefierul lui Polo nota ora fiecărei sosiri. Echivalentul de azi e jurnalul de execuție, care arată ce a făcut agentul, când și cu ce drept. OWASP spune deschis că jurnalele și limitarea numărului de acțiuni nu previn abuzul, dar îi reduc paguba și dau timp ca el să fie observat. [16] Cheile vechi trebuie retrase: regula mongolă care cerea retragerea tăblițelor la fiecare schimbare de domnie era bună, numai că nu se aplica. [2]
 
 Și trebuie să existe cineva care poate fi întrebat. Augustus voia, potrivit lui Suetonius, un mesager care să poată răspunde la întrebări despre depeșa pe care o aducea. [19] După ce un agent a acționat, programul nu poate răspunde în locul celor care l-au pus să acționeze. Cineva trebuie să poată explica ce i s-a permis, de cine și de ce.
 
 ## Curierul și cheia
 
-În primul episod al seriei, un curier se apropia de o stație, cu clopoței la brâu. Dacă ducea o depeșă urgentă, putea avea la el tăblița cu gerfalcon, iar cu ea putea da jos de pe cal pe oricine întâlnea. [4] Puterea lui era mare și îngustă, pentru că el nu stabilea ce scrie în depeșă și nici ce se hotăra pe baza ei, emitentul și destinatarul având alte roluri și alte responsabilități. Dar nici executanții nu stăteau în afara regulilor: la posturile alergătorilor, scrie Polo, cei care își făceau prost treaba erau pedepsiți. [4]
+În primul episod al seriei, un curier se apropia de o stație, cu clopoței la brâu. Dacă ducea o depeșă urgentă, putea avea la el tăblița cu gerfalcon, iar cu ea putea da jos de pe cal pe oricine întâlnea. [4] Puterea lui era mare și îngustă, pentru că el nu stabilea ce scrie în depeșă și nici ce se hotăra pe baza ei, emitentul și destinatarul având alte roluri și alte responsabilități, dar nici executanții nu stăteau în afara regulilor: la posturile alergătorilor, scrie Polo, cei care își făceau prost treaba erau pedepsiți. [4]
 
 Un agent AI care primește un token poartă o cheie asemănătoare. După cum e configurat, sistemul din care face parte poate face și ce curierul nu făcea: citește, interpretează, combină și execută. Aceste puteri nu vin doar din token, ci din instrumentele și drepturile pe care i le dă cineva. Între cei doi stă întrebarea care a străbătut seria: crește capacitatea de a administra responsabil aceste infrastructuri în același ritm în care crește puterea lor de a produce schimbări?
 
