@@ -19,7 +19,7 @@
       "dataCreare": "2026-12-11",
       "dataPublicare": "2027-01-02T21:15:00+02:00",
       "dataModificare": "2027-01-02",
-      "ultimaVerificare": "2026-12-11",
+      "ultimaVerificare": "2027-01-02",
       "fisierMd": "src/content/lab/articles/39.de-la-reteaua-yam-la-agentii-ai.md",
       "fisierTs": "src/data/lab-content/39. de-la-reteaua-yam-la-agentii-ai.ts",
       "wiring": {
@@ -32,7 +32,7 @@
       "imagine": "https://delamatescu.ro/images/lab/de-la-reteaua-yam-la-agentii-ai/e1-coperta-schimb-de-cai.webp",
       "jsonLd": "@graph",
       "nrCitari": 17,
-      "zileDeLaVerificare": 22,
+      "zileDeLaVerificare": 0,
       "anomalii": []
     },
     {
@@ -49,7 +49,7 @@
       "dataCreare": "2026-12-12",
       "dataPublicare": "2027-01-02T21:15:01+02:00",
       "dataModificare": "2027-01-02",
-      "ultimaVerificare": "2026-12-13",
+      "ultimaVerificare": "2027-01-02",
       "fisierMd": "src/content/lab/articles/40.pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date.md",
       "fisierTs": "src/data/lab-content/40. pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date.ts",
       "wiring": {
@@ -62,7 +62,7 @@
       "imagine": "https://delamatescu.ro/images/lab/pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date/e2-coperta-munca-din-spatele-vitezei.webp",
       "jsonLd": "@graph",
       "nrCitari": 20,
-      "zileDeLaVerificare": 20,
+      "zileDeLaVerificare": 0,
       "anomalii": []
     },
     {
@@ -109,7 +109,7 @@
       "dataCreare": "2026-12-12",
       "dataPublicare": "2027-01-02T21:15:03+02:00",
       "dataModificare": "2027-01-02",
-      "ultimaVerificare": "2026-12-13",
+      "ultimaVerificare": "2027-01-02",
       "fisierMd": "src/content/lab/articles/42.cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai.md",
       "fisierTs": "src/data/lab-content/42. cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai.ts",
       "wiring": {
@@ -122,7 +122,7 @@
       "imagine": "https://delamatescu.ro/images/lab/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai/e4-coperta-khipu-obiectul-si-cititorul.webp",
       "jsonLd": "@graph",
       "nrCitari": 20,
-      "zileDeLaVerificare": 20,
+      "zileDeLaVerificare": 0,
       "anomalii": []
     },
     {
@@ -139,7 +139,7 @@
       "dataCreare": "2026-12-13",
       "dataPublicare": "2027-01-02T21:15:04+02:00",
       "dataModificare": "2027-01-02",
-      "ultimaVerificare": "2026-12-13",
+      "ultimaVerificare": "2027-01-02",
       "fisierMd": "src/content/lab/articles/43.cine-ii-da-voie-agentului-sa-actioneze.md",
       "fisierTs": "src/data/lab-content/43. cine-ii-da-voie-agentului-sa-actioneze.ts",
       "wiring": {
@@ -152,7 +152,7 @@
       "imagine": "https://delamatescu.ro/images/lab/cine-ii-da-voie-agentului-sa-actioneze/e5-coperta-paiza-accesul-se-decide.webp",
       "jsonLd": "@graph",
       "nrCitari": 19,
-      "zileDeLaVerificare": 20,
+      "zileDeLaVerificare": 0,
       "anomalii": []
     },
     {

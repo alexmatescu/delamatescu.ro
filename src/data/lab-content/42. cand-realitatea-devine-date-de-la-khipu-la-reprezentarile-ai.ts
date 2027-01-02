@@ -17,7 +17,7 @@ export const realitateaDevineDateMeta: LabArticleMeta = {
   articleType: "Analiză",
   datePublished: "2027-01-02T21:15:03+02:00",
   dateModified: "2027-01-02",
-  lastReviewed: "2026-12-13",
+  lastReviewed: "2027-01-02",
   image: {
     url: "https://delamatescu.ro/images/lab/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai/e4-coperta-khipu-obiectul-si-cititorul.webp",
     alt: "O persoană examinează un khipu cu șnururi și noduri, întins pe o masă în lumină naturală.",
@@ -149,7 +149,7 @@ export const realitateaDevineDateMeta: LabArticleMeta = {
 
 export const realitateaDevineDateHtml = `
 <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-<p>Ultima verificare factuală: <time datetime="2026-12-13">13 decembrie 2026</time></p>
+<p>Ultima verificare factuală: <time datetime="2027-01-02">2 ianuarie 2027</time></p>
 <figure>
   <img src="/images/lab/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai/e4-coperta-khipu-obiectul-si-cititorul.webp" alt="O persoană examinează un khipu cu șnururi și noduri, întins pe o masă în lumină naturală." />
   <figcaption>Ilustrație conceptuală a examinării unui khipu, generată cu AI. Nu reprezintă un exemplar muzeal identificat sau o reconstituire istorică; nodurile din imagine nu sunt un exemplu de codificare.</figcaption>
@@ -311,5 +311,5 @@ export const realitateaDevineDateHtml = `
 </ol>
 <h3 id="nota-de-volatilitate">Notă de volatilitate</h3>
 <p>Partea istorică se bazează pe cronici, documente oficiale și sinteze muzeale stabile, dar cercetarea despre khipu evoluează: descifrările parțiale și bazele de date se pot schimba odată cu noi descoperiri. Cifrele despre Open Khipu Repository se referă la versiunea folosită de preprintul citat. Rezultatele observate în studiile Tabula Rasa descriu o singură entitate, un singur set de interogări și ferestre de măsurare precise, iar sistemele AI se schimbă des. Toate au fost verificate la 12 decembrie 2026, iar pasajele revizuite, la 13 decembrie 2026.</p>
-<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 13 decembrie 2026.</em></p>
+<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 2 ianuarie 2027.</em></p>
 `;

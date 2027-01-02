@@ -8,7 +8,7 @@ Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agen
 
 ## Verificare factuală live, 2027-01-02 (după publicare)
 
-Două corecturi, E1 și E2 la 1.1.0 (cu „Istoricul versiunilor”): Rubrouck schimba caii de două-trei ori pe zi doar *uneori*; documentul uigur are șase mâini, fără „cel puțin”. E3 reverificat integral (`last_reviewed` 2027-01-02). E1, E2, E4, E5 își păstrează data veche, pentru că rămân nereverificate: de Rachewiltz, *Secret History* (E1); LBNL, actualizarea 2025 (E2); Urton 2005 (E4); Kolb, text integral, cu autentificare (E2, E5). Comis și urcat pe main.
+Două corecturi, E1 și E2 la 1.1.0 (cu „Istoricul versiunilor”): Rubrouck schimba caii de două-trei ori pe zi doar *uneori*; documentul uigur are șase mâini, fără „cel puțin”. După descărcarea celor trei PDF-uri (de Rachewiltz, LBNL 2025, Urton 2005), E1, E3 și E4 sunt reverificate integral (`last_reviewed` 2027-01-02), fără alte corecturi. Ulterior, aceeași zi: textul integral Kolb a fost citit în cititorul gratuit de pe Academia; patru precizări, E2 la 1.2.0 și E5 la 1.1.0, ambele reverificate (`last_reviewed` 2027-01-02). Toate cele cinci episoade au aceeași dată a verificării.
 
 ---
 

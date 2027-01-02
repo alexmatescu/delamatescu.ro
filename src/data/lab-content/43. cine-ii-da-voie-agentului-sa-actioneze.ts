@@ -17,7 +17,7 @@ export const agentulVoieMeta: LabArticleMeta = {
   articleType: "Analiză",
   datePublished: "2027-01-02T21:15:04+02:00",
   dateModified: "2027-01-02",
-  lastReviewed: "2026-12-13",
+  lastReviewed: "2027-01-02",
   image: {
     url: "https://delamatescu.ro/images/lab/cine-ii-da-voie-agentului-sa-actioneze/e5-coperta-paiza-accesul-se-decide.webp",
     alt: "Un mesager prezintă o paiza unui om de la intrarea unui popas; în fundal, un îngrijitor ține un cal pregătit.",
@@ -145,7 +145,7 @@ export const agentulVoieMeta: LabArticleMeta = {
 
 export const agentulVoieHtml = `
 <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-<p>Ultima verificare factuală: <time datetime="2026-12-13">13 decembrie 2026</time></p>
+<p>Ultima verificare factuală: <time datetime="2027-01-02">2 ianuarie 2027</time></p>
 <figure>
   <img src="/images/lab/cine-ii-da-voie-agentului-sa-actioneze/e5-coperta-paiza-accesul-se-decide.webp" alt="Un mesager prezintă o paiza unui om de la intrarea unui popas; în fundal, un îngrijitor ține un cal pregătit." />
   <figcaption>Ilustrație conceptuală, generată cu AI, a prezentării unui semn de autoritate la un popas al rețelei mongole. Nu reprezintă o procedură documentată sau un exemplar muzeal reprodus fidel.</figcaption>
@@ -167,6 +167,7 @@ export const agentulVoieHtml = `
 <li><a href="#curierul-si-cheia">Curierul și cheia</a></li>
 <li><a href="#surse-si-metodologie">Surse și metodologie</a><ol>
 <li><a href="#nota-de-volatilitate">Notă de volatilitate</a></li></ol></li>
+<li><a href="#istoricul-versiunilor">Istoricul versiunilor</a></li>
 </ol>
 </nav>
 
@@ -182,7 +183,7 @@ export const agentulVoieHtml = `
 <h2 id="cine-avea-voie-sa-ceara-caii">Cine avea voie să ceară caii</h2>
 <p>Regulile existau, dar erau încălcate din primele decenii. Istoricul Adam Silverstein a descris trei abuzuri care au dus la reformele marelui han Möngke din 1251, valabile, observă Vér, pentru toată existența rețelei: tăblițele emise de conducătorii anteriori rămâneau în uz, așa că tot mai mulți oameni fără drept foloseau poșta și o blocau, animalele și hrana erau luate de la localnici și de la călătorii obișnuiți, iar negustorii foloseau rețeaua peste măsură. <sup><a href="#fn-3">3</a></sup> În teorie, scrie Atwood, toate tăblițele se retrăgeau la moartea unui mare han și la urcarea pe tron a altuia, însă în practică regula era adesea ignorată. <sup><a href="#fn-2">2</a></sup></p>
 <p>Möngke a răspuns prin restrângere: le-a luat tăblițele asociațiilor de negustori, a limitat folosirea poștei la prinți și la înalți demnitari, numai în misiuni oficiale, cu un număr fix de cai și de provizii, și le-a interzis să părăsească drumurile poștei ca să intre în sate sau orașe unde nu aveau treabă oficială. <sup><a href="#fn-3">3</a></sup> Măsuri asemănătoare au revenit sub Kublai și, în Iranul mongol, sub Ghazan, care a limitat și el numărul tăblițelor valabile. Vér trage o concluzie simplă: faptul că restrângerea accesului revine mereu printre scopurile reformelor arată că regulile nu erau întotdeauna respectate. <sup><a href="#fn-3">3</a></sup></p>
-<p>Problema nu era mongolă, pentru că, cu peste o mie de ani înainte, cine folosea transportul de stat roman avea nevoie de un permis, numit <em>diploma</em>. Istorica Anne Kolb arată că abuzurile veneau mai ales de la călători, care cereau mai multe mijloace de transport decât le dădea permisul sau servicii care nu li se cuveneau, iar împărații au răspuns reluând la intervale regulate aceleași reguli. În anul 132, Hadrian a aflat la Maroneia, în Tracia, că unii călători cereau cazare gratuită în oraș, iar edictul lui le amintea că hanurile din oraș nu se aflau pe drumul public, singurul traseu autorizat, și că trebuiau să folosească stațiile din afara lui. <sup><a href="#fn-6">6</a></sup> Peste un mileniu, Möngke avea să le interzică solilor mongoli să intre în satele din afara drumului poștei.</p>
+<p>Problema nu era mongolă, pentru că, cu peste o mie de ani înainte, cine folosea transportul de stat roman avea nevoie de un permis, numit <em>diploma</em>. Istorica Anne Kolb arată că abuzurile veneau mai ales de la călători, care cereau mai multe mijloace de transport decât le dădea permisul sau servicii care nu li se cuveneau, iar împărații au răspuns, se pare, reluând la intervale regulate aceleași reguli. În anul 132, Hadrian a aflat la Maroneia, în Tracia, că unii călători cereau cazare gratuită în oraș, iar edictul lui le amintea că hanurile din oraș nu se aflau pe drumul public, singurul traseu autorizat, și că trebuiau să folosească stațiile din afara orașului. <sup><a href="#fn-6">6</a></sup> Peste un mileniu, Möngke avea să le interzică solilor mongoli să intre în satele din afara drumului poștei.</p>
 <p>Existau și forme de control, pentru că într-o versiune a textului lui Polo, la fiecare post al alergătorilor un grefier notează ora sosirii și a plecării fiecărui curier, iar alți funcționari fac inspecții lunare și îi pedepsesc pe alergătorii care și-au făcut prost treaba. <sup><a href="#fn-4">4</a></sup> Privilegiul avea și un revers: decretele de scutire, date mai ales comunităților religioase, îi apărau pe posesori de rechizițiile celorlalți. Atwood le numește, alături de tăblițe, monumente ale privilegiilor clasei conducătoare: dreptul de a cere de la alții și dreptul de a nu da nimic. <sup><a href="#fn-2">2</a></sup></p>
 <h2 id="o-cheie-care-deschide-numai-anumite-usi">O cheie care deschide numai anumite uși</h2>
 <p>Un sistem informatic pune două întrebări diferite: prima, cine ești, ține de <em>autentificare</em>, iar a doua, ce ai voie să faci, ține de <em>autorizare</em>. Un program care lucrează în numele unui om, cum e un agent AI, primește adesea dreptul de acces sub forma unui <em>token</em>, un șir de caractere pe care îl prezintă serviciului la fiecare cerere, ca pe o cheie.</p>
@@ -280,5 +281,14 @@ export const agentulVoieHtml = `
 </ol>
 <h3 id="nota-de-volatilitate">Notă de volatilitate</h3>
 <p>Partea istorică se bazează pe obiecte muzeale, relatări de călători și interpretări istoriografice relativ stabile, dar datarea și clasificarea tăblițelor pot fi revizuite odată cu noi studii. Partea tehnică descrie standarde, specificații, liste de riscuri și documentații care se schimbă des: versiunea Model Context Protocol, ediția OWASP Top 10 pentru aplicațiile cu modele de limbaj, documentația și raportul furnizorului au fost verificate la 13 decembrie 2026. Decizia judiciară citată ține de o singură jurisdicție și poate fi nuanțată de decizii ulterioare.</p>
-<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 13 decembrie 2026.</em></p>
+<h2 id="istoricul-versiunilor">Istoricul versiunilor</h2>
+<table>
+  <thead><tr><th>Versiune</th><th>Dată</th><th>Modificări</th></tr></thead>
+  <tbody>
+    <tr><td>1.0</td><td>2 ianuarie 2027</td><td>Publicare inițială.</td></tr>
+    <tr><td>1.1</td><td>2 ianuarie 2027</td><td>Precizări după studiul lui Anne Kolb: stațiile pe care trebuiau să le folosească călătorii erau în afara orașului, iar reluarea regulilor de către împărați este prezentată cu rezerva autoarei.</td></tr>
+  </tbody>
+</table>
+
+<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 2 ianuarie 2027.</em></p>
 `;

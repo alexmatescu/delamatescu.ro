@@ -17,7 +17,7 @@ export const reteauaYamMeta: LabArticleMeta = {
   articleType: "Analiză",
   datePublished: "2027-01-02T21:15:00+02:00",
   dateModified: "2027-01-02",
-  lastReviewed: "2026-12-11",
+  lastReviewed: "2027-01-02",
   image: {
     url: "https://delamatescu.ro/images/lab/de-la-reteaua-yam-la-agentii-ai/e1-coperta-schimb-de-cai.webp",
     alt: "Ilustrație conceptuală: la o stație din stepă, un curier abia sosit pe un cal obosit, lângă un om care ține un cal odihnit, înșeuat; în fundal, un îngrijitor duce fân.",
@@ -134,7 +134,7 @@ export const reteauaYamMeta: LabArticleMeta = {
 
 export const reteauaYamHtml = `
 <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-<p>Ultima verificare factuală: <time datetime="2026-12-11">11 decembrie 2026</time></p>
+<p>Ultima verificare factuală: <time datetime="2027-01-02">2 ianuarie 2027</time></p>
 <figure>
   <img src="/images/lab/de-la-reteaua-yam-la-agentii-ai/e1-coperta-schimb-de-cai.webp" alt="Ilustrație conceptuală: la o stație din stepă, un curier abia sosit pe un cal obosit, lângă un om care ține un cal odihnit, înșeuat; în fundal, un îngrijitor duce fân." />
   <figcaption>Ilustrație conceptuală a unui schimb de cai într-o rețea de poștă călare, generată cu AI. Scena folosește repere istorice generale, fără a reprezenta o reconstituire documentată a unei stații Yam.</figcaption>
@@ -290,5 +290,5 @@ export const reteauaYamHtml = `
 </tbody>
 </table>
 
-<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 11 decembrie 2026.</em></p>
+<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 2 ianuarie 2027.</em></p>
 `;

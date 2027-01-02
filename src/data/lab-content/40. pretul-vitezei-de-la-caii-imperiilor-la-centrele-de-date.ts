@@ -16,7 +16,7 @@ export const pretulVitezeiMeta: LabArticleMeta = {
   articleType: "Analiză",
   datePublished: "2027-01-02T21:15:01+02:00",
   dateModified: "2027-01-02",
-  lastReviewed: "2026-12-13",
+  lastReviewed: "2027-01-02",
   image: {
     url: "https://delamatescu.ro/images/lab/pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date/e2-coperta-munca-din-spatele-vitezei.webp",
     alt: "Ilustrație conceptuală: la un popas din stepă, un om repară un harnașament lângă o șa, iar un îngrijitor duce fân cailor; departe, pe drum, un călăreț se îndepărtează.",
@@ -142,7 +142,7 @@ export const pretulVitezeiMeta: LabArticleMeta = {
 
 export const pretulVitezeiHtml = `
 <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-<p>Ultima verificare factuală: <time datetime="2026-12-13">13 decembrie 2026</time></p>
+<p>Ultima verificare factuală: <time datetime="2027-01-02">2 ianuarie 2027</time></p>
 <figure>
   <img src="/images/lab/pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date/e2-coperta-munca-din-spatele-vitezei.webp" alt="Ilustrație conceptuală: la un popas din stepă, un om repară un harnașament lângă o șa, iar un îngrijitor duce fân cailor; departe, pe drum, un călăreț se îndepărtează." />
   <figcaption>Curierul a plecat. Munca continuă. Ilustrație conceptuală a muncii de întreținere într-un popas al unei rețele de poștă călare, generată cu AI; nu este o reconstituire istorică.</figcaption>
@@ -194,7 +194,7 @@ export const pretulVitezeiHtml = `
 <p>Plătitorul nu putea plăti la nesfârșit. În 1312, potrivit izvoarelor chinezești citate de Vér, trupele Yuan care răspundeau de stațiile dintre garnizoanele din Asia Centrală și China nu mai puteau finanța întreținerea lor, împovărate de solii deși și de negustorii care foloseau infrastructura oficială. <sup><a href="#fn-1">1</a></sup></p>
 <p>La Roma, sistemul de transport al statului, creat de Augustus, a ajuns cu timpul să fie organizat de orașe, unde localnicii dădeau căruțe, animale și hrană, rambursate la tarife fixate central, iar călătorii autorizați primeau cazare gratuită, explică istorica Anne Kolb. <sup><a href="#fn-4">4</a></sup> Un edict găsit la Sagalassos, din anii 14–19, obligă orașul să dea până la zece căruțe și tot atâția catâri, fixează tariful pe fiecare <em>schoenus</em> de drum și cote pe rang, de la zece căruțe pentru un senator la una pentru un centurion, și invocă „purtarea neînfrânată” a unora. <sup><a href="#fn-5">5</a></sup></p>
 <p>În anul 238, satul Skaptopara din Tracia i-a scris împăratului Gordian al III-lea că sătenii acceptau să-i găzduiască pe trimișii statului, dar se plângeau de cei care cereau hrană fără drept: „Dacă suntem asupriți, ne vom părăsi casele, iar vistieria va suferi cea mai mare pierdere”. <sup><a href="#fn-4">4</a></sup> Plătitorul își cunoștea valoarea, pentru că fără el nu mai rămânea nici impozitul.</p>
-<p>Kolb complică însă imaginea victimelor: obligația era, în general, acceptată, contestate fiind cererile în plus, iar crescătorii închiriau animale la tarife fixe, cu un câștig sigur, chiar dacă modest. Când Hadrian a cerut, în anul 129, ca hrana să fie vândută călătorilor oficiali la prețul pieței de acum zece zile, încerca să-i oprească și pe localnicii care cereau prea mult. <sup><a href="#fn-4">4</a></sup> Scutirea putea deveni chiar un act politic de afișat, cum arată o monedă a lui Nerva din anul 97, cu doi catâri, o căruță și inscripția <em>vehiculatione Italiae remissa</em>, Italia scutită de obligațiile transportului de stat. <sup><a href="#fn-6">6</a></sup></p>
+<p>Kolb complică însă imaginea victimelor: obligația era, în general, acceptată, contestate fiind cererile în plus, iar crescătorii închiriau animale la tarife fixe și e posibil să fi avut astfel un câștig sigur, chiar dacă modest. Când Hadrian a cerut, în anul 129, ca hrana să fie vândută călătorilor oficiali la prețul pieței de acum zece zile, încerca, deduce autoarea, să-i oprească și pe localnicii care cereau prea mult. <sup><a href="#fn-4">4</a></sup> Scutirea putea deveni chiar un act politic de afișat, cum arată o monedă a lui Nerva din anul 97, cu doi catâri, o căruță și inscripția <em>vehiculatione Italiae remissa</em>, Italia scutită de obligațiile transportului de stat. <sup><a href="#fn-6">6</a></sup></p>
 <p>Ce se întâmplă când plătește direct cel care se bucură de viteză? Pony Express, ștafeta călare care a dus poșta prin vestul american din aprilie 1860 până în octombrie 1861, a cerut până la 5 dolari pentru o jumătate de uncie, când o scrisoare obișnuită costa cel mult zece cenți, și tot nu și-a acoperit cheltuielile de funcționare: în iulie 1861, când a primit un contract poștal, compania era adânc îndatorată. <sup><a href="#fn-7">7</a></sup> Plătit de utilizator, prețul vitezei devine vizibil și poate fi prea mare chiar pentru cei dispuși să-l plătească.</p>
 <h2 id="ce-a-disparut-din-drum">Ce a dispărut din drum</h2>
 <p>Henry Yule, editorul lui Marco Polo, a adăugat în notele sale o relatare din secolul al XIX-lea despre curierii expres din Tibet, care călăreau zi și noapte cele 800 de mile dintre Gartok și Lhasa: aveau fețele crăpate, ochii injectați și înfundați în orbite, trupurile roase de paraziți. <sup><a href="#fn-2">2</a></sup> Pony Express căuta cai care să reziste setei vara și gheții iarna. <sup><a href="#fn-7">7</a></sup></p>
@@ -261,8 +261,9 @@ export const pretulVitezeiHtml = `
 <tbody>
 <tr><td>1.0</td><td>2 ianuarie 2027</td><td>Publicare inițială.</td></tr>
 <tr><td>1.1</td><td>2 ianuarie 2027</td><td>Corectură factuală: documentul uigur este scris de șase mâini diferite, nu de „cel puțin șase”.</td></tr>
+    <tr><td>1.2</td><td>2 ianuarie 2027</td><td>Precizări după studiul lui Anne Kolb: câștigul crescătorilor de animale este prezentat ca posibil, iar intenția edictului lui Hadrian din 129 ca deducție a autoarei.</td></tr>
 </tbody>
 </table>
 
-<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 13 decembrie 2026.</em></p>
+<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 2 ianuarie 2027.</em></p>
 `;
