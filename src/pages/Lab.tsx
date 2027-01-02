@@ -68,6 +68,11 @@ import { candScriuAlexMatescuClaudeHtml } from "@/data/lab-content/35. cand-scri
 import { deCeNuVreauSaAparMateescuHtml } from "@/data/lab-content/36. de-ce-nu-vreau-sa-apar-in-toate-cautarile-despre-alex-mateescu";
 import { cinePublicaDovadaHtml } from "@/data/lab-content/37. cine-publica-dovada-pe-care-ai-ul-o-foloseste-ca-sa-ma-confirme";
 import { aiUlStieCineSuntFotografiaHtml } from "@/data/lab-content/38. ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva";
+import { reteauaYamHtml } from "@/data/lab-content/39. de-la-reteaua-yam-la-agentii-ai";
+import { pretulVitezeiHtml } from "@/data/lab-content/40. pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date";
+import { mesajulFaraMesagerHtml } from "@/data/lab-content/41. mesajul-fara-mesager-informatia-care-calatoreste-singura";
+import { realitateaDevineDateHtml } from "@/data/lab-content/42. cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai";
+import { agentulVoieHtml } from "@/data/lab-content/43. cine-ii-da-voie-agentului-sa-actioneze";
 import { auditSiteFaraAccesCodHtml } from "@/data/lab-content/7. audit-site-fara-acces-cod";
 import { catDureazaIndexareCitareAiHtml } from "@/data/lab-content/4. cat-dureaza-indexare-citare-ai";
 import { ceEsteEntitateAiStudiuDeCazHtml } from "@/data/lab-content/10. ce-este-entitate-ai-studiu-de-caz";
@@ -181,6 +186,14 @@ const labPageContent: Record<string, string> = {
     cinePublicaDovadaHtml,
   "/lab/articole/ai-ul-stie-cine-sunt-atunci-de-ce-imi-arata-fotografia-altcuiva":
     aiUlStieCineSuntFotografiaHtml,
+  "/lab/articole/de-la-reteaua-yam-la-agentii-ai": reteauaYamHtml,
+  "/lab/articole/pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date":
+    pretulVitezeiHtml,
+  "/lab/articole/mesajul-fara-mesager-informatia-care-calatoreste-singura":
+    mesajulFaraMesagerHtml,
+  "/lab/articole/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai":
+    realitateaDevineDateHtml,
+  "/lab/articole/cine-ii-da-voie-agentului-sa-actioneze": agentulVoieHtml,
   "/lab/audit-ai-visibility": auditAiVisibilityHtml,
   "/lab/despre-laborator": avl501DespreLaboratorHtml,
 };

@@ -177,6 +177,7 @@ function articole(cheie, module) {
     return {
       url: meta.canonical,
       titlu: meta.title,
+      titluScurt: meta.seoTitle,
       pinterest: meta.pinterest ?? {},
       descriere: meta.description,
       data: meta.datePublished,
@@ -302,11 +303,13 @@ function variantaPinterest(a, img, cheie) {
       tinta,
       async (f) => {
         if (verticala) return pregatesteVerticala(sursaVerticala, f);
-        const r = await randeazaPin({
-          titlu: a.titlu,
-          fraza,
-          imagine: sursa,
-          tinta: f,
+        const randeaza = (titlu) =>
+          randeazaPin({ titlu, fraza, imagine: sursa, tinta: f });
+        // Titlul întreg; cel din `<title>` numai când primul nu încape pe Pin.
+        const r = await randeaza(a.titlu).catch((e) => {
+          if (a.titluScurt && e.message.includes("titlul nu încape"))
+            return randeaza(a.titluScurt);
+          throw e;
         });
         console.log(
           `  titlu ${r.titluPx}px, frază ${r.frazaPx}px pe ${r.frazaLinii} rânduri, imagine ${r.imagine.latime}×${r.imagine.inaltime} din ${r.imagine.sursa.join("×")}`,

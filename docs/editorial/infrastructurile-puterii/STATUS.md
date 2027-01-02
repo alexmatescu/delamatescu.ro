@@ -6,6 +6,12 @@ Raportul de stadiu al seriei. Este primul fișier citit la orice invocare a agen
 
 ---
 
+## Pregătire pentru publicare, 2027-01-02 (E1–E5)
+
+Cele cinci episoade sunt **publicate în repo** ca LAB-39…LAB-43, cu data 2027-01-02 21:15 (commit și push); apar pe site după deploy-ul lui Alex. Sursa canonică: `src/content/lab/articles/39–43.*.md` (+ `src/data/lab-content/`). Drafturile din acest dosar rămân ca istoric și nu se mai actualizează. `last_reviewed` a rămas la datele reale (11, respectiv 13 decembrie 2026). Jurnalul și tabelul de mai jos sunt istorice.
+
+---
+
 ## Lectura autorului, 2027-01-02 (E4 și E5)
 
 Aplicate local, necomise: **E4 v0.9.3** (concursul din 1888, denumirile din 1890, introducerea la „Patru locuri”, tabel comparativ, exemplul cu rezervarea de hotel) și **E5 v0.9.5** (întrebările din „Lanțul răspunderii” în listă; ajustările manuale ale autorului păstrate). **Ulterior, 2027-01-02:** E4 v0.9.4, cu trei imagini Hollerith din arhiva autorului (propunere, neaprobate). E5 v0.9.6, cu trei imagini Tours/Paris (propunere). Local, necomis.

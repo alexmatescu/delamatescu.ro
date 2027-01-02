@@ -377,6 +377,36 @@ export const labNav: LabPage[] = [
           "AI-ul știe cine sunt. Atunci de ce îmi arată fotografia altcuiva?",
         lead: "ChatGPT mi-a găsit profilul profesional și mi-a afișat fotografia altcuiva. Cum verific separat textul, portretul, coperta unei cărți și previzualizarea unui site.",
       },
+      {
+        to: "/lab/articole/de-la-reteaua-yam-la-agentii-ai",
+        label:
+          "De la rețeaua Yam la agenții AI: cum infrastructura informației extinde puterea",
+        lead: "Cum funcționa rețeaua mongolă Yam, de ce viteza unui mesaj aparține rețelei, nu calului, și unde se oprește comparația cu agenții AI.",
+      },
+      {
+        to: "/lab/articole/pretul-vitezei-de-la-caii-imperiilor-la-centrele-de-date",
+        label:
+          "Prețul vitezei: de la caii imperiilor la energia centrelor de date",
+        lead: "Cine a plătit viteza poștei mongole și romane, de ce scăderea costului pe operație nu scade costul total și cine poartă azi costul centrelor de date.",
+      },
+      {
+        to: "/lab/articole/mesajul-fara-mesager-informatia-care-calatoreste-singura",
+        label:
+          "Mesajul fără mesager: momentul în care informația a început să călătorească singură",
+        lead: "Cum au despărțit telegraful optic, cablul transatlantic și rețelele digitale mesajul de mesager și de ce un mesaj care ajunge nu e și înțeles.",
+      },
+      {
+        to: "/lab/articole/cand-realitatea-devine-date-de-la-khipu-la-reprezentarile-ai",
+        label:
+          "Când realitatea devine date: de la nodurile incașilor la reprezentările inteligenței artificiale",
+        lead: "Ce păstrează și ce pierde o înregistrare: de la sforile cu noduri ale incașilor și cartelele din 1890 la felul în care AI stabilește despre cine vorbește.",
+      },
+      {
+        to: "/lab/articole/cine-ii-da-voie-agentului-sa-actioneze",
+        label:
+          "Cine îi dă voie agentului să acționeze? De la autorizațiile imperiale la autonomia AI",
+        lead: "Cine dă dreptul de a acționa și cine răspunde: de la tăblițele de autoritate mongole și o fraudă prin telegraf din 1834 la permisiunile agenților AI.",
+      },
     ],
   },
   {
