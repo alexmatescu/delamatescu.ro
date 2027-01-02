@@ -161,11 +161,12 @@ export const pretulVitezeiHtml = `
 <li><a href="#beneficiar-platitor-purtator-de-risc">Beneficiar, plătitor, purtător de risc</a></li>
 <li><a href="#surse-si-metodologie">Surse și metodologie</a><ol>
 <li><a href="#nota-de-volatilitate">Notă de volatilitate</a></li></ol></li>
+<li><a href="#istoricul-versiunilor">Istoricul versiunilor</a></li>
 </ol>
 </nav>
 
 <p>Șase cai pentru solul Kıdatı, care merge la Kočo. Intu a dat unul. Kulutı, unul. Kıtay, unul. Kasay, unul. Amrak Kay-a, unul. Iš Tämir, un cal.</p>
-<p>Rândurile nu sunt inventate. Stau, cu goluri, într-un registru scris în limba uigură în epoca mongolă, păstrat printre manuscrisele aduse de la Turfan, în Turkestanul de Nord-Est, și editat de istoricul Márton Vér. Documentul are 52 de rânduri, scrise de cel puțin șase mâini diferite, iar partea cea mai lungă acoperă paisprezece zile. Rând după rând, el notează cine a primit un cal și cine l-a dat, pentru un sol care merge la Kočo, pentru altul care merge la Yimši, pentru „căpeteniile de o mie” și pentru bei, iar unul dintre rânduri își spune singur numele: „Registrul cailor pentru drum scurt, până în ziua a 21-a a lunii a șasea”. Vér consideră foarte probabil că registrul a fost ținut chiar într-o stație de poștă, pentru uz intern, ca să urmărească traficul și obligațiile puse pe oamenii din jur. <sup><a href="#fn-1">1</a></sup></p>
+<p>Rândurile nu sunt inventate. Stau, cu goluri, într-un registru scris în limba uigură în epoca mongolă, păstrat printre manuscrisele aduse de la Turfan, în Turkestanul de Nord-Est, și editat de istoricul Márton Vér. Documentul are 52 de rânduri, scrise de șase mâini diferite, iar partea cea mai lungă acoperă paisprezece zile. Rând după rând, el notează cine a primit un cal și cine l-a dat, pentru un sol care merge la Kočo, pentru altul care merge la Yimši, pentru „căpeteniile de o mie” și pentru bei, iar unul dintre rânduri își spune singur numele: „Registrul cailor pentru drum scurt, până în ziua a 21-a a lunii a șasea”. Vér consideră foarte probabil că registrul a fost ținut chiar într-o stație de poștă, pentru uz intern, ca să urmărească traficul și obligațiile puse pe oamenii din jur. <sup><a href="#fn-1">1</a></sup></p>
 <p>Despre Intu, Kulutı sau Amrak Kay-a nu știm aproape nimic, deși câteva dintre nume reapar în alte acte din aceeași regiune. <sup><a href="#fn-1">1</a></sup> Știm însă ce au făcut într-o zi: fiecare a dat un cal, ca un sol să poată merge mai departe.</p>
 <p>Primul episod al seriei a urmat mesajul de la o stație la alta, pe când acesta rămâne în urmă, la cei care au plătit drumul.</p>
 <h2 id="curierul-pleaca-costul-ramane">Curierul pleacă. Costul rămâne.</h2>
@@ -254,5 +255,14 @@ export const pretulVitezeiHtml = `
 </ol>
 <h3 id="nota-de-volatilitate">Notă de volatilitate</h3>
 <p>Partea istorică se bazează pe interpretări istoriografice stabile, dar citirea formulelor din documentele uigure, cifrele lui Marco Polo și tarifele din secolul al XIX-lea depind de edițiile și de sursele indicate. Partea contemporană descrie estimări și decizii care se schimbă: proiecțiile IEA, statisticile irlandeze, raportările furnizorilor despre agenți și tarifele din Ohio au fost verificate la 12 decembrie 2026.</p>
+<h2 id="istoricul-versiunilor">Istoricul versiunilor</h2>
+<table>
+<thead><tr><th>Versiune</th><th>Dată</th><th>Modificări</th></tr></thead>
+<tbody>
+<tr><td>1.0</td><td>2 ianuarie 2027</td><td>Publicare inițială.</td></tr>
+<tr><td>1.1</td><td>2 ianuarie 2027</td><td>Corectură factuală: documentul uigur este scris de șase mâini diferite, nu de „cel puțin șase”.</td></tr>
+</tbody>
+</table>
+
 <p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 13 decembrie 2026.</em></p>
 `;

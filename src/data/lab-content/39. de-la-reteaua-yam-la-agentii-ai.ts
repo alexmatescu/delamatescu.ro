@@ -153,6 +153,7 @@ export const reteauaYamHtml = `
 <li><a href="#cine-tine-caii-pregatiti">Cine ține caii pregătiți?</a></li>
 <li><a href="#surse-si-metodologie">Surse și metodologie</a><ol>
 <li><a href="#nota-de-volatilitate">Notă de volatilitate</a></li></ol></li>
+<li><a href="#istoricul-versiunilor">Istoricul versiunilor</a></li>
 </ol>
 </nav>
 
@@ -179,7 +180,7 @@ export const reteauaYamHtml = `
 <p>Marco Polo scrie despre stații la fiecare 25–30 de mile pe drumurile principale și la 35–45 de mile în ținuturile pustii, unele cu câte 400 de cai. <sup><a href="#fn-12">12</a></sup> Mai grăitor decât aceste cifre, care sunt impresii de călător, e faptul că Polo numește distanța dintre două stații „drumul unei zile”, așa că în descrierea lui, ca la Cirus al lui Xenofon, etapa dintre stații e măsura unei zile de drum obișnuit.</p>
 <h2 id="viteza-apartine-retelei-nu-calului">Viteza aparține rețelei, nu calului</h2>
 <p><strong>O rețea de stații poate duce un mesaj cu o etapă pe zi sau cu multe etape pe zi, iar diferența o face felul în care îi schimbă purtătorul.</strong></p>
-<p>Relatările despre Yam descriu ritmuri de deplasare foarte diferite. Istoricul David Morgan estimează că traficul obișnuit al poștei mongole parcurgea în jur de 40 de kilometri (25 de mile) pe zi, cam o etapă, în timp ce Carpini, oaspete condus în grabă, a ajuns, cum am văzut, la o medie de circa 48. Alt trimis european, Guillaume de Rubrouck, schimba caii de două-trei ori pe zi și a parcurs pe o porțiune a drumului în jur de 96 de kilometri pe zi, adică două-trei etape. Pentru curierii urgenți, cifra dată de Polo pentru ștafeta călare, de 200–250 de mile pe zi, are un corespondent la istoricul persan Rashīd al-Dīn, care vorbește de 60 de farsakh, aproximativ 200 de mile după calculul lui Morgan. <sup><a href="#fn-9">9</a></sup><sup><a href="#fn-12">12</a></sup> Cifrele extreme sunt afirmații ale surselor, nu cronometrări, și toate vin din regiuni și decenii diferite.</p>
+<p>Relatările despre Yam descriu ritmuri de deplasare foarte diferite. Istoricul David Morgan estimează că traficul obișnuit al poștei mongole parcurgea în jur de 40 de kilometri (25 de mile) pe zi, cam o etapă, în timp ce Carpini, oaspete condus în grabă, a ajuns, cum am văzut, la o medie de circa 48. Alt trimis european, Guillaume de Rubrouck, schimba uneori caii de două-trei ori pe zi și a parcurs pe o porțiune a drumului în jur de 96 de kilometri pe zi, adică două-trei etape. Pentru curierii urgenți, cifra dată de Polo pentru ștafeta călare, de 200–250 de mile pe zi, are un corespondent la istoricul persan Rashīd al-Dīn, care vorbește de 60 de farsakh, aproximativ 200 de mile după calculul lui Morgan. <sup><a href="#fn-9">9</a></sup><sup><a href="#fn-12">12</a></sup> Cifrele extreme sunt afirmații ale surselor, nu cronometrări, și toate vin din regiuni și decenii diferite.</p>
 <p>Sursele nu permit izolarea efectului fiecărui factor, însă indică totuși câțiva: rangul și urgența călătoriei, numărul de schimburi de cai pe zi și distanța dintre stații, mai mare, la Polo, în ținuturile pustii. <sup><a href="#fn-9">9</a></sup><sup><a href="#fn-12">12</a></sup></p>
 <p>Polo descrie și forma cea mai simplă a mecanismului: între stațiile pentru cai, la fiecare trei mile, hanul ținea alergători pe jos, cu centuri pline de clopoței, iar fiecare alerga numai cele trei mile până la următorul, care prelua pe loc ce i se dădea și pornea mai departe. Astfel, scrie Polo, hanul primea într-o zi și o noapte vești de la o distanță de zece zile de drum. <sup><a href="#fn-12">12</a></sup></p>
 <p>Schematic, mecanismul arată așa:</p>
@@ -280,5 +281,14 @@ export const reteauaYamHtml = `
 </ol>
 <h3 id="nota-de-volatilitate">Notă de volatilitate</h3>
 <p>Partea istorică se bazează pe interpretări istoriografice stabile, dar estimările de suprafață, cifrele din relatările de călătorie și datările reformelor rămân discutate între specialiști. Partea tehnică descrie documentație și specificații care se schimbă des: ghidurile despre agenți, kiturile de dezvoltare și versiunile Model Context Protocol au fost verificate la 11 decembrie 2026.</p>
+<h2 id="istoricul-versiunilor">Istoricul versiunilor</h2>
+<table>
+<thead><tr><th>Versiune</th><th>Dată</th><th>Modificări</th></tr></thead>
+<tbody>
+<tr><td>1.0</td><td>2 ianuarie 2027</td><td>Publicare inițială.</td></tr>
+<tr><td>1.1</td><td>2 ianuarie 2027</td><td>Corectură factuală în secțiunea „Viteza aparține rețelei, nu calului”: Guillaume de Rubrouck schimba caii de două-trei ori pe zi doar uneori; în alte rânduri mergea două-trei zile fără să-i poată schimba.</td></tr>
+</tbody>
+</table>
+
 <p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 11 decembrie 2026.</em></p>
 `;

@@ -17,7 +17,7 @@ export const mesajulFaraMesagerMeta: LabArticleMeta = {
   articleType: "Analiză",
   datePublished: "2027-01-02T21:15:02+02:00",
   dateModified: "2027-01-02",
-  lastReviewed: "2026-12-13",
+  lastReviewed: "2027-01-02",
   image: {
     url: "https://delamatescu.ro/images/lab/mesajul-fara-mesager-informatia-care-calatoreste-singura/e3-coperta-operatorul-si-semnalul.webp",
     alt: "Ilustrație conceptuală: un operator privește printr-o lunetă dintr-o stație de piatră spre un turn îndepărtat; pe acoperiș se văd bârna și brațele aparatului Chappe.",
@@ -150,7 +150,7 @@ export const mesajulFaraMesagerMeta: LabArticleMeta = {
 
 export const mesajulFaraMesagerHtml = `
 <p><a href="/despre" rel="author">Alex Matescu</a> · Fondator și coordonator <a href="/lab">AI Visibility Lab</a></p>
-<p>Ultima verificare factuală: <time datetime="2026-12-13">13 decembrie 2026</time></p>
+<p>Ultima verificare factuală: <time datetime="2027-01-02">2 ianuarie 2027</time></p>
 <figure>
   <img src="/images/lab/mesajul-fara-mesager-informatia-care-calatoreste-singura/e3-coperta-operatorul-si-semnalul.webp" alt="Ilustrație conceptuală: un operator privește printr-o lunetă dintr-o stație de piatră spre un turn îndepărtat; pe acoperiș se văd bârna și brațele aparatului Chappe." />
   <figcaption>Ilustrație conceptuală a unui operator într-o stație de telegraf optic Chappe, generată cu AI; nu este o reconstituire istorică.</figcaption>
@@ -313,5 +313,5 @@ export const mesajulFaraMesagerHtml = `
 </ol>
 <h3 id="nota-de-volatilitate">Notă de volatilitate</h3>
 <p>Partea istorică se bazează pe surse primare și pe sinteze stabile, dar datele exacte (sfârșitul cablului din 1858, distanțele dintre stațiile incașe, cifrele lui Abraham Chappe despre întârzieri) diferă de la o sursă la alta și sunt redate ca atare. Partea tehnică descrie o specificație care se schimbă des (Model Context Protocol), un raport de incident și un preprint, verificate la 12 decembrie 2026; pasajele revizuite au fost recitite la 13 decembrie 2026.</p>
-<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 13 decembrie 2026.</em></p>
+<p><em>Articol publicat de AI Visibility Lab, proiect independent de cercetare aplicată și documentare în AI Visibility, GEO și AEO, fondat și coordonat de Alex Matescu. Ultima verificare factuală și a surselor: 2 ianuarie 2027.</em></p>
 `;
